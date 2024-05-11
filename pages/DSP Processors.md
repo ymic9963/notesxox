@@ -196,12 +196,12 @@
 - # Comments
 - |<div style="width:20px">ID</div>|<div style="width:90px">DSP</div>|<div style="width:170px">Pros</div>|<div style="width:80px">Cons</div>|<div style="width:80px">Other</div>|Get|
   |--|--|--|--|--|--|
-  |1|Teensy|Use audio shield, Blackaddr audio (?), Faust |Blackaddr dead (?), Uses Arduino IDE Hobbyist, Real time (?)|-||
-  |2|STM|Check OWL Pedal|Not uses elsewhere (?)|Research|
-  |3|ESP32|Faust, Examples, ESP-ADF, Better than Teensy (?)|Not an actual DSP, Real time (?), No audio shield, Mainly used for Voice Recognition/AI stuff|-|
-  |4|ADI Sharc|Professional, Widely used, Examples|Expensive|-|
-  |5|FXCore|Successor to the FV-1, For audio effects|Assembly, Not examples|-|
-  |6|pi-Stomp Core|Pi|Pi|-|
+  |1|Teensy|Use audio shield, Blackaddr audio (?), Faust |Blackaddr dead (?), Uses Arduino IDE Hobbyist, Real time (?)|-|?|
+  |2|STM|Check OWL Pedal|Not uses elsewhere (?)|Research|?|
+  |3|ESP32|Faust, Examples, ESP-ADF, Better than Teensy (?)|Not an actual DSP, Real time (?), No audio shield, Mainly used for Voice Recognition/AI stuff|-|?|
+  |4|ADI Sharc|Professional, Widely used, Examples|Expensive|-|N (Expensive)|
+  |5|FXCore|Successor to the FV-1, For audio effects|Assembly, Not examples|-|N (Assembly)|
+  |6|pi-Stomp Core|Pi|Pi|-|N|
   |7|pedalshield Due|Arduino|Arduino|-|
   |8|Electrosmith Daisy|-|-|Research|
   |9|Spin FV-1|Established|Old, Assembly|-|
