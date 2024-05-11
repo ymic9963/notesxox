@@ -203,7 +203,7 @@
   |5|FXCore|Successor to the FV-1, For audio effects|Assembly, Not examples|-|N (Assembly)|
   |6|pi-Stomp Core|Pi|Pi|-|N|
   |7|pedalshield Due|Arduino|Arduino|-|N|
-  |8|Electrosmith Daisy|-|-|Research|N (Assembly)|
+  |8|Electrosmith Daisy|-|-|Research|?|
   |9|Spin FV-1|Established|Old, Assembly|-|N (Assembly)|
   |10|FPGA|-|-|Research|N|
 - Definitely buying **Option 4** from **TI DSP**
