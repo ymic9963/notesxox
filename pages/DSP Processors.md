@@ -194,7 +194,7 @@
 -
 -
 - # Comments
-- |<div style="width:20px">ID</div>|<div style="width:70px">DSP</div>|<div style="width:170px">Pros</div>|<div style="width:80px">Cons</div>|<div style="width:80px">Pros</div>|
+- |<div style="width:20px">ID</div>|<div style="width:90px">DSP</div>|<div style="width:170px">Pros</div>|<div style="width:80px">Cons</div>|<div style="width:80px">Pros</div>|
   |--|--|--|--|--|
   |1|Teensy|Use audio shield, Blackaddr audio (?), Faust |Blackaddr dead (?), Uses Arduino IDE Hobbyist, Real time (?)|-|
   |2|STM|Check OWL Pedal|Not uses elsewhere (?)|Research|
@@ -209,5 +209,8 @@
 - Definitely buying **Option 4** from **TI DSP**
 - Not using
 	- **4** (Expensive)
-	- **6**, **7**, **10**,
+	- **6**
+	- **7**
+	- **9**
+	- **10**
 -
