@@ -1,0 +1,2 @@
+- VST to encrypt music????
+- Each audio file is technically unique...key?

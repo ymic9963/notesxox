@@ -1,0 +1,6 @@
+- Pitch shift
+- Fuzz
+- Distortion
+- MIDI Pedal template?
+- [PedalPCB](https://www.pedalpcb.com/) has some stuff that I can buy!
+-

@@ -1,0 +1,7 @@
+- Check if i can use [this](https://www.amazon.co.uk/Gebildet-12V-24V-48V-220V-Momentary-Nonslip-Handsfree/dp/B09K75LF5X/ref=pd_ci_mcx_pspc_dp_d_2_t_1?pd_rd_w=qSWz1&content-id=amzn1.sym.8db49f41-2d78-4c1c-bc3b-fb9e44b9efb4&pf_rd_p=8db49f41-2d78-4c1c-bc3b-fb9e44b9efb4&pf_rd_r=X0A5NY23S6H8WHBAF2VV&pd_rd_wg=wSTVA&pd_rd_r=e37b908f-b026-4a95-87d6-b0c878a36f27&pd_rd_i=B09K75LF5X&th=1) as an enclosure
+- Need it to be able to play/pause while playing live
+- Would be connected to a USB hub
+- Can just have a small chip that sends the MIDI play/pause command over USB
+- Can use the BOSS FSU I have
+- Can use something to program it to do other MIDI events
+- Check what other MIDI footswitches do to compare
