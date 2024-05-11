@@ -214,8 +214,7 @@
   |FXCore||||
   |pi-Stomp Core||||
   |pedalshield Due||||
-  |Electro||||
--
--
--
+  |Electrosmith Daisy||||
+  |Spin FV-1||||
+  |FPGA||||
 - Definitely buying **Option 4** from **TI DSP**
