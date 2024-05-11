@@ -196,8 +196,8 @@
 - # Comments
 - |DSP|Pros|Cons|Other|
   |--|--|--|--|
-  |Teensy|Use audio shield, Blackaddr audio(?), Faust |Blackaddr dead(?), Uses Arduino IDE, Hobbyist, Real time(?)|None|
-  |STM|Check OWL Pedal|||
+  |Teensy|Use audio shield, Blackaddr audio(?), Faust |Blackaddr dead(?), Uses Arduino IDE Hobbyist, Real time(?)|-|
+  |STM|Check OWL Pedal|Not uses elsewhere(?)|Research|
   |ESP32||||
   |ADI Sharc||||
   |FXCore||||
