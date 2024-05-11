@@ -1,5 +1,6 @@
 - Repo [here](https://github.com/ymich9963/nvim-config)
 -
-- Finished my config! Try to document it here and put it in a repo
-- Put some good key combinations and sources here
-- Git clone to $HOMEPATH (= \Users\user-xxx)
+- ## Resources
+-
+-
+- ## Remappings
