@@ -11,4 +11,4 @@
 - [harpoon](https://github.com/ThePrimeagen/harpoon/tree/master)
 -
 - ## Remappings
-- 
+- CTRL-i --> Global Indent (gg=G) 
