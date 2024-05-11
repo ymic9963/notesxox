@@ -194,20 +194,9 @@
 -
 -
 - # Comments
-- Options
-	- Teensy
-	- STM
-	- ESP32
-	- ADI SHARC
-	- FXCore
-	- pi-Stomp Core
-	- pedalShield Due
-	- Electrosmith Daisy
-	- Spin FV-1
-	- FPGA?
 - |DSP|Pros|Cons|Other|
   |--|--|--|--|
-  |Teensy||||
+  |Teensy|- Use audio shield |||
   |STM||||
   |ESP32||||
   |ADI Sharc||||
