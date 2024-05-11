@@ -195,4 +195,7 @@
 -
 - # Comments
 - Options
-	-
+	- Teensy
+	- STM
+	- ESP32
+- Definitely buying **Option 4** from **TI DSP**
