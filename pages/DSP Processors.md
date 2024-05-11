@@ -194,7 +194,7 @@
 -
 -
 - # Comments
-- |<div style="width:20px">ID</div>|<div style="width:90px">DSP</div>|<div style="width:170px">Pros</div>|<div style="width:80px">Cons</div>|<div style="width:80px">Other</div>|Get|
+- |<div style="width:20px">ID</div>|<div style="width:90px">DSP</div>|<div style="width:170px">Pros</div>|<div style="width:80px">Cons</div>|<div style="width:80px">Other</div>|<div style="width:80px">Get</div>|
   |--|--|--|--|--|--|
   |1|Teensy|Use audio shield, Blackaddr audio (?), Faust |Blackaddr dead (?), Uses Arduino IDE Hobbyist, Real time (?)|-|?|
   |2|STM|Check OWL Pedal|Not uses elsewhere (?)|Research|?|
@@ -202,10 +202,10 @@
   |4|ADI Sharc|Professional, Widely used, Examples|Expensive|-|N (Expensive)|
   |5|FXCore|Successor to the FV-1, For audio effects|Assembly, Not examples|-|N (Assembly)|
   |6|pi-Stomp Core|Pi|Pi|-|N|
-  |7|pedalshield Due|Arduino|Arduino|-|
-  |8|Electrosmith Daisy|-|-|Research|
-  |9|Spin FV-1|Established|Old, Assembly|-|
-  |10|FPGA|-|-|Research|
+  |7|pedalshield Due|Arduino|Arduino|-|N|
+  |8|Electrosmith Daisy|-|-|Research|N (Assembly)|
+  |9|Spin FV-1|Established|Old, Assembly|-|N (Assembly)|
+  |10|FPGA|-|-|Research|N|
 - Definitely buying **Option 4** from **TI DSP**
 - Not getting
 	- **4** (Expensive)
