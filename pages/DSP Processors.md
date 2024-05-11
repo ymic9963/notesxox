@@ -194,9 +194,9 @@
 -
 -
 - # Comments
-- |<div style="width:20px">ID</div>|<div style="width:90px">DSP</div>|<div style="width:170px">Pros</div>|<div style="width:80px">Cons</div>|<div style="width:80px">Pros</div>|
-  |--|--|--|--|--|
-  |1|Teensy|Use audio shield, Blackaddr audio (?), Faust |Blackaddr dead (?), Uses Arduino IDE Hobbyist, Real time (?)|-|
+- |<div style="width:20px">ID</div>|<div style="width:90px">DSP</div>|<div style="width:170px">Pros</div>|<div style="width:80px">Cons</div>|<div style="width:80px">Other</div>|Get|
+  |--|--|--|--|--|--|
+  |1|Teensy|Use audio shield, Blackaddr audio (?), Faust |Blackaddr dead (?), Uses Arduino IDE Hobbyist, Real time (?)|-||
   |2|STM|Check OWL Pedal|Not uses elsewhere (?)|Research|
   |3|ESP32|Faust, Examples, ESP-ADF, Better than Teensy (?)|Not an actual DSP, Real time (?), No audio shield, Mainly used for Voice Recognition/AI stuff|-|
   |4|ADI Sharc|Professional, Widely used, Examples|Expensive|-|
