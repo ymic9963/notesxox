@@ -207,4 +207,5 @@
   |9|Spin FV-1|Established|Old, Assembly|-|
   |10|FPGA|-|-|Research|
 - Definitely buying **Option 4** from **TI DSP**
-- Not using
+- Not using **4** (Expensive), **6**, **7**
+-
