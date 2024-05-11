@@ -196,7 +196,7 @@
 - # Comments
 - |DSP|Pros|Cons|Other|
   |--|--|--|--|
-  |Teensy|Use audio shield, Blackaddr audio(?), Faust |||
+  |Teensy|Use audio shield, Blackaddr audio(?), Faust |Blackaddr dead(?), Uses Arduino IDE, ||
   |STM||||
   |ESP32||||
   |ADI Sharc||||
