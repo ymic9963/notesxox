@@ -198,4 +198,11 @@
 	- Teensy
 	- STM
 	- ESP32
+	- ADI SHARC
+	- FXCore
+	- pi-Stomp Core
+	- pedalShield Due
+	- Electrosmith Daisy
+	- Spin FV-1
+	- FPGA?
 - Definitely buying **Option 4** from **TI DSP**
