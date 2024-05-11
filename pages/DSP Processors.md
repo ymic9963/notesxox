@@ -196,7 +196,7 @@
 - # Comments
 - |DSP|Pros|Cons|Other|
   |--|--|--|--|
-  |Teensy|- Use audio shield |||
+  |Teensy|Use audio shield, Blackaddr audio(?), Faust |||
   |STM||||
   |ESP32||||
   |ADI Sharc||||
