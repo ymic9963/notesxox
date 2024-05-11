@@ -207,10 +207,13 @@
 	- FPGA?
 - |DSP|Pros|Cons|Other|
   |--|--|--|--|
-  |||||
-  |||||
-  |||||
-  |||||
+  |Teensy||||
+  |STM||||
+  |ESP32||||
+  |ADI Sharc||||
+  |FXCore||||
+  |ADI Sharc||||
+-
 -
 -
 - Definitely buying **Option 4** from **TI DSP**
