@@ -189,7 +189,7 @@
 		  are now emerging and to us this seems like the sweet spot for ultra-high
 		  performance digital pedals in the future
 		- So, there you go. My current take on DSP, RISC, and pedals!!!! ![:)](data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7)
-- Check out [Faust](https://faust.grame.fr/) as a language for software design
+- Check out [Faust](https://faust.grame.fr/) as a language for audio embedded system design
 -
 -
 - # Comments
