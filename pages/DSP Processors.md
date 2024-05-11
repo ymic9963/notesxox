@@ -201,9 +201,9 @@
   |ESP32|Faust, Examples, ESP-ADF, Better than Teensy (?)|Not an actual DSP, Real time (?), No audio shield, Mainly used for Voice Recognition/AI stuff|-|
   |ADI Sharc|Professional, Widely used, Examples|Expensive|-|
   |FXCore|Successor to the FV-1, For audio effects|Assembly, Not examples|-|
-  |pi-Stomp Core|Pi|Pi||
-  |pedalshield Due||||
-  |Electrosmith Daisy||||
-  |Spin FV-1||||
-  |FPGA||||
+  |pi-Stomp Core|Pi|Pi|-|
+  |pedalshield Due|Arduino|Arduino|-|
+  |Electrosmith Daisy|-|-|Research|
+  |Spin FV-1|Established|Old, Assembly|-|
+  |FPGA|-|-|Research|
 - Definitely buying **Option 4** from **TI DSP**
