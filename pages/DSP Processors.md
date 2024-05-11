@@ -212,7 +212,9 @@
   |ESP32||||
   |ADI Sharc||||
   |FXCore||||
-  |ADI Sharc||||
+  |pi-Stomp Core||||
+  |pedalshield Due||||
+  |Electro||||
 -
 -
 -
