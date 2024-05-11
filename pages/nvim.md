@@ -1,9 +1,10 @@
 - Repo [here](https://github.com/ymich9963/nvim-config)
 -
 - ## Resources
-- ThePrimegen: 0 to LSP
-- ## Plugins to Try
+- [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
 -
+- ## Plugins to Try
+- tmux.nvim
 -
 -
 - ## Remappings
