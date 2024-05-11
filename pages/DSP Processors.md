@@ -205,4 +205,12 @@
 	- Electrosmith Daisy
 	- Spin FV-1
 	- FPGA?
+- |DSP|Pros|Cons|Other|
+  |--|--|--|--|
+  |||||
+  |||||
+  |||||
+  |||||
+-
+-
 - Definitely buying **Option 4** from **TI DSP**
