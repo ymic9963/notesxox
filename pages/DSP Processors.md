@@ -200,8 +200,8 @@
   |STM|Check OWL Pedal|Not uses elsewhere (?)|Research|
   |ESP32|Faust, Examples, ESP-ADF, Better than Teensy (?)|Not an actual DSP, Real time (?), No audio shield, Mainly used for Voice Recognition/AI stuff|-|
   |ADI Sharc|Professional, Widely used, Examples|Expensive|-|
-  |FXCore||||
-  |pi-Stomp Core||||
+  |FXCore|Successor to the FV-1, For audio effects|Assembly, Not examples|-|
+  |pi-Stomp Core|Pi|Pi||
   |pedalshield Due||||
   |Electrosmith Daisy||||
   |Spin FV-1||||
