@@ -196,9 +196,9 @@
 - # Comments
 - |DSP|Pros|Cons|Other|
   |--|--|--|--|
-  |Teensy|Use audio shield, Blackaddr audio(?), Faust |Blackaddr dead(?), Uses Arduino IDE Hobbyist, Real time(?)|-|
-  |STM|Check OWL Pedal|Not uses elsewhere(?)|Research|
-  |ESP32||||
+  |Teensy|Use audio shield, Blackaddr audio (?), Faust |Blackaddr dead (?), Uses Arduino IDE Hobbyist, Real time (?)|-|
+  |STM|Check OWL Pedal|Not uses elsewhere (?)|Research|
+  |ESP32|Faust, Examples, ESP-ADF, Better than Teensy (?)|||
   |ADI Sharc||||
   |FXCore||||
   |pi-Stomp Core||||
