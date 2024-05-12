@@ -17,6 +17,7 @@
 - ## PortAudio
 - [Website](https://www.portaudio.com/)
 	- *PortAudio is a free, cross-platform, open-source, audio I/O library. It lets you write simple audio programs in 'C' or C++ that will compile and run on many platforms including Windows, Macintosh OS X, and Unix (OSS/ALSA). It is intended to promote the exchange of audio software between developers on different platforms. Many [applications](https://www.portaudio.com/apps.html) use PortAudio for Audio I/O.*
+- [Docs](https://www.portaudio.com/docs/)
 - Open-source C/C++ library.
 - Used by [samplebrain](https://github.com/aeiouaeiouaeiouaeiouaeiouaeiou/samplebrain).
 - Suitable only for standalone apps and cannot do plugins.
@@ -25,6 +26,7 @@
 - ## libsoundio
 - [Website](http://libsound.io/)
 	- *libsoundio is a lightweight abstraction over various sound drivers. It provides a well-documented API that operates consistently regardless of the sound driver it connects to. It performs no buffering or processing on your behalf; instead exposing the raw power of the underlying backend. [...] appropriate for games, music players, digital audio workstations, and various utilities.*
+- [Docs](http://libsound.io/doc-2.0.0/index.html)
 - Open-source C library
 - Last commit was a year ago? Release April 2024
 - Cons:
@@ -36,6 +38,7 @@
 - ## libsndfile
 - [Web](http://libsndfile.github.io/libsndfile/)
 	- *Open-source C library for reading and writing files containing sampled sound.*
+- [Docs](http://libsndfile.github.io/libsndfile/api.html)
 - Useful for smaller audio tools
 - ## SDL
 - Simple DirectMedia Layer ([web](https://www.libsdl.org/))
