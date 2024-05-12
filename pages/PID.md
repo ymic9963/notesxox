@@ -1,6 +1,6 @@
 - **P**roportional-**I**ntegral-**D**erivative Controller
 - ## How does it work?
-	- Continuously calculates an error value as the difference between a desired setpoint SP and a measured process variable PV and applies a correction based on proportional(https://en.wikipedia.org/wiki/Proportional_control), [integral](https://en.wikipedia.org/wiki/Integral), and [derivative](https://en.wikipedia.org/wiki/Derivative) terms
+	- Continuously calculates an error value as the difference between a desired setpoint SP and a measured process variable PV and applies a correction based on proportional, integral, and derivative terms
 	- Calculates the error e(t),
 		- P  :: proportional to the current value of the SP − PV error e(t)
 		- I   :: accounts for past values of the SP − PV error and integrates them over time to produce the I term
@@ -10,4 +10,5 @@
 -
 -
 -
--
+- ## Examples
+- PID controls the temperature and is also connect
