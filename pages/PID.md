@@ -1,4 +1,4 @@
-- **P**roportional-**I**ntegral-**D**erivative Controller ([source]())
+- **P**roportional-**I**ntegral-**D**erivative Controller ([source](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller))
 - ## How does it work?
 	- Continuously calculates an error value as the difference between a desired setpoint SP and a measured process variable PV and applies a correction based on proportional, integral, and derivative terms.
 	- Calculates the error e(t),
