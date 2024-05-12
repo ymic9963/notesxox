@@ -1,6 +1,9 @@
 - **P**roportional-**I**ntegral-**D**erivative Controller
 - ## How does it work?
-- Uses
+- Uses a,
+	- Proportional
+- ![PID_en.svg.png](../assets/PID_en.svg_1715521654799_0.png)
+-
 -
 -
 -
