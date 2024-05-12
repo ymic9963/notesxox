@@ -27,11 +27,16 @@
 	- *libsoundio is a lightweight abstraction over various sound drivers. It provides a well-documented API that operates consistently regardless of the sound driver it connects to. It performs no buffering or processing on your behalf; instead exposing the raw power of the underlying backend. [...] appropriate for games, music players, digital audio workstations, and various utilities.*
 - Open-source C library
 - Last commit was a year ago?
-- Does not support ASIO
+- Cons:
+	- Does not support ASIO, states that WASAPI is a suitable replacement?
+	- Does not support having an input/output simultaneous stream.
+- PortAudio has both of the above features...
+- .vs [PortAudio](https://github.com/andrewrk/libsoundio/wiki/libsoundio-vs-PortAudio#benefits-of-libsoundio-over-portaudio)
+-
 -
 - ## libsndfile
 - [Web](http://libsndfile.github.io/libsndfile/)
-	- Open-source C library for reading and writing files containing sampled sound.
+	- *Open-source C library for reading and writing files containing sampled sound.*
 -
 - ## SDL
 - Simple DirectMedia Layer ([web](https://www.libsdl.org/))
