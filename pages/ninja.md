@@ -1,0 +1,5 @@
+- Ninja [website](https://ninja-build.org/)
+-
+- ## What is it?
+- Incremental build system that focuses on efficient edit-compile cycles.
+- Different to Make where it comp
