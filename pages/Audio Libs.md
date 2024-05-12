@@ -33,11 +33,10 @@
 - PortAudio has both of the above features...
 - .vs [PortAudio](https://github.com/andrewrk/libsoundio/wiki/libsoundio-vs-PortAudio)
 -
--
 - ## libsndfile
 - [Web](http://libsndfile.github.io/libsndfile/)
 	- *Open-source C library for reading and writing files containing sampled sound.*
--
+- Useful for smaller audio tools
 - ## SDL
 - Simple DirectMedia Layer ([web](https://www.libsdl.org/))
 	- *cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D.*
