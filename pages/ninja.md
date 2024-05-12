@@ -6,4 +6,13 @@
 -
 - ## How to use?
 - `ninja` command looks for a `build.ninja` file
--
+- Example:
+	- ```
+	  cflags = -Wall
+	  
+	  rule cc
+	  command = gcc $cflags -c $in -o $out
+	  
+	  build foo.o: cc foo.c
+	  ```
+	-
