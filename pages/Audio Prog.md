@@ -12,16 +12,18 @@
 - **Projucer**
 	- JUCE's own project configuration tool.
 	- Can use CMake.
+- Heavy/Bloated?
 -
 - ## PortAudio
 - [Website](https://www.portaudio.com/)
 	- *PortAudio is a free, cross-platform, open-source, audio I/O library. It lets you write simple audio programs in 'C' or C++ that will compile and run on many platforms including Windows, Macintosh OS X, and Unix (OSS/ALSA). It is intended to promote the exchange of audio software between developers on different platforms. Many [applications](https://www.portaudio.com/apps.html) use PortAudio for Audio I/O.*
-- Open-source C++ library.
+- Open-source C/C++ library.
 - Used by [samplebrain](https://github.com/aeiouaeiouaeiouaeiouaeiouaeiou/samplebrain).
 - Suitable only for standalone apps and cannot do plugins.
+- **ACTIVE**
 -
 - ## libsoundio
 - [Website](http://libsound.io/)
 	- *libsoundio is a lightweight abstraction over various sound drivers. It provides a well-documented API that operates consistently regardless of the sound driver it connects to. It performs no buffering or processing on your behalf; instead exposing the raw power of the underlying backend. [...] appropriate for games, music players, digital audio workstations, and various utilities.*
 - Open-source C library
--
+- Last commit was a year ago?
