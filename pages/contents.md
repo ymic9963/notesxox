@@ -5,6 +5,16 @@
 		- TODO study samplebrain
 		- TODO study OpenEmbedded
 		- TODO Server stuff
+		- DOING explore audio libs
+		  :LOGBOOK:
+		  CLOCK: [2024-05-12 Sun 16:38:12]
+		  CLOCK: [2024-05-12 Sun 16:38:14]
+		  :END:
+		- DOING find a DSP to develop pedals
+		  :LOGBOOK:
+		  CLOCK: [2024-05-12 Sun 16:38:22]
+		  CLOCK: [2024-05-12 Sun 16:38:24]
+		  :END:
 		- DONE explore ninja
 		  :LOGBOOK:
 		  CLOCK: [2024-05-12 Sun 16:10:29]

@@ -10,3 +10,11 @@
 - [VimTeX](https://github.com/lervag/vimtex)
 - ## Remappings
 - `CTRL+i` :: Global Indent (`gg=G`)
+- `f(` :: find first bracket
+- `vi(` :: select inside bracket
+- `di(` :: delete inside bracket
+- `ci(` :: delete and write inside bracket
+- `va(` :: select block in bracket
+- `_` :: go to first character
+-
+-
