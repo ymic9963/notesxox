@@ -1,11 +1,10 @@
-- **P**roportional-**I**ntegral-**D**erivative Controller
+- **P**roportional-**I**ntegral-**D**erivative Controller ([source]())
 - ## How does it work?
 	- Continuously calculates an error value as the difference between a desired setpoint SP and a measured process variable PV and applies a correction based on proportional, integral, and derivative terms.
 	- Calculates the error e(t),
 		- P  :: proportional to the current value of the SP − PV error e(t)
-		- I :: accounts for past values of the SP − PV error and integrates them over time to produce the I term
+		- I   :: accounts for past values of the SP − PV error and integrates them over time to produce the I term
 		- D :: a best estimate of the future trend of the SP − PV error, based on its current rate of change
-		- ![{\displaystyle e(t)}](https://wikimedia.org/api/rest_v1/media/math/render/svg/98cb518a61ada87bcd636f531d4d9fd2e67876c3).
 - ![PID_en.svg.png](../assets/PID_en.svg_1715521654799_0.png)
 -
 - ## Examples
