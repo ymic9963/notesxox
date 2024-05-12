@@ -3,13 +3,12 @@
 - Compatible with GCC and has similar flags
 -
 - ## Why?
-- " Development of the new front-end was started out of a need for a compiler that allows better diagnostics, better integration with IDEs, a license that is compatible with commercial products, and a nimble compiler that is easy to develop and maintain.  All of these were motivations for starting work on a new front-end that could
-     meet these needs.
+- " *Development of the new front-end was started out of a need for a compiler that allows better diagnostics, better integration with IDEs, a license that is compatible with commercial products, and a nimble compiler that is easy to develop and maintain.  All of these were motivations for starting work on a new front-end that could meet these needs.* " - From https://clang.llvm.org/
 -
 - ## LLVM?
 - [Repo](https://github.com/llvm/llvm-project)
 - From the repository README,
-	- This repository contains the source code for LLVM, a toolkit for the
+	- " *This repository contains the source code for LLVM, a toolkit for the
 	  construction of highly optimized compilers, optimizers, and run-time
 	  environments.
 	  
@@ -21,4 +20,4 @@
 	  
 	  C-like languages use the [Clang](https://clang.llvm.org/) frontend. This
 	  component compiles C, C++, Objective-C, and Objective-C++ code into LLVM bitcode
-	  -- and from there into object files, using LLVM.
+	  -- and from there into object files, using LLVM.* "
