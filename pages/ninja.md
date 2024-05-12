@@ -2,4 +2,4 @@
 -
 - ## What is it?
 - Incremental build system that focuses on efficient edit-compile cycles.
-- Different to Make where it comp
+- Different to Make where it compiles everything from scratch each time
