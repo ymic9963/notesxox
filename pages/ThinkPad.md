@@ -8,3 +8,5 @@ Lenovo Linux Landing [Page](https://support.lenovo.com/gb/en/solutions/ht505358-
 - [Red Hat Enterprise Linux](https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux)
 - [Fedora Linux](https://en.wikipedia.org/wiki/Fedora_Linux)
 - [CentOS](https://en.wikipedia.org/wiki/CentOS_Stream)
+- ## Buy
+- [Bazaraki T450s](https://www.bazaraki.com/adv/5199982_lenovo-thinkpad-t450s/)
