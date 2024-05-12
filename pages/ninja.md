@@ -6,7 +6,7 @@
 -
 - ## How to use?
 - `ninja` command looks for a `build.ninja` file
-- Example:
+- Examples:
 	- ```
 	  cflags = -Wall
 	  
@@ -15,6 +15,10 @@
 	  
 	  build foo.o: cc foo.c
 	  ```
-	- `cflags` is a variable containing the compiler flags
-	- `rule cc` is the command to compile with `gcc`
--
+		- `cflags` is a variable containing the compiler flags
+		- `rule cc` is the command to compile with `gcc`
+	- ```
+	  build special.o: cc special.c
+	    cflags = -Wall
+	  ```
+		- Here `cflags` is only for this build
