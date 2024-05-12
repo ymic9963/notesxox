@@ -15,4 +15,5 @@
 	  
 	  build foo.o: cc foo.c
 	  ```
+	- `cflags` is a variable containing the compiler flags
 	-
