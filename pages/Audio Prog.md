@@ -2,21 +2,26 @@
 - ## Libraries
 - ||||||
   |[JUCE](https://github.com/juce-framework/JUCE)|[PortAudio](https://github.com/PortAudio/portaudio)|[libsoundio](https://github.com/andrewrk/libsoundio)|[libsndfile](https://github.com/libsndfile/libsndfile)|
-  |[SDL](https://github.com/libsdl-org/SDL)|[OpenAL Soft](https://github.com/kcat/openal-soft)|[OpenAL Soft](https://github.com/kcat/openal-soft)|[RtAudio](https://github.com/thestk/rtaudio)|
+  |[SDL](https://github.com/libsdl-org/SDL)|[OpenAL Soft](https://github.com/kcat/openal-soft)|[RtAudio](https://github.com/thestk/rtaudio)||
 - ## JUCE
 - Open-source cross-platform C++ application framework.
 - From [website](https://juce.com/),
 	- *[...] used to  create standalone software on Windows, macOS, Linux, iOS and Android, as well as VST, VST3, AU, AUv3, AAX and LV2 plug-ins. [...]*
-- Used for all types of applications in all platforms using the provided [templates](https://docs.juce.com/master/tutorial_choosing_projucer_template.html)
-- Has GUI capabilities
+- Used for all types of applications in all platforms using the provided [templates](https://docs.juce.com/master/tutorial_choosing_projucer_template.html).
+- Has GUI capabilities.
 - **Projucer**
-	- JUCE's own project configuration tool
-	- Can use CMake
+	- JUCE's own project configuration tool.
+	- Can use CMake.
 -
 - ## PortAudio
-- Open-source C++ library
-- Used by [samplebrain](https://github.com/aeiouaeiouaeiouaeiouaeiouaeiou/samplebrain)
-- Suitable only for standalone apps and cannot do plugins
+- [Website](https://www.portaudio.com/)
+	- *PortAudio is a free, cross-platform, open-source, audio I/O library. It lets you write simple audio programs in 'C' or C++ that will compile and run on many platforms including Windows, Macintosh OS X, and Unix (OSS/ALSA). It is intended to promote the exchange of audio software between developers on different platforms. Many [applications](https://www.portaudio.com/apps.html) use PortAudio for Audio I/O.*
+- Open-source C++ library.
+- Used by [samplebrain](https://github.com/aeiouaeiouaeiouaeiouaeiouaeiou/samplebrain).
+- Suitable only for standalone apps and cannot do plugins.
 -
 - ## libsoundio
+- [Website](http://libsound.io/)
+	- *libsoundio is a lightweight abstraction over various sound drivers. It provides a well-documented PI that operates consistently regardless of the sound driver it connects to. It performs no buffering or processing on your behalf; instead exposing the raw power of the underlying backend. [...] appropriate for games, music players, digital audio workstations, and various utilities.*
+- Open-source C library
 -
