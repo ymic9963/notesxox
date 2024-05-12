@@ -27,3 +27,21 @@
 	- *libsoundio is a lightweight abstraction over various sound drivers. It provides a well-documented API that operates consistently regardless of the sound driver it connects to. It performs no buffering or processing on your behalf; instead exposing the raw power of the underlying backend. [...] appropriate for games, music players, digital audio workstations, and various utilities.*
 - Open-source C library
 - Last commit was a year ago?
+- Does not support ASIO
+-
+- ## libsndfile
+- [Web](http://libsndfile.github.io/libsndfile/)
+	- Open-source C library for reading and writing files containing sampled sound.
+-
+- ## SDL
+- Simple DirectMedia Layer ([web](https://www.libsdl.org/))
+	- *cross-platform development library designed to provide low level access to audio, keyboard, mouse, joystick, and graphics hardware via OpenGL and Direct3D.*
+- Does more than just audio.
+- Open-source, written in C, works natively with C++.
+- ## OpenAL Soft
+- ???
+-
+- ## RtAudio
+- [Website](http://www.music.mcgill.ca/~gary/rtaudio/)
+	- *[...] set of C++ classes that provide a common API (Application Programming Interface) for realtime audio input/output across Linux, Macintosh OS-X and Windows operating systems. [RtAudio]http://www.music.mcgill.ca/~gary/rtaudio/classRtAudio.html) significantly simplifies the process of interacting with computer audio hardware [...]*
+-
