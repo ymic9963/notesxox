@@ -17,4 +17,5 @@
 	  ```
 	- `cflags` is a variable containing the compiler flags
 	- `rule cc` is the command to compile with `gcc`
+- collapsed:: true
 	-
