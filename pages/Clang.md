@@ -13,4 +13,5 @@
 - See [here](https://clang.llvm.org/diagnostics.html) on their website.
 - ## Use
 - [Link](https://clang.llvm.org/get_started.html)
+  Can use [[ninja]]!
 -
