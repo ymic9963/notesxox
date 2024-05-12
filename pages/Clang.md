@@ -2,6 +2,10 @@
 - [Clang](https://clang.llvm.org/) works with LLVM to create a compiler front-end
 - Compatible with GCC and has similar flags
 -
+- ## Why?
+- " Development of the new front-end was started out of a need for a compiler that allows better diagnostics, better integration with IDEs, a license that is compatible with commercial products, and a nimble compiler that is easy to develop and maintain.  All of these were motivations for starting work on a new front-end that could
+     meet these needs.
+-
 - ## LLVM?
 - [Repo](https://github.com/llvm/llvm-project)
 - From the repository README,
