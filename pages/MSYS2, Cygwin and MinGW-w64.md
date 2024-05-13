@@ -5,7 +5,8 @@
 - Provides `MinGW-w64`.
 - [Environments](https://www.msys2.org/docs/environments/) allow for different toolchains and C libraries.
 - MinGW [packages](https://packages.msys2.org/queue), details on package management [here](https://www.msys2.org/docs/package-management/) and how the package naming works [here](https://www.msys2.org/docs/package-naming/).
--
+- ### MSYS2 Observations
+	- Installing a package with a specific environment, only installs it in that directory, and can therefore not be used if it's not in the enviromental variables.
 - ## MinGW-w64
 - Uses native Windows APIs to compile programs.
 - A port of `gcc`.
