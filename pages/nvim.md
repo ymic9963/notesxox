@@ -19,3 +19,4 @@
 - `ci(` :: delete and write inside bracket
 - `va(` :: select block in bracket
 - `_` :: go to first character
+- `te` :: Terminal
