@@ -11,6 +11,7 @@
 - [VimTeX](https://github.com/lervag/vimtex)
 - ## Remappings
 - `CTRL+i` :: Global Indent (`gg=G`)
+- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
 - `f(` :: find first bracket
 - `vi(` :: select inside bracket
 - `di(` :: delete inside bracket
