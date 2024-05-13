@@ -4,7 +4,7 @@
 - Provides a collection of tools, e.g. `bash`, `ls`, `cd`, `find`, `pushd`, `popd` etc.
 - Provides `MinGW-w64`.
 - [Environments](https://www.msys2.org/docs/environments/) allow for different toolchains and C libraries.
-- MinGW [packages](https://packages.msys2.org/queue)
+- MinGW [packages](https://packages.msys2.org/queue), details on package management [here](https://www.msys2.org/docs/package-management/) and how the package naming works [here](https://www.msys2.org/docs/package-naming/).
 - ## MinGW-w64
 - Uses native Windows APIs to compile programs.
 - A port of `gcc`.
