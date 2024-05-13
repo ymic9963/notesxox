@@ -6,7 +6,7 @@
 - [LSP Zero with lazy.vim](https://lsp-zero.netlify.app/v3.x/guide/lazy-loading-with-lazy-nvim.html)
 - [Cursor Width](https://vi.stackexchange.com/questions/25757/changing-cursor-to-block-in-insert-mode-on-neovim)
 - ## Plugins to Try
-- [tmux.nvim](https://neovimcraft.com/plugin/aserowy/tmux.nvim/)
+- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
 - [neovim-session-manager](https://github.com/Shatur/neovim-session-manager)
 - [harpoon](https://github.com/ThePrimeagen/harpoon/tree/master)
 - [VimTeX](https://github.com/lervag/vimtex)
