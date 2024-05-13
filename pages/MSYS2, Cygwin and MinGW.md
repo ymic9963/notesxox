@@ -5,18 +5,15 @@
 - Provides a collection of tools, e.g. `bash`, `ls`, `cd`, `find`, `pushd`, `popd` etc.
 - Provides `MinGW`.
 -
--
+- ## MinGW
+- Uses native Windows APIs to compile programs.
+- A port of `gcc`.
+- Does **NOT** require any external dependencies for executing the compiled programs.
 -
 - ## Cygwin
-- Adds a UNIX emulation layers with POSIX ontop of a typical Windows installation.
--
--
--
--
--
--
--
--
+- Adds a UNIX emulation POSIX layers ontop of a typical Windows installation.
+- Requires a compatibility layer `cygwin1.dll` to be shipped with the software executable to ensure the POSIX works.
+- Can use flags to remove dependencies
 -
 - ## Sources
 - [Reddit comment](https://www.reddit.com/r/learnprogramming/comments/k0gelm/what_are_msys2_and_mingw/gdihpuz/)
@@ -24,3 +21,4 @@
 - Another Stack Overflow [answer](https://stackoverflow.com/a/19199444/14501587)
 - [What is MSYS2?](https://www.msys2.org/docs/what-is-msys2/)
 - [Cygwin FAQ](https://www.cygwin.com/faq.html#faq.programming.win32-no-cygwin)
+- Cygwin [User Manual](https://www.cygwin.com/cygwin-ug-net/cygwin-ug-net.pdf)
