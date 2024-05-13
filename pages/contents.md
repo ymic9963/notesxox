@@ -12,6 +12,7 @@
 		  CLOCK: [2024-05-12 Sun 16:38:12]
 		  CLOCK: [2024-05-12 Sun 16:38:14]
 		  :END:
+		- TODO fix bullet points thing in Logseq
 		- DOING find a DSP to develop pedals
 		  :LOGBOOK:
 		  CLOCK: [2024-05-12 Sun 16:38:22]
