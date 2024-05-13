@@ -2,7 +2,9 @@
 - ## Ideas
 - Encrypt files using audio files, Encrypt an audio file using another audio file (modulation), Steganography, Pitch shifter, Slow down/speed up...
 - ## Start
-- Installed `MSYS2`, installed `gcc`, `clang`, `make`,and `cmake`
+- Installed `MSYS2`, installed `gcc`, `clang`, `make`, and `cmake`.
+- Ran `make` and `make install` for `libsndfile` as instructed by the repo. Library built!
+-
 -
 -
 -
