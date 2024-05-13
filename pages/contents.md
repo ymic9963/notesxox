@@ -6,6 +6,7 @@
 		- TODO study OpenEmbedded
 		- TODO Server stuff
 		- TODO study zig
+		- TODO study Rust
 		- DOING explore audio libs
 		  :LOGBOOK:
 		  CLOCK: [2024-05-12 Sun 16:38:12]
