@@ -1,8 +1,14 @@
 - `MSYS2` and `Cygwin` are tools required to build C/C++ programs (and more) on Windows. `MinGW` is a port of the `gcc` compiler to Windows. All created because Windows wanted to special and have a CLI like `cmd.exe` and almost no POSIX (Portable Operating System Interface).
 -
 - ## MSYS2
-- MSYS2 focuses on building native Windows software with no external dependencies.
+- `MSYS2` focuses on building native Windows software with no external dependencies.
 - Provides a collection of tools, e.g. `bash`, `ls`, `cd`, `find`, `pushd`, `popd` etc.
+- Provides `MinGW`.
+-
+-
+-
+- ## Cygwin
+- Adds a UNIX emulation layers with POSIX ontop of a typical Windows installation.
 -
 -
 -
@@ -17,3 +23,4 @@
 - Stack Overflow [answer](https://stackoverflow.com/a/771774/14501587)
 - Another Stack Overflow [answer](https://stackoverflow.com/a/19199444/14501587)
 - [What is MSYS2?](https://www.msys2.org/docs/what-is-msys2/)
+- [Cygwin FAQ](https://www.cygwin.com/faq.html#faq.programming.win32-no-cygwin)
