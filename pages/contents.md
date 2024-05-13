@@ -18,6 +18,11 @@
 		  CLOCK: [2024-05-12 Sun 16:38:22]
 		  CLOCK: [2024-05-12 Sun 16:38:24]
 		  :END:
+		- DOING understand CMake and Make
+		  :LOGBOOK:
+		  CLOCK: [2024-05-14 Tue 00:10:43]
+		  CLOCK: [2024-05-14 Tue 00:10:44]
+		  :END:
 		- DONE explore ninja
 		  :LOGBOOK:
 		  CLOCK: [2024-05-12 Sun 16:10:29]
