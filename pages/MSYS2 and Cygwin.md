@@ -1,0 +1,4 @@
+- Both are tools required to build C/C++ programs (and more) on Windows
+-
+- ## MSYS2
+-
