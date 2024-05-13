@@ -1,4 +1,8 @@
-- Available libs to use are in [[Audio Libs]]. It was decided to use `libsoundio` for a more recent version even tho `PortAudio` offers ASIO and simultaneous input/output stream. See differences [here](https://github.com/andrewrk/libsoundio/wiki/libsoundio-vs-PortAudio). The `libsndfile` libarary is used for more simple audio utilities.
+- Available libs to use are in [[Audio Libs]]. It was decided to use `libsoundio` for a more recent version even tho `PortAudio` offers ASIO and simultaneous input/output stream. See differences [here](https://github.com/andrewrk/libsoundio/wiki/libsoundio-vs-PortAudio). The `libsndfile` libarary is used for more simple audio utilities. Everything will be open source!
+- ## Ideas
+- Encrypt files using audio files, Encrypt an audio file using another audio file (modulation), Steganography, Pitch shifter, Slow down/speed up...
+-
+-
 -
 -
 -
