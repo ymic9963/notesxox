@@ -9,4 +9,6 @@
   	command
   ```
   where `targets` are the filenames, `commands` are a series of steps used to make the targets, and `prerequisites` (or `dependencies`) are files that need to exist before the commands for the target are run.
+- First one is the default
+-
 -
