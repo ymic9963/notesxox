@@ -12,4 +12,13 @@
 - First one is the default i.e. `make`
 - Adding the dependency to a `target` makes it check for any updates when the command is executed again
 -
+- ## Example 1
+- ```
+  main: main.c
+      gcc main.c -o main
+  clean: 
+      rm -f main.exe
+  ```
+- `make clean` executed to execute its commands
+- `make main` or just `make` is executed to compile `main.c`
 -

@@ -11,6 +11,8 @@
 - [harpoon](https://github.com/ThePrimeagen/harpoon/tree/master)
 - [VimTeX](https://github.com/lervag/vimtex)
 - [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
+- ## General Future Changes
+- Try and figure out NVim default tabs/workspaces
 - ## Remappings
 - `CTRL+i` :: Global Indent (`gg=G`)
 - `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
