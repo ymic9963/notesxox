@@ -20,5 +20,5 @@
       rm -f main.exe
   ```
 - `make clean` executed to execute its commands
-- `make main` or just `make` is executed to compile `main.c`
+- `make main` or just `make` is executed to compile `main.c`. It depends on the file `main.c` existing.
 -
