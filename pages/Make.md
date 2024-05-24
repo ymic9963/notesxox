@@ -106,7 +106,7 @@
 - `CPPFLAGS`: Extra flags to give to the C preprocessor
 - `LDFLAGS`: Extra flags to give to compilers when they are supposed to invoke the linker
 - ## Example 5
-- **Notes:** To compile and build an executable with source code split in multiple files, the object files must be generated first,
+- **Notes:** To compile and build an executable with source code split in multiple files, the object files must be generated first (more info on flags [here](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html)),
   
   ```
   gcc -c main.c
