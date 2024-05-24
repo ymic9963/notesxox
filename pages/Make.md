@@ -1,6 +1,6 @@
 - [Source](https://makefiletutorial.com/)
 - ## What is Make?
-- `Make` is a build automation tool that is used to assist compilation or re-compilation of a project. It uses a file called a `Makefile` which is created with specific targets and commands for correct execution.
+- `Make` is a build automation tool that is used to assist compilation or re-compilation of a project. It uses a file called a `Makefile` which is created with specific targets and commands for correct execution. Uses the file timestamps to know which files need to be re-compiled.
 - ## How does Make?
 - In a `Makefile` rules are used in this syntax,
   
@@ -21,4 +21,5 @@
   ```
 - `make clean` executed to execute its commands
 - `make main` or just `make` is executed to compile `main.c`. It depends on the file `main.c` existing.
+- ## Example 2
 -

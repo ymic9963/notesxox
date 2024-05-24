@@ -1,4 +1,6 @@
 - Repo [here](https://github.com/ymich9963/nvim-config)
+  
+  Try to **ALWAYS** navigate to the directory and *then* `nvim .`
 - ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
 - [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)
@@ -12,10 +14,8 @@
 - [VimTeX](https://github.com/lervag/vimtex)
 - [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
 - ## General Future Changes
-- Try and figure out NVim default tabs/workspaces
-- ## Remappings
-- `CTRL+i` :: Global Indent (`gg=G`)
-- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
+- None?
+- ## Key Combos
 - `f(` :: find first bracket
 - `vi(` :: select inside bracket
 - `di(` :: delete inside bracket
@@ -23,3 +23,13 @@
 - `va(` :: select block in bracket
 - `_` :: go to first character
 - `te` :: Terminal
+- `:tabn` :: New tab
+- `gt/T` :: next/previous tab
+- `NUM gt` :: Go to tab NUM
+- `CTRL+W h/j/k/l` :: Move in split windows
+- `:sp/vs` :: Split windows horizontally/vertically
+- `:e` :: Edit a file
+- ## Remaps
+- `CTRL+i` :: Global Indent (`gg=G`)
+- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
+- `<leader> /` :: Comment
