@@ -9,7 +9,7 @@
   	command
   ```
   where `targets` are the filenames, `commands` are a series of steps used to make the targets, and `prerequisites` (or `dependencies`) are files that need to exist before the commands for the target are run.
-- First one is the default i.e. `make`
+- First one is the default i.e. `make` and multiple targets can be run with each command, i.e. `make a b c` which will make all of them sequentially from left to right.
 - Adding the dependency to a `target` makes it check for any updates when the command is executed again
 -
 - ## Example 1
@@ -71,28 +71,74 @@
 	- `$%` :: The target member name, when the target is an archive member.
 	- `$<` :: The name of the first prerequisite.
 	- `$?` :: The names of all the prerequisites that are newer than the target, with spaces between them.
-- Wildcards must be contained in `$(wildcard X)` functions and are used like all wildcards.
+	- `$^` :: Outputs all pre-requisites
+- Wildcards must (maybe not?) be contained in `$(wildcard X)` functions and are used like all wildcards.
 -
 - ## Example 4
 - ```
-  # The "default" target, because the first target in the makefile
-  # is what make will use when no target is specified
   default: main other
   
-  # Build the main executable program from the main.c source
   main: main.c
   
-  # Build the other executable program from the other.c source
   other: other.c
   
-  # Create the other.c source file
   other.c:
   	echo "int main(){return 0;}" > $@
       
-  # The clean target isn't for creating a "clean" file, it's phony, fake
   .PHONY: clean
   clean:
       -rm -f main other other.c
   ```
 - Another example taken from the Stack Overflow question I [asked](https://stackoverflow.com/questions/78528457/why-does-make-automatically-execute-a-cc-command)
-- Showcases a simple makefile using the implicit rules, ow it should be structured, as well as how to declare commands.
+- Showcases a simple makefile using the implicit rules, how it should be structured, as well as how to declare commands.
+- Also shows how `.PHONY rule` is used to tell `Make` not to use the implicit rule (compile the target) with that rule and to treat it as a command.
+-
+- ### Implicit Rules
+- Compiling a C program: `n.o` is made automatically from `n.c` with a command of the form `$(CC) -c $(CPPFLAGS) $(CFLAGS) $^ -o $@`
+- Compiling a C++ program: `n.o` is made automatically from `n.cc` or `n.cpp` with a command of the form `$(CXX) -c $(CPPFLAGS) $(CXXFLAGS) $^ -o $@`
+- Linking a single object file: `n` is made automatically from `n.o` by running the command `$(CC) $(LDFLAGS) $^ $(LOADLIBES) $(LDLIBS) -o $@`
+-
+- ### Variables
+- `CC`: Program for compiling C programs; default `cc`
+- `CXX`: Program for compiling C++ programs; default `g++`
+- `CFLAGS`: Extra flags to give to the C compiler
+- `CXXFLAGS`: Extra flags to give to the C++ compiler
+- `CPPFLAGS`: Extra flags to give to the C preprocessor
+- `LDFLAGS`: Extra flags to give to compilers when they are supposed to invoke the linker
+- ## Example 5
+- **Notes:** To compile and build an executable with source code split in multiple files, the object files must be generated first,
+  
+  ```
+  gcc -c main.c
+  gcc -c other1.c
+  gcc main.o other1.o -o main
+  ```
+- Example showing the above commands,
+  ```
+  all: main.o other1.o
+  	gcc $^ -o main
+  
+  main.o: main.c
+  	gcc $< -c
+  
+  other1.o: other1.c
+  	gcc $< -c
+  
+  .PHONY: clean
+  clean:
+  	rm -f *.o 
+  ```
+  `$^` takes all of the pre-requisites, `$<` takes the first pre-requisite, `.PHONY:` used to make sure `clean` does not get generated. Wildcard `*` used to clean all of the generated files.
+- This can also be done with implicit rules like so,
+  ```
+  all: main.o other1.o
+  
+  main.o: main.c
+  
+  other1.o: other1.c
+  
+  .PHONY: clean
+  clean:
+  	rm -f *.o 
+  ```
+-
