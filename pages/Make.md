@@ -25,23 +25,50 @@
 - ```
   files := main.c other.o
   
-  all: main other
+  all: main other.o
   
   main: $(files) 
   	gcc main.c -o main
   	echo "Compiled main.c"
   
-  other:
-  	touch other.c
+  other.o: 
   	echo "int main(){return 0;}" > other.c
-  
-  other.o: other
-  	gcc other.c -o other.o
-  	echo "Compiled other.c"
+  	gcc other.c -c -o other.o
+  	echo "Compiled other.c object"
   
   clean:
   	rm -f main.exe other.c other.o
   ```
 - `files` is a variable which contains the dependencies required to compile the `main` target, referened with `$(files)`.
-- `other` is the first target to be executed, then `other.o` is executed, then `main` is executed.
+- `other.c` is the first target to be executed to create the file, then `other.o` is executed to create the object, then `main` is executed to create the executable.
 - `all` gets executed by default since it is the first rule.
+- **Only have rules that need to be built**
+- ## Example 3
+- ```
+  all: main other.o
+  
+  main: main.c other.o
+  	gcc main.c -o main
+  	echo "Compiled main.exe"
+  
+  other.c:
+  	touch $@
+  	echo "int main(){return 0;}" > $@
+  	echo "Created $@"
+  
+  other.o: other.c
+  	gcc $< -o $@
+  	echo "Compiled $@"
+  
+  print: $(wildcard *.c)
+  	ls -la  $?
+  
+  clean:
+  	rm -f main.exe other.o other.c
+  ```
+- Modified from Example 2. Here [automatic variables](https://www.gnu.org/software/make/manual/html_node/Automatic-Variables.html) are used. Some examples are,
+	- `$@` :: The file name of the target of the rule.
+	- `$%` :: The target member name, when the target is an archive member.
+	- `$<` :: The name of the first prerequisite.
+	- `$?` :: The names of all the prerequisites that are newer than the target, with spaces between them.
+- Wildcards must be contained in `$(wildcard X)` functions and are used like all wildcards.
