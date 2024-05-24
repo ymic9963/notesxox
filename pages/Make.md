@@ -72,3 +72,27 @@
 	- `$<` :: The name of the first prerequisite.
 	- `$?` :: The names of all the prerequisites that are newer than the target, with spaces between them.
 - Wildcards must be contained in `$(wildcard X)` functions and are used like all wildcards.
+-
+- ## Example 4
+- ```
+  # The "default" target, because the first target in the makefile
+  # is what make will use when no target is specified
+  default: main other
+  
+  # Build the main executable program from the main.c source
+  main: main.c
+  
+  # Build the other executable program from the other.c source
+  other: other.c
+  
+  # Create the other.c source file
+  other.c:
+  	echo "int main(){return 0;}" > $@
+      
+  # The clean target isn't for creating a "clean" file, it's phony, fake
+  .PHONY: clean
+  clean:
+      -rm -f main other other.c
+  ```
+- Another example taken from the Stack Overflow question I [asked](https://stackoverflow.com/questions/78528457/why-does-make-automatically-execute-a-cc-command)
+- Showcases a simple makefile using the implicit rules, ow it should be structured, as well as how to declare commands.
