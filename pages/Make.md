@@ -11,6 +11,7 @@
   where `targets` are the filenames, `commands` are a series of steps used to make the targets, and `prerequisites` (or `dependencies`) are files that need to exist before the commands for the target are run.
 - First one is the default i.e. `make` and multiple targets can be run with each command, i.e. `make a b c` which will make all of them sequentially from left to right.
 - Adding the dependency to a `target` makes it check for any updates when the command is executed again
+  Uses the default `/bin/sh` or `bash`shell to execute commands.
 -
 - ## Example 1
 - ```
@@ -199,4 +200,64 @@
   	rm -f *.o *.exe 
   ```
 - Since `echo` outputs are required, the implicit rules are no longer executed, therefore the compile commands must be stated.
+-
+- ## Example 9
+- ```
+  objects := main.o other1.o
+  build_dir := ./build
+  
+  .PHONY: all
+  all: $(objects)
+  	@cd $(build_dir); \
+  	gcc $^ -o main;
+  	@echo "Executable compiled"
+  	@#rm -f *.o
+  
+  $(objects): %.o: %.c build
+  	@cd $(build_dir); \
+  	gcc ../$< -c;
+  	@echo "$@ compiled"
+  
+  build:
+  	@mkdir $(build_dir); \
+  	echo "Created /build in" `pwd`; 
+  
+  .PHONY: clean
+  clean:
+  	@rm -rf ./build
+  	@echo "Project /build cleaned."
+  ```
+- This example takes all of the inputted/expected objects and compiles them to their object files. A `/build` directory is created where all of the object files are placed, then the Makefile navigates to that directory and builds the executable. The `/` character is used to signify the line change in the executed commands so that the Makefile is more readable.
+-
+- ## Example 10
+- Very similar to Example 9 with one small change.
+- ```
+  objects := main.o other1.o
+  build_dir := ./build
+  
+  .DELETE_ON_ERROR:
+  
+  .PHONY: all
+  all: $(objects)
+  	@cd $(build_dir); \
+  	gcc $^ -o main;
+  	@echo "Executable compiled"
+  	@#rm -f *.o
+  
+  $(objects): %.o: %.c build
+  	@cd $(build_dir); \
+  	gcc ../$< -c;
+  	@echo "$@ compiled"
+  
+  build:
+  	@mkdir $(build_dir); \
+  	echo "Created /build in" `pwd`; 
+  
+  .PHONY: clean
+  clean:
+  	@rm -rf ./build
+  	@echo "Project /build cleaned."
+  ```
+- *`.DELETE_ON_ERROR` : If `.DELETE_ON_ERROR` is mentioned as a target anywhere in the makefile, then `make` will delete the target of a rule if it has changed and its recipe exits with a nonzero exit status, just as it does when it receives a signal.* - [source](https://www.gnu.org/software/make/manual/make.html#index-removing-targets-on-failure)
+-
 -
