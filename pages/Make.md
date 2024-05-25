@@ -8,10 +8,7 @@
   targets: prerequisites
   	command
   ```
-  where `targets` are the filenames, `commands` are a series of steps used to make the targets, and `prerequisites` (or `dependencies`) are files that need to exist before the commands for the target are run.
-- First one is the default i.e. `make` and multiple targets can be run with each command, i.e. `make a b c` which will make all of them sequentially from left to right.
-- Adding the dependency to a `target` makes it check for any updates when the command is executed again
-  Uses the default `/bin/sh` or `bash`shell to execute commands.
+  where `targets` are the filenames, `commands` are a series of steps used to make the targets, and `prerequisites` (or `dependencies`) are files that need to exist before the commands for the target are run. First one is the default i.e. `make` and multiple targets can be run with each command, i.e. `make a b c` which will make all of them sequentially from left to right. Adding the dependency to a `target` makes it check for any updates when the command is executed again. Uses the default `/bin/sh` or `bash`shell to execute commands.
 -
 - ## Example 1
 - ```
@@ -20,8 +17,7 @@
   clean: 
       rm -f main.exe
   ```
-- `make clean` executed to execute its commands
-- `make main` or just `make` is executed to compile `main.c`. It depends on the file `main.c` existing.
+- `make clean` executed to execute its commands. `make main` or just `make` is executed to compile `main.c`. It depends on the file `main.c` existing.
 - ## Example 2
 - ```
   files := main.c other.o
@@ -40,10 +36,7 @@
   clean:
   	rm -f main.exe other.c other.o
   ```
-- `files` is a variable which contains the dependencies required to compile the `main` target, referened with `$(files)`.
-- `other.c` is the first target to be executed to create the file, then `other.o` is executed to create the object, then `main` is executed to create the executable.
-- `all` gets executed by default since it is the first rule.
-- **Only have rules that need to be built**
+- `files` is a variable which contains the dependencies required to compile the `main` target, referened with `$(files)`. `other.c` is the first target to be executed to create the file, then `other.o` is executed to create the object, then `main` is executed to create the executable. `all` gets executed by default since it is the first rule. **Only have rules that need to be built**
 - ## Example 3
 - ```
   all: main other.o
@@ -90,9 +83,7 @@
   clean:
       -rm -f main other other.c
   ```
-- Another example taken from the Stack Overflow question I [asked](https://stackoverflow.com/questions/78528457/why-does-make-automatically-execute-a-cc-command)
-- Showcases a simple makefile using the implicit rules, how it should be structured, as well as how to declare commands.
-- Also shows how `.PHONY rule` is used to tell `Make` not to use the implicit rule (compile the target) with that rule and to treat it as a command.
+- Another example taken from the Stack Overflow question I [asked](https://stackoverflow.com/questions/78528457/why-does-make-automatically-execute-a-cc-command). Showcases a simple makefile using the implicit rules, how it should be structured, as well as how to declare commands. Also shows how `.PHONY rule` is used to tell `Make` not to use the implicit rule (compile the target) with that rule and to treat it as a command.
 -
 - ### Implicit Rules
 - Compiling a C program: `n.o` is made automatically from `n.c` with a command of the form `$(CC) -c $(CPPFLAGS) $(CFLAGS) $^ -o $@`
@@ -260,4 +251,40 @@
   ```
 - *`.DELETE_ON_ERROR` : If `.DELETE_ON_ERROR` is mentioned as a target anywhere in the makefile, then `make` will delete the target of a rule if it has changed and its recipe exits with a nonzero exit status, just as it does when it receives a signal.* - [source](https://www.gnu.org/software/make/manual/make.html#index-removing-targets-on-failure)
 -
+- ## Example 11
+- Uses `src` and `inc` directories for the header and source files. `make` should be run at the location of `main.c`.
+- ```
+  objects := main.o other1.o
+  build_dir := ./build
+  include_dir := /inc
+  source_dir := /src
+  
+  vpath %.c .$(source_dir)
+  
+  .DELETE_ON_ERROR:
+  
+  .PHONY: all
+  all: $(objects)
+  	@cd $(build_dir); \
+  	gcc $^ -o main;
+  	@echo "Executable compiled"
+  	@#rm -f *.o
+  
+  $(objects): %.o: %.c build
+  	@cd $(build_dir); \
+  	gcc ../$< -c -I..$(include_dir);
+  	@echo "$@ compiled"
+  
+  build:
+  	@mkdir $(build_dir); \
+  	echo "Created /build in" `pwd`
+  
+  .PHONY: clean
+  clean:
+  	@rm -rf $(build_dir)
+  	@echo "Project /build cleaned."
+  ```
+- In this example the directories and expected objects are initially declared. `vpath` is used to tell Make where to look for dependencies. Initally `/build` is created and then the rest of the objects are built in that directory. `gcc` is executed with the pre-requisite and the `inc` directory to create the object. Due to `vpath`, `main.c` as well as any objects in `/src` get compiled. Lastly, Make moves to the `/build` directory to create the final executable.
 -
+- ## More to learn!
+- Variables, functions, if-statements....etc. Check source.
