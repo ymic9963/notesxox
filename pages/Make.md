@@ -142,3 +142,61 @@
   	rm -f *.o 
   ```
 -
+- ## Example 6
+- How to use `.PHONY` to create command-like rules and to avoid implicit rules.
+  
+  ```
+  objects := main.o other1.o
+  
+  .PHONY: all
+  all: $(objects)
+  
+  .PHONY: main
+  main: all main.o other1.o
+  
+  main.o: main.c
+  other1.o: other1.c
+  
+  .PHONY: clean
+  clean:
+  	rm -f *.o 
+  ```
+- Here `make main` or `make all` or `make` do the same thing due to implicit rules and the `.PHONY` line.
+- ## Example 7
+- Carrying the same code from Example 6, it can be re-written with the `%` wildcard.
+  
+  ```
+  objects := main.o other1.o
+  
+  .PHONY: all
+  all: $(objects)
+  	gcc $^ -o main
+  
+  $(objects): %.o: %.c
+  
+  .PHONY: clean
+  clean:
+  	rm -f *.o *.exe 
+  ```
+- The pattern in the objects variable get matched using the `%` character. There's multiple uses for this character and this is one of them.
+-
+- ## Example 8
+- Adding `@` to silence command outputs,
+  ```
+  objects := main.o other1.o
+  
+  .PHONY: all
+  all: $(objects)
+  	@gcc $^ -o main
+  	@echo "Executable compiled"
+  
+  $(objects): %.o: %.c
+  	@gcc $< -c
+  	@echo "$@ compiled"
+  
+  .PHONY: clean
+  clean:
+  	rm -f *.o *.exe 
+  ```
+- Since `echo` outputs are required, the implicit rules are no longer executed, therefore the compile commands must be stated.
+-
