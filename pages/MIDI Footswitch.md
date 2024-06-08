@@ -5,3 +5,6 @@
 - Can use the BOSS FSU I have
 - Can use something to program it to do other MIDI events
 - Check what other MIDI footswitches do to compare
+- MIDI Pedal template?
+	- a 3D printed MIDI Footswitch that can be programmed to send certain MIDI events
+	- can use a phone app to choose the MIDI Events
