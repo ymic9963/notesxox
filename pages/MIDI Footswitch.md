@@ -12,3 +12,5 @@
 	- For wired either use the MIDI interface or USB-C
 	- Wireless would have to be over WiFi or Bluetooth
 		- Could have wireless adapter but would have to design one for delivering power at the same time
+- Anyone can press the MIDIF
+- No need for huge MIDI pedalboards and can spread out the controls around the stage
