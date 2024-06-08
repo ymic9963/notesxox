@@ -8,3 +8,7 @@
 - MIDI Pedal template?
 	- a 3D printed MIDI Footswitch that can be programmed to send certain MIDI events
 	- can use a phone app to choose the MIDI Events
+- Wired vs. Wireless
+	- For wired either use the MIDI interface or USB-C
+	- Wireless would have to be over WiFi or Bluetooth
+		- Could have wireless adapter but would have to design one for delivering power at the same time
