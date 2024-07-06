@@ -7,11 +7,18 @@
 - ## CMake Options
 - `-S <path-to-source>`: Path to root directory of the CMake project to build.
 - `-B <path-to-build>`: Path to directory which CMake will use as the root of build directory. If the directory doesn't already exist CMake will make it.
+- `-G"My Generator"` or `-GMyGenerator`: Used to select a generator, `make` is used by default.
 - [Source](https://cmake.org/cmake/help/latest/manual/cmake.1.html)
 -
 - ## Using CMake
 - `cmake -S . -B build`: Uses the current directory as source, and build at `/build`.
 - `cmake --build build`: To build the files in the `/build` directory with the currently used build tool.
+-
+-
+- ## Picking a generator
+- Can have several build directories.
+- Can can set the environment variable `CMAKE_GENERATOR` to control the default generator (CMake 3.15+).
+- `make -j2` will let `make` run in parallel, while `ninja` will automatically run in parallel. Can use `cmake --build . -j2` command in recent versions of CMake.
 -
 - ## Checking Version
 - All projects should start with a minimum version using,
@@ -50,9 +57,12 @@
   ```
   to build the `text.exe` executable from the location of the `CMakeLists.txt`, i.e. the source directory.
 -
+- ## Adding a library
+- Steps so far have been with all source and header files being in the same directory.add_
 -
 - ## Next
-- Find a way to add include
+- Find a way to add include and source subdirectories
+- Add libraries like libsndfile
 -
 -
 -
@@ -63,7 +73,11 @@
   cmake --install build # CMake 3.15+ only
   ```
 - im not sure what this is yet
+- [Docs](https://cmake.org/cmake/help/latest/manual/cmake.1.html#install-a-project)
 -
+- ## Debugging
+- Pass `--trace` to print every executed line.
+- Can be file-specific with `trace-source="filename"`
 -
 - ## Sources
 - [Introduction to Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
