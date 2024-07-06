@@ -9,6 +9,9 @@
 - `-B <path-to-build>`: Path to directory which CMake will use as the root of build directory. If the directory doesn't already exist CMake will make it.
 - [Source](https://cmake.org/cmake/help/latest/manual/cmake.1.html)
 -
+- ## Using CMake
+- `cmake -S . -B build`: Uses the current directory as source, and build at `/build`.
+- `cmake --build build`: To build the files in the `/build` directory with the currently used build tool.
 -
 - ## Checking Version
 - All projects should start with a minimum version using,
@@ -26,13 +29,40 @@
 - [Docs](https://cmake.org/cmake/help/latest/command/cmake_minimum_required.html)
 -
 - ## Setting up a project
+- Can just have `project(projName)` but there's also other options,
 - ```
   project(CMake-Test  VERSION 1.0 
                       DESCRIPTION "Testing CMake in this project!" 
                       LANGUAGES C)
   ```
-- Then the project should be defined using `project`
+- Then the project should be defined using `project`.
 - [Docs](https://cmake.org/cmake/help/latest/command/project.html)
+-
+- ## Adding/Creating executable
+- Can add/create an executable using,
+  ```
+  add_executable(test main.c other1.c header.h)
+  ```
+- Then can use,
+  ```
+  cmake -S . -B build
+  cmake --build build
+  ```
+  to build the `text.exe` executable from the location of the `CMakeLists.txt`, i.e. the source directory.
+-
+-
+- ## Next
+- Find a way to add include
+-
+-
+-
+-
+- ## Installing
+- ```
+  cmake --build build --target install
+  cmake --install build # CMake 3.15+ only
+  ```
+- im not sure what this is yet
 -
 -
 - ## Sources
