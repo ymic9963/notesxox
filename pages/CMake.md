@@ -57,7 +57,7 @@
   ```
   to build the `text.exe` executable from the location of the `CMakeLists.txt`, i.e. the source directory.
 -
-- ### Project Structure so far
+- #### Project Structure so far
 - Steps so far have been with all source and header files being in the same directory. The structure is as follows,
 - ```
   project
@@ -85,7 +85,73 @@
   This creates the project and adds the `inc/` subdirectory, adds the executable, links the executable to the library in the directory, and includes the directory for `main.c`.
 - File `project/inc/CMakeLists.txt` contains only `add_library(inc other1.c)`.
 -
+- ## Adding Subdirectories
+- ### Method 1
+- ```
+  cmake_minimum_required(VERSION 3.7...3.29.2)
+  
+  project(CMake-Test  VERSION 1.0 
+                      DESCRIPTION "Testing CMake in this project!" 
+                      LANGUAGES C)
+  
+  include_directories(
+          ${PROJECT_SOURCE_DIR}/inc
+          ${PROJECT_SOURCE_DIR}/src
+  )
+  
+  
+  file(GLOB all_SRCS
+          "${PROJECT_SOURCE_DIR}/*.c"
+          "${PROJECT_SOURCE_DIR}/*.h"        
+          "${PROJECT_SOURCE_DIR}/*.cpp"
+          "${PROJECT_SOURCE_DIR}/*.hpp"
+          "${PROJECT_SOURCE_DIR}/inc/*.h"
+          "${PROJECT_SOURCE_DIR}/inc/*.hpp"
+          "${PROJECT_SOURCE_DIR}/src/*.cpp"
+          "${PROJECT_SOURCE_DIR}/src/*.c"
+          )
+  
+  add_executable(test ${all_SRCS})
+  ```
+- Method 1 uses a single `CMakeLists.txt` in the main project directory. It works regardless of where `main.c` is in the project.
 -
+- ### Method 2
+- ```
+  cmake_minimum_required(VERSION 3.7...3.29.2)
+  
+  project(CMake-Test  VERSION 1.0 
+                      DESCRIPTION "Testing CMake in this project!" 
+                      LANGUAGES C)
+  
+  add_subdirectory(src)
+  add_executable(test main.c)
+  target_link_libraries(test PUBLIC src)
+  target_include_directories(test PUBLIC inc)
+  ```
+- Method 2 uses two `CMakeLists.txt`, one in the main project directory and one in the `/src` which contains,
+  
+  ```
+  include_directories(../inc)
+  add_library(src other1.c)
+  ```
+- [Source](https://stackoverflow.com/questions/8304190/cmake-with-include-and-source-paths-basic-setup)
+-
+- ### Typical Personal Project Structure
+- ```
+  project
+  |   CMakeLists.txt
+  |   main.c
+  |
+  +---inc
+  |       header.h
+  |
+  \---src
+          CMakeLists.txt
+          other1.c
+  ```
+- Using Method 2, project should be structured as shown above.
+- Method 1 would not require the `src/CMakeLists.txt` file.
+- This will probably change as I continue to understand C/C++ dev...
 -
 - ## Next
 - Find a way to add include and source subdirectories
@@ -103,9 +169,11 @@
 - [Docs](https://cmake.org/cmake/help/latest/manual/cmake.1.html#install-a-project)
 -
 - ## Debugging
-- Pass `--trace` to print every executed line.
-- Can be file-specific with `trace-source="filename"`
+- Use `cmake --trace` to print every in detail what happens when building the project.
+- Can be file-specific with `--trace-source="filename"`
 -
 - ## Sources
 - [Introduction to Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
--
+- [CMake Tutorial](https://cmake.org/cmake/help/book/mastering-cmake/cmake/Help/guide/tutorial/index.html#)
+- [CMake Tutorial](https://medium.com/@onur.dundar1/cmake-tutorial-585dd180109b)
+- (Book) Professional CMake - A Practical Guide by Craig Scott
