@@ -57,8 +57,35 @@
   ```
   to build the `text.exe` executable from the location of the `CMakeLists.txt`, i.e. the source directory.
 -
-- ## Adding a library
-- Steps so far have been with all source and header files being in the same directory.add_
+- ### Project Structure so far
+- Steps so far have been with all source and header files being in the same directory. The structure is as follows,
+- ```
+  project
+  |   CMakeLists.txt
+  |   main.c
+  |
+  \---inc
+          CMakeLists.txt
+          header.h
+          other1.c
+  ```
+- With `project/CMakeLists.txt` containing,
+  ```
+  cmake_minimum_required(VERSION 3.7...3.29.2)
+  
+  project(CMake-Test  VERSION 1.0 
+                      DESCRIPTION "Testing CMake in this project!" 
+                      LANGUAGES C)
+  
+  add_subdirectory(inc)
+  add_executable(test main.c)
+  target_link_libraries(test PUBLIC inc)
+  target_include_directories(test PUBLIC inc)
+  ```
+  This creates the project and adds the `inc/` subdirectory, adds the executable, links the executable to the library in the directory, and includes the directory for `main.c`.
+- File `project/inc/CMakeLists.txt` contains only `add_library(inc other1.c)`.
+-
+-
 -
 - ## Next
 - Find a way to add include and source subdirectories
