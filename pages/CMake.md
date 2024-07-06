@@ -154,7 +154,6 @@
 - This will probably change as I continue to understand C/C++ dev...
 -
 - ## Next
-- Find a way to add include and source subdirectories
 - Add libraries like libsndfile
 -
 -
