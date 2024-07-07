@@ -37,4 +37,4 @@ Try to **ALWAYS** navigate to the directory and _then_ `nvim .`
 -
 - ## Other helpful commands
 - `LspInfo`: Check current LSP Server.
--
+- `:e`: Reload a file
