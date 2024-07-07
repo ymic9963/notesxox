@@ -14,11 +14,11 @@
 - `cmake -S . -B build`: Uses the current directory as source, and build at `/build`.
 - `cmake --build build`: To build the files in the `/build` directory with the currently used build tool.
 -
--
 - ## Picking a generator
 - Can have several build directories.
 - Can can set the environment variable `CMAKE_GENERATOR` to control the default generator (CMake 3.15+).
 - `make -j2` will let `make` run in parallel, while `ninja` will automatically run in parallel. Can use `cmake --build . -j2` command in recent versions of CMake.
+- [Docs](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html)
 -
 - ## Checking Version
 - All projects should start with a minimum version using,
@@ -153,18 +153,31 @@
 - Method 1 would not require the `src/CMakeLists.txt` file.
 - This will probably change as I continue to understand C/C++ dev...
 -
-- ## Next
-- Add libraries like libsndfile
--
--
--
+- ## Adding a library
+- Used `libsndfile`,
+- ```
+  cmake_minimum_required(VERSION 3.7...3.29.2)
+  
+  project(CMake-Test  VERSION 1.0 
+                      DESCRIPTION "Testing CMake in this project!" 
+                      LANGUAGES C)
+  
+  find_package(SndFile REQUIRED)
+  add_subdirectory(src)
+  add_executable(test main.c)
+  target_link_libraries(test 
+                          PUBLIC src
+                          PRIVATE SndFile::sndfile)
+  target_include_directories(test PUBLIC inc)
+  ```
+  Using `find_package()` and by linking the directories, the library header file can be included in main
 -
 - ## Installing
 - ```
   cmake --build build --target install
   cmake --install build # CMake 3.15+ only
   ```
-- im not sure what this is yet
+- Installs the library to the `\usr` directories as specified.
 - [Docs](https://cmake.org/cmake/help/latest/manual/cmake.1.html#install-a-project)
 -
 - ## Debugging
