@@ -1,5 +1,6 @@
 - [Docs](https://clangd.llvm.org/)
 - It is a language server that I'm trying to use with nvim!
+- Downloaded the required libraries to MSYS2 `/clang64`.
 -
 - ## Using CMake
 - Can use CMake to generate the `compile-commands.json` file,
