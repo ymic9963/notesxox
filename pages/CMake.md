@@ -170,7 +170,8 @@
                           PRIVATE SndFile::sndfile)
   target_include_directories(test PUBLIC inc)
   ```
-  Using `find_package()` and by linking the directories, the library header file can be included in main
+  Using `find_package()` and by linking the libraries, the library header file can be included in main!#
+- This is only the case if the library is installed.
 -
 - ## Installing
 - ```

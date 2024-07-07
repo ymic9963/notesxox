@@ -7,21 +7,32 @@
 		- TODO Server stuff
 		- TODO study zig
 		- TODO study Rust
-		- DOING explore audio libs
+		- TODO explore audio libs
 		  :LOGBOOK:
 		  CLOCK: [2024-05-12 Sun 16:38:12]
-		  CLOCK: [2024-05-12 Sun 16:38:14]
+		  CLOCK: [2024-05-12 Sun 16:38:14]--[2024-07-07 Sun 01:36:19] =>  1328:58:05
 		  :END:
 		- TODO fix bullet points thing in Logseq
-		- DOING find a DSP to develop pedals
+		- TODO find a DSP to develop pedals
 		  :LOGBOOK:
 		  CLOCK: [2024-05-12 Sun 16:38:22]
-		  CLOCK: [2024-05-12 Sun 16:38:24]
+		  CLOCK: [2024-05-12 Sun 16:38:24]--[2024-07-07 Sun 01:36:25] =>  1328:58:01
 		  :END:
-		- DOING understand CMake and Make
+		- DOING Fix clangd
+		  :LOGBOOK:
+		  CLOCK: [2024-07-07 Sun 01:36:55]
+		  CLOCK: [2024-07-07 Sun 01:36:56]
+		  CLOCK: [2024-07-07 Sun 01:36:58]
+		  :END:
+		- DOING understand main argc argv
+		  :LOGBOOK:
+		  CLOCK: [2024-07-07 Sun 01:37:31]
+		  CLOCK: [2024-07-07 Sun 01:37:36]
+		  :END:
+		- DONE understand CMake and Make
 		  :LOGBOOK:
 		  CLOCK: [2024-05-14 Tue 00:10:43]
-		  CLOCK: [2024-05-14 Tue 00:10:44]
+		  CLOCK: [2024-05-14 Tue 00:10:44]--[2024-07-07 Sun 01:36:28] =>  1297:25:44
 		  :END:
 		- DONE explore ninja
 		  :LOGBOOK:
@@ -38,5 +49,3 @@
 - Example for event driven programming in C [here](https://github.com/dannyb79/event-driven-C/tree/main)
 - [samplebrain](https://github.com/aeiouaeiouaeiouaeiouaeiouaeiou/samplebrain)
 - OpenEmbedded [wiki](https://www.openembedded.org/wiki/Main_Page)
--
--
