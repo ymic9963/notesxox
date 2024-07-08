@@ -1,0 +1,43 @@
+## AC/DC
+- High frequency AC is changing polarity at e.g. 60 Hz = 60 times per second.
+	- AC can be modulated signals, audio etc. but only one overall signal can actually exist at a time.
+		- Multiple signals can exist within one signal
+		- [ESE Question](https://electronics.stackexchange.com/questions/149390/how-can-a-phone-wire-have-multiple-frequencies-at-once)
+- High frequency DC like in CPUs turns on and off at the specified rate.
+	- DC frequency is ON/OFF, HIGH/LOW.
+	- Creates a square wave...AC?
+-
+- ## RMS Voltage
+- RMS Voltage is the Peak Voltage divided by √2 or at the -3 dB point.
+- In VAC, Vrms shows the DC equivalent of producing the same power.
+- In mains, 230 VAC is RMS, Vpp is 325 VAC
+- [Source](https://www.electronics-tutorials.ws/accircuits/rms-voltage.html)
+-
+- ## Sensor Bandwidth
+- Sensor BW > Freq. of "Motion" => Good output
+- Sensor BW = Freq. of "Motion" => Output at -3 dB
+- Sensor BW < Freq. of "Motion" => Bad output
+- [ESE Question](https://electronics.stackexchange.com/questions/437616/determining-sensor-bandwidth)
+- Was looking at the [ACS723 Datasheet](https://cdn.sparkfun.com/assets/d/0/0/5/e/ACS723-Datasheet.pdf)
+- Higher BW means better resolution but can lead to higher noise (high frequencies).
+- Examples,
+	- Using a step signal (flat freq. response or all of the frequencies), passing it through a 80 kHz bandwidth filter, smoothes it out.
+-
+- ## Decoupling and Bulk Capacitors
+- **Bulk** Capacitors Used to store charge for a steady voltage supply in the circuit. Due to different amounts of current being drawn at different times per second.
+- **Decoupling** Capacitors send these high frequency changes (noise) to GND.
+	- Placed as close as possible to the component being decoupled.
+- Usual combos include 1 uF, 100 nF, 10 nF etc.
+- [Source](https://www.reddit.com/r/electronics/comments/q8piq/why_do_many_boards_have_capacitors_tied_between/)
+- Usually rated for double the voltage rail, e.g. Vcc = 5 V, Decoupling Cap. = 1 nF, 10 V.
+	- This is to have enough headroom to handle spikes.
+	- And for [DC Biasing](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.) where the capacitance changes based on the inputted voltage.
+-
+- ## Integrator and Active LP Filter Op-Amp Configurations
+- [Integrator](https://www.electronics-tutorials.ws/opamp/opamp_6.html) and the [Active LP Filter](https://www.electronics-tutorials.ws/filter/filter_5.html) are the exact same configurations.
+- Maybe values can be different?
+- Difference between them is that in the Integrator the input is a Square Wave whereas in the Active LP filter the input is a sinusoidal wave.
+-
+- ## Circuit Noise
+- ![Noisy-60-Hz-AC-Signal.png](../assets/Noisy-60-Hz-AC-Signal_1719994374270_0.png)
+- If a Fourier Transform is applied to the bottom wave, high frequency coefficients will appear. A LPF is used to remove these frequencies.

@@ -1,0 +1,29 @@
+## Shortcuts
+- ### PCB Layout
+	- `X`: Wire
+	- `V`: Via
+	- `B`: Re-pour
+	- `U`: Select a trace, pressing it to follow the connections
+	- `F`: Flip item
+	- `R`: Rotate
+	- `+/PgUp/PgDn`: Switch F/B layers
+	- `H`: Change how much the other layers show
+	- `W`: Switch track width
+	- `CTRL-U`: Change units
+	- `N`: Change grid size
+	- `Home`: Fit on screen
+	- `D`: Drag footprint
+	- `G`: Drag trace
+-
+- ### Schematic Layout
+	- `G`: Drag
+	- `X`: Select item, press to mirror item
+	- `A`: Add component
+	- `Q`: No connection
+	- `E`: Edit properties
+	- `R`: Rotate
+-
+- ## Settings
+- ### PCB Layout
+	- `Route -> Interactive Router Settings -> Remove redundant tracks`: used to e.g. allow connecting the top and bottom layer of a multi-pin through-hole.
+	- `Bottom right panel -> Selection Filter -> Locked items`: Select locked items on the board.
