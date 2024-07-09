@@ -1,6 +1,7 @@
 # Unregulated Power Supplies
 - Converts the 230 VAC RMS mains supply and converts it to a lower DC voltage (rectification).
 - Unregulated because the voltage changes based on the load R or I. **NOT** stable and needs to match V/I of operating device.
+- Can be "regulated" using [[Zener Diodes]].
 - [Source](https://www.electronics-tutorials.ws/blog/unregulated-power-supply.html)
 -
 - ##  Half Wave Unregulated Power Supply

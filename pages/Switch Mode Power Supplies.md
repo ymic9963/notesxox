@@ -1,2 +1,6 @@
+- "[...] **SMPS**, are becoming common place and have replaced in most cases the traditional linear AC-to-DC power supplies as a way to cut power consumption, reduce heat dissipation, as well as size and weight [...]"
+- Used for high efficiency situations
+- Uses semiconductor switching to provide the required voltage.
 - [Source](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
+-
 -
