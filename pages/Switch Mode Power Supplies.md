@@ -1,0 +1,2 @@
+- [Source](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
+-
