@@ -1,0 +1,12 @@
+- Onboarding exercise was based on the low current [SparkFun Current Sensor BOB - ACS723](https://www.sparkfun.com/products/14544).
+	- [Schematic](https://cdn.sparkfun.com/assets/2/3/c/8/7/ACS723_Low_Current_Sensor.pdf)
+- ![image.png](../assets/image_1719924004438_0.png)
+-
+- ## At Non-Inverting Input
+- Bottom part is used for biasing the Op-Amp by moving the virtual ground. V+ and V- are at Vcc and GND respectfully. Due to V- = GND, if the non-inverting input was also at GND the negative part of the wave would be shaved off. Adding a voltage to the non-inverting input adds an offset to the output voltage, allowing to fluctuate as expected. C2 is used to remove noise.
+-
+- ## At Inverting Input
+- Top part is an [Active Low-Pass Filter](https://www.electronics-tutorials.ws/filter/filter_5.html).
+-
+- ## Other Notes
+- Initially I thought of this circuit as an Op-Amp in the integrator and differential configuration.

@@ -1,6 +1,7 @@
 ## What is it?
 - [Clang](https://clang.llvm.org/) works with LLVM to create a compiler front-end.
 - Compatible with GCC and has similar flags.
+- Usually comes with [[Clangd]]
 -
 - ## Why?
 - " *Development of the new front-end was started out of a need for a compiler that allows better diagnostics, better integration with IDEs, a license that is compatible with commercial products, and a nimble compiler that is easy to develop and maintain.  All of these were motivations for starting work on a new front-end that could meet these needs.* " - From https://clang.llvm.org/
@@ -11,7 +12,8 @@
 -
 - ## Examples
 - See [here](https://clang.llvm.org/diagnostics.html) on their website.
+-
 - ## Use
 - [Link](https://clang.llvm.org/get_started.html)
   Can use [[ninja]]!
--
+- Use MSYS2 -- [[MSYS2, Cygwin and MinGW-w64]] -- and downloaded the libraries to the `/clang64` environment.

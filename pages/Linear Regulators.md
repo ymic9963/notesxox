@@ -1,0 +1,29 @@
+- Always step-down converters.
+- Sometimes called LDOs or low-dropout linear regulators.
+- ## 78xx/79xx ICs (Non-Adjustable)
+- Popular ICs to use for voltage regulation.
+- ![voltage-regulator-7800-negative-rail-01.svg](../assets/voltage-regulator-7800-negative-rail-01_1720534270725_0.svg){:height 297, :width 433}
+-
+- [Source](https://www.electronics-notes.com/articles/analogue_circuits/power-supply-electronics/7805-7812-voltage-regulator.php)
+-
+- ## LM317/337 ICs (Adjustable)
+- Same concept as the **78xx** but adjustable.
+- ![reg3.gif](../assets/reg3_1720534546805_0.gif)
+- ## (Transistor) Series Voltage Regulator
+- Uses transistors for voltage regulation
+	- Not really sure how it works :)
+- Example circuits below,
+	- ![transistor_series_voltage_regulator.webp](../assets/transistor_series_voltage_regulator_1720535054812_0.webp){:height 224, :width 420}
+	- ![power-switchmode2.gif](../assets/power-switchmode2_1720535079172_0.gif){:height 207, :width 334}
+- [Source](https://www.blikai.com/blog/transistors/transistor-series-voltage-regulator-all-you-need-to-know)
+-
+- ## With [[Zener Diodes]]
+- Zener diodes can be used as shown below to create a "regulated circuit"
+- ![diode24.gif](../assets/diode24_1720532127197_0.gif)
+- Also called a **Shunt Regulator**
+- ### With the TL431
+	- Another example is with the **TL431** which is a three-terminal adjustable **precise shunt voltage regulator** (basically an adjustable zener diode).
+	- Also has a similar schematic symbol.
+	- ![61w14t2Zh6L._AC_UF894,1000_QL80_.jpg](../assets/61w14t2Zh6L._AC_UF894,1000_QL80_1720533345537_0.jpg){:height 455, :width 293}
+	-
+- [Source](https://www.electronics-tutorials.ws/supplies/power-supplies-for-beginners-part-3.html)

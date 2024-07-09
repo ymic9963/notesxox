@@ -1,0 +1,15 @@
+# Zener Diodes
+- Designed to have a reverse breakdown voltage V_{z} determined during manufacture
+- Used forward biased it behaves like a regular diode
+- Used reverse biased the breakdown voltage is used.
+	- Mostly used in this bias mode.
+- Must make sure I_{z} is between the maximum or minimum ratings so that it continues to regulate its voltage.
+- ![diode-diode11.gif](../assets/diode-diode11_1720528965435_0.gif)
+- [Source](https://www.electronics-tutorials.ws/diode/diode_7.html)
+-
+- ## Uses
+- To regulate or stabilise a voltage source when the R_{L} or I_{L} varies.
+	- Connected in parallel to a load with an R in series to limit the current.
+- To clip a signal,
+	- ![in-what-types-of-circuits-are-zener-diodes-used_en_01.png](../assets/in-what-types-of-circuits-are-zener-diodes-used_en_01_1720528950994_0.png)
+-

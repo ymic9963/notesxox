@@ -1,5 +1,4 @@
-`MSYS2` and `Cygwin` are tools required to build C/C++ programs (and more) on Windows. `MinGW` is a port of the `gcc` compiler to Windows. All created because Windows wanted to special and have a CLI like `cmd.exe` and almost no POSIX (Portable Operating System Interface).
-
+- `MSYS2` and `Cygwin` are tools required to build C/C++ programs (and more) on Windows. `MinGW` is a port of the `gcc` compiler to Windows. All created because Windows wanted to be special and have a CLI like `cmd.exe` and almost no POSIX (Portable Operating System Interface).
 - ## MSYS2
 - `MSYS2` focuses on building native Windows software with no external dependencies.
 - Provides a collection of tools, e.g. `bash`, `ls`, `cd`, `find`, `pushd`, `popd` etc.
@@ -13,15 +12,21 @@
 - Use `pacman -Qe` to list all installed packages
 - Installing from **ANY** environment, places the files in the correct directory
 - Packages with **nothing** before or after their name, get installed in `usr/bin/`
+-
+- ### Packages
+- Can download the toolchain depending on the environment [here](https://packages.msys2.org/basegroups/mingw-w64-toolchain)
+-
 - ## MinGW-w64
 - Uses native Windows APIs to compile programs.
 - A port of `gcc`.
 - Does **NOT** require any external dependencies for executing the compiled programs.
+-
 - ## Cygwin
 - Adds a UNIX emulation POSIX layers ontop of a typical Windows installation.
 - Requires a compatibility layer `cygwin1.dll` to be shipped with the software executable to ensure the POSIX works.
 - Can use flags to remove dependencies
 - Cygwin [packages](https://www.cygwin.com/packages/)
+-
 - ## Sources
 - [Reddit comment](https://www.reddit.com/r/learnprogramming/comments/k0gelm/what_are_msys2_and_mingw/gdihpuz/)
 - Stack Overflow [answer](https://stackoverflow.com/a/771774/14501587)
