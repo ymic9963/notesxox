@@ -1,0 +1,12 @@
+- Always step-down converters.
+- [Source](https://www.electronics-tutorials.ws/supplies/power-supplies-for-beginners-part-3.html)
+- ## With [[Zener Diodes]]
+- Zener diodes can be used as shown below to create a "regulated circuit"
+- ![diode24.gif](../assets/diode24_1720532127197_0.gif)
+- Also called a **Shunt Regulator**
+-
+- ## With the TL431
+- Another example is with the **TL431** which is a three-terminal adjustable **precise shunt voltage regulator**.
+-
+-
+- 78xx and 79xx are the most famous

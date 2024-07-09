@@ -1,6 +1,13 @@
-- "[...] **SMPS**, are becoming common place and have replaced in most cases the traditional linear AC-to-DC power supplies as a way to cut power consumption, reduce heat dissipation, as well as size and weight [...]"
+- **SMPS**, have replaced in most cases the traditional linear AC-to-DC power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
 - Used for high efficiency situations
 - Uses semiconductor switching to provide the required voltage.
+- Consists of a power switching stage and a control circuit.
+- Can provide be a Buck (step-down), Boost (step-up), or Buck-Boost.
+	- Unlike [[Linear Regulators]] which are only step down.
 - [Source](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
 -
+- ## Buck SMPS
+- Step-down
+- Uses a series transistor or power MOSFET for the switching.
+- ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif)
 -
