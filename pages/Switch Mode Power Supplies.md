@@ -2,8 +2,9 @@
 - Used for high efficiency situations
 - Uses semiconductor switching to provide the required voltage.
 - Consists of a power switching stage and a control circuit.
-- Can provide be a Buck (step-down), Boost (step-up), or Buck-Boost.
+- Can provide be a Buck (step-down), Boost (step-up), or Buck-Boost (inverted, > or <V_{out}).
 	- Unlike [[Linear Regulators]] which are only step down.
+- Can run on Current Continuous ($I$ never 0) or Discontinuous Mode (equations below change in this mode).
 - [Source](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
 -
 - ## Buck SMPS
@@ -28,12 +29,26 @@
 - ## Boost SMPS
 - Step-up converter.
 - ![power-switchmode6.gif](../assets/power-switchmode6_1720601592631_0.gif)
-- At the initial state of **TR1 = ON**, the inductor **L1** charges up and a negative emf is induced. Current in the inductor reaches a steady state.
-- When **TR1 = OFF**, the inductor discharges and a positive emf is induced, giving $V_{in} + V)_{L}$.
+- At the initial state of **TR1 = CLOSED**, the inductor **L1** charges up and a negative emf is induced. Current in the inductor reaches a steady state.
+- When **TR1 = OPEN**, the inductor discharges and a positive emf is induced, giving $V_{in} + V)_{L}$.
 - Capacitor supplies all of the load current while the switch is closed.
+	- Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$
+- More diagrams,
+	- ![Boost_conventions.svg.png](../assets/Boost_conventions.svg_1720601461031_0.png){:height 219, :width 558}
+	- Standard Boost convertor diagram.
+	- ![Boost_chronogram.svg.png](../assets/Boost_chronogram.svg_1720601488300_0.png){:height 320, :width 440}
+	- Boost convertor timing diagram
 -
-- ![Boost_conventions.svg.png](../assets/Boost_conventions.svg_1720601461031_0.png){:height 219, :width 558}
-- Standard Boost convertor diagram.
-- ![Boost_chronogram.svg.png](../assets/Boost_chronogram.svg_1720601488300_0.png){:height 320, :width 440}
-- Boost convertor timing diagram
--
+- ## Buck-Boost SMPS
+- Produces an inverted output voltage which can be greater or less than the input voltage, depending on the duty cycle.
+- ![power-switchmode8.gif](../assets/power-switchmode8_1720602301458_0.gif){:height 256, :width 499}
+- **TR1 = CLSOED** the voltage from the source is the same across the inductor and it charges.
+- **TR1 = OPEN** inductor becomes the supply outputting towards the bottom.
+- Voltage is across the load is equal to the inductor voltage
+	- Equation: $V_{out} = \frac{D}{1 - D} \cdot V_{in}$
+- More diagrams,
+	- ![Buckboost_conventions.svg.png](../assets/Buckboost_conventions.svg_1720605196049_0.png){:height 300, :width 582}
+	-
+	- Standard Buck-Boost convertor diagram.
+	- ![Buckboost_chronogram.svg.png](../assets/Buckboost_chronogram.svg_1720605232053_0.png){:height 363, :width 488}
+	- Buck-Boost convertor timing diagram
