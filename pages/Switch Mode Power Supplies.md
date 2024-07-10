@@ -46,9 +46,24 @@
 - **TR1 = OPEN** inductor becomes the supply outputting towards the bottom.
 - Voltage is across the load is equal to the inductor voltage
 	- Equation: $V_{out} = \frac{D}{1 - D} \cdot V_{in}$
+	- **Note:** for a 5/12 V conversion $D_{5/12V} \approx 0.4167$ and for $D_{12/5V} \approx 0.7058$ which is also $$D_{12/5V} = 1 - D_{5/12V}$$.
 - More diagrams,
 	- ![Buckboost_conventions.svg.png](../assets/Buckboost_conventions.svg_1720605196049_0.png){:height 300, :width 582}
 	-
 	- Standard Buck-Boost convertor diagram.
 	- ![Buckboost_chronogram.svg.png](../assets/Buckboost_chronogram.svg_1720605232053_0.png){:height 363, :width 488}
 	- Buck-Boost convertor timing diagram
+-
+- ## Flyback SMPS
+- Exact same as Buck-Boost converter but with a transformer, with the secondary winding out of phase with the first.
+- ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
+-
+- ##
+- # Ćuk SMPS
+- Type of Buck-Boost converter, has the same output behaviour.
+- Low ripple current.
+- Reduced EMI.
+- Main energy storage component is the capacitor.
+- Can operate in **discontinuous voltage mode**, where the voltage across the capacitor drops to zero during the on/off cycle.
+- ![Cuk_converter.png](../assets/Cuk_converter_1720609158340_0.png)
+-
