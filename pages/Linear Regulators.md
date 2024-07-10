@@ -1,4 +1,5 @@
 - Always step-down converters.
+- Used to regulate voltage.
 - Sometimes called LDOs or low-dropout linear regulators.
 - ## 78xx/79xx ICs (Non-Adjustable)
 - Popular ICs to use for voltage regulation.

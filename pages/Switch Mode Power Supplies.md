@@ -7,7 +7,33 @@
 - [Source](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
 -
 - ## Buck SMPS
-- Step-down
-- Uses a series transistor or power MOSFET for the switching.
+- Step-down converter.
 - ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif)
+- Transistor (usually MOSFET, IGBT, or BJT) switches on.
+- Current starts to pass through the inductor, charging it to a steady state and also reaches the other components. Voltage also is induced in the conductor based on **Lenz's Law**: $V_{L} = -L \frac{di}{dt}$
+- Capacitor charges.
+- Transistor switches off.
+- Current does not stop flowing due to inductor becoming the supply. Voltage is again induced in the reverse direction.
+- Transistor turns on! Repeat.
+- V_{out} is the average of the on/off states. Think of it like trying to heat something up by trying to use a higher temperature in shorter time intervals.
+	- Equation: $V_{out} = \frac{t_{on}}{t_{on}+t_{off}} \cdot V_{in} = D \cdot V_{in}$
+- More diagrams to enhance understanding,
+	- ![Buck_conventions.svg.png](../assets/Buck_conventions.svg_1720542707119_0.png){:height 245, :width 538}
+	- Standard Buck convertor diagram.
+	- ![Buck_chronogram.png](../assets/Buck_chronogram_1720542724765_0.png){:height 479, :width 517}
+	- Buck convertor timing diagram.
+	- ![ind5.gif](../assets/ind5_1720543244512_0.gif)
+	- Inductor V and I diagram.
+-
+- ## Boost SMPS
+- Step-up converter.
+- ![power-switchmode6.gif](../assets/power-switchmode6_1720601592631_0.gif)
+- At the initial state of **TR1 = ON**, the inductor **L1** charges up and a negative emf is induced. Current in the inductor reaches a steady state.
+- When **TR1 = OFF**, the inductor discharges and a positive emf is induced, giving $V_{in} + V)_{L}$.
+- Capacitor supplies all of the load current while the switch is closed.
+-
+- ![Boost_conventions.svg.png](../assets/Boost_conventions.svg_1720601461031_0.png){:height 219, :width 558}
+- Standard Boost convertor diagram.
+- ![Boost_chronogram.svg.png](../assets/Boost_chronogram.svg_1720601488300_0.png){:height 320, :width 440}
+- Boost convertor timing diagram
 -
