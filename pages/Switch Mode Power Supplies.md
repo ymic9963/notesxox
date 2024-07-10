@@ -57,7 +57,8 @@
 - ## Flyback SMPS
 - Exact same as Buck-Boost converter but with a transformer, with the secondary winding out of phase with the first.
 - ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
--
+- Equations
+	- $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$
 - ##
 - # Ćuk SMPS
 - Type of Buck-Boost converter, has the same output behaviour.
@@ -65,5 +66,7 @@
 - Reduced EMI.
 - Main energy storage component is the capacitor.
 - Can operate in **discontinuous voltage mode**, where the voltage across the capacitor drops to zero during the on/off cycle.
+- **Advantage**: continuous currents at the input and output of the converter. **Disadvantage**: high current stress on the switch
 - ![Cuk_converter.png](../assets/Cuk_converter_1720609158340_0.png)
+- ![Cuk_operating2.svg.png](../assets/Cuk_operating2.svg_1720614868617_0.png)
 -
