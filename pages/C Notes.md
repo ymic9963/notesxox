@@ -1,0 +1,34 @@
+# C Notes
+- Notes for using C!
+- ## The `int main(int argc, char** argv)`
+- `int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.
+- First value is always the file location
+- Examples,
+	- Using one parameter and only outputting index 0,
+	  ```
+	  #include <stdio.h>
+	  
+	  int main(int argc, char * argv[]) {
+	      printf("%d, %s \n", argc, argv[0]);
+	      return 0;
+	  }
+	  ```
+	  Output,
+	  ```
+	  PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a
+	  2, C:\Users\yiannis\proj\ninja-test\build\ninja-test.exe 
+	  ```
+	- Using two parameters and outputting index 1,
+	  ```
+	  #include <stdio.h>
+	  
+	  int main(int argc, char * argv[]) {
+	      printf("%d, %s \n", argc, argv[1]);
+	      return 0;
+	  }
+	  ```
+	  Output,
+	  ```
+	  PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a b
+	  3, a 
+	  ```

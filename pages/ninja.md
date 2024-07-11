@@ -4,8 +4,13 @@ Ninja [website](https://ninja-build.org/)
   Incremental build system that focuses on efficient edit-compile cycles. Different to Make where it compiles everything from scratch each time
 - ## How to use?
   `ninja` command looks for a `build.ninja` file. Uses CMake to generate the file.
-  
-  **Examples**:
+- CMake is used at the project generation stage like so,
+	- ```
+	  cmake -S . -B build -G Ninja
+	  ```
+	  and the `build.ninja` is generated under `/build`!
+	-
+- **Examples**:
   ```
    cflags = -Wall
    
