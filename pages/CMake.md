@@ -190,3 +190,6 @@
 - [CMake Tutorial](https://cmake.org/cmake/help/book/mastering-cmake/cmake/Help/guide/tutorial/index.html#)
 - [CMake Tutorial](https://medium.com/@onur.dundar1/cmake-tutorial-585dd180109b)
 - (Book) Professional CMake - A Practical Guide by Craig Scott
+-
+- ## More info
+- Better explanation of building executables [here](https://cmakebyexample.dev/build-executable/)

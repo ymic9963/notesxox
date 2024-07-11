@@ -3,6 +3,7 @@
 - Name: Track and Via Calculator ==> TVC ?
 - Maybe have separate tools for each?
 	- e.g. Trace Width Calculator --> TWC, Via Electrical Characteristics Calculator --> VECC,
+- Will have to be Python eventually for KiCAD's sake...........
 - ## Resources
 - Some online calculators,
 	- Trace WIdth
