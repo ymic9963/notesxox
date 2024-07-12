@@ -1,0 +1,13 @@
+- Notes on what to read about during downtime,
+-
+- [Pierce Oscillator](https://www.crystek.com/documents/appnotes/pierce-gateintroduction.pdf)
+- [Tantalum Capacitor](https://en.wikipedia.org/wiki/Tantalum_capacitor)
+- [Galvanic Isolation](https://en.wikipedia.org/wiki/Galvanic_isolation)
+- Open Hardware Licenses
+	- [TAPR OHL](https://tapr.org/the-tapr-open-hardware-license/)
+	- [CERN OHL](https://en.wikipedia.org/wiki/CERN_Open_Hardware_Licence)
+	- [More info](https://www.ladyada.net/library/openhardware/license.html)
+- [Is a square wave considered DC](https://electronics.stackexchange.com/questions/112223/is-a-square-wave-still-considered-dc)
+- [The myth of three capacitor values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
+- [DC Bias characteristics of Multilayer Ceramic Capacitor (MLCC)](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
+-

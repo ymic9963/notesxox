@@ -14,8 +14,8 @@
 - Uses transistors for voltage regulation
 	- Not really sure how it works :)
 - Example circuits below,
-	- ![transistor_series_voltage_regulator.webp](../assets/transistor_series_voltage_regulator_1720535054812_0.webp){:height 224, :width 420}
-	- ![power-switchmode2.gif](../assets/power-switchmode2_1720535079172_0.gif){:height 207, :width 334}
+	- ![transistor_series_voltage_regulator.webp](../assets/transistor_series_voltage_regulator_1720535054812_0.webp){:height 439, :width 625}
+	- ![power-switchmode2.gif](../assets/power-switchmode2_1720535079172_0.gif){:height 307, :width 532}
 - [Source](https://www.blikai.com/blog/transistors/transistor-series-voltage-regulator-all-you-need-to-know)
 -
 - ## With [[Zener Diodes]]

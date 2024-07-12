@@ -14,6 +14,7 @@
 	- `Home`: Fit on screen
 	- `D`: Drag footprint
 	- `G`: Drag trace
+	- `A`: Place footprint
 -
 - ### Schematic Layout
 	- `G`: Drag
@@ -27,3 +28,5 @@
 - ### PCB Layout
 	- `Route -> Interactive Router Settings -> Remove redundant tracks`: used to e.g. allow connecting the top and bottom layer of a multi-pin through-hole.
 	- `Bottom right panel -> Selection Filter -> Locked items`: Select locked items on the board.
+	- `Preferences -> Common -> Accelerated Graphics -> No Anti-aliasing`: to make KiCAD run faster on slower systems.
+	-

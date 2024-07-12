@@ -57,6 +57,8 @@
 - ## Flyback SMPS
 - Exact same as Buck-Boost converter but with a transformer, with the secondary winding out of phase with the first.
 - Transformer creates isolation.
+- Can have multiple secondary coils to have multiple outputs.
+- Large voltage ratios possible.
 - ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
 - Equations, $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$
 - ##
@@ -71,4 +73,4 @@
 - ![Cuk_operating2.svg.png](../assets/Cuk_operating2.svg_1720614868617_0.png)
 - **Off-state (switch open):** L1 and C1 get charged up; $$V_{L2} = V_{out}$$; at an active duty cycle state L_{2} is discharging;
 	- At $$t = 0$$ no current flows in L_{2} so $$I_{L2} = 0$$.
-- **On-state (switch closed):** C1 discharges;  L2 induces a current
+- **On-state (switch closed):** C1 discharges;  L2 is charging and induces an emf in the reverse direction which means $$V_{out} = V_{c} + V_{L2}$$.
