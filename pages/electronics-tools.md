@@ -7,7 +7,7 @@
 - KiCAD already has a calculator for these things but i do not care
 	- they don't exist as an open source project at the moment!!!
 	- KiCAD plugin?
-- Main reason for this project is to remove the need for online tools and to have an open source standalone method of calculating certain things.
+- Main reason for this project is to remove the need for online tools and to have an open source standalone method of calculating certain electronics-related things.
 -
 - ## TWC
 - Resources
