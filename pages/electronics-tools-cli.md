@@ -8,12 +8,14 @@
 	- they don't exist as an open source project at the moment!!!
 	- KiCAD plugin?
 - Main reason for this project is to remove the need for online tools and to have an open source standalone method of calculating certain electronics-related things.
+- Use Unity for testing
 -
 - ## TWC
-- Resources
+- Resources,
 	- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
 	- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
 	- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
+	-
 - ## VECC
 - Resources,
 	- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
