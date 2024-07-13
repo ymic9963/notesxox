@@ -1,0 +1,20 @@
+- Create the following tools in C and open source them!
+	- trace width calculator --> twc
+	- via electrical characteristic calculator --> vecc
+	- resistor colour code helper --> rcch
+	- electrical spacing helper --> esh
+	- and more!!!!!!
+- KiCAD already has a calculator for these things but i do not care
+	- they don't exist as an open source project at the moment!!!
+	- KiCAD plugin?
+- Main reason for this project is to remove the need for online tools and to have an open source standalone method of calculating certain things.
+-
+- ## TWC
+- Resources
+	- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
+	- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
+	- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
+- ## VECC
+- Resources,
+	- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
+	- [ProtoExpress](https://www.protoexpress.com/tools/via-current-capacity-temperature-rise-calculator/)
