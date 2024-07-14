@@ -26,8 +26,10 @@
 - Add ways to change the input/output units
 - Add --help or -h
 - Add text file output
+	- name should be twc-output-DATE AND TIME.txt
+	- ability to change the directory
+	- ability to change the output file name
 - Add ability to change resistivity and list below in a "Notes" section the constants used
-- Use pointers!
 - Add a trace temperature note
 -
 - ## VECC

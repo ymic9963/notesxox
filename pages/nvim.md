@@ -38,4 +38,6 @@
 	- `:te` :: Terminal
 	- `:tabn` :: New tab
 	- `:sp/vs` :: Split windows horizontally/vertically
-	- `:.,+NUMs/foo/bar/gc` :: Replace `foo` with `bar` from the current line up to `NUM`, `g` is global ()
+	- `:.,+NUMs/foo/bar/gc` :: Replace `foo` with `bar` from the current line up to `NUM`; `g` is global (unecessary?) and `c` is to confirm each replacement. ([Source](https://linuxize.com/post/vim-find-replace/))
+	-
+	-
