@@ -7,15 +7,29 @@
 - KiCAD already has a calculator for these things but i do not care
 	- they don't exist as an open source project at the moment!!!
 	- KiCAD plugin?
-- Main reason for this project is to remove the need for online tools and to have an open source standalone method of calculating certain electronics-related things.
-- Use Unity for testing
+- Use Unity for testing.
+- Doxygen for documentation?
+-
+- ## Motivation
+- Open source, community oriented toolset
+- Better accuracy
+- Can be used offline, too many online calculators
+- Process for calculations is documented
+-
 -
 - ## TWC
 - Resources,
 	- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
 	- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
 	- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
-	-
+- Have a setting with and without curve fitting
+- Add ways to change the input/output units
+- Add --help or -h
+- Add text file output
+- Add ability to change resistivity and list below in a "Notes" section the constants used
+- Use pointers!
+- Add a trace temperature note
+-
 - ## VECC
 - Resources,
 	- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
