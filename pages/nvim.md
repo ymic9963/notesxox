@@ -23,18 +23,19 @@
 	- `ci(` :: delete and write inside bracket
 	- `va(` :: select block in bracket
 	- `_` :: go to first character
-	- `te` :: Terminal
-	- `:tabn` :: New tab
 	- `gt/T` :: next/previous tab
 	- `NUM gt` :: Go to tab NUM
 	- `CTRL+W h/j/k/l` :: Move in split windows
-	- `:sp/vs` :: Split windows horizontally/vertically
-	- `:e` :: Edit a file
+	-
 - ## Remaps
 	- `CTRL+i` :: Global Indent (`gg=G`)
 	- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
 	- `<leader> /` :: Comment
 -
 - ## Other helpful commands
-	- `LspInfo`: Check current LSP Server.
+	- `:LspInfo`: Check current LSP Server.
 	- `:e`: Reload a file
+	- `:te` :: Terminal
+	- `:tabn` :: New tab
+	- `:sp/vs` :: Split windows horizontally/vertically
+	- `:.,+NUMs/foo/bar/gc` :: Replace `foo` with `bar` from the current line up to `NUM`, `g` is global ()
