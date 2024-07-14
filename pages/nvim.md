@@ -15,7 +15,7 @@
 	- [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
 	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
 - ## General Future Changes
-	- None?
+	- Try to find a way to show docs with functions inside nvim
 - ## Key Combos
 	- `f(` :: find first bracket
 	- `vi(` :: select inside bracket
