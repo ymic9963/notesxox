@@ -1,6 +1,7 @@
 - Always step-down converters.
 - Used to regulate voltage.
 - Sometimes called LDOs or low-dropout linear regulators.
+-
 - ## 78xx/79xx ICs (Non-Adjustable)
 - Popular ICs to use for voltage regulation.
 - ![voltage-regulator-7800-negative-rail-01.svg](../assets/voltage-regulator-7800-negative-rail-01_1720534270725_0.svg){:height 297, :width 433}
@@ -10,12 +11,16 @@
 - ## LM317/337 ICs (Adjustable)
 - Same concept as the **78xx** but adjustable.
 - ![reg3.gif](../assets/reg3_1720534546805_0.gif)
+- Use $$V_{out} = V_{dropout} + (1 + \frac{R_{2}}{R_{1}})$$ to find $$R_{1}$$ and $$R_{2}$$ where $$V_{dropout}$$ is specified in the datasheet, usually $$1.25 V$$.
+- For example, to achieve a 5V -> 3V3 output for an oldschool [LM117](https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM117K?qs=cLF1bATpWG14jT22l26iXw%3D%3D),
+	- val. $$R_{1} = 240 \Omega $$ and $$R_{2} = 390 \Omega$$.
+-
 - ## (Transistor) Series Voltage Regulator
 - Uses transistors for voltage regulation
 	- Not really sure how it works :)
 - Example circuits below,
-	- ![transistor_series_voltage_regulator.webp](../assets/transistor_series_voltage_regulator_1720535054812_0.webp){:height 439, :width 625}
-	- ![power-switchmode2.gif](../assets/power-switchmode2_1720535079172_0.gif){:height 307, :width 532}
+	- ![transistor_series_voltage_regulator.webp](../assets/transistor_series_voltage_regulator_1720535054812_0.webp){:height 238, :width 413}
+	- ![power-switchmode2.gif](../assets/power-switchmode2_1720535079172_0.gif){:height 208, :width 311}
 - [Source](https://www.blikai.com/blog/transistors/transistor-series-voltage-regulator-all-you-need-to-know)
 -
 - ## With [[Zener Diodes]]
@@ -28,3 +33,6 @@
 	- ![61w14t2Zh6L._AC_UF894,1000_QL80_.jpg](../assets/61w14t2Zh6L._AC_UF894,1000_QL80_1720533345537_0.jpg){:height 455, :width 293}
 	-
 - [Source](https://www.electronics-tutorials.ws/supplies/power-supplies-for-beginners-part-3.html)
+-
+- ## Typically Used Components
+- Can get components for typical values like the LM117MP-3.3 for 5V to 3V3.
