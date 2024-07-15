@@ -14,8 +14,10 @@
 	- [VimTeX](https://github.com/lervag/vimtex)
 	- [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
 	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
+	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
 - ## General Future Changes
-	- Try to find a way to show docs with functions inside nvim
+	- Try to find a way to show docs with functions inside nvim.
+	-
 - ## Key Combos
 	- `f(` :: find first bracket
 	- `vi(` :: select inside bracket

@@ -1,0 +1,20 @@
+## Crystal Oscillators
+- Used to send clock signals.
+-
+- ## Sources
+- [Pierce Gate Introduction](../assets/pierce-gateintroduction.pdf) - A feature article from Crystek
+-
+- ## How to choose
+- Usually choose the most common on Mouser or other suppliers
+	- Choose the desired frequency
+	- Choose the C_{L} with the most results
+	- HC-49 is the usual size
+-
+- # C_{1} & C_{2}
+- C_{1} and C_{2} are in series with the crystal.
+- Used to provide the required phase lag/shift to satisfy the [Barkhausen criteria for sustaining oscillation](https://en.wikipedia.org/wiki/Barkhausen_stability_criterion).
+- Chosen by examining $$C_{L} = \frac{C_{1} \cdot {C_{2}}}{C_{1}+{C_{2}}} + 2 \sim 3 pF $$ (PCB trace capacitance)
+- Usually the same value for both.
+-
+- ## Where to place
+- As short of a distance to the chip as possible.

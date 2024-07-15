@@ -7,3 +7,6 @@
 - Usually rated for double the voltage rail, e.g. Vcc = 5 V, Decoupling Cap. = 1 nF, 10 V.
 	- This is to have enough headroom to handle spikes.
 	- And for [DC Biasing](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.) where the capacitance changes based on the inputted voltage.
+- With multiple ICs,
+	- Can have the same bulk cap, e.g. 10 uF or more.
+	- Have the decoupling caps, e.g. 1 uF and 100 nF at as close as possible to each chip.
