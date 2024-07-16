@@ -16,4 +16,4 @@
 - ## Use
 - [Link](https://clang.llvm.org/get_started.html)
   Can use [[ninja]]!
-- Use MSYS2 -- [[MSYS2, Cygwin and MinGW-w64]] -- and downloaded the libraries to the `/clang64` environment.
+- Use [[MSYS2]], and downloaded the libraries to the `/clang64` environment.
