@@ -1,7 +1,7 @@
 - Create the following tools in C and open source them!
 	- trace width calculator --> twc
 	- via electrical characteristic calculator --> vecc
-	- resistor colour code helper --> rcch
+	- resistor colour code helper (and closest standard value ) --> rcch
 	- electrical spacing helper --> esh
 	- and more!!!!!!
 - KiCAD already has a calculator for these things but i do not care
