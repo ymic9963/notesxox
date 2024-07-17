@@ -3,6 +3,9 @@
 	- Plug does not have 2 x D+/D-.
 	- Receptacle A and B pin layouts are shown below, reason for the different placements is so that it's reversible.
 	- [USB Hubs & Controller](https://www.ti.com/interface/usb/hubs-controllers/products.html#1241=Transceiver&) ICs by TI create protection between the potentially high V_{BUS} line and the other 5 V lines (i.e. SBU, CC, etc,).
+	- Downstream Facing Port (**DFP**): Sources power to V_{BUS}, can be considered the host. Found in e.g. docking station.
+	- Upstream Facing Port (**UFP**): Connects to the host, sinks V_{BUS}. Found in e.g. monitors.
+	- Dual-Role Data (**DRD**) port : Can operate as either DFP or UFP. Found in e.g. laptops.
 - ## Pin Layouts
 - | **Pin** | **Name** | **Description** ||
   |A1| GND| Ground return||
