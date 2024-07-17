@@ -1,11 +1,8 @@
 # USB-C
 	- Most basic setup with a USB to serial chip (e.g. CH40) would be with only D+/D- (both sides), V_{BUS} and GND.
-	- CC is used to detect the cable and its orientation using pull-up/down resistors.
-		- With USB PD, CC lines can communicate higher power levels and **Alternate Mode**.
-		- [TI](https://www.ti.com/interface/usb/type-c-and-power-delivery/products.html#1241=CC%20controller&) has IC chips for PD and CC control.
 	- Plug does not have 2 x D+/D-.
 	- Receptacle A and B pin layouts are shown below, reason for the different placements is so that it's reversible.
-	-
+	- [USB Hubs & Controller](https://www.ti.com/interface/usb/hubs-controllers/products.html#1241=Transceiver&) ICs by TI create protection between the potentially high V_{BUS} line and the other 5 V lines (i.e. SBU, CC, etc,).
 - ## Pin Layouts
 - | **Pin** | **Name** | **Description** ||
   |A1| GND| Ground return||
@@ -33,7 +30,13 @@
   | B10| SSTXn2 ("TX2-")| SuperSpeed differential pair 3, transmit, negative|| 
   | B11 | SSTXp2 ("TX2+")| SuperSpeed differential pair 3, transmit, positive||
   | B12| GND| Ground return||
--
+- **SBU**: Low-speed, used only for Alternate Mode and accessory mode, e.g. audio data.
+- **CC**: Used to detect the cable and its orientation using pull-up/down resistors.
+	- With USB PD, CC lines can communicate higher power levels and **Alternate Mode**.
+	- [TI](https://www.ti.com/interface/usb/type-c-and-power-delivery/products.html#1241=CC%20controller&) has IC chips for PD and CC control.
+- **V_{BUS}**: supply, from 5 V to 20 V.
+- **TX/RX**: SuperSpeed data lines.
+- **D+/-**: USB 2.0 (480 Mbps) data lines.
 - ## Alternate Mode
 - Created to remove the need for certain cables in consumer devices.
 - Negotiated using a vendor defined message on the CC line.
