@@ -1,0 +1,9 @@
+- Shrouded: surrounded for protection
+- Pitch: distance between headers, usually 2.54 mm
+-
+-
+- ## How to find
+- Positions: Number of headers (on Samtek it's the pins per row)
+- Can go on Samtek first
+	- usually Flex-stacking -> IDC -> Pitch IDC
+- Also check Mouser and Farnell.
