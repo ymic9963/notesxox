@@ -12,5 +12,6 @@
 - [DC Bias characteristics of Multilayer Ceramic Capacitor (MLCC)](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
 - [E series numbers](https://en.wikipedia.org/wiki/E_series_of_preferred_numbers)
 - [Burden voltage](https://en.wikipedia.org/wiki/Multimeter#Burden_voltage)
-- Different packages [QFN](https://en.wikipedia.org/wiki/Flat_no-leads_package), [QFP](https://en.wikipedia.org/wiki/Quad_flat_package)
+- Different packages e.g. [QFN](https://en.wikipedia.org/wiki/Flat_no-leads_package), [QFP](https://en.wikipedia.org/wiki/Quad_flat_package)
+- MOSFETS [here](https://www.circuitbread.com/tutorials/how-to-read-a-mosfet-symbol) [here](https://www.ntchip.com/electronics-news/what-is-nmos-transistor) also [this](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide) and [this](http://cdn.sparkfun.com/tutorialimages/BD-LogicLevelConverter/an97055.pdf)
 -
