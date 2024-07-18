@@ -1,3 +1,4 @@
 - Model links [here](https://ltwiki.org/index.php?title=SPICE_Model_Links), [here](http://bordodynov.ltwiki.org/),
 - Adding Third-party models [link](https://www.analog.com/en/resources/media-center/videos/5579239882001.html)
--
+- [r/PCB](https://www.reddit.com/r/PrintedCircuitBoard/wiki/spice/)
+- [r/AskElectronics](https://old.reddit.com/r/AskElectronics/wiki/index)
