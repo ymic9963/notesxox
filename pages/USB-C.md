@@ -37,6 +37,7 @@
 - **CC**: Used to detect the cable and its orientation using pull-up/down resistors.
 	- With USB PD, CC lines can communicate higher power levels and **Alternate Mode**.
 	- [TI](https://www.ti.com/interface/usb/type-c-and-power-delivery/products.html#1241=CC%20controller&) has IC chips for PD and CC control.
+	- For a UFP, best practice to sink the CC pins with two 5.1k resistors. (Sources [here](https://www.eevblog.com/forum/projects/usb-c-to-micro-usb-what-do-i-do-for-the-cc-pins/), [here](https://www.scorpia.co.uk/2019/06/28/pi4-not-working-with-some-chargers-or-why-you-need-two-cc-resistors/))
 - **V_{BUS}**: supply, from 5 V to 20 V.
 - **TX/RX**: SuperSpeed data lines.
 - **D+/-**: USB 2.0 (480 Mbps) data lines.
@@ -50,3 +51,4 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/USB-C)
 - [Microchip](https://developerhelp.microchip.com/xwiki/bin/view/applications/usb/typec-features/cc-vconn-signals/)
 - [(PDF) A Primer on USB Type-C® and USB Power Delivery Applications and Requirements](../assets/slyy109b.pdf)
+- [All About Circuits](https://www.allaboutcircuits.com/technical-articles/introduction-to-usb-type-c-which-pins-power-delivery-data-transfer/)
