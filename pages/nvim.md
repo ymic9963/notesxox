@@ -28,6 +28,7 @@
 	- `gt/T` :: next/previous tab
 	- `NUM gt` :: Go to tab NUM
 	- `CTRL+W h/j/k/l` :: Move in split windows
+	- `g*` :: Find keyword
 	-
 - ## Remaps
 	- `CTRL+i` :: Global Indent (`gg=G`)
