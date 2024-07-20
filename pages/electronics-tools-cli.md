@@ -35,7 +35,8 @@
 	- DONE add --help/-h mention default units
 	- DONE --version
 	- coverage? tests?
-	- output file?
+	- output file
+		- add technicalities to --help
 - ## VECC
 - Resources,
 	- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
