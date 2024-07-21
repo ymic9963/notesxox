@@ -23,7 +23,7 @@
 - Can use other kinds of distortion to make the guitar sound weirder.
 - Usually panned left and right.
 - A single recording can be used with Wider and having a mono duplicate of it in the centre of the mix so that no overdubbing is required.
-- Prefer to record full takes rather than chopped up comped stuff.
+- Prefer to record full takes rather than chopped up comped stuff (bakkalisima).
 - EQ most of the bass out and maybe some mids if they are too prononounced.
 -
 -
