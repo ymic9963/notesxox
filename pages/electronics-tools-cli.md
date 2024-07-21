@@ -9,6 +9,7 @@
 	- KiCAD plugin?
 - Use Unity for testing.
 - Doxygen for documentation?
+- Notes for how to make a good one in [[Creating CLI Tools]].
 -
 - ## Motivation
 - Open source, community oriented toolset

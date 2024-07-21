@@ -1,0 +1,29 @@
+- Started creating the [[electronics-tools-cli]] project and decided to make some notes as to how to create such tools.
+-
+- ## Using `strcmp()`
+- Use `strcmp()` for simple CLI tools.
+- Make sure to have a `--help` and `--version`.
+-
+- ## Using `getopt()`
+- `getopt()` is the simplest way of efficiently getting the arguments and options from the CLI.
+- Using `::` for optional doesn't really work unless you do `-xopt` where `opt` is the argument.
+- [Docs](https://www.gnu.org/software/libc/manual/html_node/Using-Getopt.html)
+- [Example](https://www.gnu.org/software/libc/manual/html_node/Example-of-Getopt.html)
+-
+- ## Using `getopt_long()`
+- idk
+- [Docs](https://www.gnu.org/software/libc/manual/html_node/Getopt-Long-Options.html)
+- [Examples](https://www.gnu.org/software/libc/manual/html_node/Getopt-Long-Option-Example.html)
+-
+- ## Using Argp
+- [Docs](https://www.gnu.org/software/libc/manual/html_node/Argp.html)
+-
+- ## Using Gengetopt
+- idk
+- [Docs](https://www.gnu.org/software/gengetopt/gengetopt.html#Basic-Usage)
+-
+-
+- ## POSIX(?)
+- [Docs](https://www.gnu.org/software/libc/manual/html_node/POSIX.html)
+- [OpenGroup Docs](https://pubs.opengroup.org/onlinepubs/9699919799/nframe.html)
+-
