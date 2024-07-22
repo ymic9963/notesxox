@@ -1,4 +1,5 @@
 - **SMPS**, have replaced in most cases the traditional linear AC-to-DC power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
+- DC-to-DC
 - Used for high efficiency situations
 - Uses semiconductor switching to provide the required voltage.
 - Consists of a power switching stage and a control circuit.

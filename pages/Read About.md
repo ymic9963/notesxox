@@ -1,7 +1,6 @@
 - Notes on what to read about during downtime,
 -
-- [Pierce Oscillator](https://www.crystek.com/documents/appnotes/pierce-gateintroduction.pdf)
-- [Tantalum Capacitor](https://en.wikipedia.org/wiki/Tantalum_capacitor)
+- DC to AC converter (inverter)
 - [Galvanic Isolation](https://en.wikipedia.org/wiki/Galvanic_isolation)
 - Open Hardware Licenses
 	- [TAPR OHL](https://tapr.org/the-tapr-open-hardware-license/)
