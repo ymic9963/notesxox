@@ -1,0 +1,5 @@
+- Thermal Calculations are required to find if a component will overheat in the worst conditions.
+- Find the **Power Dissipated** of the component. This can be found by either the voltage across the component. the current through it, and using $$P = IV$$, or by using its internal resistance with the same equation.
+- Find $$T_{JA}$$ in $$C/W$$ from the datasheet.
+- To find the temperature at the junction or $$T_{J}$$, we assume the ambient temperature to be $$T_{A} = 25\space C\degree$$ and we find the temperature change using $$\Delta T = P_{dis} \times \theta _{JA}$$.
+- Finally the two values are added together to find the final temperature, $$T_{J} = T_{A} + \Delta T$$.
