@@ -23,6 +23,7 @@
 	- `Q`: No connection
 	- `E`: Edit properties
 	- `R`: Rotate
+	- `Alt + Backspace`: Leave sheet
 -
 - ## Settings
 - ### PCB Layout
