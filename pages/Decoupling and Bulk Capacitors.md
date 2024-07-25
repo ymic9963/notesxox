@@ -3,6 +3,7 @@
 - **Decoupling** Capacitors send these high frequency changes (noise) to GND and therefore remove [[Circuit Noise]].
 	- Placed as close as possible to the component being decoupled.
 - Usual combos include 1 uF, 100 nF, 10 nF etc.
+- Place the smallest one (i.e. the decoupling cap.) the closest to the IC.
 - [Source](https://www.reddit.com/r/electronics/comments/q8piq/why_do_many_boards_have_capacitors_tied_between/)
 - Usually rated for double the voltage rail, e.g. Vcc = 5 V, Decoupling Cap. = 1 nF, 10 V.
 	- This is to have enough headroom to handle spikes.
