@@ -48,6 +48,7 @@
 	- Add a ground pour.
 	- Make sure the pour isn't bottlenecked anywhere and add stitching if necessary.
 	- Make sure silkscreen is visible.
+		- Can go on top of traces.
 -
 - ## Tips
 	- Route power first!
