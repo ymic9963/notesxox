@@ -6,3 +6,7 @@
   | USB 2.0  | High Speed  | 480 Mbps |
   | USB 3.0  | SuperSpeed  | 5 Gbps |
   | USB 3.1  | SuperSpeed+  | 10 Gbps |
+-
+- ## Best Practice
+- Good to use ESD protection on D+/-.
+	- e.g. bi-directional TVS diodes.
