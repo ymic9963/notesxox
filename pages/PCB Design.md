@@ -49,7 +49,11 @@
 	- Make sure the pour isn't bottlenecked anywhere and add stitching if necessary.
 	- Make sure silkscreen is visible.
 		- Can go on top of traces.
--
-- ## Tips
-	- Route power first!
+		- Not on top of vias.
+	- Test pads should be inline with signals as best practice.
+		- If not it means you have an antena.
 	- Low frequency signals are ok with vias.
+-
+- ## Tips and General Info
+	- Route power first!
+	- Can do Front layer vertical and Back layer horizontal.
