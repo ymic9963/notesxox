@@ -1,0 +1,4 @@
+- [CERN OHL](https://cern-ohl.web.cern.ch/)
+- On [Open Hardware Repo](https://ohwr.org/project/cernohl/-/wikis/Documents/CERN-OHL-version-2)
+- Released in 2020.
+	- One of the newer licenses.
