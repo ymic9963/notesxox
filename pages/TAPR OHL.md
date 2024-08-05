@@ -1,7 +1,7 @@
 - Tucson Amateur Packet Radio (TAPR) Open Hardware License (OHL).
 - Released in 2007.
 - [TAPR OHL](https://tapr.org/the-tapr-open-hardware-license/)
-- Ship the documentation with the license in a text file
+- Ship the documentation with the license in a text file and declare it on the PCBs.
 -
 - ## Summary
 - ```
