@@ -57,3 +57,6 @@
 - ## Tips and General Info
 	- Route power first!
 	- Can do Front layer vertical and Back layer horizontal.
+-
+- ## Links
+- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
