@@ -1,0 +1,1 @@
+- Open Hardware Licenses (OHL) are licenses for open source hardware projects.

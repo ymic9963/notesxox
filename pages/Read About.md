@@ -1,7 +1,6 @@
 - Notes on what to read about during downtime,
 -
 - DC to AC converter (inverter)
-- [Galvanic Isolation](https://en.wikipedia.org/wiki/Galvanic_isolation)
 - Open Hardware Licenses
 	- [TAPR OHL](https://tapr.org/the-tapr-open-hardware-license/)
 	- [CERN OHL](https://en.wikipedia.org/wiki/CERN_Open_Hardware_Licence)
