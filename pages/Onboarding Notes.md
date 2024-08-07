@@ -1,6 +1,35 @@
 - Onboarding exercise was based on the low current [SparkFun Current Sensor BOB - ACS723](https://www.sparkfun.com/products/14544).
 	- [Schematic](https://cdn.sparkfun.com/assets/2/3/c/8/7/ACS723_Low_Current_Sensor.pdf)
+-
+- ## Actual Schematic
+- The entire board can be simulated with this LTspice circuit.
+- ![image.png](../assets/image_1723020347897_0.png)
+- Zoomed in Op-Amp circuit shown below; it is used to increase the gain for low currents,
 - ![image.png](../assets/image_1719924004438_0.png)
+- Simulating this circuit with a current source from -5 A to 5 A gives the following graph,
+- ![image.png](../assets/image_1723020541784_0.png){:height 249, :width 784}
+- Vo, VIout, and Vref are probed.
+-
+- ## Simplified Circuit
+- To simplify simulations, the ACS723 will be substituted with a voltage source from 4.5 V to 0.5 V (shown in above simulation in blue). This also removes all components relating to the ACS723.
+- Vref will be changed to a voltage source instead of a pot for the biased inverting configuration to make it easier to visualise.
+- Gain will also be a single resistor to make it easier to understand. Pot will be skipped as only one side is added in series with R1.
+  id:: 66b33651-3e48-432a-81f7-246abb8490b5
+- A universal Op-Amp will also be used instead of the OPA2334.
+- No real reason to remove the capacitors.
+- Gain for the pictures below is set to 1.
+-
+- ## Biased Inverting Configuration
+- ![image.png](../assets/image_1723023316420_0.png)
+-
+- ## Differential Configuration
+-
+-
+- ## Analysis
+- The Op-Amp can be considered a biased inverting configuration or a differential configuration.
+- Setting Vref = 0, it can be observed inverting the input below,
+- ![image.png](../assets/image_1723023684854_0.png)
+-
 -
 - ## At Non-Inverting Input
 - Bottom part is used for biasing the Op-Amp by moving the virtual ground. V+ and V- are at Vcc and GND respectfully. Due to V- = GND, if the non-inverting input was also at GND the negative part of the wave would be shaved off. Adding a voltage to the non-inverting input adds an offset to the output voltage, allowing to fluctuate as expected. C2 is used to remove noise.

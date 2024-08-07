@@ -2,8 +2,13 @@
 - Homepage on [Open Hardware Repo](https://ohwr.org/project/cernohl/-/wikis/Documents/CERN-OHL-version-2)
 - Released in 2020.
 	- One of the newer licenses.
+- [FAQ](https://ohwr.org/project/cernohl/-/wikis/faq) has a lot of info.
+- Current version: v2.
 -
 - ## Variants
 	- A strongly-reciprocal variant, CERN-OHL-S ([txt](https://ohwr.org/cern_ohl_s_v2.txt), [pdf](https://ohwr.org/cern_ohl_s_v2.pdf)).
 	- A weakly-reciprocal variant, CERN-OHL-W ([txt](https://ohwr.org/cern_ohl_w_v2.txt), [pdf](https://ohwr.org/cern_ohl_w_v2.pdf)).
 	- A permissive variant, CERN-OHL-P ([txt](https://ohwr.org/cern_ohl_p_v2.txt), [pdf](https://ohwr.org/cern_ohl_p_v2.pdf)).
+- Look at the user guides for how to use each variant.
+-
+-
