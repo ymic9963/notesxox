@@ -17,18 +17,25 @@
   id:: 66b33651-3e48-432a-81f7-246abb8490b5
 - A universal Op-Amp will also be used instead of the OPA2334.
 - No real reason to remove the capacitors.
-- Gain for the pictures below is set to 1.
+- Gain for the pictures below is set to 1 (R2/R1).
 -
 - ## Biased Inverting Configuration
-- ![image.png](../assets/image_1723023316420_0.png)
+- ![image.png](../assets/image_1723024877519_0.png)
+-
 -
 - ## Differential Configuration
+- ![image.png](../assets/image_1723024817919_0.png)
 -
 -
 - ## Analysis
 - The Op-Amp can be considered a biased inverting configuration or a differential configuration.
 - Setting Vref = 0, it can be observed inverting the input below,
 - ![image.png](../assets/image_1723023684854_0.png)
+- The output Vo is the difference between VIOUT and Vref subtracted from the value of Vref, or in an equation Vo = Vref - (VIOUT - Vref) = 2Vref - VIOUT.
+- Another way to explain it is that Vref is the virtual ground and is used as the reference for both voltages (VIOUT or Vo).
+- A way to check that could be to set Vref = 1 and that would give Vo = -2.5 V which is what is observed below,
+- ![image.png](../assets/image_1723027433442_0.png)
+-
 -
 -
 - ## At Non-Inverting Input
