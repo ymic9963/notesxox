@@ -7,11 +7,11 @@
 - Zoomed in Op-Amp circuit shown below; it is used to increase the gain for low currents,
 - ![image.png](../assets/image_1719924004438_0.png)
 - Simulating this circuit with a current source from -5 A to 5 A gives the following graph,
-- ![image.png](../assets/image_1723020541784_0.png){:height 249, :width 784}
+- ![image.png](../assets/image_1723033315041_0.png)
 - Vo, VIout, and Vref are probed.
 -
 - ## Simplified Circuit
-- To simplify simulations, the ACS723 will be substituted with a voltage source from $$4.5 V$$ to $$0.5 V$$ (shown in above simulation in blue). This also removes all components relating to the ACS723.
+- To simplify simulations, the ACS723 will be substituted with a voltage source from $$0.5 V$$ to $$4.5 V$$ (shown in above simulation in blue). This also removes all components relating to the ACS723.
 - Vref will be changed to a voltage source instead of a pot for the biased inverting configuration to make it easier to visualise.
 - Gain will also be a single resistor to make it easier to understand. Pot will be skipped as only one side is added in series with $$R1$$.
   id:: 66b33651-3e48-432a-81f7-246abb8490b5
@@ -25,20 +25,19 @@
 - ### Analysis
 - The Op-Amp can be considered a biased inverting configuration or a differential configuration.
 - Setting $$V_{ref} = 0$$, it can be observed inverting the input below,
-- ![image.png](../assets/image_1723023684854_0.png)
-- The output Vo is the difference between VIOUT and Vref subtracted from the value of Vref, or in an equation $$V_{o} = V_{ref} - (V_{IOUT} - V_{ref})$$.
+- ![image.png](../assets/image_1723033410964_0.png)
+- The output $$V_{o}$$ is the difference between $$V_{IOUT}$$ and $$V_{ref}$$ subtracted from the value of $$V_{ref}$$, or in an equation $$V_{o} = V_{ref} - (V_{IOUT} - V_{ref})$$.
 - Another way to explain it is that Vref is the virtual ground and is used as the reference for both voltages ($$V_{o}$$ or $$V_{IOUT}$$).
-- A way to check that could be to set $$V_{ref} = 1V$$ and that would give $$V_{o} = -2.5 V$$ which is what is observed below,
-- ![image.png](../assets/image_1723027433442_0.png)
+- A way to check that could be to set $$V_{ref} = 1V$$ and that would give $$V_{o} = 1.5 V$$ at $$V_{IOUT} = 0.5V$$ which is what is observed below,
+- ![image.png](../assets/image_1723033948112_0.png)
 - Setting the gain $$G$$ to be 2 by setting $$R1 = 11 k\Omega$$ adjusts the difference between the inputs $$V_{IOUT}$$ and $$V_{ref}$$ which means the equation above also changes to, $$V_{o} = V_{ref} - G(V_{IOUT} - V_{ref})$$.
-- ![image.png](../assets/image_1723030789321_0.png)
+- ![image.png](../assets/image_1723033977322_0.png)
 - Generalising the equation for the op-amp inputs,  $$V_{o} = V_{+} - G(V_{-} - V_{+})$$.
 -
 - ## Differential Configuration
 - ![image.png](../assets/image_1723024817919_0.png)
+-
 - ### Analysis
--
--
 -
 -
 -
@@ -57,3 +56,10 @@
 -
 - ## Other Notes
 - Initially I thought of this circuit as an Op-Amp in the integrator and differential configuration.
+- The ACS723 Current sensor can be modelled like shown below,
+	- ![image.png](../assets/image_1723034125626_0.png){:height 179, :width 291}
+	- The $$V_{bias}$$ is the zero current output of the sensor.
+	- The $$I1$$ current source is the sensor input.
+	- The $$R3$$ is the source resistance which provides the $$0.4V/A$$ change.
+	-
+-
