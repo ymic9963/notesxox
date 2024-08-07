@@ -11,34 +11,45 @@
 - Vo, VIout, and Vref are probed.
 -
 - ## Simplified Circuit
-- To simplify simulations, the ACS723 will be substituted with a voltage source from 4.5 V to 0.5 V (shown in above simulation in blue). This also removes all components relating to the ACS723.
+- To simplify simulations, the ACS723 will be substituted with a voltage source from $$4.5 V$$ to $$0.5 V$$ (shown in above simulation in blue). This also removes all components relating to the ACS723.
 - Vref will be changed to a voltage source instead of a pot for the biased inverting configuration to make it easier to visualise.
-- Gain will also be a single resistor to make it easier to understand. Pot will be skipped as only one side is added in series with R1.
+- Gain will also be a single resistor to make it easier to understand. Pot will be skipped as only one side is added in series with $$R1$$.
   id:: 66b33651-3e48-432a-81f7-246abb8490b5
 - A universal Op-Amp will also be used instead of the OPA2334.
-- No real reason to remove the capacitors.
-- Gain for the pictures below is set to 1 (R2/R1).
+- No real reason to remove the capacitors but are ignored in calculations.
+- Gain for the pictures below is set to 1 ($$R2 / R1$$).
 -
 - ## Biased Inverting Configuration
 - ![image.png](../assets/image_1723024877519_0.png)
 -
+- ### Analysis
+- The Op-Amp can be considered a biased inverting configuration or a differential configuration.
+- Setting $$V_{ref} = 0$$, it can be observed inverting the input below,
+- ![image.png](../assets/image_1723023684854_0.png)
+- The output Vo is the difference between VIOUT and Vref subtracted from the value of Vref, or in an equation $$V_{o} = V_{ref} - (V_{IOUT} - V_{ref})$$.
+- Another way to explain it is that Vref is the virtual ground and is used as the reference for both voltages ($$V_{o}$$ or $$V_{IOUT}$$).
+- A way to check that could be to set $$V_{ref} = 1V$$ and that would give $$V_{o} = -2.5 V$$ which is what is observed below,
+- ![image.png](../assets/image_1723027433442_0.png)
+- Setting the gain $$G$$ to be 2 by setting $$R1 = 11 k\Omega$$ adjusts the difference between the inputs $$V_{IOUT}$$ and $$V_{ref}$$ which means the equation above also changes to, $$V_{o} = V_{ref} - G(V_{IOUT} - V_{ref})$$.
+- ![image.png](../assets/image_1723030789321_0.png)
+- Generalising the equation for the op-amp inputs,  $$V_{o} = V_{+} - G(V_{-} - V_{+})$$.
 -
 - ## Differential Configuration
 - ![image.png](../assets/image_1723024817919_0.png)
--
--
-- ## Analysis
-- The Op-Amp can be considered a biased inverting configuration or a differential configuration.
-- Setting Vref = 0, it can be observed inverting the input below,
-- ![image.png](../assets/image_1723023684854_0.png)
-- The output Vo is the difference between VIOUT and Vref subtracted from the value of Vref, or in an equation Vo = Vref - (VIOUT - Vref) = 2Vref - VIOUT.
-- Another way to explain it is that Vref is the virtual ground and is used as the reference for both voltages (VIOUT or Vo).
-- A way to check that could be to set Vref = 1 and that would give Vo = -2.5 V which is what is observed below,
-- ![image.png](../assets/image_1723027433442_0.png)
+- ### Analysis
 -
 -
 -
-- ## At Non-Inverting Input
+-
+-
+-
+-
+-
+-
+-
+-
+-
+- At Non-Inverting Input
 - Bottom part is used for biasing the Op-Amp by moving the virtual ground. V+ and V- are at Vcc and GND respectfully. Due to V- = GND, if the non-inverting input was also at GND the negative part of the wave would be shaved off. Adding a voltage to the non-inverting input adds an offset to the output voltage, allowing to fluctuate as expected. C2 is used to remove noise.
 -
 - ## At Inverting Input
