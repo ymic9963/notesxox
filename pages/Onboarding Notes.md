@@ -57,7 +57,7 @@
 - ## Other Notes
 - Initially I thought of this circuit as an Op-Amp in the integrator and differential configuration.
 - The ACS723 Current sensor can be modelled like shown below,
-	- ![image.png](../assets/image_1723034125626_0.png){:height 179, :width 291}
+	- ![image.png](../assets/image_1723034125626_0.png){:height 180, :width 291}
 	- The $$V_{bias}$$ is the zero current output of the sensor.
 	- The $$I1$$ current source is the sensor input.
 	- The $$R3$$ is the source resistance which provides the $$0.4V/A$$ change.
