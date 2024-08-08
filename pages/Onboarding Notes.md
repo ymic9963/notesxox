@@ -38,21 +38,18 @@
 - ![image.png](../assets/image_1723024817919_0.png)
 -
 - ### Analysis
+- Please figure out....
 -
+- DONE At Non-Inverting Input
+- DONE Bottom part is used for biasing the Op-Amp by moving the virtual ground. V+ and V- are at Vcc and GND respectfully. Due to V- = GND, if the non-inverting input was also at GND the negative part of the wave would be shaved off. Adding a voltage to the non-inverting input adds an offset to the output voltage, allowing to fluctuate as expected. C2 is used to remove noise.
+- DONE At Inverting Input
+- DONE Top part is an [Active Low-Pass Filter](https://www.electronics-tutorials.ws/filter/filter_5.html).
 -
--
--
--
--
--
--
--
--
-- At Non-Inverting Input
-- Bottom part is used for biasing the Op-Amp by moving the virtual ground. V+ and V- are at Vcc and GND respectfully. Due to V- = GND, if the non-inverting input was also at GND the negative part of the wave would be shaved off. Adding a voltage to the non-inverting input adds an offset to the output voltage, allowing to fluctuate as expected. C2 is used to remove noise.
--
-- ## At Inverting Input
-- Top part is an [Active Low-Pass Filter](https://www.electronics-tutorials.ws/filter/filter_5.html).
+- ## Observations
+- Circuit is used to detect low currents, which is the reason for the op-amp stage.
+- Setting $$V_{ref} = 2.5V$$ and realistically starting from $$I_{IN} = 0A$$ makes the board start outputting voltages starting from $$2V5$$ to $$0V$$.
+	- Unless looking at negative currents, there is no need to go below $$V_{ref} = 2V5$$,
+	- But if wanting to limit the positive current range it should be increased.
 -
 - ## Other Notes
 - Initially I thought of this circuit as an Op-Amp in the integrator and differential configuration.
