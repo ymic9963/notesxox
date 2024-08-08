@@ -50,6 +50,8 @@
 - Setting $$V_{ref} = 2.5V$$ and realistically starting from $$I_{IN} = 0A$$ makes the board start outputting voltages starting from $$2V5$$ to $$0V$$.
 	- Unless looking at negative currents, there is no need to go below $$V_{ref} = 2V5$$,
 	- But if wanting to limit the positive current range it should be increased.
+- To get a detailed reading around a specific current value, $$V_{ref}$$ should be set to the value of the ACS723 at that current value, and the gain should be set to max.
+	- e.g. to get high resolution readings at around $$1A$$, $$V_{ref} = 2V9$$.
 -
 - ## Other Notes
 - Initially I thought of this circuit as an Op-Amp in the integrator and differential configuration.
