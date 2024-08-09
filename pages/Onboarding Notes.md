@@ -50,7 +50,7 @@
 - Setting $$V_{ref} = 2.5V$$ and realistically starting from $$I_{IN} = 0A$$ makes the board start outputting voltages starting from $$2V5$$ to $$0V$$.
 	- Unless looking at negative currents, there is no need to go below $$V_{ref} = 2V5$$,
 - To get a detailed reading around a specific current value, $$V_{ref}$$ should be set to the value of the ACS723 at that current value, and the gain should be set to max.
-	- Do this using $$V_{out} = 2.5 + 0.4 \times I_{desired} = V_{ref}$$
+	- Do this using $$V_{out} = 2.5 + 0.4 \times I_{desired} = V_{ref}$$.
 	- e.g. to get high resolution readings at around $$1A$$, $$V_{ref} = 2V9$$.
 - Using this $$V_{ref}$$ you can find the op-amp output $$V_{o} = V_{ref} - ([I_{measured} - I_{desired}] \times 0.4 G)$$, where $$I_{measured}$$ is the current at which the output is measured. It is subtracted by the desired current to calculate how much we deviate from the $$V_{o}$$ and $$V_{Iout}$$ line intersect.
 	- Can replace $$I_{measured} - I_{desired}$$ with $$I_{deviation}$$, which is the deviation in Amps from the centre point $$V_{ref}$$.
