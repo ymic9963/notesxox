@@ -49,9 +49,23 @@
 - Circuit is used to detect low currents, which is the reason for the op-amp stage.
 - Setting $$V_{ref} = 2.5V$$ and realistically starting from $$I_{IN} = 0A$$ makes the board start outputting voltages starting from $$2V5$$ to $$0V$$.
 	- Unless looking at negative currents, there is no need to go below $$V_{ref} = 2V5$$,
-	- But if wanting to limit the positive current range it should be increased.
 - To get a detailed reading around a specific current value, $$V_{ref}$$ should be set to the value of the ACS723 at that current value, and the gain should be set to max.
+	- Do this using $$V_{out} = 2.5 + 0.4 \times I_{desired} = V_{ref}$$
 	- e.g. to get high resolution readings at around $$1A$$, $$V_{ref} = 2V9$$.
+- Using this $$V_{ref}$$ you can find the op-amp output $$V_{o} = V_{ref} - ([I_{measured} - I_{desired}] \times 0.4 G)$$, where $$I_{measured}$$ is the current at which the output is measured. It is subtracted by the desired current to calculate how much we deviate from the $$V_{o}$$ and $$V_{Iout}$$ line intersect.
+	- Can replace $$I_{measured} - I_{desired}$$ with $$I_{deviation}$$, which is the deviation in Amps from the centre point $$V_{ref}$$.
+	- This equation can be used to only use the required measured current instead of finding the deviation, $$V_{o} = V_{out} + G(0.4I_{measured} + V_{out} -2.5) = V_{ref} + G(0.4I_{measured} + V_{ref} -2.5)$$.
+		- Found by substituting rearranging $$V_{out}$$ in terms of $$I_{desired}$$.
+	- The reason this is useful is you can set the upper and lower limits by finding where the op-amp saturates, and then move $$V_{ref}$$ so that the output is better mapped to the desired value.
+	- For example in the case of $$I_{desired} = 2A$$, $$V_{out} = 3.3 V$$,
+	- Deviating by $$0.1 A$$, $$V_{o} = 3.3 - (0.1 \times 22 \times 0.4) = 2.4 V$$.
+	- By setting $$V_{o} = 5V$$ or by trial and error, the deviation can be calculated. In this case it is $$-0.193A$$ from the original $$I_{desired} = 2A$$.
+	- Getting the new desired value by adding it, $$I_{new} = 2 + 0.193 = 2.193 A$$.
+	- Using this in the first equation, the new reference is $$V_{ref} = 2.5 + 0.4 \times 2.193 = 3.3772V$$.
+	- Finding the ratio $$V_{out}/V_{in} = 5/3.3772 = 0.67544$$, and setting the pot to that value gives a current sensor that reads accurately starting from $$2 A$$.
+	- ![image.png](../assets/image_1723161318855_0.png)
+	-
+-
 -
 - ## Other Notes
 - Initially I thought of this circuit as an Op-Amp in the integrator and differential configuration.
