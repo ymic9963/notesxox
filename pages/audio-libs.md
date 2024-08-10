@@ -1,11 +1,10 @@
-# Audio Libs
-Starting [resource](https://audiodev.blog/newbie-resources/)
-## Libraries
-| [JUCE](https://github.com/juce-framework/JUCE) | [PortAudio](https://github.com/PortAudio/portaudio) | [libsoundio](https://github.com/andrewrk/libsoundio) | [libsndfile](https://github.com/libsndfile/libsndfile) |
+# Audio Libraries
+- Starting [resource](https://audiodev.blog/newbie-resources/)
+- ## Libraries
+  | [JUCE](https://github.com/juce-framework/JUCE) | [PortAudio](https://github.com/PortAudio/portaudio) | [libsoundio](https://github.com/andrewrk/libsoundio) | [libsndfile](https://github.com/libsndfile/libsndfile) |
   | ---------------------------------------------- | --------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------ |
   | [SDL](https://github.com/libsdl-org/SDL)       | [OpenAL Soft](https://github.com/kcat/openal-soft)  | [RtAudio](https://github.com/thestk/rtaudio)         |                                                        |
-
-## JUCE
+- ## JUCE
 - Open-source cross-platform C++ application framework.
 - From [website](https://juce.com/),
     *- [...] used to  create standalone software on Windows, macOS, Linux, iOS and Android, as well as VST, VST3, AU, AUv3, AAX and LV2 plug-ins. […]*
@@ -15,8 +14,7 @@ Starting [resource](https://audiodev.blog/newbie-resources/)
 	- JUCE's own project configuration tool.
 	- Can use CMake.
 - Heavy/Bloated?
-
-## PortAudio
+- ## PortAudio
 - [Website](https://www.portaudio.com/)
 	- *PortAudio is a free, cross-platform, open-source, audio I/O library. It lets you write simple audio programs in 'C' or C++ that will compile and run on many platforms including Windows, Macintosh OS X, and Unix (OSS/ALSA). It is intended to promote the exchange of audio software between developers on different platforms. Many [applications](https://www.portaudio.com/apps.html) use PortAudio for Audio I/O.*
 - [Docs](https://www.portaudio.com/docs/)
