@@ -8,7 +8,9 @@
 	- they don't exist as an open source project at the moment!!!
 	- KiCAD plugin?
 - Use Unity for testing.
+	- CMock?
 - Doxygen for documentation?
+- A rust alternative?
 - Notes for how to make a good one in [[Creating CLI Tools]].
 -
 - ## Motivation

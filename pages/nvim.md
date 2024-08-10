@@ -7,6 +7,9 @@
 	- [Why I Cant Stand IDE's After Using VIM (Good tips at the end)](https://www.youtube.com/watch?v=zPMPqzjM0Fw)
 	- [LSP Zero with lazy.vim](https://lsp-zero.netlify.app/v3.x/guide/lazy-loading-with-lazy-nvim.html)
 	- [Cursor Width](https://vi.stackexchange.com/questions/25757/changing-cursor-to-block-in-insert-mode-on-neovim)
+	- [nvim-tree sitter Windows support](https://github.com/nvim-treesitter/nvim-treesitter/wiki/Windows-support)
+	- [nvim-lspconfig Configurations](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
+	- [nvim-lspconfig and nvim-cmp setup](https://vonheikemen.github.io/devlog/tools/setup-nvim-lspconfig-plus-nvim-cmp/)
 - ## Plugins to Try
 	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
 	- [neovim-session-manager](https://github.com/Shatur/neovim-session-manager)
