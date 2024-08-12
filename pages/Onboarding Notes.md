@@ -65,6 +65,11 @@
 	- Finding the ratio $$V_{out}/V_{in} = 5/3.3772 = 0.67544$$, and setting the pot to that value gives a current sensor that reads accurately starting from $$2 A$$.
 	- ![image.png](../assets/image_1723161318855_0.png)
 	-
+- ### Equations
+- Determine upper ($$I_{UL}$$) and lower ($$I_{LL}$$) limit of the desired current range.
+- Find the average of the two to find the current at the centre point $$I_{CP}$$.
+- Use the current sensor output equation with the above values to calculate the new $$V_{ref}$$,
+	- $$V_{out} = 2.5 + 0.4 \times (\frac{I_{UL} + I_{LL}}{2}) = 2.5 + 0.4 \times I_{CP} = V_{ref}$$
 -
 -
 - ## Other Notes
