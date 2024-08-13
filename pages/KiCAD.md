@@ -26,6 +26,7 @@
 	- `Alt + Backspace`: Leave sheet
 -
 - ## Settings
+- `Preferences -> Preferences -> Common -> Editing -> First hotkey selects tool`: useful thing to select so that tool doesn't trigger just on selecting it. e.g. clicking the shortcut for the wire tool won't start the wire, just selects the tool.
 - ### PCB Layout
 	- `Route -> Interactive Router Settings -> Remove redundant tracks`: used to e.g. allow connecting the top and bottom layer of a multi-pin through-hole.
 	- `Bottom right panel -> Selection Filter -> Locked items`: Select locked items on the board.
