@@ -11,3 +11,5 @@
 - Connectors
 - Linear Diode ICs
 - Switches
+- Figure out differential configuration for Onboarding
+- Op-Amps

@@ -1,0 +1,7 @@
+- Info for how to use git.
+-
+- ## Creating a new branch from main for merging
+	- Use `git checkout -b <branch>` to create and switch to a new branch.
+		- or `git branch <branch>` and then `git checkout <branch>` to switch.
+	- Add and commit the new changes with `git add .` and `git commit -m "message"`.
+	- Use `git push -u <origin or main> <branch>` to push the branch to the repo.
