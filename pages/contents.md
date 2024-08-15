@@ -1,3 +1,9 @@
+# Main Pages
+- [[soft-dev]]
+- [[hard-dev]]
+-
+-
+- ## Kanban
 - {{renderer :kanban_6640cccc-0c12-4c59-ba95-77c3e847d9ec}}
 	- tasks
 		- TODO explore libuv

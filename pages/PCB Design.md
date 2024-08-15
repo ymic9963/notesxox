@@ -1,50 +1,62 @@
 # PCB Design Notes
-- Using [[KiCAD]] 8!
-- Use the [GitHub repository](https://github.com/labtroll/KiCad-DesignRules) to set the JLCPCB design rules.
-- Make sure to add both symbol and footprint libraries.
-- Multiple online options for component files
-	- [Ultra Librarian](https://www.ultralibrarian.com/)
-- Based on [JLCPCB Design Capabilities](https://jlcpcb.com/capabilities/Capabilities).
-- PCBs use the [FR-4](https://en.wikipedia.org/wiki/FR-4) material.
+	- Using [[KiCAD]] 8!
+	- Use the [GitHub repository](https://github.com/labtroll/KiCad-DesignRules) to set the JLCPCB design rules.
+	- Make sure to add both symbol and footprint libraries.
+	- Multiple online options for component files
+		- [Ultra Librarian](https://www.ultralibrarian.com/)
+	- Based on [JLCPCB Design Capabilities](https://jlcpcb.com/capabilities/Capabilities).
+	- PCBs use the [FR-4](https://en.wikipedia.org/wiki/FR-4) material.
 -
 - ## Trace Width
-- [Calculator](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
-- Inputs:
-	- Current: Current Used
-	- Thickness: 1 or 2 oz/ft^{2} copper, standard
-- Optional Inputs:
-	- Temperature Rise: 10 C, usually
-	- Ambient Temperature: 25 C, room temperature
-- Internal layers are inside the PCB, external are the outside layers.
-- Normal signals can be between 7-12 mils.
+	- [Calculator](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
+	- Inputs:
+		- Current: Current Used
+		- Thickness: 1 or 2 oz/ft^{2} copper, standard
+	- Optional Inputs:
+		- Temperature Rise: 10 C, usually
+		- Ambient Temperature: 25 C, room temperature
+	- Internal layers are inside the PCB, external are the outside layers.
+	- Normal signals can be between 7-12 mils.
 - ## Vias
-- [Via Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
-- Inputs:
-	- Finished hole diameter: 0.3 mm, from JLCPCB capabilities, 0.5 mm diameter
-	- Plating Thickness: 20 um, taken from forums
-	- Via Length: 1.6 mm, can be changed but it's the standard
-- Optional Inputs:
-	- Applied Current: 1 A, depends
-	- Plating Resistivity: 1.9E-6, plated copper resisticity
+	- [Via Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
+	- Inputs:
+		- Finished hole diameter: 0.3 mm, from JLCPCB capabilities, 0.5 mm diameter
+		- Plating Thickness: 20 um, taken from forums
+		- Via Length: 1.6 mm, can be changed but it's the standard
+	- Optional Inputs:
+		- Applied Current: 1 A, depends
+		- Plating Resistivity: 1.9E-6, plated copper resisticity
 - ## Schematic Notes
-- Make sure symbols and footprints are correct.
-- Use generic footprints.
-	- Best to use a bigger one that a small one
-- Add voltages to component names where required (e.g. capacitors).
-- Have specific part names with suffixes for chips.
-- Don't put GND and V_{s} on pins that can be reversed, e.g. first and last!
-- Add  design name, revision, page name, page number, engineer name, and date.
-- Create a name for the design e.g. Electronics Board (COMPANY-BOARD-XXX), to use it when naming the project, and add it to the schematic.
-- Group and name the specific components or modules on the schematic.
-- Add the simulation file path to the schematic.
-- Use global labels.
-- Don't use units i.e. 1 uF, use 1u.
+	- Make sure symbols and footprints are correct.
+	- Use generic footprints.
+		- Best to use a bigger one that a small one
+	- Add voltages to component names where required (e.g. capacitors).
+	- Have specific part names with suffixes for chips.
+	- Don't put GND and V_{s} on pins that can be reversed, e.g. first and last!
+	- Add  design name, revision, page name, page number, engineer name, and date.
+	- Create a name for the design e.g. Electronics Board (COMPANY-BOARD-XXX), to use it when naming the project, and add it to the schematic.
+	- Group and name the specific components or modules on the schematic.
+	- Add the simulation file path to the schematic.
+	- Use global labels.
+	- Don't use units i.e. 1 uF, use 1u.
 -
 - ## PCB Layout
-- Place decoupling and bulk capacitors as close to the chip as possible.
-	- Also, route capacitors to V_{cc} directly and not through another pin.
-- Try to have inputs and outputs on either side.
-- Add vias and the correct track width based on the calculations.
-- Add a ground pour.
-- Make sure the pour isn't bottlenecked anywhere and add stitching if necessary.
-- Make sure silkscreen is visible.
+	- Place decoupling and bulk capacitors as close to the chip as possible.
+		- Also, route capacitors to V_{cc} directly and not through another pin.
+	- Try to have inputs and outputs on either side.
+	- Add vias and the correct track width based on the calculations.
+	- Add a ground pour.
+	- Make sure the pour isn't bottlenecked anywhere and add stitching if necessary.
+	- Make sure silkscreen is visible.
+		- Can go on top of traces.
+		- Not on top of vias.
+	- Test pads should be inline with signals as best practice.
+		- If not it means you have an antena.
+	- Low frequency signals are ok with vias.
+-
+- ## Tips and General Info
+	- Route power first!
+	- Can do Front layer vertical and Back layer horizontal.
+-
+- ## Links
+- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)

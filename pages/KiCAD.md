@@ -23,10 +23,19 @@
 	- `Q`: No connection
 	- `E`: Edit properties
 	- `R`: Rotate
+	- `Alt + Backspace`: Leave sheet
 -
 - ## Settings
+- `Preferences -> Preferences -> Common -> Editing -> First hotkey selects tool`: useful thing to select so that tool doesn't trigger just on selecting it. e.g. clicking the shortcut for the wire tool won't start the wire, just selects the tool.
 - ### PCB Layout
 	- `Route -> Interactive Router Settings -> Remove redundant tracks`: used to e.g. allow connecting the top and bottom layer of a multi-pin through-hole.
 	- `Bottom right panel -> Selection Filter -> Locked items`: Select locked items on the board.
 	- `Preferences -> Common -> Accelerated Graphics -> No Anti-aliasing`: to make KiCAD run faster on slower systems.
-	-
+- ### Schematic View
+	- For busses make sure to add an alias `File -> Schematic Setup -> Project -> Bus Alias Definitions` with all of the signals in that specific bus.
+		- Use a label `L` with the bus name in curly brackets `{BUSNAME}` to signify where that bus belongs.
+-
+- ## Navigation
+	- `Arrow keys` to navigate schematic view
+	- `CTRL + Arrow keys` to move faster
+	- `SHFT + Arrow keys` to scroll

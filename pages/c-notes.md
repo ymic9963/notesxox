@@ -1,8 +1,10 @@
 # C Notes
-- Notes for using C!
+title:: c-notes
+- Notes for using the C language!
 - C++ book on SO [here](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list/388282#388282)
 - C documentation,
 	- [Devdocks.io](https://devdocs.io/c/)
+-
 - ## The `int main(int argc, char** argv)`
 - `int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.
 - First value is always the file location

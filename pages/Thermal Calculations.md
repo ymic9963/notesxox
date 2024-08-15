@@ -1,0 +1,22 @@
+- Thermal Calculations are required to find if a component will overheat in the worst conditions.
+- Usually done for [[Linear Regulators]] or [[SMPS]], but can be done for other ICs.
+- Find the **Power Dissipated** of the component, and multiply by the temperature resistance.
+- To find the temperature at the junction or $$T_{J}$$, we assume the ambient temperature to be $$T_{A} = 25\space C\degree$$ and we find the temperature change using $$\Delta T = P_{dis} \times \theta _{JA}$$.
+- Finally the two values are added together to find the final temperature, $$T_{J} = T_{A} + \Delta T$$.
+- The heat sink is a polygon on the PCB layout.
+- Read [(PDF) Accurate Thermal Calculations on the Back of a Napkin](../assets/slpa015.pdf)
+	- "The back of the napkin thermal rule is simple to remember: 1 watt dissipated in 1 square inch
+	  of 2-oz copper causes a 100⁰C temperature rise."
+	- 1 sq. inch = 6.45 cm
+-
+- ## Calculation Steps
+	- Use $$V_{IN}$$ & $$V_{OUT}$$.
+	- Find $$I_{OUT}$$ by adding however many components are on the output rail.
+	- If using a [[SMPS]] find the supply current, $$I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$$, with$$\eta_{SW}$$ being the switching efficiency.
+	- Find $$I_{QA}$$, quiescent current.
+	- Find the power supplied to the regulator, $$P_{REG} = V_{I}(I_{S} \space + \space I_{Q})$$.
+	- Find $$P_{loss} = P_{REG} \space - \space (V_{O}I_{O}) = V_{I}(I_{S} \space + \space I_{Q}) \space - \space (V_{O}I_{O}) $$.
+	- For [[Linear Regulators]], $$I_{S} = I_{O}$$.
+	- Temperature Change, $$\Delta T = P_{loss} \times \theta _{JA}$$.
+	- Find $$R_{\theta JA}$$, make sure to choose based on heat sink area. Try different values for different copper areas and choose the best one.
+	-

@@ -1,0 +1,13 @@
+# Hardware Development
+- Page for indexing anything hardware related.
+-
+- ## Notes Index
+-
+-
+-
+- ## Current Projects
+-
+-
+- ## Software Tools
+- [[KiCAD]]
+-

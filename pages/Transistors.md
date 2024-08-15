@@ -1,0 +1,22 @@
+## MOSFET
+- Metal Oxide Semiconductor Field Effect Transistor
+- No current flows into the gate.
+- Voltage controlled resistor/switch.
+- Gait, Drain, and Source.
+- P-channel (PMOS) and N-channel (NMOS).
+- Two types,
+	- Depletion Type: V_{GS} required to switch the device off, i.e. a normally closed switch
+	- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
+-
+- ### Common MOSFET Symbols
+- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif)
+-
+- ### Depletion Mode
+- Normally Closed/On, conducts at V_{GS} = 0.
+- NMOS: -V_{GS} will turn it off.
+- PMOS: +V_{GS} will turn it off.
+-
+- ### Enhancement Mode
+- Normally Open/Off, does not conduct at V_{GS} = 0.
+- NMOS: V_{GS} > V_{TH}, will turn it on.
+- PMOS: V_{GS} < V_{TH}, will turn it on.

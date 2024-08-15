@@ -1,5 +1,6 @@
 ## Crystal Oscillators
 - Used to send clock signals.
+- [Pierce Oscillator](https://www.crystek.com/documents/appnotes/pierce-gateintroduction.pdf)
 -
 - ## Sources
 - [Pierce Gate Introduction](../assets/pierce-gateintroduction.pdf) - A feature article from Crystek

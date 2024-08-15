@@ -8,7 +8,7 @@
 - [[ninja]]
 - [[Make]]
 - [[Docker]]
-- [[Hydra]] - Cool visualiser
+- [[Hydra]] - Cool visuals
 -
 - ## Current Projects
 - [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
@@ -17,5 +17,5 @@
 - ## Code Editors
 - [[nvim]]
 -
-- ## Languages
-- [[C Notes]]
+- ## Language Notes
+- [[c-notes]]
