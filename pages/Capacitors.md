@@ -1,23 +1,25 @@
 # Capacitors
-- Charge, $$Q = C \times V$$.
-- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
-	- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
--
--
+	- Charge, $$Q = C \times V$$.
+	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
+		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
 -
 - ## Description
-- Electrolytic capacitors are DC only and polarized.
-- Non-polarized capacitors are AC capacitors.
-- Passive.
-- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
-	- Insulating material could be paper, mica, ceramic, plastic or liquid.
-- Charging Current flows until the voltage across the plates is equal to the applied voltage.
+	- Electrolytic capacitors are DC only and polarized.
+	- Non-polarized capacitors are AC capacitors.
+	- Passive.
+	- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
+		- Insulating material could be paper, mica, ceramic, plastic or liquid.
+	- Charging Current flows until the voltage across the plates is equal to the applied voltage.
+-
 - ## Types
-- Multi-Layer Ceramic Capacitors
-	- Used to replace low capacitance tantalum and aluminium electrolytic capacitors.
-- Electrolytic Capacitors
-	- Tantalum electrolytic capacitor
-		- High capacitance per volume
-		- Very expensive
-	- Aluminium electrolytic capacitors
-- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
+	- Multi-Layer Ceramic Capacitors
+		- Used to replace low capacitance tantalum and aluminium electrolytic capacitors.
+	- Electrolytic Capacitors
+		- Tantalum electrolytic capacitor
+			- High capacitance per volume
+			- Very expensive
+		- Aluminium electrolytic capacitors
+	- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
+-
+- ## Uses
+- [[Decoupling and Bulk Capacitors]]

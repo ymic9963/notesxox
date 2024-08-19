@@ -1,7 +1,6 @@
 - Notes on what to read about during downtime,
 -
 - DC to AC converter (inverter)
-- [Is a square wave considered DC](https://electronics.stackexchange.com/questions/112223/is-a-square-wave-still-considered-dc)
 - [The myth of three capacitor values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 - [DC Bias characteristics of Multilayer Ceramic Capacitor (MLCC)](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
 - [E series numbers](https://en.wikipedia.org/wiki/E_series_of_preferred_numbers)
