@@ -1,7 +1,7 @@
 - Pitch shift
 - Fuzz
 - Distortion
-- [[MIDI Footswitch]]
+- [[MIDIFootswitch]]
 - [PedalPCB](https://www.pedalpcb.com/) has some stuff that I can buy!
 - [Love My Switches](https://lovemyswitches.com/) for switches
 - Promising Ali-Express stompbox switches

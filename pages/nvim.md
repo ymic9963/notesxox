@@ -1,6 +1,7 @@
 # nvim
 	- Repo [here](https://github.com/ymich9963/nvim-config)
 	  Try to **ALWAYS** navigate to the directory and _then_ `nvim .`
+	-
 - ## Resources
 	- [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
 	- [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)
@@ -10,6 +11,7 @@
 	- [nvim-tree sitter Windows support](https://github.com/nvim-treesitter/nvim-treesitter/wiki/Windows-support)
 	- [nvim-lspconfig Configurations](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
 	- [nvim-lspconfig and nvim-cmp setup](https://vonheikemen.github.io/devlog/tools/setup-nvim-lspconfig-plus-nvim-cmp/)
+-
 - ## Plugins to Try
 	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
 	- [neovim-session-manager](https://github.com/Shatur/neovim-session-manager)
@@ -18,8 +20,10 @@
 	- [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
 	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
 	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
+-
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.
+	- Figure out undotree
 	-
 - ## Key Combos
 	- `f(` :: find first bracket
@@ -36,7 +40,16 @@
 - ## Remaps
 	- `CTRL+i` :: Global Indent (`gg=G`)
 	- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
+	-
+- ## Plugin Remaps
+	- `CTRL+x CTRL+g`:: Fuzzy complete path, start typing directory and use command
+	- `CTRL+x CTRL+f`:: Fuzzy complete file, start typing directory and use command
+	- `CTRL+o `:: Fuzzy resume
+	- `CTRL+f `:: Fuzzy find files
 	- `<leader> /` :: Comment
+	- `<leader> H` :: Alpha home
+	- `<leader> o` :: Oil directory
+	-
 -
 - ## Other helpful commands
 	- `:LspInfo`: Check current LSP Server.
@@ -45,5 +58,4 @@
 	- `:tabn` :: New tab
 	- `:sp/vs` :: Split windows horizontally/vertically
 	- `:.,+NUMs/foo/bar/gc` :: Replace `foo` with `bar` from the current line up to `NUM`; `g` is global (unecessary?) and `c` is to confirm each replacement. ([Source](https://linuxize.com/post/vim-find-replace/))
-	-
 	-
