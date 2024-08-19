@@ -1,9 +1,27 @@
-## AC/DC
-- High frequency AC is changing polarity at e.g. 60 Hz = 60 times per second.
+# AC/DC
+	- *Alternating Current* and *Direct Current*, are the two forms of mains power.
+	-
+- ## AC
+	- AC is "alternating" because it changes direction and magnitude continuously over time.
+	- Mains AC is changing polarity at e.g. 60 Hz = 60 times per second.
 	- AC can be modulated signals, audio etc. but only one overall signal can actually exist at a time.
 		- Multiple signals can exist within one signal
 		- [ESE Question](https://electronics.stackexchange.com/questions/149390/how-can-a-phone-wire-have-multiple-frequencies-at-once)
-- High frequency DC like in CPUs turns on and off at the specified rate.
-	- DC frequency is ON/OFF, HIGH/LOW.
-	- Creates a square wave...AC?
-- Check [[RMS Voltage]]
+	-
+	- ### RMS Voltage
+		- RMS Voltage is the Peak Voltage divided by √2 or at the -3 dB point.
+		- In VAC, Vrms shows the DC equivalent of producing the same power.
+		- In mains, 230 VAC is RMS, Vpp is 325 VAC
+		- [Source](https://www.electronics-tutorials.ws/accircuits/rms-voltage.html)
+		-
+- ## DC
+	- Actual DC doesn't really exist.
+	- DC is mostly used to mean constant, e.g. constant 5 VDC.
+	-
+	- High frequency DC like in CPUs turns on and off at the specified rate.
+		- DC frequency is ON/OFF, HIGH/LOW.
+		- Creates a square wave...AC...
+	-
+-
+- ## [Is a square wave still considered DC?](https://electronics.stackexchange.com/questions/112223/is-a-square-wave-still-considered-dc)
+	-
