@@ -5,3 +5,10 @@
 		- or `git branch <branch>` and then `git checkout <branch>` to switch.
 	- Add and commit the new changes with `git add .` and `git commit -m "message"`.
 	- Use `git push -u <origin or main> <branch>` to push the branch to the repo.
+-
+- ## Force pushing
+	- Case for this was when when `main` was rebased with `git rebase main`, switched to the `dev` branch with `git checkout dev` and made changes.
+		- This mean that `main` was updated to the newest version and by changing to `dev`
+	- Case for this was when remote changes were pushed to `main` and the `dev` branch had to continue with those changes.
+	- First, update main with the changes made locally by `git pull origin main`.
+-
