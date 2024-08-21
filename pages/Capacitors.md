@@ -23,3 +23,8 @@
 -
 - ## Uses
 - [[Decoupling and Bulk Capacitors]]
+-
+-
+- Notes on https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values
+	-
+		-
