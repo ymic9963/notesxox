@@ -25,6 +25,11 @@
 - [[Decoupling and Bulk Capacitors]]
 -
 -
-- Notes on https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values
-	-
-		-
+- ## Notes on https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values
+	- Values of 10 uF, 1 uF, and 0.1 uF.
+	- Led to this article on [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
+		- Equivalent Series Inductance (ESL) is the capacitor parasitic inductance present in every component due to its physical properties; proportional to the size.
+		- Via length to power planes also contributes.
+		- Entire path a signal takes (i.e. the return path) determines this circuit's inductance.
+		- Shorter conductors decreases ESL.
+		- Capacitor inductance is a function of the cross sectional area of the loop formed by the capacitor, its footprint, and the via length to the power planes.
