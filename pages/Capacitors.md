@@ -27,23 +27,25 @@
 - ## Ideal Capacitor
 - An ideal capacitor has ESL and ESR.
 	- ![image.png](../assets/image_1724345105828_0.png)
-- ### ESL
-- Equivalent Series Inductance (ESL) is the capacitor parasitic inductance present in every component due to its physical properties.
-	- Any conductor, when electricity passes through it, has a magnetic field, and is therefore, self-inductive.
-- In capacitors, the ESL is dependent (or proportional) to its physical size, via length to power planes, and signal path (return path).
-	- This can be considered a "loop", and the cross sectional area of this loop affects the ESL.
-	- Inductance of a via acts like an inductor in series with the capacitor parasitic inductance, which makes them add together.
-	- Large electrolytic or tantalum capacitors have much higher parasitic inductance than small ceramic capacitors.
-	- Even making the THT leads shorter, decreases ESL.
-- Adding vias around the pads (ideally between the pads if there's space, to minimise the distance) can decrease the effective inductance area of the capacitor.
-	- This is because the vias are being placed in parallel with each other, and parallel inductors have lower equivalent inductance.
-	- This also substantially reduces the ESL value on each lead of the capacitor, giving a simple way to modify the self-resonant frequency created by parasitic inductance in the capacitor leads.
-	- 0603 capacitor or smaller may not have sufficient space between the pads for the vias, so it’s mandatory that they be placed adjacent to the pad edges.
--
-	-
-	- ### Sources
-		- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
-	-
+	- Generally, larger cap => larger ESL and ESR.
+- ### **ESL**
+	- Equivalent Series Inductance (ESL) is the capacitor parasitic inductance present in every component due to its physical properties.
+		- Any conductor, when electricity passes through it, has a magnetic field, and is therefore, self-inductive.
+	- In capacitors, the ESL is dependent (or proportional) to its physical size, via length to power planes, and signal path (return path).
+		- This can be considered a "loop", and the cross sectional area of this loop affects the ESL.
+		- Inductance of a via acts like an inductor in series with the capacitor parasitic inductance, which makes them add together.
+		- Large electrolytic or tantalum capacitors have much higher parasitic inductance than small ceramic capacitors.
+		- Even making the THT leads shorter, decreases ESL.
+	- Adding vias around the pads (ideally between the pads if there's space, to minimise the distance) can decrease the effective inductance area of the capacitor.
+		- This is because the vias are being placed in parallel with each other, and parallel inductors have lower equivalent inductance.
+		- This also substantially reduces the ESL value on each lead of the capacitor, giving a simple way to modify the self-resonant frequency created by parasitic inductance in the capacitor leads.
+		- 0603 capacitor or smaller may not have sufficient space between the pads for the vias, so it’s mandatory that they be placed adjacent to the pad edges.
+- ### **ESR**
+	- Equivalent Series Resistance (ESR), is the resistance of the component due to its structure.
+		-
+		- ### Sources
+			- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
+		-
 -
 - ## Notes on https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values
 	- Values of 10 uF, 1 uF, and 0.1 uF.

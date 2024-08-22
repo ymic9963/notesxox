@@ -12,4 +12,6 @@
 - Switches
 - Figure out differential configuration for Onboarding
 - Op-Amps
--
+- [Serenity OS](https://serenityos.org/)
+- [Slackware](http://www.slackware.com/index.html), [the point?](https://www.reddit.com/r/linux/comments/9a7dcx/the_point_of_using_slackware/)
+- [Swift](https://www.swift.org/)
