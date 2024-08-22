@@ -23,3 +23,12 @@
 	- To undo the merge step do `git reset --hard`.
 		- Can also do, `git reset --hard main@{"10 minutes ago"}` or
 		- `git reset --hard <commit>` with `<commit>` being found with `git reflog`.
+-
+- ## List branches
+	- `git branch` lists all local branches
+	- `git branch -r` lists all remote branches
+-
+- ## Delete branches
+	- `git branch -d <branch name>` deletes the branch
+	- `git push -d <repo> <branch name>` deletes the remote branch. <repo> is usually origin
+-
