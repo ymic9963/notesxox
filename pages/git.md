@@ -4,7 +4,7 @@
 	- Use `git checkout -b <branch>` to create and switch to a new branch.
 		- or `git branch <branch>` and then `git checkout <branch>` to switch.
 	- Add and commit the new changes with `git add .` and `git commit -m "message"`.
-	- Use `git push -u <origin or main> <branch>` to push the branch to the repo.
+	- Use `git push -u <origin> <branch>` to push the branch to the repo.
 -
 - ## Rebase and Force pushing
 	- Case for this was when remote changes were pushed to `main` and the `dev` branch had to continue with those changes.
@@ -30,5 +30,5 @@
 -
 - ## Delete branches
 	- `git branch -d <branch name>` deletes the branch
-	- `git push -d <repo> <branch name>` deletes the remote branch. <repo> is usually origin
+	- `git push -d <repo> <branch name>` deletes the remote branch. `<repo>` is usually origin
 -
