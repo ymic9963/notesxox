@@ -6,7 +6,20 @@
 	- Size is still under consideration.
 	- Main use will be to move through DAW markers or to play/pause a backing track from the foot of the musician.
 		- Could also send keyboard commands?
+	- Can use the switch in different ways,
+		- Momentary switch
+		- Toggle
+		- Activate when depressed
+		- Activate when pressed
+	- Can program what the next input will be so that a set list can sort of be made,
+		- e.g. Song 1 has Midi Even A, B and C, Song 2 has Midi event D, E, F, but on the MIDIF it'll be listed in sequential order like A B C D E F and the user can choose when to trigger the events.
 	-
+	-
+- ## Existing Products
+	- [M-VAVE Chocolate BT Wireless MIDI Controller](https://www.amazon.co.uk/QIONGHA-Chocolate-Wireless-Controller-Rechargeable/dp/B09SX43R2P)
+		- Great [tutorial](https://www.youtube.com/watch?v=H2Nt3csPPzs)
+		- Great [guide](https://forum.mod.audio/t/midi-chocolate-controller-with-the-mod-dwarf-an-introduction/7003)
+-
 - ## Specification Notes
 	- Will use the strongly reciprocal [[CERN OHL]].
 	- Will need to use Bluetooth, USB, or WiFi to be programmed to change the MIDI event.
@@ -16,6 +29,8 @@
 		- Shouldn't really need to receive anything back.
 	- 3D printed enclosure.
 		- Will it be strong enough?
+			- Probably not but oh well
+	- Program it via a cli tool...hehe
 -
 - ## Components
 	- [[ESP32]]
@@ -36,3 +51,4 @@
 		- MIDIUSB [repo](https://github.com/arduino-libraries/MIDIUSB)
 			- Can be considered a transport layer for the Arduino MIDI Lib
 	- Make sure to check drivers for the FTDI chip [here](https://ftdichip.com/drivers/vcp-drivers/)
+	- Can use a YAML file for the MIDI programming?
