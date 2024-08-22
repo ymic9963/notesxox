@@ -30,7 +30,7 @@
 	-
 - ## Pull new changes from remote
 	- When someone makes changes to a branch and you want to get the latest version of the repo, you don't have to re-clone the repo and can just do `git pull`.
-	- ### Some notes
+	- ### *Some notes*
 		- So far the guide covers basic `git` usage with one-branch repos. There are other ways of setting up a repo (i.e. using `git init`) but this method was decided on being the most hassle-free. The following information is for use based on the situation and not an actual set-up guide.
 -
 - ## Checking current branch status
