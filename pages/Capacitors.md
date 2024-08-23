@@ -40,6 +40,7 @@
 		- This is because the vias are being placed in parallel with each other, and parallel inductors have lower equivalent inductance.
 		- This also substantially reduces the ESL value on each lead of the capacitor, giving a simple way to modify the self-resonant frequency created by parasitic inductance in the capacitor leads.
 		- 0603 capacitor or smaller may not have sufficient space between the pads for the vias, so it’s mandatory that they be placed adjacent to the pad edges.
+	- Low Impedance at high freq. choose a small cap value and small size.
 - ### **ESR**
 	- Equivalent Series Resistance (ESR), is the resistance of the component due to its structure.
 		-
