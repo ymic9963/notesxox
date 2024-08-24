@@ -19,6 +19,9 @@
 	- [M-VAVE Chocolate BT Wireless MIDI Controller](https://www.amazon.co.uk/QIONGHA-Chocolate-Wireless-Controller-Rechargeable/dp/B09SX43R2P)
 		- Great [tutorial](https://www.youtube.com/watch?v=H2Nt3csPPzs)
 		- Great [guide](https://forum.mod.audio/t/midi-chocolate-controller-with-the-mod-dwarf-an-introduction/7003)
+	- [Ampero Control](https://www.hotoneaudio.com/products/controlers/Ampero%20Control)
+	- [Xsonic Airstep Smart Controller](https://www.thomann.de/ie/xsonic_airstep_smart_controller.htm)
+	- [Xsonic Airstep Lite Controller](https://www.thomann.de/ie/xsonic_airstep_lite_controller.htm)
 -
 - ## Specification Notes
 	- Will use the strongly reciprocal [[CERN OHL]].

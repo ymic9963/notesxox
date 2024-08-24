@@ -1,46 +1,51 @@
-- Create the following tools in C and open source them!
-	- trace width calculator --> twc
-	- via electrical characteristic calculator --> vecc
-	- resistor colour code helper (and closest standard value ) --> rcch
-	- electrical spacing helper --> esh
-	- and more!!!!!!
-- KiCAD already has a calculator for these things but i do not care
-	- they don't exist as an open source project at the moment!!!
-	- KiCAD plugin?
-- Use Unity for testing.
-	- CMock?
-- Doxygen for documentation?
-- A rust alternative?
-- Notes for how to make a good one in [[Creating CLI Tools]].
+## Existing Software
+	- KiCAD PCB calculator
+	- Saturn PCB Design Toolkit
+	- And probably more
+-
+	- Create the following tools in C and open source them!
+		- trace width calculator --> twc
+		- via electrical characteristic calculator --> vecc
+		- resistor colour code helper (and closest standard value ) --> rcch
+		- electrical spacing helper --> esh
+		- and more!!!!!!
+	- KiCAD already has a calculator for these things but i do not care
+		- they don't exist as an open source project at the moment!!!
+		- KiCAD plugin?
+	- Use Unity for testing.
+		- CMock?
+	- Doxygen for documentation?
+	- A rust alternative?
+	- Notes for how to make a good one in [[Creating CLI Tools]].
 -
 - ## Motivation
-- Open source, community oriented toolset
-- Better accuracy
-- Can be used offline, too many online calculators
-- Process for calculations is documented
+	- Open source, community oriented toolset
+	- Better accuracy
+	- Can be used offline, too many online calculators
+	- Process for calculations is documented
 -
 - ## TWC
-- Resources,
-	- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
-	- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
-	- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
-- Have a setting with and without curve fitting
-- Add ways to change the input/output units
-- Add --help or -h AND --version
-- Add text file output
-	- name should be twc-output-DATE AND TIME.txt
-	- ability to change the directory
-	- ability to change the output file name
-- DONE Add ability to change resistivity and list below in a "Notes" section the constants used
-- DONE Add a trace temperature note
-- PORTABLE VERSION:
-	- add a portable version with `getopt()` to comply with the [C POSIX library](https://en.wikipedia.org/wiki/C_POSIX_library)
-	- DONE add --help/-h mention default units
-	- DONE --version
-	- coverage? tests?
-	- output file
-		- add technicalities to --help
+	- Resources,
+		- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
+		- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
+		- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
+	- Have a setting with and without curve fitting
+	- Add ways to change the input/output units
+	- Add --help or -h AND --version
+	- Add text file output
+		- name should be twc-output-DATE AND TIME.txt
+		- ability to change the directory
+		- ability to change the output file name
+	- DONE Add ability to change resistivity and list below in a "Notes" section the constants used
+	- DONE Add a trace temperature note
+	- PORTABLE VERSION:
+		- add a portable version with `getopt()` to comply with the [C POSIX library](https://en.wikipedia.org/wiki/C_POSIX_library)
+		- DONE add --help/-h mention default units
+		- DONE --version
+		- coverage? tests?
+		- output file
+			- add technicalities to --help
 - ## VECC
-- Resources,
-	- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
-	- [ProtoExpress](https://www.protoexpress.com/tools/via-current-capacity-temperature-rise-calculator/)
+	- Resources,
+		- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
+		- [ProtoExpress](https://www.protoexpress.com/tools/via-current-capacity-temperature-rise-calculator/)
