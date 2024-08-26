@@ -10,6 +10,7 @@
 	- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
 		- Insulating material could be paper, mica, ceramic, plastic or liquid.
 	- Charging Current flows until the voltage across the plates is equal to the applied voltage.
+	- Block DC and pass AC.
 -
 - ## Types
 	- Multi-Layer Ceramic Capacitors
@@ -25,7 +26,7 @@
 	- [[Decoupling and Bulk Capacitors]]
 -
 - ## Ideal Capacitor
-	- An ideal capacitor has ESL and ESR.
+	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance (ESR).
 		- ![image.png](../assets/image_1724345105828_0.png)
 			- Generally, larger cap => larger ESL and ESR.
 		- ### **ESL**
@@ -43,10 +44,17 @@
 			-
 		- ### **ESR**
 			- Equivalent Series Resistance (ESR), is the resistance of the component due to its structure.
+				- Comes from the dielectric material, leakage in an insulator or the separator.
+			- Ways to find ESR
+				- Can use specific ESR meters to measure the ESR.
+				- Measure the ripple voltage and ripple current of the capacitor and then the ratio of both will give the value of ESR in the capacitor.
+			- High ESR dissipates heat and high current applications.
+				- Leads to capacitor life decrease.
+			- Low ESR is essential for high-speed circuits.
 				-
-		- ### Sources
-			- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
-			-
+	- ### Sources
+		- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
+		- [Understanding ESR and ESL in Capacitors](https://circuitdigest.com/tutorial/understanding-esr-and-esl-in-capacitors)
 -
 - ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 	- Values of 10 uF, 1 uF, and 0.1 uF.
@@ -63,3 +71,10 @@
 			- Reduce the resonance peaks by adding more capacitance.
 			- Reduce loop inductance, by having capacitors close to power source and pins.
 			- Sculpt impedance profile by using the appropriate capacitor values.
+-
+- ## [DC Bias Characteristics of MLCCs](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
+	- As the applied DC voltage increases, the capacitor's effective capacitance decreases.
+	- At the same capacitance and voltage rating, the smaller the size the bigger the change.
+	- Higher rated voltages doesn't improve its DC bias characteristic.
+	- This is a problem in power systems, where there's HV and this will cause the capacitance to fall short of the required value.
+	- Necessary to confirm the MLCC's effective capacitance based on the DC bias characteristic.

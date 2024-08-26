@@ -2,7 +2,6 @@
 -
 - DC to AC converter (inverter)
 - Parallel Resonance Circuit
-- [DC Bias characteristics of Multilayer Ceramic Capacitor (MLCC)](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
 - [E series numbers](https://en.wikipedia.org/wiki/E_series_of_preferred_numbers)
 - [Burden voltage](https://en.wikipedia.org/wiki/Multimeter#Burden_voltage)
 - Different packages e.g. [QFN](https://en.wikipedia.org/wiki/Flat_no-leads_package), [QFP](https://en.wikipedia.org/wiki/Quad_flat_package)
