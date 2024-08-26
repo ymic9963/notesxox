@@ -1,0 +1,5 @@
+- **RTD** - Resistance Temperature Detectors, are temperature sensors that contain a resistor that changes resistance value as its temperature changes.
+- Most popular RTD is the Pt100, which is Platinum that has a nominal resistance of 100 Ohms in 0 C.
+- Pt100 is generally immune to noise and therefore well suited in industrial environments.
+-
+- ## S
