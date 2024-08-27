@@ -1,0 +1,2 @@
+- 1 cell of a battery is 1S and is 4V.
+	- e.g. 3S is 12V.
