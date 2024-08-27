@@ -74,7 +74,7 @@
 -
 - ## [DC Bias Characteristics of MLCCs](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
 	- As the applied DC voltage increases, the capacitor's effective capacitance decreases.
-	- At the same capacitance and voltage rating, the smaller the size the bigger the change.
+	- At the same capacitance and voltage rating, the smaller the size the bigger the decrease.
 	- Higher rated voltages doesn't improve its DC bias characteristic.
 	- This is a problem in power systems, where there's HV and this will cause the capacitance to fall short of the required value.
 	- Necessary to confirm the MLCC's effective capacitance based on the DC bias characteristic.

@@ -10,7 +10,12 @@
 - Linear Diode ICs
 - Switches
 - Figure out differential configuration for Onboarding
+	- [(PDF) Op-Amps for Everyone]("E:\logseq\assets\op_amps_everyone.pdf")
 - Op-Amps
 - [Serenity OS](https://serenityos.org/)
 - [Slackware](http://www.slackware.com/index.html), [the point?](https://www.reddit.com/r/linux/comments/9a7dcx/the_point_of_using_slackware/)
 - [Swift](https://www.swift.org/)
+- [PIC](https://www.microchip.com/en-us/product/pic18f452)
+- [Modelio](https://github.com/ModelioOpenSource/Modelio)
+- [GNU Octave](https://octave.org/)
+- [eFMI](https://www.efmi-standard.org/tools/)

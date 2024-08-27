@@ -1,0 +1,17 @@
+## Programmer
+	- Used a [USBasp](https://www.fischl.de/usbasp/) to program the chip.
+	- Can use either the 6-pin or 10-pin header.
+		- 6-pin just removes the GND/NC connections in the 10-pin.
+	- For any driver issues, install `zadig` and install the `libusb-win32` drivers.
+-
+- ## How to Program
+	- Use `AVRDUDESS` or `avrdude` to program with `USBasp`.
+	- Detect the chip.
+		- If not detected, set the bit clock initially 32 kHz bit clock or to a frequency that detects the chip.
+	- Find the fuse values using the website to change the settings and use the external oscillator.
+		- May need to use an External Full-Swing Crystal with similar divisions and delays to the internal oscillator.
+	- Write the fuse values.
+	- Detect the chip again at a higher bit clock frequency and it should be detected ok.
+	- Compile the code using `arduino-cli` or the IDE and find the `.hex` file.
+	- Use that file to program the microcontroller.
+	-
