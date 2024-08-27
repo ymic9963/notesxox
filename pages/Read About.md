@@ -19,3 +19,4 @@
 - [Modelio](https://github.com/ModelioOpenSource/Modelio)
 - [GNU Octave](https://octave.org/)
 - [eFMI](https://www.efmi-standard.org/tools/)
+- Paul's teacher's [website](http://gswce.net/)

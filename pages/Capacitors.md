@@ -78,3 +78,6 @@
 	- Higher rated voltages doesn't improve its DC bias characteristic.
 	- This is a problem in power systems, where there's HV and this will cause the capacitance to fall short of the required value.
 	- Necessary to confirm the MLCC's effective capacitance based on the DC bias characteristic.
+	- As applied voltage increases to 3V,
+		- Effective capacitance of an 0603 decreases by 60%, which is 40% its original value.
+		- Effective capacitance of an 1206 decreases by 20%, which is 80% its original value.
