@@ -1,0 +1,5 @@
+- STorM32-BGC is an open source Brushless Gimbal Controller project.
+-
+- ## What is a Gimbal
+	- A gimbal is a device used to stabilise a camera in one or more axis.
+	- It senses the movements of the aircraft and it keeps the camera level.
