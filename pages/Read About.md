@@ -2,6 +2,7 @@
 -
 - DC to AC converter (inverter)
 - Parallel Resonance Circuit
+- Different motor types in [[Motors]] page
 - Research control systems
 	- email lecturers
 	- Paul's lectures

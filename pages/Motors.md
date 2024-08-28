@@ -13,6 +13,8 @@
 		- Brushless DC Motor
 		- Shunt DC Motor
 		- Series DC Motor
+		- Servo Motor
+		- Vibrating Motor
 		-
 	- ### (Brushed) DC Motor
 		- First motor design!
@@ -52,3 +54,4 @@
 	- [How does an Electric Motor work?  (DC Motor)](https://youtu.be/CWulQ1ZSE3c?si=d-WEOai9bs3hDhPO)
 	- [What are Brushless DC Motors](https://www.renesas.com/us/en/support/engineer-school/brushless-dc-motor-01-overview)
 	- [Brushless Motor - How they work](https://www.youtube.com/watch?v=yiD5nCfmbV0)
+	- [How Brushless DC Motor Works?](https://howtomechatronics.com/how-it-works/how-brushless-motor-and-esc-work/)
