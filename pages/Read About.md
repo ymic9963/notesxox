@@ -2,7 +2,11 @@
 -
 - DC to AC converter (inverter)
 - Parallel Resonance Circuit
+- [How to design precision RTD circuits](https://www.ti.com/document-viewer/lit/html/SSZT510)
+	- [also here](https://www.analog.com/en/resources/analog-dialogue/articles/afe-design-considerations-rtd-ratiometric.html)
+	-
 - Different motor types in [[Motors]] page
+- High-side/low-side switching [here](https://www.elektormagazine.com/articles/high-side-low-side-switching) [here](https://www.rohm.com/electronics-basics/ipds/high-side-and-low-side-drive)
 - Research control systems
 	- email lecturers
 	- Paul's lectures
@@ -17,7 +21,6 @@
 - Figure out differential configuration for Onboarding
 	- [(PDF) Op-Amps for Everyone]("E:\logseq\assets\op_amps_everyone.pdf")
 - Op-Amps
-- [Serenity OS](https://serenityos.org/)
 - [Slackware](http://www.slackware.com/index.html), [the point?](https://www.reddit.com/r/linux/comments/9a7dcx/the_point_of_using_slackware/)
 - [Swift](https://www.swift.org/)
 - [PIC](https://www.microchip.com/en-us/product/pic18f452)
