@@ -30,7 +30,7 @@
 		- The rotor is the permanent magnet and the coils do not rotate.
 			- Due to no rotation, no commutator or brushes are required.
 		- Torque is achieved by sequentially changing which coil on the stator is on.
-			- Can use 3-phase AC or 3-phase sine waves to have a more continuous change in the coils.
+			- Can use 3-phase AC to have a more continuous change in the coils.
 			- Coils are spaced in degrees of separation, e.g. 3 coil motor has the coils spaced by 120 degrees.
 		- Coils are wired in a delta configuration or a DLRK winding,
 			- Other windings [here](https://www.bavaria-direct.co.za/scheme/common/)
@@ -39,7 +39,7 @@
 		- ESCs detect the back emf which is generated from the permanent magnets moving over non-energised coils.
 			- This can be used to detect the position
 			- Some BLDCs have a hall effect sensor which detects the position of the magnets and can therefore determine the position.
-		- Advantages,
+		- **Advantages**,
 			- BLDCs are much more efficient compared to brushed DC motors.
 			- Can be controlled with feedback mechanisms to deliver precise torque and speed.
 				- This in turn reduces wasting energy of unnecessary usage.

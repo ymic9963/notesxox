@@ -2,6 +2,9 @@
 -
 - DC to AC converter (inverter)
 - Parallel Resonance Circuit
+- Research control systems
+	- email lecturers
+	- Paul's lectures
 - [E series numbers](https://en.wikipedia.org/wiki/E_series_of_preferred_numbers)
 - [Burden voltage](https://en.wikipedia.org/wiki/Multimeter#Burden_voltage)
 - Different packages e.g. [QFN](https://en.wikipedia.org/wiki/Flat_no-leads_package), [QFP](https://en.wikipedia.org/wiki/Quad_flat_package)
