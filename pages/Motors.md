@@ -29,8 +29,21 @@
 	- ### Brushless DC Motor
 		- The rotor is the permanent magnet and the coils do not rotate.
 			- Due to no rotation, no commutator or brushes are required.
-		- Torque is achieved by sequentially changing the rotation in the coils.
-		-
+		- Torque is achieved by sequentially changing which coil on the stator is on.
+			- Can use 3-phase AC or 3-phase sine waves to have a more continuous change in the coils.
+			- Coils are spaced in degrees of separation, e.g. 3 coil motor has the coils spaced by 120 degrees.
+		- Coils are wired in a delta configuration or a DLRK winding,
+			- Other windings [here](https://www.bavaria-direct.co.za/scheme/common/)
+		- For a BLDC motor with three coils on the stator, there are two wires for each coil therefore a total of 6 wires.
+		- BLDCs are usually controlled by ESCs which are 6 MOSFETs (2 for each phase) and PWM.
+		- ESCs detect the back emf which is generated from the permanent magnets moving over non-energised coils.
+			- This can be used to detect the position
+			- Some BLDCs have a hall effect sensor which detects the position of the magnets and can therefore determine the position.
+		- Advantages,
+			- BLDCs are much more efficient compared to brushed DC motors.
+			- Can be controlled with feedback mechanisms to deliver precise torque and speed.
+				- This in turn reduces wasting energy of unnecessary usage.
+			- Lower noise and higher durability.
 	- ### Sources
 		- [DC Motors Guide](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/dc-motors-guide)
 		- [How does an Electric Motor work?  (DC Motor)](https://youtu.be/CWulQ1ZSE3c?si=d-WEOai9bs3hDhPO)
