@@ -1,0 +1,43 @@
+## General
+	- Motors uses electromagnetism to create motion.
+		- Converts electrical energy into mechanical energy.
+	- Uses attraction and repelling properties to create motion.
+	- Has a permanent magnet and an electromagnet.
+	- Definitions,
+		- Stator = magnets around the edge of the motor
+		- Rotor/Armature = thing that spins inside
+-
+- ## DC Motors
+	- ### Types
+		- (Brushed) DC Motor, original design
+		- Brushless DC Motor
+		- Shunt DC Motor
+		- Series DC Motor
+		-
+	- ### (Brushed) DC Motor
+		- First motor design!
+		- Stator supplies a rotating magnetic field that drives the armature.
+		- Set of magnets in the stator, and a coil of wire in the centre with current going through it.
+			- Wire could have more windings to concentrate the magnetic field.
+			- More wires are added to create a more consistent speed.
+		- Windings are connected to the commutator, which is a metal surface that the brushes can come to contact with.
+			- Brushes touch the commutator and complete the circuit.
+			- Commutator and the brushes replace the wire connection to the metal coil in the centre.
+		- Centre coils are turned off/on in sequence which causes torque.
+		- Only has two wires.
+		-
+	- ### Brushless DC Motor
+		- The rotor is the permanent magnet and the coils do not rotate.
+			- Due to no rotation, no commutator or brushes are required.
+		- Torque is achieved by sequentially changing the rotation in the coils.
+		-
+	- ### Sources
+		- [DC Motors Guide](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/dc-motors-guide)
+		- [How does an Electric Motor work?  (DC Motor)](https://youtu.be/CWulQ1ZSE3c?si=d-WEOai9bs3hDhPO)
+		- [What are Brushless DC Motors](https://www.renesas.com/us/en/support/engineer-school/brushless-dc-motor-01-overview)
+		-
+-
+-
+- ## Sources
+	- [How To Motors](https://www.instructables.com/How-To-Motors/)
+	-

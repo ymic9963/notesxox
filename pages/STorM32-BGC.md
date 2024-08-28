@@ -35,3 +35,4 @@
 		- Designed for NT and T-STorM32
 		- Provides DRV8839 motor drivers on board
 	- Other descendants exist
+	- [Wiki](https://www.olliw.eu/storm32bgc-wiki/STorM32_Boards)
