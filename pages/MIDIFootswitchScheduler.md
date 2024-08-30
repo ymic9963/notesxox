@@ -55,3 +55,13 @@
 			- Can be considered a transport layer for the Arduino MIDI Lib
 	- Make sure to check drivers for the FTDI chip [here](https://ftdichip.com/drivers/vcp-drivers/)
 	- Can use a YAML file for the MIDI programming?
+	- Write a User-Mode driver using UMDF
+		- [What is User-mode and Kernel-mode?](https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/user-mode-and-kernel-mode)
+		- [Write your first driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/gettingstarted/writing-your-first-driver)
+-
+- ## Dev Board
+	- Need to make a board to use for development.
+	- Have a programming header
+	- USB C connector for UART to USB
+	- Try to allow for future development with WiFi/Bluetooth
+	-

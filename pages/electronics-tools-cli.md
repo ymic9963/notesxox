@@ -3,6 +3,7 @@
 	- Saturn PCB Design Toolkit
 	- And probably more
 -
+- ## Notes
 	- Create the following tools in C and open source them!
 		- trace width calculator --> twc
 		- via electrical characteristic calculator --> vecc
