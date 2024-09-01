@@ -1,23 +1,83 @@
 # Capacitors
-- Charge, $$Q = C \times V$$.
-- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
-	- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
--
--
+	- Charge, $$Q = C \times V$$.
+	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
+		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
 -
 - ## Description
-- Electrolytic capacitors are DC only and polarized.
-- Non-polarized capacitors are AC capacitors.
-- Passive.
-- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
-	- Insulating material could be paper, mica, ceramic, plastic or liquid.
-- Charging Current flows until the voltage across the plates is equal to the applied voltage.
+	- Electrolytic capacitors are DC only and polarized.
+	- Non-polarized capacitors are AC capacitors.
+	- Passive.
+	- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
+		- Insulating material could be paper, mica, ceramic, plastic or liquid.
+	- Charging Current flows until the voltage across the plates is equal to the applied voltage.
+	- Block DC and pass AC.
+-
 - ## Types
-- Multi-Layer Ceramic Capacitors
-	- Used to replace low capacitance tantalum and aluminium electrolytic capacitors.
-- Electrolytic Capacitors
-	- Tantalum electrolytic capacitor
-		- High capacitance per volume
-		- Very expensive
-	- Aluminium electrolytic capacitors
-- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
+	- Multi-Layer Ceramic Capacitors
+		- Used to replace low capacitance tantalum and aluminium electrolytic capacitors.
+	- Electrolytic Capacitors
+		- Tantalum electrolytic capacitor
+			- High capacitance per volume
+			- Very expensive
+		- Aluminium electrolytic capacitors
+	- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
+-
+- ## Uses
+	- [[Decoupling and Bulk Capacitors]]
+-
+- ## Ideal Capacitor
+	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance (ESR).
+		- ![image.png](../assets/image_1724345105828_0.png)
+			- Generally, larger cap => larger ESL and ESR.
+		- ### **ESL**
+			- Equivalent Series Inductance (ESL) is the capacitor parasitic inductance present in every component due to its physical properties.
+				- Any conductor, when electricity passes through it, has a magnetic field, and is therefore, self-inductive.
+			- In capacitors, the ESL is dependent (or proportional) to its physical size, via length to power planes, and signal path (return path).
+				- This can be considered a "loop", and the cross sectional area of this loop affects the ESL.
+				- Inductance of a via acts like an inductor in series with the capacitor parasitic inductance, which makes them add together.
+				- Large electrolytic or tantalum capacitors have much higher parasitic inductance than small ceramic capacitors.
+				- Even making the THT leads shorter, decreases ESL.
+			- Adding vias around the pads (ideally between the pads if there's space, to minimise the distance) can decrease the effective inductance area of the capacitor.
+				- This is because the vias are being placed in parallel with each other, and parallel inductors have lower equivalent inductance.
+				- This also substantially reduces the ESL value on each lead of the capacitor, giving a simple way to modify the self-resonant frequency created by parasitic inductance in the capacitor leads.
+				- 0603 capacitor or smaller may not have sufficient space between the pads for the vias, so it’s mandatory that they be placed adjacent to the pad edges.
+			-
+		- ### **ESR**
+			- Equivalent Series Resistance (ESR), is the resistance of the component due to its structure.
+				- Comes from the dielectric material, leakage in an insulator or the separator.
+			- Ways to find ESR
+				- Can use specific ESR meters to measure the ESR.
+				- Measure the ripple voltage and ripple current of the capacitor and then the ratio of both will give the value of ESR in the capacitor.
+			- High ESR dissipates heat and high current applications.
+				- Leads to capacitor life decrease.
+			- Low ESR is essential for high-speed circuits.
+				-
+	- ### Sources
+		- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
+		- [Understanding ESR and ESL in Capacitors](https://circuitdigest.com/tutorial/understanding-esr-and-esl-in-capacitors)
+-
+- ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
+	- Values of 10 uF, 1 uF, and 0.1 uF.
+	- When using THT (leaded caps),
+		- Low Impedance at high frequency, choose a small cap value and small size.
+		- If we want the lowest impedance at low frequency as well as the lowest impedance at high frequency, a common practice has been to add two or three capacitors in parallel, where a large value capacitor provides the low impedance at low frequency and a small value capacitor provides the low impedance at high frequency.
+			- The parallel combination leverages the best of both configurations.
+		- This is **NOT** the case with MLCCs.
+	- For MLCCs,
+		- Can even bring the inductance down by having multiple vias in parallel.
+		- When three different value capacitors with the same ESL are combined in parallel, two parallel resonance peaks are generated between their self-resonant frequencies (read about **parallel resonance circuit**).
+		- MLCC decoupling capacitors should always be the second components placed on the board.
+		- Designing a Power Distribution Network (PDN), means to keep the impedance profile at the IC flat and low.
+			- Reduce the resonance peaks by adding more capacitance.
+			- Reduce loop inductance, by having capacitors close to power source and pins.
+			- Sculpt impedance profile by using the appropriate capacitor values.
+-
+- ## [DC Bias Characteristics of MLCCs](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
+	- As the applied DC voltage increases, the capacitor's effective capacitance decreases.
+	- At the same capacitance and voltage rating, the smaller the size the bigger the decrease.
+	- Higher rated voltages doesn't improve its DC bias characteristic.
+	- This is a problem in power systems, where there's HV and this will cause the capacitance to fall short of the required value.
+	- Necessary to confirm the MLCC's effective capacitance based on the DC bias characteristic.
+	- As applied voltage increases to 3V,
+		- Effective capacitance of an 0603 decreases by 60%, which is 40% its original value.
+		- Effective capacitance of an 1206 decreases by 20%, which is 80% its original value.

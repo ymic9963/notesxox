@@ -37,3 +37,53 @@ title:: c-notes
 	  PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a b
 	  3, a 
 	  ```
+-
+- ## Keywords
+	- ### `restrict`
+		- Tells the compiler that for the lifetime of the declared pointer,no other pointer will be used to access the object it points to.
+			- Limits the effects of [pointer aliasing (?)](https://www.intel.com/content/www/us/en/developer/articles/technical/pointer-aliasing-and-vectorization.html)
+			- [Source](https://en.wikipedia.org/wiki/Restrict)
+			- [Examples](https://stackoverflow.com/questions/745870/realistic-usage-of-the-c99-restrict-keyword)
+	- ### `inline`
+		- Integrates the code of the inline function in the place of the call. Faster performance but increased code size.
+			- [Docs](https://en.cppreference.com/w/c/language/inline)
+			- [Examples](https://stackoverflow.com/questions/31108159/what-is-the-use-of-the-inline-keyword-in-c)
+-
+- ## The `...` parameter
+	- Called variadic functions
+	- Used to allow variable length parameters with unspecified types.
+		- e.g. used when not sure aobut number of parameters and their types.
+	- Example,
+		- ```
+		  #include <stdio.h>
+		  #include <stdarg.h>
+		  
+		  int sum(int count, ...) {
+		      int total, i, temp;
+		      total = 0;
+		      va_list args;
+		      va_start(args, count);
+		      for(i=0; i<count; i++) {
+		          temp = va_arg(args, int);
+		          total += temp;
+		      }
+		      va_end(args);
+		      return total;
+		  }
+		  
+		  int main() {
+		      int numbers[3] = {5, 10, 15};
+		      // Get summation of all variables of the array
+		      int sum_of_numbers = sum(3, numbers[0], numbers[1], numbers[2]);
+		      printf("Sum of the array %d\n", sum_of_numbers);
+		      // Get summation of last two numbers of the array
+		      int partial_sum_of_numbers = sum(2, numbers[1], numbers[2]);
+		      printf("Sum of the last two numbers of the array %d\n", partial_sum_of_numbers);
+		      return 0;
+		  }
+		  ```
+	- [Source](https://stackoverflow.com/questions/2735587/in-a-c-function-declaration-what-does-as-the-last-parameter-do)
+-
+- ## Function pointers
+	-
+	- [Docs](https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Pointers.html)

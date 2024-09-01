@@ -1,0 +1,11 @@
+- Electric Speed Control
+- Use [[PWM]] to drive Brushless [[Motors]].
+- They are usually 6 n-channel Power MOSFET [[Transistors]] (2 for each phase in a 3-phase circuit).
+- Using PWM, the controller is connected to the Gate terminal of the transistors, and switches between them accordingly to create torque in a motor.
+- H-Bridge is 4 MOSFETs.
+- Half Bridge is 6 MOSFETs for the different phases.
+- Quite a few ESCs use half bridges or H-Bridges because the reverse polarity is important in some motor scenarios.
+	- but, H-Bridges can't drive BLDCs because of no 3 inputs
+-
+- ### Sources
+	- [Make your own ESC](https://www.youtube.com/watch?v=W9IHEqlGG1s)

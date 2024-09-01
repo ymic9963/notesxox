@@ -1,0 +1,38 @@
+- STorM32-BGC is an open source Brushless Gimbal Controller project.
+- [Repo](https://github.com/olliw42/storm32bgc/tree/master)
+- [Wiki](https://www.olliw.eu/storm32bgc-wiki/Main_Page)
+-
+- ## Acronyms
+	- IMU - Inertial Measurement Unit
+	-
+- ## What is a Gimbal?
+	- A gimbal is a device used to stabilise a camera in one or more axis.
+	- It senses the movements of the aircraft and it keeps the camera level.
+	- Does it so fast it appears motionless.
+	- Brushless gimbals are much more popular and expensive that servo gimbals.
+		- Brushless can move much faster.
+	- Chose a gimbal with balance adjustments in all axes so that the camera stays in place.
+	- Gimbal must be chosen carefully along with the camera because extra weight will reduce flight time.
+		- Every 50 grams of extra weight reduces flight time by ~1 minute.
+	- IMU determines the position and movement of the camera.
+		- Must be mounted on the camera support.
+		- Image painted on the board to help determine orientation.
+	- Gimbal must be tuned.
+	- ### Source
+		- [Gimbals 101](https://www.rcgroups.com/forums/showthread.php?2818200-Gimbals-101)
+-
+- ## STorM32 Board Versions
+	- v1.3
+		- Linear Voltage Regulator
+		- On-board TC4452 motor drivers
+	- v3.3
+		- Designed for NT and T-STorM32
+		- Low-noise 5V switching voltage regulator
+		- 2nd UART2 port
+		- No motor drivers
+	- v4.1
+		- Combines the two above
+		- Designed for NT and T-STorM32
+		- Provides DRV8839 motor drivers on board
+	- Other descendants exist
+	- [Wiki](https://www.olliw.eu/storm32bgc-wiki/STorM32_Boards)

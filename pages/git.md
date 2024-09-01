@@ -1,0 +1,65 @@
+# A Guide to using `git`
+	- `git` is a version control system created by Linus Torvalds, the founder of the Linux operating system.
+	- To find if you have `git`, open a terminal (Command Prompt or Powershell if on Windows), and type `git --version`. The `git` version should then be outputed, but if not then proceed with the installation below. Please see the `git` [Glossary](https://git-scm.com/docs/gitglossary) for any unknown terms used in this guide. `git` version used was 2.46.
+	-
+- ## Installation
+	- To install `git` simply go to the git website by following [this link](https://git-scm.com/download/win), and donwloading the installer for your operating system and installing. Leave all settings to the default and install. Now by opening a terminal and typing `git --version` should output no error and you shold see the `git` version.
+	- For the rest of the guide the commands can be inputted in any terminal, in Windows that would be either Windows Powershell, the newly installed Git Bash, or Windows Command prompt.
+	-
+- ## Creating a repository
+	- To create and use a repo, it must first be created at the remote server where all of the repos and files will be stored. To do that, login to GitLab and make sure you are on the homepage by clicking the logo on the top left. Then, under `Your Work`, click `Projects`, then at the top right click `New Project`, and then create a `Blank Project`.
+	- Name your repo and choose the visibility level; this depends on who you want to have access to the repo. You must also choose the group that this repo will get created in. Selecting your username will create a personal repo. A `README` contains a repo description, but it doesn't have to exist so that can be unselected if desired.
+	- After filling out all the information, clicking `Create project` at the bottom, your repo is created.
+	-
+- ## Adding an SSH key
+	- The easiest way to use `git` without having to login when you execute certain commands, is by adding an SSH key.
+	- Now open a terminal and type `ssh-keygen` and press the enter key twice to create the new SSH key. Go to where you saved the file and find `id_rsa.pub`. Double-clicking will open it with Microsoft Publisher so `Right Click -> Open with -> Notepad`, and copy all the contents from that file.
+	- Now add this key to your profile by clicking your profile on the top left then go to `Preferences -> SSH Keys -> Add new key`. Paste the file contents in the `Key` text box, make sure usage type is `Authentication & Signing`, and click on `Add key`. This has added the SSH key to your account.
+-
+- ## Cloning your repo
+	- Going again to the `Projects` tab, you should find your new repo somewhere there. Clicking on the repo will open it and will place you in the `main` branch. To use your repo, it must be cloned locally to your PC, this is done by clicking the blue `Code` button, and copying the `Clone with SSH` box contents. Go to the location you want to store your repo and execute the command `git clone <copied SSH link>` where `<copied SSH link>` is replaced by what you just copied. This makes cloning and later pushing to the repo a lot easier since no logging in is required.
+	- Documentation link for [git clone](https://git-scm.com/docs/git-clone/en).
+-
+- # Pushing changes to the remote repo
+	- Once local changes have been made, some commands need to be executed in order for them to be stored in the remote repo.
+	- The first command is `git add .` which adds all locally modified files and directories in the repo, to the repo index. The index holds the current state of repo branch, therefore the new changes need to be added to it so that it the index can be ready for the next command. The `.` can be replaced with any path if you require to add singular files or folders.
+	- The next command is `git commit -m "MESSAGE"`, where this records the current state of the index along with a mandatory message for the commit. Replace `MESSAGE` with your messaging relating to the commit.  If no `-m "MESSAGE"` is used then it will force a message by entering the default text editor which is Vim. Best to avoid Vim so make sure to use `-m "MESSAGE"` . If you made a mistake and would like to change the message you can do `git commit --amend -m "NEW MESSAGE"` .
+	- The final command is to push all the changes to the remote repo. To do this you execute `git push -u origin main`. This pushes the changes to the `origin` repo's `main` branch. The `-u` is short for the `--set-upstream` option, and is used to set the local repository to track the remote `main` branch on `origin`.  After the very first push, the command can be shortened to `git push` since the upstream has been set.
+	- The reason it's called `origin` is because that is the default name that was setup when the repo was cloned. It simply points to the repo and that can be examined by running the `git remote -v` command.
+	- Documentation links here for [git add](https://git-scm.com/docs/git-add), [git commit](https://git-scm.com/docs/git-commit), [git push](https://git-scm.com/docs/git-push).
+	-
+- ## Pull new changes from remote
+	- When someone makes changes to a branch and you want to get the latest version of the repo, you don't have to re-clone the repo and can just do `git pull`.
+	- ### *Some notes*
+		- So far the guide covers basic `git` usage with one-branch repos. There are other ways of setting up a repo (i.e. using `git init`) but this method was decided on being the most hassle-free. The following information is for use based on the situation and not an actual set-up guide.
+-
+- ## Checking current branch status
+	- Using `git status` will give the current status of the branch index, meaning any files ready to be added, if its staged for commit, and any pending changes that need to be added to the index. It also shows the current branch name, repo reference (origin or other), and if the local branch is ahead or behind of the remote upstream.
+	-
+- ## Making a new branch
+	- Go to the repo you want to make a new branch for. Execute the command `git branch <branch name>` to create the new branch with name `<branch name>`. Then do `git checkout <branch name>` to switch to the newly creted branch. The new branch's contents will be based on the current local repo contents. To push the contents to the new branch do `git push -u <repo> <branchname>` where `<repo>` is `origin` and `<branch name>` is the newly created branch. This sets the local branch to track the remote branch for pushin/pulling. Any subsequent pushes can be done with just `git push`.
+	- The first two commands can be executed together using `git checkout -b <branch name>` where `-b` essentially creates the new branch, and then `checkout` switches to it.
+	-
+- ## Merging
+	- When merging in `git`, it is meant that two repos become one by joining them together. The changes in one overwrite the files were the changes occured, whereas when no changes have happened they aren't touched.
+	- To make a merge do a checkout to the branch you want to merge to e.g. `git checkout <branch destination>` and do `git merge <branch to merge with>` to merge the desired branch to `<branch destination>`. Change the branches depending on where you want to merge to. They can be combined in one line with `git merge <branch destination> <branch to merge with>`.
+	- #### Error cases
+		- There are cases that when merging,  can cause conflicts because of the commit history of the two branches. For example, let's assume there is a `main` branch, and two development branches, `dev1` and `dev2` that branched off on the same `main` branch commit. Changes are then made to `dev1` and is merged with `main`. When changes are made to `dev2` and it is merged with `main`, conflicts arise, which have to manually be delt with.
+		- This is done by choosing what to keep using a text editor (e.g. VSCode), saving the file, and executing `git add .` and `git commit -m "MESSAGE"`. In the case where the conflict is an added or removed file, the file has to either be added or removed by executing `git add <file>` or `git rm <file>` respectively.  ([Source](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line))
+		- Best practice for this would be to merge `main` **TO** the `devX` branch, resolve conflicts, and the merge the `devX` branch **BACK TO** `main`. This is to avoid any accidents in `main`. Another precaution would be to use `git diff <branch A> <branch B>` which would show the differences between the two commits in each branch.
+		- Documentation links here for [git merge](https://git-scm.com/docs/git-merge), [git diff](https://git-scm.com/docs/git-diff)
+-
+- ## List and delete branches
+	- To list the local branches execute `git branch` and to list the remote branches do `git branch -r`.
+	- To delete a local branch do `git branch -d <branch name>` and do `git push -d <repo> <branch name>` to delete the remote branch. The `<repo>`  is usually `origin`.
+	-
+- ## Undo a pull
+	- Sometims we pull by accident. If that happens it can be reverted to the previous commit by using `git reset --hard`. A more advanced command could be `git reset --hard <commit>` where commit is the commit code to reset back to. This can be found by executing `git reflog`. Press `q` to exit the `git reflog` if using the default Vim editor.
+	- Due to `git pull` essentially executing a `git fetch` and a `git merge`, this can also be done after an accidental merge.
+-
+- ## Forcing a push
+	- You may need to force a push to finish your pending business if you went back to a previous commit, made changes, and want the new commit to be the most recent commit. Maybe you're 100% sure the local repo is the one that should be on the remote. Then you can do `git push --force` to tell `git` that you don't care about its errors and that you are unhinged. A more safe option would be instead of `--force`, to use `--force-with-lease` which will not overwrite any new commits to the branch. There are very little cases where forcing a push should be done.
+-
+- ## Pushing to multiple repos simultaneously
+	- [Link](https://jeffkreeftmeijer.com/git-multiple-remotes/#fn.2)
+	- This could help explain the concept of `origin` and how that can be modified from the dault behaviour to accomplish certain needs, like pushing to multuple repos at the same time.

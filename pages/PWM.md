@@ -1,0 +1,4 @@
+- https://en.wikipedia.org/wiki/Pulse-width_modulation
+- Pulse Width Modulation allows controlling analogue devices by using digital inputs.
+- This happens via having a rectangular wave with a varying duty cycle, which when averaged out can create a sine wave.
+- Effective voltage?

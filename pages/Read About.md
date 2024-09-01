@@ -1,9 +1,16 @@
 - Notes on what to read about during downtime,
 -
 - DC to AC converter (inverter)
-- [Is a square wave considered DC](https://electronics.stackexchange.com/questions/112223/is-a-square-wave-still-considered-dc)
-- [The myth of three capacitor values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
-- [DC Bias characteristics of Multilayer Ceramic Capacitor (MLCC)](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
+- Parallel Resonance Circuit
+- [How to design precision RTD circuits](https://www.ti.com/document-viewer/lit/html/SSZT510)
+	- [also here](https://www.analog.com/en/resources/analog-dialogue/articles/afe-design-considerations-rtd-ratiometric.html)
+- BMS
+- Different motor types in [[Motors]] page
+- High-side/low-side switching [here](https://www.elektormagazine.com/articles/high-side-low-side-switching) [here](https://www.rohm.com/electronics-basics/ipds/high-side-and-low-side-drive)
+- Research control systems
+	- email lecturers
+	- Paul's lectures
+	- [PLCs](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/plcs-programmable-logic-controllers-guide?srsltid=AfmBOorQsUtdnJ86QMijhVPL3xFx0JQUh6DmrR5gm3qHI8o_XHctF-7r)
 - [E series numbers](https://en.wikipedia.org/wiki/E_series_of_preferred_numbers)
 - [Burden voltage](https://en.wikipedia.org/wiki/Multimeter#Burden_voltage)
 - Different packages e.g. [QFN](https://en.wikipedia.org/wiki/Flat_no-leads_package), [QFP](https://en.wikipedia.org/wiki/Quad_flat_package)
@@ -11,3 +18,13 @@
 - Connectors
 - Linear Diode ICs
 - Switches
+- Figure out differential configuration for Onboarding
+	- [(PDF) Op-Amps for Everyone]("E:\logseq\assets\op_amps_everyone.pdf")
+- Op-Amps
+- [Slackware](http://www.slackware.com/index.html), [the point?](https://www.reddit.com/r/linux/comments/9a7dcx/the_point_of_using_slackware/)
+- [Swift](https://www.swift.org/)
+- [PIC](https://www.microchip.com/en-us/product/pic18f452)
+- [Modelio](https://github.com/ModelioOpenSource/Modelio)
+- [GNU Octave](https://octave.org/)
+- [eFMI](https://www.efmi-standard.org/tools/)
+- Paul's teacher's [website](http://gswce.net/)

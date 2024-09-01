@@ -2,4 +2,5 @@
 - Adding Third-party models [link](https://www.analog.com/en/resources/media-center/videos/5579239882001.html)
 - [r/PCB](https://www.reddit.com/r/PrintedCircuitBoard/wiki/spice/)
 - [r/AskElectronics](https://old.reddit.com/r/AskElectronics/wiki/index)
--
+- [(PDF) ROHM - How to Use LTspice Models](../assets/how_to_use_ltspice_models_an-e.pdf)
+	- [link](https://fscdn.rohm.com/en/products/databook/applinote/common/how_to_use_ltspice_models_an-e.pdf)
