@@ -87,3 +87,10 @@ title:: c-notes
 - ## Function pointers
 	-
 	- [Docs](https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Pointers.html)
+-
+-
+- ## Compiler optimisations
+	- Using `-O` flag with, `-O0`, `-O1`, `-O2`, `-O3` being from no optimisation to max optimisation.
+		- `-O0` is the default.
+	- Use `-Os` to optimise for size and `-Oz` to aggressivley optimise for size.
+	- Using specific keywords like `restrict` or `inline` can also help the compiler figure out how to optimise.
