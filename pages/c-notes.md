@@ -94,3 +94,9 @@ title:: c-notes
 		- `-O0` is the default.
 	- Use `-Os` to optimise for size and `-Oz` to aggressivley optimise for size.
 	- Using specific keywords like `restrict` or `inline` can also help the compiler figure out how to optimise.
+-
+- ## Macros
+	- Act as code inline substitutions for the specified code.
+	- Faster but no type checking, and can lead to weird behaviour for more complex stuff.
+	- [Source](https://en.wikibooks.org/wiki/C_Programming/Preprocessor_directives_and_macros)
+	- [Examples](https://stackoverflow.com/questions/9104568/macro-vs-function-in-c)
