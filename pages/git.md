@@ -60,6 +60,9 @@
 - ## Forcing a push
 	- You may need to force a push to finish your pending business if you went back to a previous commit, made changes, and want the new commit to be the most recent commit. Maybe you're 100% sure the local repo is the one that should be on the remote. Then you can do `git push --force` to tell `git` that you don't care about its errors and that you are unhinged. A more safe option would be instead of `--force`, to use `--force-with-lease` which will not overwrite any new commits to the branch. There are very little cases where forcing a push should be done.
 -
+- ## Forcing a pull
+	- There are some cases where local changes were made that prevent pulling from the repo. If that happens and pulling is for sure necessary, there are ways of getting around that. Firstly, do `git fetch` to get the latest version of the repo, but without merging it locally (pulling does a fetch, then a merge). Then do `git reset --hard` to reset the local main branch to point to the most recent fetch. Then do `git pull` to actually get the new files it's pointing to.
+-
 - ## Deleting files on repo only
 	- Useful to do this when a new `.gitignore` is added and the repo needs to be refreshed to remove the necessary files. First remove the cached files with `git rm -r --cached .`. Then add, commit (with a message saying you removed the files), and push normally.
 -

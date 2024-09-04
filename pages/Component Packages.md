@@ -11,7 +11,7 @@
 	- **BGA** : ball grid array
 	- [Source](https://en.wikipedia.org/wiki/Semiconductor_package)
 -
-- ## SMDs
+- ## SMD Resistors/Capacitors
 	- |SMD Package Type| Dimensions (mm) | Dimensions (inches) |
 	  | 2920 | 7.4 x 5.1 | 0.29 x 0.20 |
 	  | 2512 | 6.3 x 3.2 | 0.25 x 0.125 |
@@ -26,4 +26,20 @@
 	  | 0402 | 1.0 x 0.5 | 0.04 x 0.02 |
 	  | 0201 | 0.6 x 0.3 | 0.02 x 0.01 |
 	  | 01005 | 0.4 x 0.2 | 0.016 x 0.008 |
+- [Source](https://www.zaxis.net/smd-package-types-sizes/)
 -
+- ## SMD Tantalum Capacitors
+	- |SMD Package Type| Dimensions (mm)|
+	  |Size A| 3.2 x 1.6 x 1.6 |
+	  |Size B| 3.5 x 2.8 x 1.9 |
+	  |Size C| 6.0 x 3.2 x 2.2|
+	  |Size D| 7.3 x 4.3 x 2.4 |
+	  |Size E| 7.3 x 4.3 x 4.1|
+	- [Source](https://www.electronics-notes.com/articles/electronic_components/surface-mount-technology-smd-smt/packages.php)
+-
+- ## SMD Transistors
+	- |SMD Package Type| Size (mm) |
+	  |SOT-23 |2.9 x 2.4 x 1.1 |
+	  |SOT-323| 2.1 x 2.1 x 0.9 |
+	  |SOT-523| 1.6 x 1.6 x 0.7 |
+	- [Source](https://www.zaxis.net/smd-package-types-sizes/)
