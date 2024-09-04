@@ -1,6 +1,6 @@
 - Electric Speed Control
 - Use [[PWM]] to drive Brushless [[Motors]].
-- They are usually 6 n-channel Power MOSFET [[Transistors]] (2 for each phase in a 3-phase circuit).
+- They are usually 6 n-channel Power [[MOSFETs]] (2 for each phase in a 3-phase circuit).
 - Using PWM, the controller is connected to the Gate terminal of the transistors, and switches between them accordingly to create torque in a motor.
 - H-Bridge is 4 MOSFETs.
 - Half Bridge is 6 MOSFETs for the different phases.

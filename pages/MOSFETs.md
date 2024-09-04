@@ -1,0 +1,24 @@
+## MOSFET
+	- Metal Oxide Semiconductor Field Effect [[Transistors]]
+	- No current flows into the gate.
+	- Voltage controlled resistor/switch.
+	- Gait, Drain, and Source.
+	- p-channel (pMOS) and n-channel (nMOS).
+	- n-channel can typically carry more current than p-channel, so they are preferred when switching heavy loads.
+		- Therefore they are used in [[High/Low Side switching]]
+	- Two types,
+		- Depletion Type: V_{GS} required to switch the device off, i.e. a normally closed switch
+		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
+	-
+	- ### Common MOSFET Symbols
+	- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
+	-
+	- ### Depletion Mode
+	- Normally Closed/On, conducts at V_{GS} = 0.
+	- NMOS: -V_{GS} will turn it off.
+	- PMOS: +V_{GS} will turn it off.
+	-
+	- ### Enhancement Mode
+	- Normally Open/Off, does not conduct at V_{GS} = 0.
+	- NMOS: V_{GS} > V_{TH}, will turn it on.
+	- PMOS: V_{GS} < V_{TH}, will turn it on.
