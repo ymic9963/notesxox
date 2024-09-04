@@ -13,7 +13,6 @@
 	- [PLCs](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/plcs-programmable-logic-controllers-guide?srsltid=AfmBOorQsUtdnJ86QMijhVPL3xFx0JQUh6DmrR5gm3qHI8o_XHctF-7r)
 - [E series numbers](https://en.wikipedia.org/wiki/E_series_of_preferred_numbers)
 - [Burden voltage](https://en.wikipedia.org/wiki/Multimeter#Burden_voltage)
-- Different packages e.g. [QFN](https://en.wikipedia.org/wiki/Flat_no-leads_package), [QFP](https://en.wikipedia.org/wiki/Quad_flat_package)
 - MOSFETS [here](https://www.circuitbread.com/tutorials/how-to-read-a-mosfet-symbol) [here](https://www.ntchip.com/electronics-news/what-is-nmos-transistor) also [this](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide) and [this](http://cdn.sparkfun.com/tutorialimages/BD-LogicLevelConverter/an97055.pdf)
 - Connectors
 - Linear Diode ICs
