@@ -21,6 +21,8 @@
 	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
 	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
 	- [noice.nvim](https://github.com/folke/noice.nvim)
+	- nvim-navic
+	- coloswat.ch/vim and vim-rnb or vim-template
 -
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.
