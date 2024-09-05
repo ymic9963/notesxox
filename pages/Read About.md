@@ -7,7 +7,7 @@
 - [How to design precision RTD circuits](https://www.ti.com/document-viewer/lit/html/SSZT510)
 	- [also here](https://www.analog.com/en/resources/analog-dialogue/articles/afe-design-considerations-rtd-ratiometric.html)
 - BMS
-- Different motor types in [[Motors]] page
+- [AC Motors](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/ac-motors-guide)
 - Research control systems
 	- email lecturers
 	- Paul's lectures

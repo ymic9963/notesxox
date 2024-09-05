@@ -66,8 +66,25 @@
 		- Angle of rotation is limited to 180 degrees
 		- Receive a PWM control signal that represents the output position.
 	-
+	- ### Vibration Motor
+		- Also called an Eccentric Rotating Mass (ERM) vibration motor.
+		- Non-symmetric mass attached to the shaft.
+	-
 	- ### Stepper Motors
-		-
+		- Multiple toothed electromagnets are around a central gear.
+		- The magnets are turned on or off to align the gear with the teeth at that electromagnet.
+		- Each rotation to the next sequential electromagnet is called a step.
+		- Comes in two varieties,
+			- Unipolar,
+				- Two sets of coils.
+				- Coils are centre tapped and therefore a lot of wires (5, 6, or 8 usually).
+				- Simpler electronics because they don't have to reverse the direction of current in the coils.
+				- Centre tap only energises half of each coil, so they have less torque than the bipolar variety.
+			- Bipolar,
+				- Two sets of coils.
+				- Usually 4 or 8 wires.
+				- Steps are achieved by changing the direction of current within those coils.
+				-
 -
 -
 - ## Sources
@@ -77,5 +94,6 @@
 	- [What are Brushless DC Motors](https://www.renesas.com/us/en/support/engineer-school/brushless-dc-motor-01-overview)
 	- [Brushless Motor - How they work](https://www.youtube.com/watch?v=yiD5nCfmbV0)
 	- [How Brushless DC Motor Works?](https://howtomechatronics.com/how-it-works/how-brushless-motor-and-esc-work/)
+	- [Understanding ERM vibration motor characteristics](https://www.precisionmicrodrives.com/ab-004)
 	- [What's the Difference Between DC, Servo & Stepper Motors?](https://thepihut.com/blogs/raspberry-pi-tutorials/whats-the-difference-between-dc-servo-amp-stepper-motors)
 	-
