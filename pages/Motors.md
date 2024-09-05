@@ -4,8 +4,9 @@
 	- Uses attraction and repelling properties to create motion.
 	- Has a permanent magnet and an electromagnet.
 	- Definitions,
-		- Stator = magnets around the edge of the motor
-		- Rotor/Armature = thing that spins inside
+		- **Stator** = magnets around the edge of the motor
+		- **Rotor** = thing that spins inside
+		- **Armature** = the winding
 -
 - ## DC Motors
 	- ### Types
@@ -15,6 +16,7 @@
 		- Series DC Motor
 		- Servo Motor
 		- Vibrating Motor
+		- Stepper Motor
 		-
 	- ### (Brushed) DC Motor
 		- First motor design!
@@ -46,6 +48,26 @@
 			- Can be controlled with feedback mechanisms to deliver precise torque and speed.
 				- This in turn reduces wasting energy of unnecessary usage.
 			- Lower noise and higher durability.
+	-
+	- ### Shunt DC Motor
+		- Variety of brushed motor that has field windings connected in parallel (shunt) with the armature.
+			- Have a low current because of that
+		- Used for applications that require a constant torque.
+	-
+	- ### Series DC Motor
+		- Like the shunt motor, but the field windings are connected in series instead.
+			- Entire armature current passes to the winding, creating much faster speeds.
+		- Can't regulate the speed because the supply voltage can't be adjusted.
+		- Good for applications that require high starting torque.
+	-
+	- ### Servo Motor
+		- Usually contain a DC motor, a control circuit, and gears (?).
+		- Used in applications where accuracy is required.
+		- Angle of rotation is limited to 180 degrees
+		- Receive a PWM control signal that represents the output position.
+	-
+	- ### Stepper Motors
+		-
 -
 -
 - ## Sources
@@ -55,3 +77,5 @@
 	- [What are Brushless DC Motors](https://www.renesas.com/us/en/support/engineer-school/brushless-dc-motor-01-overview)
 	- [Brushless Motor - How they work](https://www.youtube.com/watch?v=yiD5nCfmbV0)
 	- [How Brushless DC Motor Works?](https://howtomechatronics.com/how-it-works/how-brushless-motor-and-esc-work/)
+	- [What's the Difference Between DC, Servo & Stepper Motors?](https://thepihut.com/blogs/raspberry-pi-tutorials/whats-the-difference-between-dc-servo-amp-stepper-motors)
+	-

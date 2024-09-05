@@ -5,7 +5,7 @@
 	- Gait, Drain, and Source.
 	- p-channel (pMOS) and n-channel (nMOS).
 	- n-channel can typically carry more current than p-channel, so they are preferred when switching heavy loads.
-		- Therefore they are used in [[High/Low Side switching]]
+		- Therefore they are used in [[High or Low Side switching]]
 	- Two types,
 		- Depletion Type: V_{GS} required to switch the device off, i.e. a normally closed switch
 		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
