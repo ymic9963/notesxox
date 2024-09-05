@@ -1,0 +1,5 @@
+- Opposition to current flow from a component due to its inductance ([[Inductors]]) and capacitance ([[Capacitors]]).
+- High reactance leads to smaller currents.
+- Dependant on frequency of the current.
+- Ideal [[Resistors]]
+-
