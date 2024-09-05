@@ -39,3 +39,6 @@
 	- `Arrow keys` to navigate schematic view
 	- `CTRL + Arrow keys` to move faster
 	- `SHFT + Arrow keys` to scroll
+-
+- ## Other features
+	- [[Auto-BOM Notes]]
