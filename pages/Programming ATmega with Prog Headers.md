@@ -3,9 +3,19 @@
 	- Can use either the 6-pin or 10-pin header.
 		- 6-pin just removes the GND/NC connections in the 10-pin.
 	- For any driver issues, install `zadig` and install the `libusb-win32` drivers.
+	- Can use `AVRDUDESS` or `avrdude` to program with `USBasp`.
 -
 - ## How to Program
-	- Use `AVRDUDESS` or `avrdude` to program with `USBasp`.
+	- Find the programming header, should either be a 6-pin or 10-pin SPI header.
+	- Connect USBasp to the PC and to the programming header.
+	- Open `AVRDUDESS`.
+	- Set the `Bit clock` to `32 kHz` from the dropdown list, and press `Detect` at the top right of the window.
+	- The chip model should now be outputted in the black terminal window at the bottom.
+	- Now click where it says `Fuse settings` and it should open up the browser to an AVR Fuse Calculator webpage.
+	- Choose the AVR part name from the dropdown list.
+	- Under `F`
+	-
+- ## Other guide
 	- Detect the chip.
 		- If not detected, set the bit clock initially 32 kHz bit clock or to a frequency that detects the chip.
 	- Find the fuse values using the website to change the settings and use the external oscillator.

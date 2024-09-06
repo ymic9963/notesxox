@@ -11,6 +11,7 @@
 	- At $$f = 0$$, $$X_{C} = \infty $$ and it behaves like an open circuit.
 	- At $$f = \infty  $$, $$X_{C} = 0$$ and it behaves like a short circuit.
 	-
+	-
 -
 - ### Sources
 	- [What is Electrical Reactance?](https://www.ebom.com/what-is-electrical-reactance/)
