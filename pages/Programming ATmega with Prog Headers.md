@@ -4,6 +4,9 @@
 		- 6-pin just removes the GND/NC connections in the 10-pin.
 	- For any driver issues, install `zadig` and install the `libusb-win32` drivers.
 	- Can use `AVRDUDESS` or `avrdude` to program with `USBasp`.
+	- Bootloader is located in,
+		- `C:\Users\USER\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.6\bootloaders\atmega`
+		- Choose the correct bootloader for the chip, e.g. `ATmega328P` is the file named `ATmegaBOOT_168_atmega328_pro_8MHz.hex`.
 -
 - ## How to Program
 	- Find the programming header, should either be a 6-pin or 10-pin SPI header.
@@ -12,8 +15,13 @@
 	- Set the `Bit clock` to `32 kHz` from the dropdown list, and press `Detect` at the top right of the window.
 	- The chip model should now be outputted in the black terminal window at the bottom.
 	- Now click where it says `Fuse settings` and it should open up the browser to an AVR Fuse Calculator webpage.
-	- Choose the AVR part name from the dropdown list.
-	- Under `F`
+	- Choose the AVR part name from the dropdown list. Newer chips like the `ATmega328PB` are not listed, but choosing their older versions called `ATmega328P` also works.
+	- Under `Feature configuration`, uncheck the `Divide clock by 8 internally` box, and use the first dropdown to select an External Full Swing oscillator that is similar to the default one.
+		- e.g. for the ATmega328P the default is `Int. RC Osc. 8 MHz; Start-up time PWRDWN/RESET: 6 CK/14 CK + 65 ms;  [CKSEL=0010 SUT=10]; default value`.
+		- Therefore a similar one would be `Ext. Full-swing Crystal; Start-up time PWRDWN/RESET: 16K CK /14 CK + 65 ms; [CKSEL=0111 SUT=11]`.
+		-
+	-
+		-
 	-
 - ## Other guide
 	- Detect the chip.
@@ -24,4 +32,12 @@
 	- Detect the chip again at a higher bit clock frequency and it should be detected ok.
 	- Compile the code using `arduino-cli` or the IDE and find the `.hex` file.
 	- Use that file to program the microcontroller.
+	-
+- ## Known Issues
+	- `USBasp` has driver issues and `AVRDUDESS` can't program it or Windows doesn't recognise it correctly.
+		- **SOLUTION:** Use `zadig` and go to `Options -> List All Devices`, select USBasp from the dropdown list. Different PCs need different drivers but the ones confirmed to work were `libusb-win32 (v1.4.0.0)` and `libusbK (v3.1.0.0)`. The driver that was actually correctly installed should appear on the left dialogue box upon re-opening the program to refresh the list.
+	- Arduino IDE does not recognise the ATmega and therefore refuses to generate the hex file for flashing.
+		- **SOLUTION:** Download the `arduino-cli` and copy it to the sketch directory where the `.ino` is saved. Execute `arduino-cli booard listall` to list all of the compiler-compatible boards. The board list is used to figure out what chip to compile for. For example, the board name `arduino:avr:pro` is for the Arduino Pro Mini which uses an `ATmega328P`. Once the board name is figured out use  `.\arduino-cli.exe compile -b <BOARDNAME> . --build-path "./build"` to generate the hex file under a new folder called `/build`.
+	- When using a USB to flash a board (usually Arduino boards), the Arduino IDE would only be able to upload/flash once or not at all,
+		- **SOLUTION:** Use `AVRDUDESS` to set the fuses for an external oscillator. Could also
 	-
