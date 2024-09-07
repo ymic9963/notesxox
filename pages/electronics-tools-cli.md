@@ -32,8 +32,8 @@
 		- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
 	- Have a setting with and without curve fitting
 	- Add ways to change the input/output units
-	- Add --help or -h AND --version
-	- Add text file output
+	- DONE Add --help or -h AND --version
+	- DONE Add text file output
 		- name should be twc-output-DATE AND TIME.txt
 		- ability to change the directory
 		- ability to change the output file name
@@ -45,10 +45,42 @@
 		- DONE add --help/-h mention default units
 		- DONE --version
 		- coverage? tests?
-		- output file
-			- add technicalities to --help
-	- default standard ipc-2152
 	-
+	- for rigid PCBs!!!!
+	- defaults
+		- use ipc-2152 since it's the newest
+		- default inputs with no options
+			- current and trace thickness (copper weight)
+			- 10 temp rise
+			- 62 mils pcb thickness
+			- no copper plane
+	- standards,
+		- ipc 2152
+			- inputs,
+				- current
+				- rise
+				- copper weight
+				- pcb thickness
+				- copper plane
+				- plane area
+				- plane distance
+			- outputs,
+				- correction factors
+				- universal width
+				- revised width
+				- V/I/P drops
+		- ipc 2221
+			- inputs
+				- current
+				- copper weight
+				- rise
+				- ambient
+				- length
+			- outputs,
+				- width
+				- V/I/P drops for external/internal
+			-
+		-
 -
 -
 - ## VECC
