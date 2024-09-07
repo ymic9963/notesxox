@@ -72,13 +72,13 @@
 		- ipc 2221
 			- inputs
 				- current
-				- copper weight
 				- rise
+				- copper weight
 				- ambient
 				- length
 			- outputs,
 				- width
-				- V/I/P drops for external/internal
+				- V/I/P drops for external/interna
 			-
 		-
 -
