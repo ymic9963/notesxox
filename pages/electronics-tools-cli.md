@@ -39,13 +39,18 @@
 		- ability to change the output file name
 	- DONE Add ability to change resistivity and list below in a "Notes" section the constants used
 	- DONE Add a trace temperature note
-	- PORTABLE VERSION:
+	- DONE PORTABLE VERSION:
+		- no need, just use `strcmp()`
 		- add a portable version with `getopt()` to comply with the [C POSIX library](https://en.wikipedia.org/wiki/C_POSIX_library)
 		- DONE add --help/-h mention default units
 		- DONE --version
 		- coverage? tests?
 		- output file
 			- add technicalities to --help
+	- default standard ipc-2152
+	-
+-
+-
 - ## VECC
 	- Resources,
 		- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
