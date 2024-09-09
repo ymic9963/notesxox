@@ -3,6 +3,7 @@
 - Dependant on frequency of the current.
 - Ideal [[Resistors]] don't have any reactance.
 - Equation for total reactance, $$X = X_{L} + X_{C}$$ in [$$\Omega$$].
+	- Reactance in series get added together.
 -
 - ## Capacitive Reactance
 	- Definitions,
