@@ -47,6 +47,7 @@
 -
 - ## Uses
 	- [[Decoupling and Bulk Capacitors]]
+	- [[Capacitive Voltage Divider]]
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance (ESR).
