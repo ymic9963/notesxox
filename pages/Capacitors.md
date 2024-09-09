@@ -48,6 +48,7 @@
 - ## Uses
 	- [[Decoupling and Bulk Capacitors]]
 	- [[Capacitive Voltage Divider]]
+	- [[RC Circuits]]
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance (ESR).
@@ -80,6 +81,8 @@
 		- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
 		- [Understanding ESR and ESL in Capacitors](https://circuitdigest.com/tutorial/understanding-esr-and-esl-in-capacitors)
 		- [Capacitors 3](https://www.electronics-tutorials.ws/capacitor/cap_3.html)
+-
+-
 -
 - ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 	- Values of 10 uF, 1 uF, and 0.1 uF.

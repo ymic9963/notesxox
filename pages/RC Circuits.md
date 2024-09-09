@@ -1,0 +1,18 @@
+- Time constant T or $$\tau = RC$$, is  the time delay which represents the time response of the circuit when an input step signal is applied at the input.
+- ## Charging
+	- Capacitor voltage, $$V_{C} = V_{S} (1 - e^{-t/RC})$$.
+		- Variable $$t = $$ the time input of the equation, i.e. 0.5T, 2T, etc.
+	- 1T is the $$0.63V_{s}$$ voltage point or when the capacitor charges up to 63%.
+	- 4T point is called the Transient Period.
+	- 5T the capacitor is said to be fully charged.
+		- Also called the Steady State Period.
+	- [Source](https://www.electronics-tutorials.ws/rc/rc_1.html)
+	-
+- ## Discharging
+	- Capacitor voltage, $$V_{C} = V_{S} \times e^{-t/RC}$$.
+	- At 1T the capacitor has dropped 63% of its initial value, meaning it has 37% of its final value.
+	- [Source](https://www.electronics-tutorials.ws/rc/rc_2.html)
+-
+- ## Waveforms
+	- 5T Square Wave,
+		-
