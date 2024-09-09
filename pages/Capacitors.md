@@ -2,15 +2,38 @@
 	- Charge, $$Q = C \times V$$.
 	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
 		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
+	- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
 -
 - ## Description
+	- Has [[Reactance]] to oppose the current flow.
 	- Electrolytic capacitors are DC only and polarized.
 	- Non-polarized capacitors are AC capacitors.
 	- Passive.
 	- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
 		- Insulating material could be paper, mica, ceramic, plastic or liquid.
-	- Charging Current flows until the voltage across the plates is equal to the applied voltage.
-	- Block DC and pass AC.
+	- Charging current flows until the voltage across the plates is equal to the applied voltage.
+		- strength of charging current is at max when cap plates are fully discharged,
+		- not linear charging.
+	- Driven by DC,
+		- +ve charge on one side and -ve charge on the other side.
+		- when the voltage across the capacitor is equal to the source voltage, due to the accumulated charge's electric field, the current is 0.
+		- acts like a temporary storage device.
+	- Driven by AC,
+		- will only accumulate a limited amount of charge before the voltage changes polarity and it discharges,
+		- the higher the frequency, the less charge will accumulate and the smaller the current opposition.
+	- In parallel,
+		- all have their capacitances added due to each one adding more plate area to the circuit.
+	- In series,
+		- all have the same current flowing through them,
+		- therefore each capacitor has the same charge on it regardless of capacitance,
+		- total capacitance is the sum of $$\frac{1}{C_{n}}$$.
+	- Voltage across the capacitor is at its max when the current going through it is zero,
+		- and vice versa.
+	- Current lags the Voltage by 90 degrees.
+	- ### Sources
+		- [Electrical reactance](https://en.wikipedia.org/wiki/Electrical_reactance)
+		- [Capacitors 1](https://www.electronics-tutorials.ws/capacitor/cap_1.html)
+		- [Capacitors 8](https://www.electronics-tutorials.ws/capacitor/cap_8.html)
 -
 - ## Types
 	- Multi-Layer Ceramic Capacitors
@@ -55,6 +78,7 @@
 	- ### Sources
 		- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
 		- [Understanding ESR and ESL in Capacitors](https://circuitdigest.com/tutorial/understanding-esr-and-esl-in-capacitors)
+		- [Capacitors 3](https://www.electronics-tutorials.ws/capacitor/cap_3.html)
 -
 - ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 	- Values of 10 uF, 1 uF, and 0.1 uF.

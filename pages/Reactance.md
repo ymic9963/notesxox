@@ -15,3 +15,4 @@
 -
 - ### Sources
 	- [What is Electrical Reactance?](https://www.ebom.com/what-is-electrical-reactance/)
+	- [Electrical Reactance](https://en.wikipedia.org/wiki/Electrical_reactance)
