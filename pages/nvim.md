@@ -23,6 +23,9 @@
 	- [noice.nvim](https://github.com/folke/noice.nvim)
 	- nvim-navic
 	- coloswat.ch/vim and vim-rnb or vim-template
+	- [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
+		- use it with own colorscheme??
+		- tokyonight uses it
 -
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.

@@ -41,7 +41,7 @@ title:: c-notes
 - ## Keywords
 	- ### `restrict`
 		- Tells the compiler that for the lifetime of the declared pointer,no other pointer will be used to access the object it points to.
-			- Limits the effects of [pointer aliasing (?)](https://www.intel.com/content/www/us/en/developer/articles/technical/pointer-aliasing-and-vectorization.html)
+			- Limits the effects of [pointer](https://www.intel.com/content/www/us/en/developer/articles/technical/pointer-aliasing-and-vectorization.html) [aliasing](https://stackoverflow.com/questions/98650/what-is-the-strict-aliasing-rule?noredirect=1&lq=1) (?)
 			- [Source](https://en.wikipedia.org/wiki/Restrict)
 			- [Examples](https://stackoverflow.com/questions/745870/realistic-usage-of-the-c99-restrict-keyword)
 	- ### `inline`
@@ -85,7 +85,8 @@ title:: c-notes
 	- [Source](https://stackoverflow.com/questions/2735587/in-a-c-function-declaration-what-does-as-the-last-parameter-do)
 -
 - ## Function pointers
-	-
+	- [Guru99](https://www.guru99.com/c-function-pointers.html)
+		- Really good guide
 	- [Docs](https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Pointers.html)
 -
 -
