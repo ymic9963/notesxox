@@ -22,6 +22,7 @@
 		- Does not charge fully,
 		- Looks more like a triangle.
 	- [Source](https://www.electronics-tutorials.ws/rc/rc_3.html)
+-
 - ## RC Integrator
 	- Integrator is a type of Low Pass filter.
 	- First R and then C.

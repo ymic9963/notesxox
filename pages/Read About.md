@@ -7,6 +7,9 @@
 - [How to design precision RTD circuits](https://www.ti.com/document-viewer/lit/html/SSZT510)
 	- [also here](https://www.analog.com/en/resources/analog-dialogue/articles/afe-design-considerations-rtd-ratiometric.html)
 - BMS
+- BJTs
+- [Reducing Ringing Through PCB Layout Techniques](https://www.ti.com/lit/an/slpa005/slpa005.pdf?ts=1680953221278)
+- Read this for ringing in [microstrips](https://www.bluetoad.com/publication/?i=32737&article_id=333593&view=articleBrowser). (?)
 - [AC Motors](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/ac-motors-guide)
 - Research control systems
 	- email lecturers
