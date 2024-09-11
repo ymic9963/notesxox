@@ -1,0 +1,41 @@
+- Impedance matching ensures efficient and accurate signal transmission between different components.
+	- Max power transfer, minimal signal reflections (ringing), preserved signal integrity.
+- Refers to the technique of of adjusting the impedance of a transmission line to match the impedance of the source or load.
+- At high freq. traces act more as components, with different characteristics at different points.
+- Use an electronics tool to find the correct trace properties for impedance matching.
+	- [JLCPCB tool](https://jlcpcb.com/pcb-impedance-calculator/)
+	- [Si9000](https://www.polarinstruments.com/products/si/Si9000.html)
+- Manufacturers have preset impedance values, e.g. USB: differential 90 Ohms.
+- Impedance-controlled lines must have a reference layer, typically using adjacent ground or power layers as reference,
+	- The purpose of the reference layer is to provide a return path for the signal and act as electromagnetic shielding. Thus, the reference layer must be poured with solid copper.
+-
+- ## Design Considerations
+	- Impedance of the traces depend on,
+		- **Width** of the copper traces.
+			- Inversely proportional , narrow line = high Z.
+		- **Thickness** of the copper traces.
+			- Inversely proportional , thin copper = high Z.
+		- **Dielectric constant**,
+			- Inversely proportional , low diel. const. = high Z.
+		- **Dielectric layer thickness**,
+			- Directly proportional, thicker the diel. layer = high Z
+		- **Solder mask thickness**,
+			- Inversely proportional , thick mask = high Z.
+		- **Line spacing**,
+			- Directly proportional, large spacing = high Z.
+-
+- ## Impedance Line Type (Outer Layer)
+	- Single-ended,
+		- Standalone trace.
+	- Differential pair,
+		- Two parallel traces of equal length.
+	- Coplanar, Single-ended,
+		- One trace surrounded by a copper plane with via fencing.
+	- Coplanar, Differential pair,
+		- A differential pair surrounded by a copper plane with via fencing.
+		-
+-
+- ### Sources
+	- [PCB Directory](https://www.pcbdirectory.com/community/what-is-impedance-matching-in-pcbs)
+	- [Circuit Digest](https://circuitdigest.com/article/understanding-impedance-matching-in-pcb-design-with-example-and-calculation)
+	- [JLCPCB](https://jlcpcb.com/blog/understanding-impedance-matching-for-high-speed-pcb-designs)

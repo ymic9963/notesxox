@@ -9,6 +9,7 @@
 	- In short traces, ringing is caused by [[Parasitic Components]].
 		- A sudden change in the input causes these components to resonate at their characteristic frequency domain.
 	- In long traces, ringing is more likely caused by signal (frequency) reflection due to an impedance mismatch.
+		- Fixed by [[Impedance Matching]].
 		-
 - ## Issues
 	- Can cause increased [[EMI]], which in turn causes noise and interference.
