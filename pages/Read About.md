@@ -1,19 +1,22 @@
 - Notes on what to read about during downtime,
 -
 - DC to AC converter (inverter)
+- [ESD](https://www.google.com/search?q=what+is+ESD&client=firefox-b-d&sca_esv=459ad387ea88bafc&sxsrf=ADLYWIJ4d2c6wYmalp6dNRdpKHKPQO8bsA%3A1725468212578&ei=NI7YZs79IqGfhbIPqqu1gQQ&ved=0ahUKEwjO54b_3amIAxWhT0EAHapVLUAQ4dUDCBA&uact=5&oq=what+is+ESD&gs_lp=Egxnd3Mtd2l6LXNlcnAiC3doYXQgaXMgRVNEMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyCxAAGIAEGJECGIoFMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjXFVD0BVjiEnABeACQAQCYAc8BoAGeCKoBBTkuMS4xuAEDyAEA-AEBmAIMoAL-CMICDhAAGIAEGLADGIYDGIoFwgILEAAYgAQYsAMYogTCAgQQIxgnwgIKECMYgAQYJxiKBcICCxAAGIAEGLEDGIMBwgILEC4YgAQYsQMYgwHCAg4QABiABBixAxiDARiKBcICCBAAGIAEGLEDwgIREC4YgAQYsQMY0QMYgwEYxwHCAgoQABiABBhDGIoFwgINEAAYgAQYQxjJAxiKBcICCxAAGIAEGJIDGIoFmAMAiAYBkAYJkgcFOS4yLjGgB9xh&sclient=gws-wiz-serp)
+- EMI
 - Parallel Resonance Circuit
 - [How to design precision RTD circuits](https://www.ti.com/document-viewer/lit/html/SSZT510)
 	- [also here](https://www.analog.com/en/resources/analog-dialogue/articles/afe-design-considerations-rtd-ratiometric.html)
 - BMS
-- Different motor types in [[Motors]] page
-- High-side/low-side switching [here](https://www.elektormagazine.com/articles/high-side-low-side-switching) [here](https://www.rohm.com/electronics-basics/ipds/high-side-and-low-side-drive)
+- BJTs
+- [Reducing Ringing Through PCB Layout Techniques](https://www.ti.com/lit/an/slpa005/slpa005.pdf?ts=1680953221278)
+- Read this for ringing in [microstrips](https://www.bluetoad.com/publication/?i=32737&article_id=333593&view=articleBrowser). (?)
+- [AC Motors](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/ac-motors-guide)
 - Research control systems
 	- email lecturers
 	- Paul's lectures
 	- [PLCs](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/plcs-programmable-logic-controllers-guide?srsltid=AfmBOorQsUtdnJ86QMijhVPL3xFx0JQUh6DmrR5gm3qHI8o_XHctF-7r)
 - [E series numbers](https://en.wikipedia.org/wiki/E_series_of_preferred_numbers)
 - [Burden voltage](https://en.wikipedia.org/wiki/Multimeter#Burden_voltage)
-- Different packages e.g. [QFN](https://en.wikipedia.org/wiki/Flat_no-leads_package), [QFP](https://en.wikipedia.org/wiki/Quad_flat_package)
 - MOSFETS [here](https://www.circuitbread.com/tutorials/how-to-read-a-mosfet-symbol) [here](https://www.ntchip.com/electronics-news/what-is-nmos-transistor) also [this](https://learn.sparkfun.com/tutorials/bi-directional-logic-level-converter-hookup-guide) and [this](http://cdn.sparkfun.com/tutorialimages/BD-LogicLevelConverter/an97055.pdf)
 - Connectors
 - Linear Diode ICs
@@ -21,10 +24,5 @@
 - Figure out differential configuration for Onboarding
 	- [(PDF) Op-Amps for Everyone]("E:\logseq\assets\op_amps_everyone.pdf")
 - Op-Amps
-- [Slackware](http://www.slackware.com/index.html), [the point?](https://www.reddit.com/r/linux/comments/9a7dcx/the_point_of_using_slackware/)
-- [Swift](https://www.swift.org/)
 - [PIC](https://www.microchip.com/en-us/product/pic18f452)
-- [Modelio](https://github.com/ModelioOpenSource/Modelio)
-- [GNU Octave](https://octave.org/)
-- [eFMI](https://www.efmi-standard.org/tools/)
 - Paul's teacher's [website](http://gswce.net/)

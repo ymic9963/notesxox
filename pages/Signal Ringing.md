@@ -1,0 +1,20 @@
+- Brief oscillation that looks like a ripple on a pond when observed in an oscilloscope.
+	- It is a response to sudden change in the input signal.
+- The time it takes for the ripple to fall within the correct range is called the **settling time**.
+- Sometimes referred to as a [[Voltage Ripple]], but that is more specifically used for power supplies or for DC with unwanted AC components.
+-
+- ## Sources
+	- Source of ringing depends on if the trace is long or short,
+		- A trace is long if the round trip propagation time (to the load and back) is comparable to the signal rise time in the circuit.
+	- In short traces, ringing is caused by [[Parasitic Components]].
+		- A sudden change in the input causes these components to resonate at their characteristic frequency domain.
+	- In long traces, ringing is more likely caused by signal (frequency) reflection due to an impedance mismatch.
+		- Fixed by [[Impedance Matching]].
+		-
+- ## Issues
+	- Can cause increased [[EMI]], which in turn causes noise and interference.
+		- This can radiate across the ground plane
+	- Increased current flow.
+	- Decreased performance due to the lag caused by the settling time.
+-
+- [Source](https://resources.altium.com/p/what-causes-ringing-on-a-pcb-and-how-to-solve-it)

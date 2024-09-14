@@ -11,6 +11,10 @@
 	- [nvim-tree sitter Windows support](https://github.com/nvim-treesitter/nvim-treesitter/wiki/Windows-support)
 	- [nvim-lspconfig Configurations](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
 	- [nvim-lspconfig and nvim-cmp setup](https://vonheikemen.github.io/devlog/tools/setup-nvim-lspconfig-plus-nvim-cmp/)
+	- [NVim Events](https://neovim.io/doc/user/autocmd.html#_5.-events)
+		- Can use lazy.nvim and start plugins based on events, file types, and commands.
+	- [lazy.nvim Examples](https://lazy.folke.io/spec/examples)
+	- [lazy.nvim Plugin Spec](https://lazy.folke.io/spec)
 -
 - ## Plugins to Try
 	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
@@ -30,7 +34,7 @@
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.
 	- Figure out undotree
-	-
+	- [cmp menu appearance](https://github.com/hrsh7th/nvim-cmp/wiki/Menu-Appearance)
 - ## Key Combos
 	- `f(` :: find first bracket
 	- `vi(` :: select inside bracket
@@ -64,4 +68,7 @@
 	- `:tabn` :: New tab
 	- `:sp/vs` :: Split windows horizontally/vertically
 	- `:.,+NUMs/foo/bar/gc` :: Replace `foo` with `bar` from the current line up to `NUM`; `g` is global (unecessary?) and `c` is to confirm each replacement. ([Source](https://linuxize.com/post/vim-find-replace/))
+	- To check startup time,
+		- Do `nvim FILE --startuptime ./log.txt`
+		- Use vim-startuptime and do inside vim `:StartupTime --input-file log.txt`
 	-
