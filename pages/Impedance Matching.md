@@ -2,6 +2,7 @@
 	- Max power transfer, minimal signal reflections (ringing), preserved signal integrity.
 - Refers to the technique of of adjusting the impedance of a transmission line to match the impedance of the source or load.
 - At high freq. traces act more as components, with different characteristics at different points.
+	- IPC defines a high-speed signal as one when the rise and fall time of a signal is fast enough that the signal can change from one logic state to the other in less time than it takes for it to travel the length of the conductor and back.
 - Use an electronics tool to find the correct trace properties for impedance matching.
 	- [JLCPCB tool](https://jlcpcb.com/pcb-impedance-calculator/)
 	- [Si9000](https://www.polarinstruments.com/products/si/Si9000.html)
@@ -39,3 +40,6 @@
 	- [PCB Directory](https://www.pcbdirectory.com/community/what-is-impedance-matching-in-pcbs)
 	- [Circuit Digest](https://circuitdigest.com/article/understanding-impedance-matching-in-pcb-design-with-example-and-calculation)
 	- [JLCPCB](https://jlcpcb.com/blog/understanding-impedance-matching-for-high-speed-pcb-designs)
+	- [CampTech II](https://camptechii.com/the-importance-of-impedance-control-in-pcb-design-and-how-to-avoid-signal-integrity-problems/)
+	- [Cadence](https://resources.pcb.cadence.com/blog/2024-determining-the-impedance-of-a-circuit-and-how-it-affects-your-pcb)
+	- [Causes of ringing in a PCB](https://electronics.stackexchange.com/questions/152030/causes-of-ringing-in-a-pcb)

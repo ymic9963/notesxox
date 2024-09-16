@@ -3,6 +3,8 @@
 	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
 		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
 	- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
+	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage.
+		- [Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)
 -
 - ## Description
 	- Has [[Reactance]] to oppose the current flow.
@@ -52,10 +54,19 @@
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance (ESR).
-		- ![image.png](../assets/image_1724345105828_0.png)
+		- ![image.png](../assets/image_1726477296138_0.png)
 			- Generally, larger cap => larger ESL and ESR.
+			- Leak R is the resistance of the dielectric because it's not a perfect inductor.
+				- Sometimes ignored.
+				- [Source](https://resources.pcb.cadence.com/blog/2019-capacitor-self-resonant-frequency-and-signal-integrity)
 	- ###  [[ESL]]
 	- ###  [[ESR]]
+	- At the boundary between its Capacitive and Inductive behaviour, the capacitor forms an LC resonance circuit with itself (self-resonance).
+		- Before this point, it behaves as a capacitor, and after it starts behaving like an inductor which resists AC current.
+	- The Q factor is a ratio of $$\frac{X_{C}}{ESR}$$, and it reaches a minimum at this point.
+	- For optimal performance, operations should remain below this frequency.
+	- [Source](https://blog.knowlescapacitors.com/blog/role-of-resonant-capacitors-in-power-electronics)
+-
 -
 - ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 	- Values of 10 uF, 1 uF, and 0.1 uF.
