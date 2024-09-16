@@ -66,7 +66,7 @@
 - # Ćuk SMPS
 - Type of Buck-Boost converter, has the same output behaviour.
 - Low ripple current.
-- Reduced EMI.
+- Reduced [[EMI]].
 - Main energy storage component is the capacitor.
 - Can operate in **discontinuous voltage mode**, where the voltage across the capacitor drops to zero during the on/off cycle.
 - **Advantage**: continuous currents at the input and output of the converter. **Disadvantage**: high current stress on the switch

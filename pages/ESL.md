@@ -15,7 +15,7 @@
 - ## Measuring ESL of a Capacitor
 	- Examining the Z vs. Freq. plot provided by the capacitor manufacturer,
 	- Using the knee point frequency in the formula below,
-		- Knee point is when ESL and ESR are equal, and therefore X_{C} is almost 0.
+		- Knee point is when ESL and [[ESR]] are equal, and therefore X_{C} is almost 0.
 		- Formula $$f = \frac{1}{2 \pi \sqrt{ESL \times C}}$$.
 -
 -

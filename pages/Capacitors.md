@@ -53,9 +53,9 @@
 	- [[RC Circuits]]
 -
 - ## Ideal Capacitor
-	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance (ESR).
+	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance ([[ESR]]).
 		- ![image.png](../assets/image_1726477296138_0.png)
-			- Generally, larger cap => larger ESL and ESR.
+			- Generally, larger cap => larger ESL and [[ESR]].
 			- Leak R is the resistance of the dielectric because it's not a perfect inductor.
 				- Sometimes ignored.
 				- [Source](https://resources.pcb.cadence.com/blog/2019-capacitor-self-resonant-frequency-and-signal-integrity)

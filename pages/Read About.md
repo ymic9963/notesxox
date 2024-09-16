@@ -3,6 +3,8 @@
 - DC to AC converter (inverter)
 - [ESD](https://www.google.com/search?q=what+is+ESD&client=firefox-b-d&sca_esv=459ad387ea88bafc&sxsrf=ADLYWIJ4d2c6wYmalp6dNRdpKHKPQO8bsA%3A1725468212578&ei=NI7YZs79IqGfhbIPqqu1gQQ&ved=0ahUKEwjO54b_3amIAxWhT0EAHapVLUAQ4dUDCBA&uact=5&oq=what+is+ESD&gs_lp=Egxnd3Mtd2l6LXNlcnAiC3doYXQgaXMgRVNEMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyCxAAGIAEGJECGIoFMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjXFVD0BVjiEnABeACQAQCYAc8BoAGeCKoBBTkuMS4xuAEDyAEA-AEBmAIMoAL-CMICDhAAGIAEGLADGIYDGIoFwgILEAAYgAQYsAMYogTCAgQQIxgnwgIKECMYgAQYJxiKBcICCxAAGIAEGLEDGIMBwgILEC4YgAQYsQMYgwHCAg4QABiABBixAxiDARiKBcICCBAAGIAEGLEDwgIREC4YgAQYsQMY0QMYgwEYxwHCAgoQABiABBhDGIoFwgINEAAYgAQYQxjJAxiKBcICCxAAGIAEGJIDGIoFmAMAiAYBkAYJkgcFOS4yLjGgB9xh&sclient=gws-wiz-serp)
 - EMI
+- LC RLC RL circuits
+	- [LC](https://en.wikipedia.org/wiki/LC_circuit)
 - Parallel Resonance Circuit
 - [How to design precision RTD circuits](https://www.ti.com/document-viewer/lit/html/SSZT510)
 	- [also here](https://www.analog.com/en/resources/analog-dialogue/articles/afe-design-considerations-rtd-ratiometric.html)
