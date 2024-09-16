@@ -83,6 +83,20 @@
 			- Reduce the resonance peaks by adding more capacitance.
 			- Reduce loop inductance, by having capacitors close to power source and pins.
 			- Sculpt impedance profile by using the appropriate capacitor values.
+	- ### Testing this using Signal Chain Explorer
+		- Used as many series LRC shunts as desired,
+		- Capacitor values gotten from the provided [PSpice simulation files by Wurth for their MLCC caps](https://www.we-online.com/en/components/products/pbs/capacitors/multilayer_ceramic_chip_capacitors/mlcc_general_purpose/articles),
+		- Rounded cap. specs used are below (0805),
+			- | Cap. | ESL | ESR | C |
+			  |C_{1}| 416 pH | 3 mOhms | 10 uF |
+			  |C_{2}| 250 pH | 8 mOhms | 1 uF |
+			  |C_{1}| 375 pH | 16 mOhms | 100 nF |
+		- Using 3 different capacitor values,
+			- ![image.png](../assets/image_1726485240791_0.png)
+		- Using the same capacitor values,
+			- ![image.png](../assets/image_1726485293341_0.png)
+		- Inputted the values in the LRC shunts, pressed solve, then "Bode Chart" on the right.
+		- 50 Ohms at V_{S}
 -
 - ## [DC Bias Characteristics of MLCCs](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
 	- As the applied DC voltage increases, the capacitor's effective capacitance decreases.
