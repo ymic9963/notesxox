@@ -1,0 +1,2 @@
+- Impedance is Resistance and [[Reactance]].
+- Impedance is the resistance of a system at a particular frequency.
