@@ -31,7 +31,7 @@
 		- Must be connected to ground.
 	- Low-Z grounding.
 	- Filtering,
-		- Uses capacitors and inductors.
+		- Uses capacitors and [[inductors]].
 		- Can be applied to both input and output signals.
 	- Careful layout design,
 		- Optimal component arrangement.
