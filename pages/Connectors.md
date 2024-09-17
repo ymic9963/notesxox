@@ -1,9 +1,14 @@
-- Shrouded: surrounded for protection
-- Pitch: distance between headers, usually 2.54 mm
+- **Shrouded**: surrounded for protection.
+- **Pitch**: distance between headers, usually 2.54 mm.
+- **Polarized**: usually made to be inserted only one way.
+- **Positions**: Number of headers.
 -
--
-- ## How to find
-- Positions: Number of headers (on Samtek it's the pins per row)
-- Can go on Samtek first
-	- usually Flex-stacking -> IDC -> Pitch IDC
-- Also check Mouser and Farnell.
+- ## Wire2Board
+	- ### IDC Headers
+		- Can use Samtek or Wurth
+			- Positions on Samtek is the pins per row.
+		- On Samtek, Flex-stacking -> IDC -> Pitch IDC.
+		-
+		- Also check Mouser and Farnell.
+	- ### Harwin M22
+		-

@@ -2,14 +2,22 @@
 -
 - DC to AC converter (inverter)
 - [ESD](https://www.google.com/search?q=what+is+ESD&client=firefox-b-d&sca_esv=459ad387ea88bafc&sxsrf=ADLYWIJ4d2c6wYmalp6dNRdpKHKPQO8bsA%3A1725468212578&ei=NI7YZs79IqGfhbIPqqu1gQQ&ved=0ahUKEwjO54b_3amIAxWhT0EAHapVLUAQ4dUDCBA&uact=5&oq=what+is+ESD&gs_lp=Egxnd3Mtd2l6LXNlcnAiC3doYXQgaXMgRVNEMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyCxAAGIAEGJECGIoFMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjXFVD0BVjiEnABeACQAQCYAc8BoAGeCKoBBTkuMS4xuAEDyAEA-AEBmAIMoAL-CMICDhAAGIAEGLADGIYDGIoFwgILEAAYgAQYsAMYogTCAgQQIxgnwgIKECMYgAQYJxiKBcICCxAAGIAEGLEDGIMBwgILEC4YgAQYsQMYgwHCAg4QABiABBixAxiDARiKBcICCBAAGIAEGLEDwgIREC4YgAQYsQMY0QMYgwEYxwHCAgoQABiABBhDGIoFwgINEAAYgAQYQxjJAxiKBcICCxAAGIAEGJIDGIoFmAMAiAYBkAYJkgcFOS4yLjGgB9xh&sclient=gws-wiz-serp)
-- EMI
 - LC RLC RL circuits
 	- [LC](https://en.wikipedia.org/wiki/LC_circuit)
 - Parallel Resonance Circuit
+- [BMS](https://www.monolithicpower.com/en/learning/resources/how-to-design-a-battery-management-system-bms)
+	- [Fuel Gages](https://www.mouser.co.uk/c/semiconductors/power-management-ics/battery-management/?package%20%2F%20case=MSOP-8~~PDIP-18%7C~SO-18~~SOIC-8%7C~SSOP-16~~SSOP-28%7C~TSSOP-14~~TSSOP-8&product=Fuel%20Gauges&rp=semiconductors%2Fpower-management-ics%2Fbattery-management%7C~Package%20%2F%20Case)
+- [Ferrite Beads](https://resources.altium.com/p/how-do-ferrite-beads-work-and-how-do-you-choose-right-one)
+	- [also](https://www.analog.com/en/resources/analog-dialogue/articles/ferrite-beads-demystified.html)
 - [How to design precision RTD circuits](https://www.ti.com/document-viewer/lit/html/SSZT510)
 	- [also here](https://www.analog.com/en/resources/analog-dialogue/articles/afe-design-considerations-rtd-ratiometric.html)
 - BMS
 - BJTs
+- Read,
+	- [PCB Design Techniques to Reduce EMI](../assets/PCB Design Techniques to Reduce EMI.pdf)
+	- [PDN Simulation and Analysis Guide](..\assets\PDN Simulation and Analysis Guide.pdf)
+	- [capacitors_basics_applications](..\assets\capacitors_basics_applications.pdf)
+- [Your PDN Design Guide](https://resources.pcb.cadence.com/blog/2020-your-pdn-design-guide)
 - [Reducing Ringing Through PCB Layout Techniques](https://www.ti.com/lit/an/slpa005/slpa005.pdf?ts=1680953221278)
 - Read this for ringing in [microstrips](https://www.bluetoad.com/publication/?i=32737&article_id=333593&view=articleBrowser). (?)
 - [AC Motors](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/ac-motors-guide)
