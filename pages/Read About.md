@@ -5,6 +5,10 @@
 - LC RLC RL circuits
 	- [LC](https://en.wikipedia.org/wiki/LC_circuit)
 - Parallel Resonance Circuit
+- Diodes
+	- Schottky
+	- Zener
+	- TVS
 - [BMS](https://www.monolithicpower.com/en/learning/resources/how-to-design-a-battery-management-system-bms)
 	- [Fuel Gages](https://www.mouser.co.uk/c/semiconductors/power-management-ics/battery-management/?package%20%2F%20case=MSOP-8~~PDIP-18%7C~SO-18~~SOIC-8%7C~SSOP-16~~SSOP-28%7C~TSSOP-14~~TSSOP-8&product=Fuel%20Gauges&rp=semiconductors%2Fpower-management-ics%2Fbattery-management%7C~Package%20%2F%20Case)
 - [Ferrite Beads](https://resources.altium.com/p/how-do-ferrite-beads-work-and-how-do-you-choose-right-one)

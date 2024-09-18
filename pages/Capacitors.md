@@ -51,6 +51,7 @@
 	- [[Decoupling and Bulk Capacitors]]
 	- [[Capacitive Voltage Divider]]
 	- [[RC Circuits]]
+	- [[EMI]] Filtering Capacitors
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance ([[ESR]]).
