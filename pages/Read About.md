@@ -5,6 +5,7 @@
 - LC RLC RL circuits
 	- [LC](https://en.wikipedia.org/wiki/LC_circuit)
 - Parallel Resonance Circuit
+- Isolator
 - Diodes
 	- Schottky
 	- Zener
