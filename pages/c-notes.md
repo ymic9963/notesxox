@@ -85,10 +85,13 @@ title:: c-notes
 	- [Source](https://stackoverflow.com/questions/2735587/in-a-c-function-declaration-what-does-as-the-last-parameter-do)
 -
 - ## Function pointers
+	- Pass functions as arguments to be used for callback functions.
+	- Have array of function pointers to choose a function based on the index.
+	- Return a function pointer from a function.
+	- Format `void (*function)(void,void)`.
 	- [Guru99](https://www.guru99.com/c-function-pointers.html)
 		- Really good guide
 	- [Docs](https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Pointers.html)
--
 -
 - ## Compiler optimisations
 	- Using `-O` flag with, `-O0`, `-O1`, `-O2`, `-O3` being from no optimisation to max optimisation.

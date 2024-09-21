@@ -26,61 +26,22 @@
 	- Process for calculations is documented
 -
 - ## TWC
-	- Resources,
+	- Trace Width Calculators,
 		- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
 		- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
 		- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
-	- Have a setting with and without curve fitting
-	- Add ways to change the input/output units
-	- DONE Add --help or -h AND --version
-	- DONE Add text file output
-		- name should be twc-output-DATE AND TIME.txt
-		- ability to change the directory
-		- ability to change the output file name
-	- DONE Add ability to change resistivity and list below in a "Notes" section the constants used
-	- DONE Add a trace temperature note
-	- DONE PORTABLE VERSION:
-		- no need, just use `strcmp()`
-		- add a portable version with `getopt()` to comply with the [C POSIX library](https://en.wikipedia.org/wiki/C_POSIX_library)
-		- DONE add --help/-h mention default units
-		- DONE --version
-		- coverage? tests?
-	-
-	- for rigid PCBs!!!!
-	- defaults
-		- use ipc-2152 since it's the newest
-		- default inputs with no options
-			- current and trace thickness (copper weight)
-			- 10 temp rise
-			- 62 mils pcb thickness
-			- no copper plane
-	- standards,
-		- ipc 2152
-			- inputs,
-				- current
-				- rise
-				- copper weight
-				- pcb thickness
-				- copper plane
-				- plane area
-				- plane distance
-			- outputs,
-				- correction factors
-				- universal width
-				- revised width
-				- V/I/P drops
-		- ipc 2221
-			- inputs
-				- current
-				- rise
-				- copper weight
-				- ambient
-				- length
-			- outputs,
-				- width
-				- V/I/P drops for external/interna
-			-
+		- [SMP.us](https://www.smps.us/pcb-calculator.html)
+		- [NinjaCalc](https://ninjacalc.mbedded.ninja/calculators/electronics/pcb-design/track-current-ipc2152)
+	- Conversion calculators,
+		- [Convert-me](https://www.convert-me.com/en/convert/area/?u=mm2&v=0.0111) for area conversion
+		- [UnitConverters](https://www.unitconverters.net/length/mil-to-millimeter.htm)
+	- Other Resources
+		- [Resistivity/Temperature Coefficients](https://www.engineeringtoolbox.com/resistivity-conductivity-d_418.html)
 		-
+		-
+	-
+	- For Rigid PCBs only!
+	-
 -
 -
 - ## VECC
