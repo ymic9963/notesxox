@@ -92,6 +92,8 @@ title:: c-notes
 	- [Guru99](https://www.guru99.com/c-function-pointers.html)
 		- Really good guide
 	- [Docs](https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Pointers.html)
+	- [What is the use of function pointers?](https://stackoverflow.com/questions/8975208/what-is-the-use-of-function-pointers)
+	- [What is the point of function pointers?](https://stackoverflow.com/questions/2592137/what-is-the-point-of-function-pointers)
 -
 - ## Compiler optimisations
 	- Using `-O` flag with, `-O0`, `-O1`, `-O2`, `-O3` being from no optimisation to max optimisation.

@@ -1,4 +1,5 @@
-## Existing Software
+- elecli?
+- ## Existing Software
 	- KiCAD PCB calculator
 	- Saturn PCB Design Toolkit
 	- And probably more
@@ -35,12 +36,20 @@
 	- Conversion calculators,
 		- [Convert-me](https://www.convert-me.com/en/convert/area/?u=mm2&v=0.0111) for area conversion
 		- [UnitConverters](https://www.unitconverters.net/length/mil-to-millimeter.htm)
+		- [Convert-measurement-units](https://www.convert-measurement-units.com/conversion-calculator-quick.php)
+		- [Metric Conversions](https://www.metric-conversions.org/temperature/fahrenheit-to-celsius.htm) C to F conversion
 	- Other Resources
 		- [Resistivity/Temperature Coefficients](https://www.engineeringtoolbox.com/resistivity-conductivity-d_418.html)
-		-
-		-
-	-
+		- [Standard PCB Thickness – An Important Role in PCB Function](https://www.nextpcb.com/blog/standard-pcb-thickness)
+		- [What is the Thermal Conductivity of Different PCBs](https://www.pcbonline.com/blog/pcb-thermal-conductivity.html)
+		- [How Thick is 1 oz Copper](https://pcbprime.com/pcb-tips/how-thick-is-1oz-copper/)
+		- [PCB Universe](https://www.pcbuniverse.com/pcbu-tech-tips.php?a=4)
 	- For Rigid PCBs only!
+	- Testing with [Unity](https://github.com/ThrowTheSwitch/Unity)
+	- Possible format to make changes easier,
+		- Default vals function
+		- Calculation function
+		- Output function
 	-
 -
 -
