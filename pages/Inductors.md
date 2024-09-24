@@ -16,6 +16,14 @@
 	- Current $$I$$.
 	- Also called magnetic flux linkage.
 - Mutual inductance between two coils, $$M = \frac{\mu_{o} \mu_{r} N_{1} N_{2} A}{l}$$.
+	- On the same core $$M = \sqrt{L_{1}L_{2}}$$
+- Coupling factor $$k = \frac{M}{\sqrt{L_{1}L_{2}}}$$.
+- In series, $$L_{T} = L_{1} + L_{2} + ...$$
+	- When the inductors are cumulatively coupled, $$L_{T} + M_{12} + M_{21}$$ where the two Ms represent two conductors having influence on each other.
+	- When the inductors are differentially coupled, $$L_{T} - M_{12} - M_{21}$$.
+- In parallel, $$\frac{1}{L_{T}} = \frac{1}{L_{1}} + \frac{1}{L_{2}} + ...$$,
+	- Two Parallel Aiding Inductors, $$L_{T} = \frac{L_{1}L_{2} - M^{2}}{L_{1}+ L_{2} - 2M}$$
+	- Two Parallel Opposing Inductors, $$L_{T} = \frac{L_{1}L_{2} - M^{2}}{L_{1}+ L_{2} + 2M}$$
 -
 - ## Description
 	- Used to introduce inductance into a circuit which opposes the change of current flow.
@@ -31,5 +39,7 @@
 	- When the emf is induced in the same circuit of the current flow, then the effect is called self-induction.
 	- ### Mutual Induction
 		- When the emf is induced in an adjacent coil, the effect is called mutual induction,
-	-
 	- [Source](https://www.electronics-tutorials.ws/inductor/inductor.html)
+-
+- ## Uses
+	- [[RL Circuits]]
