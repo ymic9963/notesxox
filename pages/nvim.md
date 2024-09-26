@@ -30,7 +30,8 @@
 	- [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
 		- use it with own colorscheme??
 		- tokyonight uses it
--
+	- [vim-obsession](https://github.com/tpope/vim-obsession)
+	-
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.
 	- Figure out undotree
@@ -71,4 +72,11 @@
 	- To check startup time,
 		- Do `nvim FILE --startuptime ./log.txt`
 		- Use vim-startuptime and do inside vim `:StartupTime --input-file log.txt`
+	-
+- ## Colorschemes
+	- Open vim and do `:so $VIMRUNTIME/syntax/hitest.vim`.
+	- Go to `Program FIles/Neovim/share/nvim/runtime/colors/` for examples.
+	- `:InspectTree` to inspect the highlight groups.
+	- `:help highlight-args` to see the different arguments for highlight groups
+	- `:help highlight-groups` and `:help treesitter-highlight-groups`
 	-
