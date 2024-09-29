@@ -20,3 +20,9 @@
 -
 - ## Language Notes
 	- [[c-notes]]
+-
+- ## To Read
+	- Kconfig
+		- [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
+		- [Kconfig extensions](https://pypi.org/project/kconfiglib/#kconfig-extensions)
+		- [Kconfig language](https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html)
