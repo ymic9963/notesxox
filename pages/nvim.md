@@ -23,14 +23,14 @@
 	- [VimTeX](https://github.com/lervag/vimtex)
 	- [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
 	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
+		- Lazy.plugin example [here](https://www.lazyvim.org/plugins/linting)
 	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
 	- [noice.nvim](https://github.com/folke/noice.nvim)
 	- nvim-navic
-	- coloswat.ch/vim and vim-rnb or vim-template
-	- [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
-		- use it with own colorscheme??
-		- tokyonight uses it
+	- DONE [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
+		- DONE use it with own colorscheme??
 	- [vim-obsession](https://github.com/tpope/vim-obsession)
+	- [hover.nvim](https://github.com/lewis6991/hover.nvim)
 	-
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.

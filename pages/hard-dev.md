@@ -2,12 +2,25 @@
 - Page for indexing anything hardware related.
 -
 - ## Notes Index
--
--
+	- [[Capacitors]]
+	- [[Inductors]]
+	- [[Connectors]]
+	- [[Component Packages]]
+	- [[ESL]]
+	- [[ESR]]
+	- [[PCB Design]]
+	- [[Transistors]]
+	- [[Switch Mode Power Supplies]]
+	- [[Open Hardware Licenses]]
+	- [[DSP Processors]]
+	- [[USB]]
 -
 - ## Current Projects
--
+	-
+	-
+- ## Other Projects
+	- [[Onboarding Notes]]
+	- [[Server]]
 -
 - ## Software Tools
-- [[KiCAD]]
--
+	- [[KiCAD]]
