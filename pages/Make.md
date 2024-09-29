@@ -292,5 +292,13 @@
 	- Read [here](https://www.gnu.org/software/make/manual/make.html#Recursion).
 	- Can have different makefiles in different directories and use `make` recursively.
 -
+- ## `wildcard` Function
+	- [Docs](https://www.gnu.org/software/make/manual/html_node/Wildcard-Function.html)
+-
+- ## Variables
+	- Recursively Expanded `=` which expands the variables as is necessary.
+	- Simply Expanded `:=` which basically only assigns/expands the assignment once.
+	- [Docs](https://www.gnu.org/software/make/manual/html_node/Flavors.html)
+-
 - ## More to learn!
 	- Variables, functions, if-statements....etc. Check source.
