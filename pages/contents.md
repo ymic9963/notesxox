@@ -1,7 +1,6 @@
 # Main Pages
-- [[soft-dev]]
-- [[hard-dev]]
--
+	- [[soft-dev]]
+	- [[hard-dev]]
 -
 - ## Kanban
 - {{renderer :kanban_6640cccc-0c12-4c59-ba95-77c3e847d9ec}}
@@ -18,22 +17,23 @@
 		  CLOCK: [2024-05-12 Sun 16:38:12]
 		  CLOCK: [2024-05-12 Sun 16:38:14]--[2024-07-07 Sun 01:36:19] =>  1328:58:05
 		  :END:
-		- TODO fix bullet points thing in Logseq
+		- DONE fix bullet points thing in Logseq
 		- TODO find a DSP to develop pedals
 		  :LOGBOOK:
 		  CLOCK: [2024-05-12 Sun 16:38:22]
 		  CLOCK: [2024-05-12 Sun 16:38:24]--[2024-07-07 Sun 01:36:25] =>  1328:58:01
 		  :END:
-		- DOING Fix clangd
+		- TODO program to write in image files to corrupt them
+		- DONE Fix clangd
 		  :LOGBOOK:
 		  CLOCK: [2024-07-07 Sun 01:36:55]
 		  CLOCK: [2024-07-07 Sun 01:36:56]
-		  CLOCK: [2024-07-07 Sun 01:36:58]
+		  CLOCK: [2024-07-07 Sun 01:36:58]--[2024-09-29 Sun 14:13:50] =>  2028:36:52
 		  :END:
-		- DOING understand main argc argv
+		- DONE understand main argc argv
 		  :LOGBOOK:
 		  CLOCK: [2024-07-07 Sun 01:37:31]
-		  CLOCK: [2024-07-07 Sun 01:37:36]
+		  CLOCK: [2024-07-07 Sun 01:37:36]--[2024-09-29 Sun 14:13:52] =>  2028:36:16
 		  :END:
 		- DONE understand CMake and Make
 		  :LOGBOOK:
