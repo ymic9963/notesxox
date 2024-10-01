@@ -22,3 +22,4 @@
 - ### Sources
 	- [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
 	- [Understanding ESR and ESL in Capacitors](https://circuitdigest.com/tutorial/understanding-esr-and-esl-in-capacitors)
+	- [Parasitic Inductance](https://eepower.com/capacitor-guide/fundamentals/parasitic-inductance/#)
