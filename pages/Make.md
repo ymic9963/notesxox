@@ -193,6 +193,13 @@
 	  	rm -f *.o *.exe 
 	  ```
 	- Since `echo` outputs are required, the implicit rules are no longer executed, therefore the compile commands must be stated.
+	- Can also use,
+	  ```
+	  ifndef VERBOSE
+	  .SILENT:
+	  endif
+	  ```
+	  and do `make VERBOSE=1` to get verbose outputs. They would be silenced by default.
 -
 - ## Example 9
 	- ```
