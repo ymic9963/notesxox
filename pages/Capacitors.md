@@ -46,6 +46,7 @@
 			- Very expensive
 		- Aluminium electrolytic capacitors
 	- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
+	-
 -
 - ## Uses
 	- [[Decoupling and Bulk Capacitors]]
@@ -66,7 +67,12 @@
 		- Before this point, it behaves as a capacitor, and after it starts behaving like an inductor which resists AC current.
 	- The Q factor is a ratio of $$\frac{X_{C}}{ESR}$$, and it reaches a minimum at this point.
 	- For optimal performance, operations should remain below this frequency.
-	- [Source](https://blog.knowlescapacitors.com/blog/role-of-resonant-capacitors-in-power-electronics)
+	- ESL affects the total impedance of the capacitor.
+		- At high freq. the capacitive reactance is very low and the inductive reactance is very high, thus making the total impedance very low.
+	- Typical parasitic impedance of a capacitor is 1 nH.
+	- ### Sources
+		- [Role of Resonant Capacitors in Power Electronics](https://blog.knowlescapacitors.com/blog/role-of-resonant-capacitors-in-power-electronics)
+		- [Parasitic Inductance](https://eepower.com/capacitor-guide/fundamentals/parasitic-inductance/#)
 -
 -
 - ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)

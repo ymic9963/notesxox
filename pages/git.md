@@ -51,7 +51,7 @@
 -
 - ## List and delete branches
 	- To list the local branches execute `git branch` and to list the remote branches do `git branch -r`.
-	- To delete a local branch do `git branch -d <branch name>` and do `git push -d <repo> <branch name>` to delete the remote branch. The `<repo>`  is usually `origin`.
+	- To delete a local branch do `git branch -d <branch name>` and do `git push <repo> -d <branch name>` to delete the remote branch. The `<repo>`  is usually `origin`.
 	-
 - ## Undo a pull
 	- Sometims we pull by accident. If that happens it can be reverted to the previous commit by using `git reset --hard`. A more advanced command could be `git reset --hard <commit>` where commit is the commit code to reset back to. This can be found by executing `git reflog`. Press `q` to exit the `git reflog` if using the default Vim editor.
