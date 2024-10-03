@@ -40,6 +40,14 @@
 - ## Types
 	- Multi-Layer Ceramic Capacitors
 		- Used to replace low capacitance tantalum and aluminium electrolytic capacitors.
+		- Dielectric (K) Classes 1, 2, and 3,
+			- Class 1: C0G (NP0)
+				- Do not exhibit a piezoelectric effect.
+				- [Source](https://product.tdk.com/system/files/contents/faq/capacitors-0031/singing_capacitors_piezoelectric_effect.pdf)
+			- Class 2: X5R, X7R
+			- Class 3 is only available as leaded components
+			- [Electronics Notes](https://www.electronics-notes.com/articles/electronic_components/capacitors/ceramic-dielectric-types-c0g-x7r-z5u-y5v.php)
+			- [All About Circuits](https://www.allaboutcircuits.com/technical-articles/x7r-x5r-c0g...-a-concise-guide-to-ceramic-capacitor-types/)
 	- Electrolytic Capacitors
 		- Tantalum electrolytic capacitor
 			- High capacitance per volume
