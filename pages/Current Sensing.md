@@ -2,7 +2,7 @@
 	- [[Current Sense Resistors]] (or Shunt Resistors), with a Current Sense Amplifier
 		- Low cost
 		- Causes power loss
-	- Hall-effect Current Sensors
+	- Hall-Effect Current Sense
 		- Isolated
 		- Low power loss
 		- High cost
@@ -10,3 +10,5 @@
 		- Isolated
 		- High currents
 		- AC only
+- ## Sources
+	- [TT Electronics](https://www.ttelectronics.com/blog/current-sense-resistors/)
