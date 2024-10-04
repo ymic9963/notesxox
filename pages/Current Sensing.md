@@ -1,0 +1,12 @@
+- Different types of current sensing,
+	- [[Current Sense Resistors]] (or Shunt Resistors), with a Current Sensing Amplifier
+		- Low cost
+		- Causes power loss
+	- Hall-effect Current Sensors
+		- Isolated
+		- Low power loss
+		- High cost
+	- Current Transformers
+		- Isolated
+		- High currents
+		- AC only
