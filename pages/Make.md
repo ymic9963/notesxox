@@ -300,12 +300,14 @@
 	- Can have different makefiles in different directories and use `make` recursively.
 -
 - ## `wildcard` Function
+	- Works as if a search with wildcards was done.
 	- [Docs](https://www.gnu.org/software/make/manual/html_node/Wildcard-Function.html)
 -
 - ## Variables
 	- Recursively Expanded `=` which expands the variables as is necessary.
 	- Simply Expanded `:=` which basically only assigns/expands the assignment once.
 	- [Docs](https://www.gnu.org/software/make/manual/html_node/Flavors.html)
+	- Can make target-specific and pattern-specific variables by specifying the target or pattern and following that with `:` and the variable declaration.
 -
 - ## More to learn!
 	- Variables, functions, if-statements....etc. Check source.
