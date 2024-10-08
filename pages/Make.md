@@ -308,6 +308,7 @@
 	- Simply Expanded `:=` which basically only assigns/expands the assignment once.
 	- [Docs](https://www.gnu.org/software/make/manual/html_node/Flavors.html)
 	- Can make target-specific and pattern-specific variables by specifying the target or pattern and following that with `:` and the variable declaration.
+	- Adding `-` before executing an executable ingores the errors.
 -
 - ## More to learn!
 	- Variables, functions, if-statements....etc. Check source.
