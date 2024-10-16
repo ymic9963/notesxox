@@ -10,5 +10,10 @@
 		- Isolated
 		- High currents
 		- AC only
-- ## Sources
+-
+- ## Comparison
+-
+-
+-
+- ### Sources
 	- [TT Electronics](https://www.ttelectronics.com/blog/current-sense-resistors/)
