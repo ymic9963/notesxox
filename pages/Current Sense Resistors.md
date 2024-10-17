@@ -9,6 +9,7 @@
 		- However this voltage value will get subtracted from the source voltage.
 	- Higher resistance means higher I^{2}R losses which means less power going to the load and becoming heat.
 	- Also look at 4T sensing [here](https://en.wikipedia.org/wiki/Four-terminal_sensing#Operating_principle).
+	- Higher gain in CSAs or larger CSRs provide higher V per A.
 	- [Source](https://www.ttelectronics.com/blog/current-sense-resistors/)
 -
 - ## With Current Sense Amplifiers
