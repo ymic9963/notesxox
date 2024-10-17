@@ -12,7 +12,11 @@
 		- AC only
 -
 - ## Comparison
--
+	- CSRs and CSAs are more customisable and can be made for more specific current ratings.
+	- Higher gain in CSAs or larger CSRs provide higher resolution per amp, therefore it's more suitable for small currents.
+	- CSRs and CSAs need more board space.
+	-
+	-
 -
 -
 - ### Sources
