@@ -12,9 +12,10 @@
 		- AC only
 -
 - ## Comparison
-	- CSRs and CSAs are more customisable and can be made for more specific current ratings.
+	- CSR/As are more customisable and can be made for more specific current ratings.
 	- Higher V/A is better for small current detection.
-	- CSRs and CSAs need more board space.
+	- CSR/As need more board space.
+	- CSR/As are generally cheaper but that can depend on part choice.
 -
 - #### Sources
 	- [TT Electronics](https://www.ttelectronics.com/blog/current-sense-resistors/)
