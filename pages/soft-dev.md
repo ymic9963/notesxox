@@ -9,7 +9,7 @@
 	- [[Make]]
 	- [[Docker]]
 	- [[Hydra]] - Cool visuals
-	- [[SW-testing]]
+	- [[sw-testing]]
 -
 - ## Current Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.

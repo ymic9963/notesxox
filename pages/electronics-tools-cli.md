@@ -44,6 +44,7 @@
 		- [What is the Thermal Conductivity of Different PCBs](https://www.pcbonline.com/blog/pcb-thermal-conductivity.html)
 		- [How Thick is 1 oz Copper](https://pcbprime.com/pcb-tips/how-thick-is-1oz-copper/)
 		- [PCB Universe](https://www.pcbuniverse.com/pcbu-tech-tips.php?a=4)
+		- [Resistivity and Temp coefficient source](http://hyperphysics.phy-astr.gsu.edu/hbase/Tables/rstiv.html)
 	- For Rigid PCBs only!
 	- Testing with [Unity](https://github.com/ThrowTheSwitch/Unity)
 	- Possible format to make changes easier,
