@@ -2,6 +2,7 @@
 	- Example: n-channel transistor which pulls the signal to ground when the transistor is on or leaves it open when the transistor is off - it is open-drain in this case because it is a FET.
 - **Hi-z** = open = floating = a pin state.
 - **Tri-state** = Three-state = an output that has three states, high, low and hi-z.
+- **μP/μC** = microprocessor/microcontroller
 -
 - ## Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
