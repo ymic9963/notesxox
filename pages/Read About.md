@@ -6,6 +6,11 @@
 - LC RLC RL circuits
 	- [LC](https://en.wikipedia.org/wiki/LC_circuit)
 - Parallel Resonance Circuit
+- ADCs
+	- SAR
+	- Delta Sigma
+	- Pipelined
+	- and more
 - Isolator
 - Diodes
 	- Schottky
