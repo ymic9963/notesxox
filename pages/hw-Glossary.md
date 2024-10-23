@@ -1,9 +1,9 @@
-- **Open-drain** = Open-collector = pin driven by a single transistor which pulls the pin up or down. Then the output device is off, the pin is left floating/open/hi-z
-	- Example: n-channel transistor which pulls the signal to ground when the transistor is on or leaves it open when the transistor is off - it is open-drain in this case because it is a FET.
+- **Open-drain** = Open-collector = pin driven by a single transistor which pulls the pin up or down. Signal usually needs a pullup and it gets pulled low by the transistor. If the output device is off, the pin is left floating.
 - **Hi-z** = open = floating = a pin state.
 - **Tri-state** = Three-state = an output that has three states, high, low and hi-z.
-- **μP/μC** = microprocessor/microcontroller
+- **μP/μC** = microprocessor/microcontroller.
 	- [More info](https://www.geeksforgeeks.org/whats-difference-between-microcontoller-%C2%B5c-and-microprocessor-%C2%B5p/)
+- **DAQ** = Data Acquisition.
 -
 - ## Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

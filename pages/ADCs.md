@@ -1,0 +1,24 @@
+- **Analogue to Digital Converters**.
+- Five main architectures are listed below.
+- Sampling rate of an analogue signal must be at least double the original signal frequency, so as to avoid aliasing.
+	- Aliasing can also be avoided with filtering.
+- Bit resolution
+-
+- ## Architectures
+	- Successive Approximation (SAR)
+	- Delta-sigma ($$\Delta \Sigma$$)
+	- Dual slope
+	- Pipelined
+	- Flash
+-
+- ## SAR
+	- Simple circuit.
+	- High sample rates possible
+	- No anti-aliasing protection, must be implemented by designer.
+	- Max res: 18 bits
+	- Max Hz: 10 MHz
+	- Used mainly in data acquisition systems.
+-
+- ## Delta-sigma ($$\Delta \Sigma$$)
+	- Use DSP.
+	- Commonly found it audio tech.
