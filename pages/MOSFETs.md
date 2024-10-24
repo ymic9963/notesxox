@@ -25,6 +25,7 @@
 -
 - ## Extra
 	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
+	- When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage.
 -
 - ## Usage
 	- Common to have a pull up/down ([[Pullups and Pulldowns]]) at the gate which can then be driven by another IC/MCU pin.
