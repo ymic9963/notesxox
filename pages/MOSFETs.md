@@ -23,6 +23,9 @@
 	- NMOS: -V_{GS} will turn it off.
 	- PMOS: +V_{GS} will turn it off.
 -
+- ## Extra
+	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
+-
 - ## Usage
 	- Common to have a pull up/down ([[Pullups and Pulldowns]]) at the gate which can then be driven by another IC/MCU pin.
 		- In this scenario if a pMOSFET is open and continuously powered then there would be V_{cc} at both G and S, therefore with no current flowing through the resistor.
