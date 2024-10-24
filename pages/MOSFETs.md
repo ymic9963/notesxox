@@ -13,12 +13,16 @@
 	- ### Common MOSFET Symbols
 	- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
 	-
-	- ### Depletion Mode
-	- Normally Closed/On, conducts at V_{GS} = 0.
-	- NMOS: -V_{GS} will turn it off.
-	- PMOS: +V_{GS} will turn it off.
-	-
 	- ### Enhancement Mode
 	- Normally Open/Off, does not conduct at V_{GS} = 0.
 	- NMOS: V_{GS} > V_{TH}, will turn it on.
 	- PMOS: V_{GS} < V_{TH}, will turn it on.
+	-
+	- ### Depletion Mode
+	- Normally Closed/On, conducts at V_{GS} = 0.
+	- NMOS: -V_{GS} will turn it off.
+	- PMOS: +V_{GS} will turn it off.
+-
+- ## Usage
+	- Common to have a pull up/down ([[Pullups and Pulldowns]]) at the gate which can then be driven by another IC/MCU pin.
+		- In this scenario if a pMOSFET is open and continuously powered then there would be V_{cc} at both G and S, therefore with no current flowing through the resistor.
