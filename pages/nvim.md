@@ -60,7 +60,7 @@
 	- `<leader> /` :: Comment
 	- `<leader> H` :: Alpha home
 	- `<leader> o` :: Oil directory
-	-
+	- `~` :: Set Oil to current directory
 -
 - ## Other helpful commands
 	- `:LspInfo`: Check current LSP Server.
@@ -75,7 +75,7 @@
 	-
 - ## Colorschemes
 	- Open vim and do `:so $VIMRUNTIME/syntax/hitest.vim`.
-	- Go to `Program FIles/Neovim/share/nvim/runtime/colors/` for examples.
+	- Go to `Program Files/Neovim/share/nvim/runtime/colors/` for examples.
 	- `:InspectTree` to inspect the highlight groups.
 	- `:help highlight-args` to see the different arguments for highlight groups
 	- `:help highlight-groups` and `:help treesitter-highlight-groups`

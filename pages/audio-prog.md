@@ -3,7 +3,6 @@
 - ## Ideas
 	- Encrypt files using audio files, Encrypt an audio file using another audio file (modulation), Steganography, Pitch shifter, Slow down/speed up, Output Fourier Coefficients for a specific file,
 	- Find the sound information for a file, e.g. >0db locations, high distortion...
-- ## Start
-	- Installed `MSYS2`, installed `gcc`, `clang`, `make`, and `cmake`.
-	- Ran `make` and `make install` for `libsndfile` as instructed by the repo. Library built!
-	- Try to compile and build an example from the library to make sure everything is setup correctly!
+- ## Notes
+	- Under `programs/` there's the source for some interesting tools for converting, concating etc.
+	- Under `examples/` there's also the examples to make sine waves, loop the file, etc.
