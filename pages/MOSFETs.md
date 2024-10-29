@@ -25,7 +25,8 @@
 -
 - ## Extra
 	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
-	- When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage.
+	- When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
+		- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 -
 - ## Usage
 	- Common to have a pull up/down ([[Pullups and Pulldowns]]) at the gate which can then be driven by another IC/MCU pin.
