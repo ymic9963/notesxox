@@ -23,8 +23,7 @@
 			- Differential pairs that don't switch at exactly the same time.
 			- Outside interference.
 		- Important if EMC testing is something to consider,
-			-
--
+			- Common to use a commercial RF probe, e.g. TBCP1 with a LISN.
 -
 - ### Sources
 	- [(PDF) UNDERSTANDING COMMON MODE NOISE](../assets/Pulse-Power-BU-Understanding-Common-Mode-Noise.pdf)
