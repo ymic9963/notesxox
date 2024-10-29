@@ -1,0 +1,17 @@
+## Differential Mode
+	- Wires carry voltage signals which are equal in magnitude but opposite in polarity.
+	- Output corresponds to the difference between the two signals, therefore it would be an output twice as large.
+	- Instantaneous sum of  signals should always give zero.
+	- Commonly used in twisted-pair configurations
+	- Examples include [[USB]].
+-
+- ## Common Mode
+	- Voltage is equal in magnitude and polarity in both wires.
+	- Instantaneous sum of signals would be non-zero.
+	- Usually the unwanted signal because it carries no information.
+	-
+-
+-
+- ### Sources
+	- [(PDF) UNDERSTANDING COMMON MODE NOISE](../assets/Pulse-Power-BU-Understanding-Common-Mode-Noise.pdf)
+	- [Differential Signalling](https://en.wikipedia.org/wiki/Differential_signalling)

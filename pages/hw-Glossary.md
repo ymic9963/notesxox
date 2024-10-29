@@ -4,6 +4,8 @@
 - **μP/μC** = microprocessor/microcontroller.
 	- [More info](https://www.geeksforgeeks.org/whats-difference-between-microcontoller-%C2%B5c-and-microprocessor-%C2%B5p/)
 - **DAQ** = Data Acquisition.
+- **EMC** = Electromagnetic Compatibility.
+- **RFI** = Radio Frequency Interference.
 -
 - ## Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
