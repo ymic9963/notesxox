@@ -1,2 +1,5 @@
-- hey
+- You know who it is!
 -
+- ## Usage
+	- [[Shunt Resistors]]
+	- [[Current Sense Resistors]]
