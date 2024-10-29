@@ -2,16 +2,32 @@
 	- Wires carry voltage signals which are equal in magnitude but opposite in polarity.
 	- Output corresponds to the difference between the two signals, therefore it would be an output twice as large.
 	- Instantaneous sum of  signals should always give zero.
-	- Commonly used in twisted-pair configurations
+	- Commonly used in twisted-pair configurations.
+		- The opposite current polarities, assuming they are equal, will produce equal and opposite magnetic fields that cancel each other out.
+		- They should also be identically wound.
 	- Examples include [[USB]].
 -
 - ## Common Mode
 	- Voltage is equal in magnitude and polarity in both wires.
 	- Instantaneous sum of signals would be non-zero.
+		- Meaning the instantaneous subtraction should be zero, so it shouldn't even exist in the signal.
 	- Usually the unwanted signal because it carries no information.
-	-
+	- Common-mode signals (or current) accounts for the minor differences between expected and actual current through a load.
+	- Another definition,
+		- If we have two conductors, the current that flows on both conductors in the same direction is the common-mode current.
+		- In the case of AC, the noise between Live/Neutral and Earth is common-mode noise.
+	- ### Common Mode Noise
+		- Noise caused by the common-mode currents.
+		- Usually use a [[Ferrite Bead]] or ferrite choke (on the driver side) to create a high impedance to the common mode signal.
+		- Can be caused by,
+			- Differential pairs that don't switch at exactly the same time.
+			- Outside interference.
+		- Important if EMC testing is something to consider,
+			-
 -
 -
 - ### Sources
 	- [(PDF) UNDERSTANDING COMMON MODE NOISE](../assets/Pulse-Power-BU-Understanding-Common-Mode-Noise.pdf)
 	- [Differential Signalling](https://en.wikipedia.org/wiki/Differential_signalling)
+	- [Common-mode Signal](https://en.wikipedia.org/wiki/Common-mode_signal)
+	- [What is "common-mode" noise?](https://electronics.stackexchange.com/a/601074)
