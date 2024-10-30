@@ -62,6 +62,10 @@
 -
 - ## Forcing a pull
 	- There are some cases where local changes were made that prevent pulling from the repo. If that happens and pulling is for sure necessary, there are ways of getting around that. Firstly, do `git fetch` to get the latest version of the repo, but without merging it locally (pulling does a fetch, then a merge). Then do `git reset --hard` to reset the local main branch to point to the most recent fetch. Then do `git pull` to actually get the new files it's pointing to.
+	- An alternative to this is by using `git stash` to stash the local changes and go back to a clean working directory, then doing `git pull` will pull the latest version from the repo. The benefit with this method is your changes are temporarily saved and can therefore be recovered if necessary.
+-
+- ## Temporarily saving changes in directory
+	- As mentioned above, `git stash` can be used to save the changes to the working directory, and to go back to a clean directory. The stash entry created can be listed with `git stash list`, and then its name can be used to apply the changes back to the directory using `git stash apply <STASH NAME>`. An example stash name can be `stash@{0}`.  If you want to apply the changes and remove the stash entry use `git stash pop <STASH ENTRY>`.
 -
 - ## Deleting files on repo only
 	- Useful to do this when a new `.gitignore` is added and the repo needs to be refreshed to remove the necessary files. First remove the cached files with `git rm -r --cached .`. Then add, commit (with a message saying you removed the files), and push normally.

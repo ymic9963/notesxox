@@ -18,7 +18,7 @@
 		- In the case of AC, the noise between Live/Neutral and Earth is common-mode noise.
 	- ### Common Mode Noise
 		- Noise caused by the common-mode currents.
-		- Usually use a [[Ferrite Bead]] or ferrite choke (on the driver side) to create a high impedance to the common mode signal.
+		- Usually use [[Ferrite Beads]] or ferrite chokes (on the driver side) to create a high impedance to the common mode signal.
 		- Can be caused by,
 			- Differential pairs that don't switch at exactly the same time.
 			- Outside interference.

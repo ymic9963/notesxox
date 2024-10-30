@@ -6,6 +6,7 @@
 - **DAQ** = Data Acquisition.
 - **EMC** = Electromagnetic Compatibility.
 - **RFI** = Radio Frequency Interference.
+- **Output Swing** = How close the op-amp output can be driven from rail to rail.
 -
 - ## Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
