@@ -1,1 +1,26 @@
-- cxvxvxcvxcv
+- Intended to provide impedance matching to minimise reflections along a transmission line.
+- Transmission line effects like reflections occur when the length of the conductor is at least 1/6 the distance that a rising/falling edge occupies when propagating.
+-
+- ## Types
+	- Unterminated
+	- Series
+		- Single resistor, can be thought of as source/driver termination
+	- Parallel
+		- Single resistor, can be thought of as load/receiver termination
+	- AC
+	- Power
+	- Bidirectional
+	- Thevenin
+-
+- ## Unterminated
+	- Minimal current required, therefore minimal power consumption.
+	- Causes the most reflections.
+	- Could be an acceptable solution for slow data rates over short distances.
+-
+-
+-
+- ### Sources
+	- [(PDF) AN-903 A Comparison of Differential Termination Techniques](../assets/snla034b.pdf)
+	- [How Signals Interact With Series or Parallel Termination](https://resources.pcb.cadence.com/blog/how-signals-interact-with-series-or-parallel-termination)
+	- [Online Transmission Line Simulation](http://helloworld922.blogspot.com/2013/04/online-transmission-line-simulation.html) (Series/Source Termination)
+	- [Termination](https://practicalee.com/termination/)
