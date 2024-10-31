@@ -49,14 +49,30 @@
 	- Driving something with a lot of data busses can cause a lot of power to be dissipated.
 	- Works well with multiple receivers/drivers as long as there's parallel termination at the start and end of the line.
 		- Terminating resistance $$R_{T}$$ at both ends must be a value so that $$Z_{0} = R_{T} || R_{T}$$.
-		- Lines going to the parallel devices should be as short as possible to avoid further impedance mismathces.
+			- This is also called **Bidirectional Termination**
+		- Lines going to the parallel devices should be as short as possible to avoid further impedance mismatches.
 -
+- ## AC Termination
+	- Used by putting a capacitor ($$C_{T}$$) and a resistance ($$R_{T}$$) in parallel with the receiver.
+	- When transitions occur $$C_{T}$$ behaves like a short circuit but when a steady state is reached it essentially behaves like an open circuit.
+		- This reduces the power consumption and increases the noise margin.
+		- Reduces DC loop current.
+	- Limits the max data rate of the design, due to $$R_{T}$$ and $$C_{T}$$ introducing a low-pass filtering effect.
+	- Capacitor $$C_{T}$$ is found by,
+		- Finding the cable round trip delay by multiplying the length times the signal speed times two.
+		- Eqn. $$C_{T} \leqslant l \times v \times 2 \div Z_{0}$$
+-
+- ## Bidirectional Termination
+	- Parallel termination at both ends.
+	- See **Parallel Termination**.
 -
 - ## Thevenin
-	-
+	- Pull-up and pull-down at the receiver.
+	- idk the benefits...
 -
 - ### Sources
 	- [(PDF) AN-903 A Comparison of Differential Termination Techniques](../assets/snla034b.pdf)
 	- [How Signals Interact With Series or Parallel Termination](https://resources.pcb.cadence.com/blog/how-signals-interact-with-series-or-parallel-termination)
 	- [Online Transmission Line Simulation](http://helloworld922.blogspot.com/2013/04/online-transmission-line-simulation.html) (Series/Source Termination)
 	- [Termination](https://practicalee.com/termination/)
+	- [Impedance Calculator](https://www.mantaro.com/index.php/resources/impedance-calculator.htm)
