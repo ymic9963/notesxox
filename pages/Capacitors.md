@@ -8,8 +8,6 @@
 -
 - ## Description
 	- Has [[Reactance]] to oppose the current flow.
-	- Electrolytic capacitors are DC only and polarized.
-	- Non-polarized capacitors are AC capacitors.
 	- Passive.
 	- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
 		- Insulating material could be paper, mica, ceramic, plastic or liquid.
@@ -61,6 +59,7 @@
 	- [[Capacitive Voltage Divider]]
 	- [[RC Circuits]]
 	- [[EMI]] Filtering Capacitors
+	- Remove the [[DC Offset]] in an AC signals,
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance ([[ESR]]).

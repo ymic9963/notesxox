@@ -7,6 +7,7 @@
 - **EMC** = Electromagnetic Compatibility.
 - **RFI** = Radio Frequency Interference.
 - **Output Swing** = How close the op-amp output can be driven from rail to rail.
+- **Noise Margin** = In a digital circuit, noise margin is the amount by which the signal exceeds the threshold for a proper LOW or HIGH. Difference between signal value and noise value.
 -
 - ## Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

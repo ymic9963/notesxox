@@ -21,6 +21,7 @@
 	- Could be an acceptable solution for slow data rates over short distances.
 -
 - ## Series (Source) Termination
+	- Must be placed as close to the driver pin as possible.
 	- Series terminating resistance $$R_{T}$$ with the source/driver, where $$R_{T} = Z_{0} - R_{s}$$.
 	- Used for only point to point or between a single driver and receiver configuration.
 	- Essentially the signal encounters a voltage divider initially, and $$V_{signal} = \frac{1}{2} V_{in}$$
@@ -29,13 +30,30 @@
 	- At the receiver, the voltage goes twice as high/low, twice as fast as the initial rise/fall time.
 	- Reflected wave travels back, and due to the max power transfer theorem, and  $$ Z_{0} = R_{T} + R_{s}$$, the resistance $$R_{T}$$ dissipates the power of  the reflections.
 	- If $$R_{T} = Z_{0} - R_{s}$$ is not true, then reflections continue until the system reaches a steady state.
-	- ### More Thoughts
+	- Adding a capacitor in series can remove the [[DC Offset]] of the wave.
+	- Also slows down the rise time (due to the more thinking section?)
+	- ### More Thinking
 		- Another way of thinking about this is that the series terminating resistance dampens the rising and falling edges of the signal, which are the ones that create the most harmonic information.
 		- Doing an FT on an impulse gives all of the frequencies, since a lot of frequencies are required to make that impulse.
 		- Dampening happens because of the capacitance of the traces/wires and the resistor forming a low-pass circuit, attenuating the lower frequencies and removing the sharp edges from the wave.
 -
-- ## Parallel (Driver) Termination
-	- Most popular
+- ## Parallel (Load) Termination
+	- Most popular.
+	- Must be placed as close to the receiver pin as possible.
+	- Sometimes used between the differential lines and sometimes used as a pull-down/up.
+	- Parallel terminating resistance $$R_{T}$$ with the load/receiver, where $$R_{L} || R_{T} = Z_{0}$$. If $$R_{L}$$ is very large then $$R_{T} \approx Z_{0}$$.
+	- Therefore, once the signal gets to the load, it sees the terminating resistance which is the characteristic impedance of the line, and no reflections happen!
+	- This is also due to the max power theorem where there is max power transfer to the terminating resistor.
+		- Which is also the biggest issue with parallel termination.
+	- Signal looks the same at every point along the transmission line.
+	- Driving something with a lot of data busses can cause a lot of power to be dissipated.
+	- Works well with multiple receivers/drivers as long as there's parallel termination at the start and end of the line.
+		- Terminating resistance $$R_{T}$$ at both ends must be a value so that $$Z_{0} = R_{T} || R_{T}$$.
+		- Lines going to the parallel devices should be as short as possible to avoid further impedance mismathces.
+-
+-
+- ## Thevenin
+	-
 -
 - ### Sources
 	- [(PDF) AN-903 A Comparison of Differential Termination Techniques](../assets/snla034b.pdf)
