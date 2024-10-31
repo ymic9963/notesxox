@@ -10,5 +10,5 @@
 - **Noise Margin** = In a digital circuit, noise margin is the amount by which the signal exceeds the threshold for a proper LOW or HIGH. Difference between signal value and noise value.
 - **Characteristic Impedance** = Impedance of the transmission line (two wires) without the affect of other transmission lines. Ratio of the voltage and current amplitudes of the signal in one direction.
 -
-- ## Sources
+- ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

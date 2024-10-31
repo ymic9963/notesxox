@@ -30,12 +30,16 @@
 	-
 - ## Pull new changes from remote
 	- When someone makes changes to a branch and you want to get the latest version of the repo, you don't have to re-clone the repo and can just do `git pull`.
-	- ### *Some notes*
-		- So far the guide covers basic `git` usage with one-branch repos. There are other ways of setting up a repo (i.e. using `git init`) but this method was decided on being the most hassle-free. The following information is for use based on the situation and not an actual set-up guide.
+-
+- ### *Some notes*
+	- So far the guide covers basic `git` usage with one-branch repos. There are other ways of setting up a repo (i.e. using `git init`) but this method was decided on being the most hassle-free. The following information is for use based on the situation and not an actual set-up guide.
 -
 - ## Checking current branch status
 	- Using `git status` will give the current status of the branch index, meaning any files ready to be added, if its staged for commit, and any pending changes that need to be added to the index. It also shows the current branch name, repo reference (origin or other), and if the local branch is ahead or behind of the remote upstream.
-	-
+-
+- ## Checking commit history
+	- Using `git log` you can see the commit history of the currently used branch. It's useful especially if the branch is ahead by the commits you staged and you want to see them in more detail. Useful also for resetting/restoring commits.
+-
 - ## Making a new branch
 	- Go to the repo you want to make a new branch for. Execute the command `git branch <branch name>` to create the new branch with name `<branch name>`. Then do `git checkout <branch name>` to switch to the newly creted branch. The new branch's contents will be based on the current local repo contents. To push the contents to the new branch do `git push -u <repo> <branchname>` where `<repo>` is `origin` and `<branch name>` is the newly created branch. This sets the local branch to track the remote branch for pushin/pulling. Any subsequent pushes can be done with just `git push`.
 	- The first two commands can be executed together using `git checkout -b <branch name>` where `-b` essentially creates the new branch, and then `checkout` switches to it.

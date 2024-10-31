@@ -2,6 +2,7 @@
 - Transmission line effects like reflections occur when the length of the conductor is at least 1/6 the distance that a rising/falling edge occupies when propagating.
 - Characteristic impedance, $$Z_{0} = \sqrt{\frac{L}{C}}$$.
 	- Based on telegrapher's equations.
+	- Inductance and capacitance per unit length.
 - Reflection coefficient, $$\Gamma = \frac{Z_{L} - Z_{0}}{Z_{L} + Z_{0}} = \frac{V^{-}}{V^{+}} = - \frac{I^-}{I^{+}}$$.
 -
 - ## Types
