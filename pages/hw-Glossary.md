@@ -10,6 +10,8 @@
 - **Noise Margin** = In a digital circuit, noise margin is the amount by which the signal exceeds the threshold for a proper LOW or HIGH. Difference between signal value and noise value.
 - **Characteristic Impedance** = Impedance of the transmission line (two wires) without the affect of other transmission lines. Ratio of the voltage and current amplitudes of the signal in one direction.
 - **Active-Low** = a function that operates when the input signal is low.
+- **Captive cable** = a cable that has one USB connector and is either permanently attached or has a non-USB connector.
+-
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
