@@ -2,6 +2,7 @@
 	- It is a response to sudden change in the input signal.
 - The time it takes for the ripple to fall within the correct range is called the **settling time**.
 - Sometimes referred to as a [[Voltage Ripple]], but that is more specifically used for power supplies or for DC with unwanted AC components.
+- Usually fixed with [[Terminating Resistors]].
 -
 - ## Potential Sources
 	- Source of ringing depends on if the trace is long or short,

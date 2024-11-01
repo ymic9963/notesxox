@@ -75,7 +75,7 @@
 	- Useful to do this when a new `.gitignore` is added and the repo needs to be refreshed to remove the necessary files. First remove the cached files with `git rm -r --cached .`. Then add, commit (with a message saying you removed the files), and push normally.
 -
 - ## Undo pushed commits
-	- A case where this may be necessary is when pushing to the wrong branch. The  command to use is `git revert <COMMIT>` where COMMIT is the commit code either retrieved by using `git reflog` or by looking in the repo commits and figuring out which one you want to revert back to. This command also adds to the commit history showing that you reverted back.
+	- A case where this may be necessary is when pushing to the wrong branch. The  command to use is `git revert <COMMIT>` where COMMIT is the commit code either retrieved by using `git reflog`, or with `git log`, or by lookingin the repo commits and figuring out which one you want to revert back to. This command also adds to the commit history showing that you reverted back.
 -
 - ## Pushing to multiple repos simultaneously
 	- [Link](https://jeffkreeftmeijer.com/git-multiple-remotes/#fn.2)

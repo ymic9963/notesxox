@@ -4,3 +4,5 @@
 	- [[Shunt Resistors]]
 	- [[Current Sense Resistors]]
 	- [[Terminating Resistors]]
+	- [[RTD]]
+	- [[Thermistors]]
