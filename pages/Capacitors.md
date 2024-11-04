@@ -59,7 +59,7 @@
 	- [[Capacitive Voltage Divider]]
 	- [[RC Circuits]]
 	- [[EMI]] Filtering Capacitors
-	- Remove the [[DC Offset]] in an AC signals,
+	- Remove the [[DC Offset]] in an AC signal
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance ([[ESR]]).

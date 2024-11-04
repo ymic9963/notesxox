@@ -13,6 +13,8 @@
 - **Captive cable** = a cable that has one USB connector and is either permanently attached or has a non-USB connector.
 - **Upstream Port** = Downstream Facing Port = port in the upstream/host device.
 - **Downstream Port** = Upstream Facing Port = port in the downstream/sub device.
+- **Choppering** = chopper mode = using a chopper circuit to break up the input signal so that it can be processed as if it was an AC signal. For example, PWM in motors.
+- **Lumped-element model** = makes the simplifying assumption that the attributes of the circuit, resistance, capacitance, inductance, and gain, are concentrated into idealized electrical components; resistors, capacitors, and inductors, etc. joined by a network of perfectly conducting wires.
 -
 -
 - ### Sources

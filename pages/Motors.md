@@ -11,12 +11,14 @@
 - ## Equations
 	- Counter EMF Eqn. $$Emf = k_{b} \Phi n$$.
 		- Proportional to the flux and the armature speed.
-	- Voltage balance equation, $$V_{m} = E_{b} + R_{m}I_{a}$$
+	- Voltage balance equation, $$V_{m} = Emf + R_{m}I_{a}$$
 		- Input voltage must overcome the emf and the losses created by the armature current across the motor resistance.
 	- Torque equation, $$T = \frac{k_{b}}{2 \pi} I_{a} \Phi = k_{T}I_{a}\Phi$$.
 		- Proportional to the armature current and the total flux strength.
 	- Speed equation, $$n = \frac{V_{m} - R_{m}I_{a}}{k_{b}\Phi} = k_{n} \frac{V_{m} - R_{m}I_{a}}{\Phi}$$
 		- Derived from the back emf and input voltage equations.
+	- Output power, $$P = T \times n = \tau \times \omega  = \frac{k_{T}}{k_{b}} \times (V_{m} - I_{a}^{2} R_{a})$$.
+		- Difference between the motor power and the resistive power losses.
 	- **Definitions**,
 		- Counter-electromotive force, $$Emf$$
 		- Armature current, $$I_{a}$$
