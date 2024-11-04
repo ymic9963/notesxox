@@ -1,2 +1,8 @@
 - 1 cell of a battery is 1S and is 4V.
 	- e.g. 3S is 12V.
+- C rating is how fast the battery releases power.
+	-
+	- Higher C rating means faster discharge.
+	- Constant C rating is how fast it can discharge at a constant rate until it's empty.
+	- Burst C rating is how much power the battery can give for a few seconds and still maintain the voltage.
+	-

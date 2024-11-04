@@ -17,7 +17,7 @@
 		- Proportional to the armature current and the total flux strength.
 	- Speed equation, $$n = \frac{V_{m} - R_{m}I_{a}}{k_{b}\Phi} = k_{n} \frac{V_{m} - R_{m}I_{a}}{\Phi}$$
 		- Derived from the back emf and input voltage equations.
-	- Output power, $$P = T \times n = \tau \times \omega  = \frac{k_{T}}{k_{b}} \times (V_{m} - I_{a}^{2} R_{a})$$.
+	- Output power, $$P = T \times n = \tau \times \omega  = \frac{k_{T}}{k_{b}} \times (V_{m}I_{a} - I_{a}^{2} R_{a})$$.
 		- Difference between the motor power and the resistive power losses.
 	- **Definitions**,
 		- Counter-electromotive force, $$Emf$$

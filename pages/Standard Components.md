@@ -1,4 +1,0 @@
-- These are just some standard components Mage has,
--
-- 5.08 mm Screw terminal (10.5 mm x 6.7 mm base dimensions)
-- Bourns 3296W-1-103LF Potentiometre.
