@@ -41,4 +41,4 @@
 	- `SHFT + Arrow keys` to scroll
 -
 - ## Other features
-	- [[Auto-BOM Notes]]
+	- [[abom]]

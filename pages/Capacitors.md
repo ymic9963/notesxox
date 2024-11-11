@@ -3,11 +3,11 @@
 	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
 		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
 	- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
+	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage.
+		- [Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)
 -
 - ## Description
 	- Has [[Reactance]] to oppose the current flow.
-	- Electrolytic capacitors are DC only and polarized.
-	- Non-polarized capacitors are AC capacitors.
 	- Passive.
 	- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
 		- Insulating material could be paper, mica, ceramic, plastic or liquid.
@@ -38,24 +38,49 @@
 - ## Types
 	- Multi-Layer Ceramic Capacitors
 		- Used to replace low capacitance tantalum and aluminium electrolytic capacitors.
+		- Dielectric (K) Classes 1, 2, and 3,
+			- Class 1: C0G (NP0)
+				- Do not exhibit a piezoelectric effect.
+				- [Source](https://product.tdk.com/system/files/contents/faq/capacitors-0031/singing_capacitors_piezoelectric_effect.pdf)
+			- Class 2: X5R, X7R
+			- Class 3 is only available as leaded components
+			- [Electronics Notes](https://www.electronics-notes.com/articles/electronic_components/capacitors/ceramic-dielectric-types-c0g-x7r-z5u-y5v.php)
+			- [All About Circuits](https://www.allaboutcircuits.com/technical-articles/x7r-x5r-c0g...-a-concise-guide-to-ceramic-capacitor-types/)
 	- Electrolytic Capacitors
 		- Tantalum electrolytic capacitor
 			- High capacitance per volume
 			- Very expensive
 		- Aluminium electrolytic capacitors
 	- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
+	-
 -
 - ## Uses
 	- [[Decoupling and Bulk Capacitors]]
 	- [[Capacitive Voltage Divider]]
 	- [[RC Circuits]]
+	- [[EMI]] Filtering Capacitors
+	- Remove the [[DC Offset]] in an AC signals,
 -
 - ## Ideal Capacitor
-	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance (ESR).
-		- ![image.png](../assets/image_1724345105828_0.png)
-			- Generally, larger cap => larger ESL and ESR.
+	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance ([[ESR]]).
+		- ![image.png](../assets/image_1726477296138_0.png)
+			- Generally, larger cap => larger ESL and [[ESR]].
+			- Leak R is the resistance of the dielectric because it's not a perfect inductor.
+				- Sometimes ignored.
+				- [Source](https://resources.pcb.cadence.com/blog/2019-capacitor-self-resonant-frequency-and-signal-integrity)
 	- ###  [[ESL]]
 	- ###  [[ESR]]
+	- At the boundary between its Capacitive and Inductive behaviour, the capacitor forms an LC resonance circuit with itself (self-resonance).
+		- Before this point, it behaves as a capacitor, and after it starts behaving like an inductor which resists AC current.
+	- The Q factor is a ratio of $$\frac{X_{C}}{ESR}$$, and it reaches a minimum at this point.
+	- For optimal performance, operations should remain below this frequency.
+	- ESL affects the total impedance of the capacitor.
+		- At high freq. the capacitive reactance is very low and the inductive reactance is very high, thus making the total impedance very low.
+	- Typical parasitic impedance of a capacitor is 1 nH.
+	- ### Sources
+		- [Role of Resonant Capacitors in Power Electronics](https://blog.knowlescapacitors.com/blog/role-of-resonant-capacitors-in-power-electronics)
+		- [Parasitic Inductance](https://eepower.com/capacitor-guide/fundamentals/parasitic-inductance/#)
+-
 -
 - ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 	- Values of 10 uF, 1 uF, and 0.1 uF.
@@ -72,6 +97,20 @@
 			- Reduce the resonance peaks by adding more capacitance.
 			- Reduce loop inductance, by having capacitors close to power source and pins.
 			- Sculpt impedance profile by using the appropriate capacitor values.
+	- ### Testing this using Signal Chain Explorer
+		- Used as many series LRC shunts as desired,
+		- Capacitor values gotten from the provided [PSpice simulation files by Wurth for their MLCC caps](https://www.we-online.com/en/components/products/pbs/capacitors/multilayer_ceramic_chip_capacitors/mlcc_general_purpose/articles),
+		- Rounded cap. specs used are below (0805),
+			- | Cap. | ESL | ESR | C |
+			  |C_{1}| 416 pH | 3 mOhms | 10 uF |
+			  |C_{2}| 250 pH | 8 mOhms | 1 uF |
+			  |C_{1}| 375 pH | 16 mOhms | 100 nF |
+		- Using 3 different capacitor values,
+			- ![image.png](../assets/image_1726485240791_0.png)
+		- Using the same capacitor values,
+			- ![image.png](../assets/image_1726485293341_0.png)
+		- Inputted the values in the LRC shunts, pressed solve, then "Bode Chart" on the right.
+		- 50 Ohms at V_{S}
 -
 - ## [DC Bias Characteristics of MLCCs](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
 	- As the applied DC voltage increases, the capacitor's effective capacitance decreases.

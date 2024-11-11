@@ -2,10 +2,12 @@
 	- It is a response to sudden change in the input signal.
 - The time it takes for the ripple to fall within the correct range is called the **settling time**.
 - Sometimes referred to as a [[Voltage Ripple]], but that is more specifically used for power supplies or for DC with unwanted AC components.
+- Usually fixed with [[Terminating Resistors]].
 -
-- ## Sources
+- ## Potential Sources
 	- Source of ringing depends on if the trace is long or short,
 		- A trace is long if the round trip propagation time (to the load and back) is comparable to the signal rise time in the circuit.
+		- *"...If the trace length is greater than a tenth of the electrical wavelength of the highest spectral frequency of the signal (L > 0.1λ), we consider the trace to exhibit transmission line effects...Another way to determine if a trace exhibits transmission line effects [is] Propagation Delay (τ) > 0.25 * t_{signal rise}. If[...] greater than 0.25 times the signal's rise time, it suggests that the trace exhibits  transmission line effects. "* - [Source](https://www.hwe.design/theories-concepts/transmission-line-effect)
 	- In short traces, ringing is caused by [[Parasitic Components]].
 		- A sudden change in the input causes these components to resonate at their characteristic frequency domain.
 	- In long traces, ringing is more likely caused by signal (frequency) reflection due to an impedance mismatch.

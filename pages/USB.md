@@ -8,5 +8,6 @@
   | USB 3.1  | SuperSpeed+  | 10 Gbps |
 -
 - ## Best Practice
-- Good to use ESD protection on D+/-.
-	- e.g. bi-directional TVS diodes.
+	- Good to use ESD protection on D+/-.
+		- e.g. bi-directional TVS diodes.
+	- Series [[Terminating Resistors]] to reduce [[Signal Ringing]] .

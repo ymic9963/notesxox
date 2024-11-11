@@ -31,7 +31,10 @@
 		- Must be connected to ground.
 	- Low-Z grounding.
 	- Filtering,
-		- Uses capacitors and inductors.
+		- Uses [[Capacitors]] and [[inductors]].
+			- EMI Filter Capacitors,
+				- Essentially two capacitors in one which reduces [[ESL]].
+				- [(PDF) EMI Filter and Decoupling Capacitors](..\assets\emi-filter-and-decoupling-capacitors.pdf)
 		- Can be applied to both input and output signals.
 	- Careful layout design,
 		- Optimal component arrangement.

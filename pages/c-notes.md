@@ -106,3 +106,7 @@ title:: c-notes
 	- Faster but no type checking, and can lead to weird behaviour for more complex stuff.
 	- [Source](https://en.wikibooks.org/wiki/C_Programming/Preprocessor_directives_and_macros)
 	- [Examples](https://stackoverflow.com/questions/9104568/macro-vs-function-in-c)
+-
+- ## Endinaness
+	- C is little endian.
+	- Apparent when writing the entire value as a binary in a file (`wb`) and the LSB is written first.

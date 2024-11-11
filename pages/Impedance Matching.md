@@ -1,4 +1,4 @@
-- Impedance matching ensures efficient and accurate signal transmission between different components.
+- [[Impedance]] matching ensures efficient and accurate signal transmission between different components.
 	- Max power transfer, minimal signal reflections (ringing), preserved signal integrity.
 - Refers to the technique of of adjusting the impedance of a transmission line to match the impedance of the source or load.
 - At high freq. traces act more as components, with different characteristics at different points.

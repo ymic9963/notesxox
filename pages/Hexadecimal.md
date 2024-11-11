@@ -1,0 +1,15 @@
+- Used to represent [[Binary]] .
+- Goes from `0` -> `F`, therefore represents values 0 to 15 per digit.
+- Wrtten by using the prefix `0x` or writing 16 in the base e.g. 55_{16}.
+- Each digit represents half a byte or a nibble.
+	- To represent a byte with hexadecimal, two digits are needed e.g. `0x55`.
+- Representing the value 160_{10}.
+	- Binary 1010 0000_{2},
+	- Hex A0_{16} or `0xA0`,
+- Endianess can affect the representation,
+	- Using the number 41136_{10} or A0B0_{16} or 1010000010110000_{2},
+		- Little endian would be read as smallest byte (LSB) to large byte (MSB), B0_{16} then A0_{16},
+			- In an array position `n` would be `B0` and position `n+1` would be `A0`.
+		- Big endian would be read as biggest byte (MSB) to smallest byte (LSB), A0_{16} then B0_{16},
+			- In an array position `n` would be `A0` and position `n+1` would be `B0`.
+	- This is apparent in addresses with specified sizes where the MSB or LSB is written either first or last.

@@ -30,12 +30,16 @@
 	-
 - ## Pull new changes from remote
 	- When someone makes changes to a branch and you want to get the latest version of the repo, you don't have to re-clone the repo and can just do `git pull`.
-	- ### *Some notes*
-		- So far the guide covers basic `git` usage with one-branch repos. There are other ways of setting up a repo (i.e. using `git init`) but this method was decided on being the most hassle-free. The following information is for use based on the situation and not an actual set-up guide.
+-
+- ### *Some notes*
+	- So far the guide covers basic `git` usage with one-branch repos. There are other ways of setting up a repo (i.e. using `git init`) but this method was decided on being the most hassle-free. The following information is for use based on the situation and not an actual set-up guide.
 -
 - ## Checking current branch status
 	- Using `git status` will give the current status of the branch index, meaning any files ready to be added, if its staged for commit, and any pending changes that need to be added to the index. It also shows the current branch name, repo reference (origin or other), and if the local branch is ahead or behind of the remote upstream.
-	-
+-
+- ## Checking commit history
+	- Using `git log` you can see the commit history of the currently used branch. It's useful especially if the branch is ahead by the commits you staged and you want to see them in more detail. Useful also for resetting/restoring commits.
+-
 - ## Making a new branch
 	- Go to the repo you want to make a new branch for. Execute the command `git branch <branch name>` to create the new branch with name `<branch name>`. Then do `git checkout <branch name>` to switch to the newly creted branch. The new branch's contents will be based on the current local repo contents. To push the contents to the new branch do `git push -u <repo> <branchname>` where `<repo>` is `origin` and `<branch name>` is the newly created branch. This sets the local branch to track the remote branch for pushin/pulling. Any subsequent pushes can be done with just `git push`.
 	- The first two commands can be executed together using `git checkout -b <branch name>` where `-b` essentially creates the new branch, and then `checkout` switches to it.
@@ -51,7 +55,7 @@
 -
 - ## List and delete branches
 	- To list the local branches execute `git branch` and to list the remote branches do `git branch -r`.
-	- To delete a local branch do `git branch -d <branch name>` and do `git push -d <repo> <branch name>` to delete the remote branch. The `<repo>`  is usually `origin`.
+	- To delete a local branch do `git branch -d <branch name>` and do `git push <repo> -d <branch name>` to delete the remote branch. The `<repo>`  is usually `origin`.
 	-
 - ## Undo a pull
 	- Sometims we pull by accident. If that happens it can be reverted to the previous commit by using `git reset --hard`. A more advanced command could be `git reset --hard <commit>` where commit is the commit code to reset back to. This can be found by executing `git reflog`. Press `q` to exit the `git reflog` if using the default Vim editor.
@@ -62,9 +66,16 @@
 -
 - ## Forcing a pull
 	- There are some cases where local changes were made that prevent pulling from the repo. If that happens and pulling is for sure necessary, there are ways of getting around that. Firstly, do `git fetch` to get the latest version of the repo, but without merging it locally (pulling does a fetch, then a merge). Then do `git reset --hard` to reset the local main branch to point to the most recent fetch. Then do `git pull` to actually get the new files it's pointing to.
+	- An alternative to this is by using `git stash` to stash the local changes and go back to a clean working directory, then doing `git pull` will pull the latest version from the repo. The benefit with this method is your changes are temporarily saved and can therefore be recovered if necessary.
+-
+- ## Temporarily saving changes in directory
+	- As mentioned above, `git stash` can be used to save the changes to the working directory, and to go back to a clean directory. The stash entry created can be listed with `git stash list`, and then its name can be used to apply the changes back to the directory using `git stash apply <STASH NAME>`. An example stash name can be `stash@{0}`.  If you want to apply the changes and remove the stash entry use `git stash pop <STASH ENTRY>`.
 -
 - ## Deleting files on repo only
 	- Useful to do this when a new `.gitignore` is added and the repo needs to be refreshed to remove the necessary files. First remove the cached files with `git rm -r --cached .`. Then add, commit (with a message saying you removed the files), and push normally.
+-
+- ## Undo pushed commits
+	- A case where this may be necessary is when pushing to the wrong branch. The  command to use is `git revert <COMMIT>` where COMMIT is the commit code either retrieved by using `git reflog`, or with `git log`, or by lookingin the repo commits and figuring out which one you want to revert back to. This command also adds to the commit history showing that you reverted back.
 -
 - ## Pushing to multiple repos simultaneously
 	- [Link](https://jeffkreeftmeijer.com/git-multiple-remotes/#fn.2)

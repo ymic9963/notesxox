@@ -1,26 +1,42 @@
 # Hardware Development
-- Page for indexing anything hardware related.
+	- Page for indexing anything hardware related.
 -
 - ## Notes Index
-	- [[Capacitors]]
-	- [[Inductors]]
-	- [[Connectors]]
+	- [[Components Index]]
 	- [[Component Packages]]
-	- [[ESL]]
-	- [[ESR]]
+	- [[Connectors]]
 	- [[PCB Design]]
-	- [[Transistors]]
-	- [[Switch Mode Power Supplies]]
 	- [[Open Hardware Licenses]]
 	- [[DSP Processors]]
-	- [[USB]]
+	- [[Communications Busses]]
+	- [[Voltage Divisor With Low-Z ICs]]
+	- [[Common and Differential Mode Signals]]
+	- [[AC-DC]]
+	- [[Hand Rules]]
+	- [[Galvanic Isolation]]
+	- [[Transmission Lines]]
+	- [[Thermal Calculations]]
+	- [[Current Sensing]]
+	- [[Power Triangle]]
+	- [[Programming ATmega with Prog Headers]]
+-
+- ### Glossary: [[hard-glossary]]
 -
 - ## Current Projects
-	-
+	- [[DIY Pedals]]
+	- [[MIDIFootswitchScheduler]]
+	- [[Proximity MIDI Controller]]
 	-
 - ## Other Projects
 	- [[Onboarding Notes]]
 	- [[Server]]
+	- [[ThinkPad]]
 -
 - ## Software Tools
 	- [[KiCAD]]
+	- [[LTspice]]
+	- [[abom]]
+-
+- ### [[Hard Read About]]
+-
+- [[music]]
