@@ -1,0 +1,22 @@
+# Hardware Development
+- Page for indexing anything hardware related.
+-
+- ## Notes Index
+	- [[Components Index]]
+	- [[Component Packages]]
+	- [[Connectors]]
+	- [[PCB Design]]
+	- [[Open Hardware Licenses]]
+	- [[DSP Processors]]
+	- [[Communications Busses]]
+	- [[Voltage Divisor With Low-Z ICs]]
+-
+- ## Current Projects
+	-
+	-
+- ## Other Projects
+	- [[Onboarding Notes]]
+	- [[Server]]
+-
+- ## Software Tools
+	- [[KiCAD]]

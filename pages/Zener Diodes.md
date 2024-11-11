@@ -3,8 +3,6 @@
 - Used reverse biased the breakdown voltage is used.
 	- Mostly used in this bias mode.
 - Must make sure I_{z} is between the maximum or minimum ratings so that it continues to regulate its voltage.
-	- Done by having a resistance before the diode.
-- Voltage drop across that will be its Zener voltage V_{z}.
 - ![diode-diode11.gif](../assets/diode-diode11_1720528965435_0.gif)
 -
 -

@@ -1,0 +1,155 @@
+{
+  "main": {
+    "id": "943d2b16e64af721",
+    "type": "split",
+    "children": [
+      {
+        "id": "0b66821245231ad8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "26d17cb527177105",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7c76f0e8f342a18d",
+    "type": "split",
+    "children": [
+      {
+        "id": "582c9482e04e8631",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e288060039593ef1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "fed43ea11ccfab9a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "4a7ca7d3ebbafef4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f0a0d2ea8893db6d",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b0b1124849dc8ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4b054dce265622ad",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "fc154a5e0cbe47a9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "4ece97d437eb05c2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "3081b67d412a2048",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "26d17cb527177105",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "MSYS2, Cygwin and MinGW-w64.md",
+    "nvim.md",
+    "PID.md",
+    "Server.md",
+    "ThinkPad.md",
+    "CMake.md",
+    "contents.md",
+    "DIY Pedal.md",
+    "2024-05-26.md",
+    "Audio Libs.md"
+  ]
+}

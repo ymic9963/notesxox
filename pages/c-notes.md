@@ -1,0 +1,112 @@
+# C Notes
+title:: c-notes
+- Notes for using the C language!
+- C++ book on SO [here](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list/388282#388282)
+- C documentation,
+	- [Devdocks.io](https://devdocs.io/c/)
+-
+- ## The `int main(int argc, char** argv)`
+- `int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.
+- First value is always the file location
+- Examples,
+	- Using one parameter and only outputting index 0,
+	  ```
+	  #include <stdio.h>
+	  
+	  int main(int argc, char * argv[]) {
+	      printf("%d, %s \n", argc, argv[0]);
+	      return 0;
+	  }
+	  ```
+	  Output,
+	  ```
+	  PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a
+	  2, C:\Users\yiannis\proj\ninja-test\build\ninja-test.exe 
+	  ```
+	- Using two parameters and outputting index 1,
+	  ```
+	  #include <stdio.h>
+	  
+	  int main(int argc, char * argv[]) {
+	      printf("%d, %s \n", argc, argv[1]);
+	      return 0;
+	  }
+	  ```
+	  Output,
+	  ```
+	  PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a b
+	  3, a 
+	  ```
+-
+- ## Keywords
+	- ### `restrict`
+		- Tells the compiler that for the lifetime of the declared pointer,no other pointer will be used to access the object it points to.
+			- Limits the effects of [pointer](https://www.intel.com/content/www/us/en/developer/articles/technical/pointer-aliasing-and-vectorization.html) [aliasing](https://stackoverflow.com/questions/98650/what-is-the-strict-aliasing-rule?noredirect=1&lq=1) (?)
+			- [Source](https://en.wikipedia.org/wiki/Restrict)
+			- [Examples](https://stackoverflow.com/questions/745870/realistic-usage-of-the-c99-restrict-keyword)
+	- ### `inline`
+		- Integrates the code of the inline function in the place of the call. Faster performance but increased code size.
+			- [Docs](https://en.cppreference.com/w/c/language/inline)
+			- [Examples](https://stackoverflow.com/questions/31108159/what-is-the-use-of-the-inline-keyword-in-c)
+-
+- ## The `...` parameter
+	- Called variadic functions
+	- Used to allow variable length parameters with unspecified types.
+		- e.g. used when not sure aobut number of parameters and their types.
+	- Example,
+		- ```
+		  #include <stdio.h>
+		  #include <stdarg.h>
+		  
+		  int sum(int count, ...) {
+		      int total, i, temp;
+		      total = 0;
+		      va_list args;
+		      va_start(args, count);
+		      for(i=0; i<count; i++) {
+		          temp = va_arg(args, int);
+		          total += temp;
+		      }
+		      va_end(args);
+		      return total;
+		  }
+		  
+		  int main() {
+		      int numbers[3] = {5, 10, 15};
+		      // Get summation of all variables of the array
+		      int sum_of_numbers = sum(3, numbers[0], numbers[1], numbers[2]);
+		      printf("Sum of the array %d\n", sum_of_numbers);
+		      // Get summation of last two numbers of the array
+		      int partial_sum_of_numbers = sum(2, numbers[1], numbers[2]);
+		      printf("Sum of the last two numbers of the array %d\n", partial_sum_of_numbers);
+		      return 0;
+		  }
+		  ```
+	- [Source](https://stackoverflow.com/questions/2735587/in-a-c-function-declaration-what-does-as-the-last-parameter-do)
+-
+- ## Function pointers
+	- Pass functions as arguments to be used for callback functions.
+	- Have array of function pointers to choose a function based on the index.
+	- Return a function pointer from a function.
+	- Format `void (*function)(void,void)`.
+	- [Guru99](https://www.guru99.com/c-function-pointers.html)
+		- Really good guide
+	- [Docs](https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Pointers.html)
+	- [What is the use of function pointers?](https://stackoverflow.com/questions/8975208/what-is-the-use-of-function-pointers)
+	- [What is the point of function pointers?](https://stackoverflow.com/questions/2592137/what-is-the-point-of-function-pointers)
+-
+- ## Compiler optimisations
+	- Using `-O` flag with, `-O0`, `-O1`, `-O2`, `-O3` being from no optimisation to max optimisation.
+		- `-O0` is the default.
+	- Use `-Os` to optimise for size and `-Oz` to aggressivley optimise for size.
+	- Using specific keywords like `restrict` or `inline` can also help the compiler figure out how to optimise.
+-
+- ## Macros
+	- Act as code inline substitutions for the specified code.
+	- Faster but no type checking, and can lead to weird behaviour for more complex stuff.
+	- [Source](https://en.wikibooks.org/wiki/C_Programming/Preprocessor_directives_and_macros)
+	- [Examples](https://stackoverflow.com/questions/9104568/macro-vs-function-in-c)
+-
+- ## Endinaness
+	- C is little endian.
+	- Apparent when writing the entire value as a binary in a file (`wb`) and the LSB is written first.

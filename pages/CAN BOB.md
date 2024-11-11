@@ -1,0 +1,162 @@
+- Based on [this](https://copperhilltech.com/mcp2515-can-bus-breakout-board-with-spi-interface-2-pack/)
+- **CHANGE**:
+	- Based on the CAN controller Matthew designed.
+	- USB -> CH340C -> ATMega328 -> MCP2515
+- ![mcp2515-breakout-module-schematics.jpg](../assets/mcp2515-breakout-module-schematics_1720707530965_0.jpg){:height 483, :width 598}
+- ## Components
+	- CAN Controller [MCP2515](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2515-Stand-Alone-CAN-Controller-with-SPI-20001801J.pdf)
+	- Transceiver
+		- Original board uses [TJA1050](https://www.nxp.com/docs/en/data-sheet/TJA1050.pdf)
+		- New board will use [ISO1044](https://www.ti.com/lit/ds/symlink/iso1044.pdf?ts=1720697692025&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FISO1044%253FkeyMatch%253DISO1044%2526tisearch%253Dsearch-everything%2526usecase%253DGPN-ALT%2526bm-verify%253DAAQAAAAJ_____317d9ea9Y4reI5PGVMCvy7ujO9b4B-RRTiIoLDAXQ_K0evy5v5X6e4GlNDNHIVzXb2t5FxnGuRPuWmthEX4KshvCJ7bnn__fkM_fk7hIkw50-S24nhi3ANb6zk4WuKkRz_drWuOTTbG8XS0-Q373HxvR0UsZAYMW0aUK6hDQJXqUBWM7fnDr-ULUx5xwurBdmfNG8kOsgYpCN8_AxeRJiZAmVqRB8WwYaSGCW0V00nSl6oGNYWn-9x8SGO_uLTUGm2J2oMCphLlpn66e5Ar-3uNJh6RZ7TrEIDnO82jtXvpP59wdsF6nTbf3blMNdK-VP_iNVaF2xfeL1VX4zCl-nuACRowkWhvV0LEI8ZyyxE5PdjkpuE9Mbi800HjtO-y5GciJXg964sZzdejDPIxj7Y-2IvxzX7R7M7-szNZiCAyKtJhPur5_aHbWGefur8lyhwT_NBhHzcOppyZdj3a)
+	- Male USB cable
+	- [CH340C](https://cdn.sparkfun.com/assets/9/3/0/2/e/ch3402CDS.pdf) for USB to Serial
+	- ATMega328 MCU ([Arduino Docs](https://docs.arduino.cc/retired/boards/arduino-pro-mini/))
+	- LM117 Voltage regulator
+	- DIP Switch?
+-
+- ## Brief Analysis
+- OG board needed 5V to supply both the controller and transceiver.
+	- OG Controller works with 3.3/5V and OG Transceiver needs 5V.
+		- Levelling required between CTRLR and XCVR
+		- Needs to work with 3V3 supply
+- New board transceiver uses 3V3 for TLL and 5V for CANH/L
+	- Is also isolated (but will use the same ground).
+	- Allows to control the logic levels.
+	- No need for level conversion between CTRLR/XVCR.
+- **CHANGES:**
+	- Will have a USB to serial CH340C to interface with the ATMega328 which will interface via SPI to the MCP2515.
+	- Shortened jumpers will be used to switch between ATMega and external MCU.
+	- Two sets of output headers at the end to switch between screw terminals and headers.
+	- **NO** power pins on SPI.
+-
+- ## I/O
+- Inputs,
+	- CLK: Clock input
+	- MISO
+	- MOSI
+	- CS: Chip select
+	- GND: V_{SS} on MC2515
+	- INT: Interrupt output pin
+	- Other inputs,
+		- OSC1: Oscillator input
+		- OSC2: Oscillator outpus
+		- USB Male cable to CH340C
+- Outputs,
+	- (CANH & CANL) x 2
+	- GND
+	- 6-pin optional header
+		- CLKOUT: Clock output pin
+		- TX0RTS
+		- TX1RTS
+		- TX2RTS
+		- RX0BF
+		- RX1BF
+-
+- ## Power
+- Power will be through 5V USB and via the LM117 regulator to everything else.
+- Have a V_{cc} pin for the external MCU?
+	- Makes more sense since you would need 2 USB ports to use it if not.
+	- Most MCUs have regulated pins that can provide power.
+-
+- ## Connectors
+	- [DIP SW](https://www.ctscorp.com/Files/DataSheets/Switches/DIP-Switches/CTS-Switches-DIP-206-Series-Datasheet.pdf) (206-8):
+		- H: 7.60 mm
+		- Hole dimensions: 22.50 x 9.78 mm (+/- 0.25 on both sides)
+	- [Slide SW](https://www.mouser.co.uk/datasheet/2/240/js-3050885.pdf) (JS202011CQN ):
+		- H: 3.5 mm + 2 mm for the actual switch
+		- Hole dimensions:  3.6 x 9 mm
+		- Dimensions are probably mm?
+	- [USB C Connector](https://www.mouser.co.uk/datasheet/2/206/JAE_Electronics_01282020_DX07-1729578.pdf):
+		- Hole dimensions: 3.16 x 8.94 mm
+	- [Micro USB Connector](https://www.amphenol-cs.com/media/wysiwyg/files/drawing/10118194.pdf):
+		- Hole dimensions: 2.35 x 7 mm
+	- IDC Connectors:
+		- [2x10 Right-angle](https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/61202021721?qs=ZtY9WdtwX56QK9b4v2lvug%3D%3D) ([61202021721 Datasheet](https://www.we-online.com/components/products/datasheet/61202021721.pdf))
+			- Dimensions: 33.06 (+/- 0.20) x 9.10 (+/- 0.15) mm
+		- [2x4 Right-angle](https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/61200821721?qs=PhR8RmCirEb56BXUsQNR%2FQ%3D%3D) ([61200821721 Datasheet](https://www.we-online.com/components/products/datasheet/61200821721.pdf))
+			- Dimensions: 17.82 (+/- 0.20) x 9.10 (+/- 0.15) mm
+		- [2x5 Straight](https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/61201021621?qs=W%252B2sBeLta1a0dwX5pxbfXw%3D%3D) ([61201021621 Datasheet](https://www.we-online.com/components/products/datasheet/61201021621.pdf))
+		- Check dimensions with footprints.
+		- Added part numbers to the connectors in the schematic
+	- [Box](https://cpc.farnell.com/multicomp/hbt4/case-black-113x59x24mm/dp/EN84006)
+		- Dimensions: 113 x 59 x 24 mm
+	- Tallest one is the DIP SW at 7.60 mm so a 15 mm standoff would bring it almost flush with the surface
+	- But! the headers are 9.10 mm in height leaving 24 - 9.10 = 13.90 max standoff height.
+	- PCB height?
+	- A 1 cm standoff would be a good place.
+	- Wall thickness?
+-
+-
+- ## Questions
+- Why create a new board with two V_{cc}s?
+	- A: To interface with a Pi that requires 3V3 logic level, and to not have to use a regulator.
+- When would CAN be +/- 60V?
+	- A: Used for safety mainly but makes it able to interface with other higher V_{CC} XCVR.
+- Why 120 Ohm R for CAN?
+	- A: For best results, the CAN bus termination should match the nominal impedance of the cables,  which for ISO 11898-2 (high speed CAN) is specified at 120 Ohm. Hence 120 Ohm termination adaptors are considered the standard for CAN bus.
+- Higher Hz crystal?
+	- Going up to 16 MHz to allow for higher speeds.
+- DONE One crystal for multiple ICs?
+- Why the capacitor at DTR?
+	- Capture the rising edges
+- DONE SP Jumper at J1?
+- DONE Compare to WSPR board?
+- Indicator/Power LEDs?
+	- Can have for power and for SCK
+- DONE Sparkfun have V3 to GND, datasheet says to 3V3.
+- DONE No INT pin on Arduino. Keep it NC?
+-
+- ## Notes
+- No examples for the CH340C in the datasheet so just going by the SparkFun BOB.
+	- J1 is the serial output pins.
+	- Pins are probably based on the Arduino Pro Mini at JP1.
+	- SPI pins are also in the same schematic
+- Due to ATMEga380P 3V3 operation, an 8 MHz crystal is required.
+- Add micro-usb connector and usb c connector
+- DONE Search 8 throw two way switch
+- DONE Check for INT at ATMEga
+	- Pin 2 on the MCU = PD2(INT0)!
+- DONE Put extra GPIOs
+- Put a USB-C connector and a USB Micro (DNF).
+- 6-pin shrouded header for SPI programming
+-
+- ## How to Program
+	- Use AVRDUDESS or avrdude to program with USBasp
+	- Detect the chip.
+		- If not detected, set the bit clock initially 32 kHz bit clock or to a frequency that detects the chip.
+	- Find the fuse values using the website to change the settings and use the external oscillator.
+		- May need to use an External Full-Swing Crystal with similar divisions and delays to the internal oscillator.
+	- Write the fuse values.
+	- Detect the chip again at a higher bit clock frequency and it should be detected ok.
+	- Compile the code using `arduino-cli` or the IDE and find the `.hex` file.
+	- Use that file to program the microcontroller.
+-
+- ## Mounting
+	- 12mm standoff to have the 2mm wall
+	- 13 or 14mm standoff to have it flush with the top, connectors will stick out.
+	-
+- ## Revision
+	- DONE Fix signals on prog.
+	- DONE Change symbol to ATMEGA328PB
+	- DONE Add optional crystal for CH340 (?)
+	- DONE Make sure it fits!
+	- DONE RX/TX Lines to output IDC?
+	- TODO User guide
+	- DONE test mounting on new boxes
+	- TODO test entire board features, I2C, ADCs, GPIOs,
+	- DONE find THT for micro USB
+	- DONE make corners smaller
+	- Meeting with Chris 02/10,
+		- TODO Name the boxes MAGE-CANMOD and append -CANONLY if it is CAN only
+		- TODO Add pin numbers to labels
+		- TODO Have a diagram in docs
+		- DONE Rename CDD
+		- TODO Label repo release and add pcb version in sheet
+-
+- ## Docs
+	- Have a picture of the connectors? Label each pin. Orientate the pictures so that top left/right is pin 1 in each of them.
+	- Have a diagram of the pin headers?
+	- Talk about different versions of the boards.
+		- MAGE-CANMOD-FULL
+		- MAGE-CANMOD-SEMI
+		- Have the version in the name?

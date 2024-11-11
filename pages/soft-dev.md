@@ -1,0 +1,29 @@
+# Software Development
+- Page for indexing and describing anything soft-dev related.
+-
+- ## Notes Index
+	- [[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
+	- [[CMake]]
+	- [[Clang]]
+	- [[ninja]]
+	- [[Make]]
+	- [[Docker]]
+	- [[Hydra]] - Cool visuals
+	- [[sw-testing]]
+	- [[Hexadecimal]]
+-
+- ## Current Projects
+	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
+	- [[audio-prog]] - General audio programming notes.
+-
+- ## Code Editors
+	- [[nvim]]
+-
+- ## Language Notes
+	- [[c-notes]]
+-
+- ## To Read
+	- Kconfig
+		- [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
+		- [Kconfig extensions](https://pypi.org/project/kconfiglib/#kconfig-extensions)
+		- [Kconfig language](https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html)

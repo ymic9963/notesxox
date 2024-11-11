@@ -1,0 +1,10 @@
+- Index for the different components I have notes for.
+- [[Capacitors]]
+- [[Inductors]]
+- [[Transistors]]
+- [[Resistors]]
+- [[Switch Mode Power Supplies]]
+- [[Crystal Oscillators]]
+- [[Diodes]]
+- [[Ferrite Beads]]
+- [[Thermistors]]

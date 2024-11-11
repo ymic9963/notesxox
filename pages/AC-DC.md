@@ -23,7 +23,6 @@
 	- High frequency DC like in CPUs turns on and off at the specified rate.
 		- DC frequency is ON/OFF, HIGH/LOW.
 		- Creates a square wave...AC...
-	- [[Batteries]]
 -
 - ### Sources
 	- [AC](https://en.wikipedia.org/wiki/Alternating_current)

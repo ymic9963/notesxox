@@ -1,6 +1,5 @@
 - **Universal Serial Bus**
 - Newest connector is [[USB-C]]
-- Specification: [(PDF) Universal Serial Bus Specification Revision 2.0 April 27, 2000].(..\assets\usb20.pdf)
 - Maximum data rate for each specification,
   | Specification  | Data rate name  | Maximum transfer rate |
   | USB1.0 and USB 1.1  | Low Speed/Full Speed  | 1.5 Mbps/12 Mbps |

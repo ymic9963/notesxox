@@ -1,0 +1,5 @@
+- Based on Theremin MIDI Controller I made in Uni Year 4 !
+- Check [these](https://www.sparkfun.com/distance_sensor_comparison_guide) sensors
+	- Probably using LiDAR
+- Initially only do 1D and then try for 2D or 3D measurements for hand rotation
+- Try and implement speed or acceleration measurement

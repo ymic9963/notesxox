@@ -1,0 +1,82 @@
+# nvim
+	- Repo [here](https://github.com/ymich9963/nvim-config)
+	  Try to **ALWAYS** navigate to the directory and _then_ `nvim .`
+	-
+- ## Resources
+	- [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
+	- [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)
+	- [Why I Cant Stand IDE's After Using VIM (Good tips at the end)](https://www.youtube.com/watch?v=zPMPqzjM0Fw)
+	- [LSP Zero with lazy.vim](https://lsp-zero.netlify.app/v3.x/guide/lazy-loading-with-lazy-nvim.html)
+	- [Cursor Width](https://vi.stackexchange.com/questions/25757/changing-cursor-to-block-in-insert-mode-on-neovim)
+	- [nvim-tree sitter Windows support](https://github.com/nvim-treesitter/nvim-treesitter/wiki/Windows-support)
+	- [nvim-lspconfig Configurations](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
+	- [nvim-lspconfig and nvim-cmp setup](https://vonheikemen.github.io/devlog/tools/setup-nvim-lspconfig-plus-nvim-cmp/)
+	- [NVim Events](https://neovim.io/doc/user/autocmd.html#_5.-events)
+		- Can use lazy.nvim and start plugins based on events, file types, and commands.
+	- [lazy.nvim Examples](https://lazy.folke.io/spec/examples)
+	- [lazy.nvim Plugin Spec](https://lazy.folke.io/spec)
+-
+- ## Plugins to Try
+	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
+	- [neovim-session-manager](https://github.com/Shatur/neovim-session-manager)
+	- [harpoon](https://github.com/ThePrimeagen/harpoon/tree/master)
+	- [VimTeX](https://github.com/lervag/vimtex)
+	- [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
+	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
+		- Lazy.plugin example [here](https://www.lazyvim.org/plugins/linting)
+	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
+	- [noice.nvim](https://github.com/folke/noice.nvim)
+	- nvim-navic
+	- DONE [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
+		- DONE use it with own colorscheme??
+	- [vim-obsession](https://github.com/tpope/vim-obsession)
+	- [hover.nvim](https://github.com/lewis6991/hover.nvim)
+	-
+- ## General Future Changes
+	- Try to find a way to show docs with functions inside nvim.
+	- Figure out undotree
+	- [cmp menu appearance](https://github.com/hrsh7th/nvim-cmp/wiki/Menu-Appearance)
+- ## Key Combos
+	- `f(` :: find first bracket
+	- `vi(` :: select inside bracket
+	- `di(` :: delete inside bracket
+	- `ci(` :: delete and write inside bracket
+	- `va(` :: select block in bracket
+	- `_` :: go to first character
+	- `gt/T` :: next/previous tab
+	- `NUM gt` :: Go to tab NUM
+	- `CTRL+W h/j/k/l` :: Move in split windows
+	- `g*` :: Find keyword
+	-
+- ## Remaps
+	- `CTRL+i` :: Global Indent (`gg=G`)
+	- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
+	-
+- ## Plugin Remaps
+	- `CTRL+x CTRL+g`:: Fuzzy complete path, start typing directory and use command
+	- `CTRL+x CTRL+f`:: Fuzzy complete file, start typing directory and use command
+	- `CTRL+o `:: Fuzzy resume
+	- `CTRL+f `:: Fuzzy find files
+	- `<leader> /` :: Comment
+	- `<leader> H` :: Alpha home
+	- `<leader> o` :: Oil directory
+	- `~` :: Set Oil to current directory
+-
+- ## Other helpful commands
+	- `:LspInfo`: Check current LSP Server.
+	- `:e`: Reload a file
+	- `:te` :: Terminal
+	- `:tabn` :: New tab
+	- `:sp/vs` :: Split windows horizontally/vertically
+	- `:.,+NUMs/foo/bar/gc` :: Replace `foo` with `bar` from the current line up to `NUM`; `g` is global (unecessary?) and `c` is to confirm each replacement. ([Source](https://linuxize.com/post/vim-find-replace/))
+	- To check startup time,
+		- Do `nvim FILE --startuptime ./log.txt`
+		- Use vim-startuptime and do inside vim `:StartupTime --input-file log.txt`
+	-
+- ## Colorschemes
+	- Open vim and do `:so $VIMRUNTIME/syntax/hitest.vim`.
+	- Go to `Program Files/Neovim/share/nvim/runtime/colors/` for examples.
+	- `:InspectTree` to inspect the highlight groups.
+	- `:help highlight-args` to see the different arguments for highlight groups
+	- `:help highlight-groups` and `:help treesitter-highlight-groups`
+	-

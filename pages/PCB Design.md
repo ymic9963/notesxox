@@ -56,23 +56,11 @@
 -
 - ## Tips and General Info
 	- Route power first!
-	- Can do Front layer vertical traces and Back layer horizontal traces.
+	- Can do Front layer vertical and Back layer horizontal.
 -
-- ## PCB Stackup
-	- SIG/GND/PWR/SIG
-		- Standard 4-layer
-	- SIG+PWR/GND/GND/SOG+PWR
-		- Alternative 4-layer
-		- Provides a better return path for the parasitics.
-	- SIG/GND/PWR/SIG/GND/SIG
-		- 6-layer
--
-- ## Design Considerations
-	- [[Impedance Matching]]
-	- [[Signal Ringing]]
-	- [[Parasitic Components]]
--
-- ## Sources & Links
+- ## Links
 	- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
-	- [Should You Use Your PCB Power Plane as a Return Path?](https://resources.altium.com/p/should-you-use-your-power-plane-as-a-return-path)
-	- [6-Layer PCB Stackup Design Guidelines](https://resources.altium.com/p/6-layer-pcb-design-guidelines-pcb-design)
+-
+- ## Techniques
+	- [[Impedance Matching]]
+-
