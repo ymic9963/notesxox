@@ -19,6 +19,7 @@
 	- [[Current Sensing]]
 	- [[Power Triangle]]
 	- [[Programming ATmega with Prog Headers]]
+	- [[Ground Loops]]
 -
 - ### Glossary: [[hard-glossary]]
 -
