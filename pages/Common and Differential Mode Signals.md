@@ -17,7 +17,8 @@
 		- If we have two conductors, the current that flows on both conductors in the same direction is the common-mode current.
 		- In the case of AC, the noise between Live/Neutral and Earth is common-mode noise.
 	- ### Common Mode Noise
-		- Noise caused by the common-mode currents.
+		- Noise caused by the common-mode currents that flow in the same direction.
+		- Path taken by the common-mode current is usually through the parasitic capacitance.
 		- Usually use [[Ferrite Beads]] or ferrite chokes (on the driver side) to create a high impedance to the common mode signal.
 		- Can be caused by,
 			- Differential pairs that don't switch at exactly the same time.

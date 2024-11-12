@@ -26,5 +26,6 @@
 	- Accuracy does not significantly change with age.
 	- Class A offer greater accuracy than Class B
 -
-- [Source](https://www.omega.com/en-us/resources/thermistor)
+- ### [[RTDs vs. Thermistors]]
 -
+- [Source](https://www.omega.com/en-us/resources/thermistor)

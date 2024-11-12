@@ -13,6 +13,8 @@
 	- 3-Wire is a compromise, balancing accuracy and cost.
 	- 4-Wire offers the highest accuracy, compensating for all lead wire resistances, but comes at the highest cost.
 -
+- ### [[RTDs vs. Thermistors]]
+-
 -
 - ### Sources
 	- [What Is A Pt100 Sensor?](https://peaksensors.com/what-is/what-is-a-pt100-sensor/)

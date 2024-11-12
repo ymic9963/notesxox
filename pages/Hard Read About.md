@@ -1,4 +1,5 @@
 - Notes on what to read about during downtime,
+  title:: Hard Read About
 -
 - DC to AC converter (inverter)
 - Push-pull or totem pole transistor configuration

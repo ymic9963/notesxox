@@ -9,6 +9,9 @@
 - **Output Swing** = How close the op-amp output can be driven from rail to rail.
 - **Noise Margin** = In a digital circuit, noise margin is the amount by which the signal exceeds the threshold for a proper LOW or HIGH. Difference between signal value and noise value.
 - **Characteristic Impedance** = Impedance of the transmission line (two wires) without the affect of other transmission lines. Ratio of the voltage and current amplitudes of the signal in one direction.
+- **Active-low** = Pin is activated when low, essentially inverts the signal. An active low CS pin means it needs to be pulled low for the chip to be activated. In the case of an output pin, it will be low to indicate an active state.
+- **EFT** = Electrical Fast Currents.
+- **ESD** = Electrostatic Discharge.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

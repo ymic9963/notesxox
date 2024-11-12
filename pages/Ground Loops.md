@@ -1,0 +1,4 @@
+- A **ground loop** happens when two electrical devices are connected to a common ground via different paths and they are also created to each other, thus creating a loop.
+- Current may flow to the device's own ground, or the other device's ground due to the potential difference between the devices.
+- Causes humming in speaker systems.
+- Can be solved by using a single ground bus or a ground plane with stitching.

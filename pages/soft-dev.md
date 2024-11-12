@@ -1,5 +1,5 @@
 # Software Development
-- Page for indexing and describing anything soft-dev related.
+	- Page for indexing and describing anything soft-dev related.
 -
 - ## Notes Index
 	- [[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
@@ -11,6 +11,8 @@
 	- [[Hydra]] - Cool visuals
 	- [[sw-testing]]
 	- [[Hexadecimal]]
+	- [[git]]
+	- [[OS]]
 -
 - ## Current Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
@@ -27,3 +29,7 @@
 		- [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
 		- [Kconfig extensions](https://pypi.org/project/kconfiglib/#kconfig-extensions)
 		- [Kconfig language](https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html)
+	- [[c++notes]]
+-
+-
+- [[music]]

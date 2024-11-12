@@ -1,0 +1,7 @@
+- **Transient Voltage Suppressor** Diodes.
+- Used to protect sensitive components.
+- Designed to react to Voltage spikes and clamp the Voltage at a set amount before going into the circuit.
+- Forward biased in parallel with the circuit.
+- [[Zener Diodes]] is a type of TVS diode.
+-
+- [Source](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/tvs-diodes-guide)
