@@ -12,6 +12,7 @@
 - **Active-low** = Pin is activated when low, essentially inverts the signal. An active low CS pin means it needs to be pulled low for the chip to be activated. In the case of an output pin, it will be low to indicate an active state.
 - **EFT** = Electrical Fast Currents.
 - **ESD** = Electrostatic Discharge.
+- **Rectification** = Allow the current to flow in one specific direction.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

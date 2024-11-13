@@ -11,7 +11,7 @@
 - ## Buck SMPS
 - Step-down converter.
 - ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif)
-- Transistor (usually MOSFET, IGBT, or BJT) switches on.
+- [[Transistors]] (usually [[MOSFETs]] , IGBT, or [[BJTs]]) switch on.
 - Current starts to pass through the inductor, charging it to a steady state and also reaches the other components. Voltage also is induced in the conductor based on **Lenz's Law**: $V_{L} = -L \frac{di}{dt}$
 - Capacitor charges.
 - Transistor switches off.

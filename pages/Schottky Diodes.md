@@ -1,0 +1,14 @@
+- Forward voltage drop of s Schottky diode is much less than the 0.7V drop of the conventional silicon pn-juncion diode.
+	- Usually 0.4V.
+- Also called a Schottky Barrier Rectifier (why?).
+- Constructed using a metal electrode bonded to an N-type semiconductor.
+	- Most commonly used metal is silicide.
+- Classed as unipolar devices.
+- Much faster switching speeds due to there not being a p-junction.
+-
+- ## Applications
+	- Logic Gates
+	- All other diode uses.
+-
+- ## Uses
+	- Schottky-clamped [[BJTs]] transistor
