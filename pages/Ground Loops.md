@@ -7,3 +7,4 @@
 - Same effect is true for having an analogue ground plane and a digital ground plane.
 - In PCBs, can be fixed with stitching and isn't usually a big issue.
 - [Source](https://en.wikipedia.org/wiki/Ground_loop_(electricity))
+- Not to be confused with [[Current Loops]]

@@ -1,0 +1,2 @@
+- A phenomenon by which one transmitted signal in one circuit can affect the signal in another circuit.
+- Usually caused by parasitic coupling from one circuit to another.

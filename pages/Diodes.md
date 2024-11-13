@@ -1,4 +1,3 @@
-## Types
-	- [[Zener Diodes]]
-	- [[TVS Diodes]]
-	- [[Schottky Diodes]]
+### [[Zener Diodes]]
+- ### [[TVS Diodes]]
+- ### [[Schottky Diodes]]
