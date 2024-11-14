@@ -13,7 +13,7 @@
 - **EFT** = Electrical Fast Currents.
 - **ESD** = Electrostatic Discharge.
 - **Rectification** = Allow the current to flow in one specific direction.
-- **NONC** = Normally Open, Normally Closed.
+- **Harmonics** = Integer multiples of the fundamental wave.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
