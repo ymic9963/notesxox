@@ -20,3 +20,8 @@
 	- Limit switches,
 		- Usually microswitches but they can be any switch that detects when something has reached the limit.
 		- Hall effect switches are a good example.
+	- Mercury switches,
+		- Used for tilt.
+	- Reed switches,
+		- Use magnetic fields to turn on/off.
+		- [More info](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/reed-switches-guide).
