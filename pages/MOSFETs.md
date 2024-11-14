@@ -11,17 +11,17 @@
 		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
 	-
 	- ### Common MOSFET Symbols
-	- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
+		- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
 	-
 	- ### Enhancement Mode
-	- Normally Open/Off, does not conduct at V_{GS} = 0.
-	- NMOS: V_{GS} > V_{TH}, will turn it on.
-	- PMOS: V_{GS} < V_{TH}, will turn it on.
+		- Normally Open/Off, does not conduct at V_{GS} = 0.
+		- NMOS: V_{GS} > V_{TH}, will turn it on.
+		- PMOS: V_{GS} < V_{TH}, will turn it on.
 	-
 	- ### Depletion Mode
-	- Normally Closed/On, conducts at V_{GS} = 0.
-	- NMOS: -V_{GS} will turn it off.
-	- PMOS: +V_{GS} will turn it off.
+		- Normally Closed/On, conducts at V_{GS} = 0.
+		- NMOS: -V_{GS} will turn it off.
+		- PMOS: +V_{GS} will turn it off.
 -
 - ## Extra
 	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.

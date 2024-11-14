@@ -16,3 +16,7 @@
 			- Each input turns on two outputs.
 	- **NCNO** = Normally Open Normally Closed.
 	- [Source](https://www.arrow.com/en/research-and-events/articles/understand-the-fundamentals-of-switch-poles-and-throws)
+- ## Types
+	- Limit switches,
+		- Usually microswitches but they can be any switch that detects when something has reached the limit.
+		- Hall effect switches are a good example.
