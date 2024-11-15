@@ -55,6 +55,11 @@
 	- Route power first!
 	- Can do Front layer vertical and Back layer horizontal.
 	- Make sure high speed signals have a ground plane below them for the return path and do not overlap other signals.
+	- Keep analogue and digital traces separate to reduce noise affecting the digital signals.
+	- Avoid right angles for high frequencies.
+	- Place vias in a grid to avoid hotspots.
+- ## Stackup
+	-
 - ## Links
 	- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
 - ## Considerations

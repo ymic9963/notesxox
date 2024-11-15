@@ -13,7 +13,8 @@
 - **EFT** = Electrical Fast Currents.
 - **ESD** = Electrostatic Discharge.
 - **Rectification** = Allow the current to flow in one specific direction.
-- **Harmonics** = Integer multiples of the fundamental wave.
+- **Harmonics** = Integer multiples of the fundamental wave frequency.
+- **1oo2D** = 1 out of 2 Diagnostic. One of the two inputs must be on for the signal to be valid. Called a system with a voting principle and multiple XooYD
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
