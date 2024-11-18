@@ -13,10 +13,12 @@
 	- [[Hexadecimal]]
 	- [[git]]
 	- [[OS]]
+	- [[audio-prog]]
 -
 - ## Current Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
-	- [[audio-prog]] - General audio programming notes.
+		- TWC
+	- [[swavgen]] - General audio programming notes.
 -
 - ## Code Editors
 	- [[nvim]]

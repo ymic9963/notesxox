@@ -25,6 +25,8 @@
 			- Outside interference.
 		- Important if EMC testing is something to consider,
 			- Common to use a commercial RF probe, e.g. TBCP1 with a LISN.
+		- In terms of AC power, common mode noise is the noise signal between the neutral and ground.
+			- Not to be confused with normal mode noise which is between the live and neutral.
 -
 - ### Sources
 	- [(PDF) UNDERSTANDING COMMON MODE NOISE](../assets/Pulse-Power-BU-Understanding-Common-Mode-Noise.pdf)
