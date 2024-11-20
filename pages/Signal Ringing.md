@@ -6,13 +6,11 @@
 -
 - ## Potential Sources
 	- Source of ringing depends on if the trace is long or short,
-		- A trace is long if the round trip propagation time (to the load and back) is comparable to the signal rise time in the circuit.
-		- *"...If the trace length is greater than a tenth of the electrical wavelength of the highest spectral frequency of the signal (L > 0.1λ), we consider the trace to exhibit transmission line effects...Another way to determine if a trace exhibits transmission line effects [is] Propagation Delay (τ) > 0.25 * t_{signal rise}. If[...] greater than 0.25 times the signal's rise time, it suggests that the trace exhibits  transmission line effects. "* - [Source](https://www.hwe.design/theories-concepts/transmission-line-effect)
+		- See transmission line effects in [[Transmission Lines]].
 	- In short traces, ringing is caused by [[Parasitic Components]].
 		- A sudden change in the input causes these components to resonate at their characteristic frequency domain.
-	- In long traces, ringing is more likely caused by signal (frequency) reflection due to an impedance mismatch.
+	- In long traces, ringing is more likely caused by signal (frequency) **reflection** due to an impedance mismatch.
 		- Fixed by [[Impedance Matching]].
-		-
 - ## Issues
 	- Can cause increased [[EMI]], which in turn causes noise and interference.
 		- This can radiate across the ground plane
