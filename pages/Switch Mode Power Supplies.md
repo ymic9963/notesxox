@@ -9,69 +9,69 @@
 - [Source](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
 -
 - ## Buck SMPS
-- Step-down converter.
-- ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif)
-- Transistor (usually MOSFET, IGBT, or BJT) switches on.
-- Current starts to pass through the inductor, charging it to a steady state and also reaches the other components. Voltage also is induced in the conductor based on **Lenz's Law**: $V_{L} = -L \frac{di}{dt}$
-- Capacitor charges.
-- Transistor switches off.
-- Current does not stop flowing due to inductor becoming the supply. Voltage is again induced in the reverse direction.
-- Transistor turns on! Repeat.
-- V_{out} is the average of the on/off states. Think of it like trying to heat something up by trying to use a higher temperature in shorter time intervals.
-	- Equation: $V_{out} = \frac{t_{on}}{t_{on}+t_{off}} \cdot V_{in} = D \cdot V_{in}$
-- More diagrams to enhance understanding,
-	- ![Buck_conventions.svg.png](../assets/Buck_conventions.svg_1720542707119_0.png){:height 245, :width 538}
-	- Standard Buck convertor diagram.
-	- ![Buck_chronogram.png](../assets/Buck_chronogram_1720542724765_0.png){:height 479, :width 517}
-	- Buck convertor timing diagram.
-	- ![ind5.gif](../assets/ind5_1720543244512_0.gif)
-	- Inductor V and I diagram.
+	- Step-down converter.
+	- ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif)
+	- [[Transistors]] (usually [[MOSFETs]] , IGBT, or [[BJTs]]) switch on.
+	- Current starts to pass through the inductor, charging it to a steady state and also reaches the other components. Voltage also is induced in the conductor based on **Lenz's Law**: $V_{L} = -L \frac{di}{dt}$
+	- Capacitor charges.
+	- Transistor switches off.
+	- Current does not stop flowing due to inductor becoming the supply. Voltage is again induced in the reverse direction.
+	- Transistor turns on! Repeat.
+	- V_{out} is the average of the on/off states. Think of it like trying to heat something up by trying to use a higher temperature in shorter time intervals.
+		- Equation: $V_{out} = \frac{t_{on}}{t_{on}+t_{off}} \cdot V_{in} = D \cdot V_{in}$
+	- More diagrams to enhance understanding,
+		- ![Buck_conventions.svg.png](../assets/Buck_conventions.svg_1720542707119_0.png){:height 245, :width 538}
+		- Standard Buck convertor diagram.
+		- ![Buck_chronogram.png](../assets/Buck_chronogram_1720542724765_0.png){:height 479, :width 517}
+		- Buck convertor timing diagram.
+		- ![ind5.gif](../assets/ind5_1720543244512_0.gif)
+		- Inductor V and I diagram.
 -
 - ## Boost SMPS
-- Step-up converter.
-- ![power-switchmode6.gif](../assets/power-switchmode6_1720601592631_0.gif)
-- At the initial state of **TR1 = CLOSED**, the inductor **L1** charges up and a negative emf is induced. Current in the inductor reaches a steady state.
-- When **TR1 = OPEN**, the inductor discharges and a positive emf is induced, giving $V_{in} + V)_{L}$.
-- Capacitor supplies all of the load current while the switch is closed.
-	- Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$
-- More diagrams,
-	- ![Boost_conventions.svg.png](../assets/Boost_conventions.svg_1720601461031_0.png){:height 219, :width 558}
-	- Standard Boost convertor diagram.
-	- ![Boost_chronogram.svg.png](../assets/Boost_chronogram.svg_1720601488300_0.png){:height 320, :width 440}
-	- Boost convertor timing diagram
+	- Step-up converter.
+	- ![power-switchmode6.gif](../assets/power-switchmode6_1720601592631_0.gif)
+	- At the initial state of **TR1 = CLOSED**, the inductor **L1** charges up and a negative emf is induced. Current in the inductor reaches a steady state.
+	- When **TR1 = OPEN**, the inductor discharges and a positive emf is induced, giving $V_{in} + V)_{L}$.
+	- Capacitor supplies all of the load current while the switch is closed.
+		- Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$
+	- More diagrams,
+		- ![Boost_conventions.svg.png](../assets/Boost_conventions.svg_1720601461031_0.png){:height 219, :width 558}
+		- Standard Boost convertor diagram.
+		- ![Boost_chronogram.svg.png](../assets/Boost_chronogram.svg_1720601488300_0.png){:height 320, :width 440}
+		- Boost convertor timing diagram
 -
 - ## Buck-Boost SMPS
-- Produces an inverted output voltage which can be greater or less than the input voltage, depending on the duty cycle.
-- ![power-switchmode8.gif](../assets/power-switchmode8_1720602301458_0.gif){:height 256, :width 499}
-- **TR1 = CLSOED** the voltage from the source is the same across the inductor and it charges.
-- **TR1 = OPEN** inductor becomes the supply outputting towards the bottom.
-- Voltage is across the load is equal to the inductor voltage
-	- Equation: $V_{out} = \frac{D}{1 - D} \cdot V_{in}$
-	- **Note:** for a 5/12 V conversion $D_{5/12V} \approx 0.4167$ and for $D_{12/5V} \approx 0.7058$ which is also $$D_{12/5V} = 1 - D_{5/12V}$$.
-- More diagrams,
-	- ![Buckboost_conventions.svg.png](../assets/Buckboost_conventions.svg_1720605196049_0.png){:height 300, :width 582}
-	-
-	- Standard Buck-Boost convertor diagram.
-	- ![Buckboost_chronogram.svg.png](../assets/Buckboost_chronogram.svg_1720605232053_0.png){:height 363, :width 488}
-	- Buck-Boost convertor timing diagram
+	- Produces an inverted output voltage which can be greater or less than the input voltage, depending on the duty cycle.
+	- ![power-switchmode8.gif](../assets/power-switchmode8_1720602301458_0.gif){:height 256, :width 499}
+	- **TR1 = CLSOED** the voltage from the source is the same across the inductor and it charges.
+	- **TR1 = OPEN** inductor becomes the supply outputting towards the bottom.
+	- Voltage is across the load is equal to the inductor voltage
+		- Equation: $V_{out} = \frac{D}{1 - D} \cdot V_{in}$
+		- **Note:** for a 5/12 V conversion $D_{5/12V} \approx 0.4167$ and for $D_{12/5V} \approx 0.7058$ which is also $$D_{12/5V} = 1 - D_{5/12V}$$.
+	- More diagrams,
+		- ![Buckboost_conventions.svg.png](../assets/Buckboost_conventions.svg_1720605196049_0.png){:height 300, :width 582}
+		-
+		- Standard Buck-Boost convertor diagram.
+		- ![Buckboost_chronogram.svg.png](../assets/Buckboost_chronogram.svg_1720605232053_0.png){:height 363, :width 488}
+		- Buck-Boost convertor timing diagram
 -
 - ## Flyback SMPS
-- Exact same as Buck-Boost converter but with a transformer, with the secondary winding out of phase with the first.
-- Transformer creates isolation.
-- Can have multiple secondary coils to have multiple outputs.
-- Large voltage ratios possible.
-- ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
-- Equations, $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$
-- ##
+	- Exact same as Buck-Boost converter but with a transformer, with the secondary winding out of phase with the first.
+	- Transformer creates isolation.
+	- Can have multiple secondary coils to have multiple outputs.
+	- Large voltage ratios possible.
+	- ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
+	- Equations, $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$
+	- ##
 - # Ćuk SMPS
-- Type of Buck-Boost converter, has the same output behaviour.
-- Low ripple current.
-- Reduced [[EMI]].
-- Main energy storage component is the capacitor.
-- Can operate in **discontinuous voltage mode**, where the voltage across the capacitor drops to zero during the on/off cycle.
-- **Advantage**: continuous currents at the input and output of the converter. **Disadvantage**: high current stress on the switch
-- ![Cuk_converter.png](../assets/Cuk_converter_1720609158340_0.png)
-- ![Cuk_operating2.svg.png](../assets/Cuk_operating2.svg_1720614868617_0.png)
-- **Off-state (switch open):** L1 and C1 get charged up; $$V_{L2} = V_{out}$$; at an active duty cycle state L_{2} is discharging;
-	- At $$t = 0$$ no current flows in L_{2} so $$I_{L2} = 0$$.
-- **On-state (switch closed):** C1 discharges;  L2 is charging and induces an emf in the reverse direction which means $$V_{out} = V_{c} + V_{L2}$$.
+	- Type of Buck-Boost converter, has the same output behaviour.
+	- Low ripple current.
+	- Reduced [[EMI]].
+	- Main energy storage component is the capacitor.
+	- Can operate in **discontinuous voltage mode**, where the voltage across the capacitor drops to zero during the on/off cycle.
+	- **Advantage**: continuous currents at the input and output of the converter. **Disadvantage**: high current stress on the switch
+	- ![Cuk_converter.png](../assets/Cuk_converter_1720609158340_0.png)
+	- ![Cuk_operating2.svg.png](../assets/Cuk_operating2.svg_1720614868617_0.png)
+	- **Off-state (switch open):** L1 and C1 get charged up; $$V_{L2} = V_{out}$$; at an active duty cycle state L_{2} is discharging;
+		- At $$t = 0$$ no current flows in L_{2} so $$I_{L2} = 0$$.
+	- **On-state (switch closed):** C1 discharges;  L2 is charging and induces an emf in the reverse direction which means $$V_{out} = V_{c} + V_{L2}$$.

@@ -1,0 +1,10 @@
+- If having multiple power sources (e.g. a backup battery and a main battery) power systems ORing is implemented to switch between the two supplies.
+- Can be done with ICs called **ORing diodes**.
+	- Also called **ideal diodes**, **ORing controllers**.
+- There are possible discrete solutions with [[MOSFETs]] and normal [[Diodes]] as well.
+-
+- [Fundamentals of power system ORing](https://www.eetimes.com/fundamentals-of-power-system-oring/)
+- [Ideal diode/ORing Controllers](https://www.ti.com/power-management/power-switches/ideal-diodes-oring-controllers/overview.html)
+- [(PDF) Ideal Diodes and Prioritizers](..\assets\ideal-diodes.pdf)
+- [(PDF) ORing MOSFET Controller with Comparator Circuit](..\assets\sboa383.pdf)
+- [(PDF) Basics of Ideal Diodes](..\assets\slvae57b.pdf)

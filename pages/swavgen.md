@@ -1,0 +1,15 @@
+- Simple wave.WAV file generator.
+- Tool to generate different wave types in .wav files with no dependencies.
+- [Repo](https://github.com/ymich9963/swavgen)
+- ## How
+	- Creating the WAVE file chunks by following the first resource.
+	- Simplified the chunk size by using typedefs to signify one, two, four, or eight bytes.
+	- Reducing the output size of the format chunk when writing to file to minimise padding issues.
+- ## Resources
+	- [WAVE File format](https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html)
+	- [Creating a sine wave with PCM](http://www.topherlee.com/software/pcm-tut-sine.html)
+	- [A-law](https://en.wikipedia.org/wiki/A-law_algorithm)
+	- [Mu-law](https://en.wikipedia.org/wiki/%CE%9C-law_algorithm)
+	- [Companding on embedded systems](https://github.com/deftio/companders)
+	- [Waveform Coding Techniques](https://www.cisco.com/c/en/us/support/docs/voice/h323/8123-waveform-coding.html)
+	- [Mu-Law and A-Law Compression Tutorial](https://web.archive.org/web/20110719132013/http://hazelware.luggle.com/tutorials/mulawcompression.html)

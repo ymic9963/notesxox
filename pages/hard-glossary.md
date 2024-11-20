@@ -10,6 +10,11 @@
 - **Noise Margin** = In a digital circuit, noise margin is the amount by which the signal exceeds the threshold for a proper LOW or HIGH. Difference between signal value and noise value.
 - **Characteristic Impedance** = Impedance of the transmission line (two wires) without the affect of other transmission lines. Ratio of the voltage and current amplitudes of the signal in one direction.
 - **Active-low** = Pin is activated when low, essentially inverts the signal. An active low CS pin means it needs to be pulled low for the chip to be activated. In the case of an output pin, it will be low to indicate an active state.
+- **EFT** = Electrical Fast Currents.
+- **ESD** = Electrostatic Discharge.
+- **Rectification** = Allow the current to flow in one specific direction.
+- **Harmonics** = Integer multiples of the fundamental wave frequency.
+- **1oo2D** = 1 out of 2 Diagnostic. One of the two inputs must be on for the signal to be valid. Called a system with a voting principle and multiple XooYD are implemented.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

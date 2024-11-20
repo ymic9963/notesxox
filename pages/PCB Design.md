@@ -1,12 +1,11 @@
 # PCB Design Notes
 	- Using [[KiCAD]] 8!
 	- Use the [GitHub repository](https://github.com/labtroll/KiCad-DesignRules) to set the JLCPCB design rules.
+		- Based on [JLCPCB Design Capabilities](https://jlcpcb.com/capabilities/Capabilities).
 	- Make sure to add both symbol and footprint libraries.
 	- Multiple online options for component files
 		- [Ultra Librarian](https://www.ultralibrarian.com/)
-	- Based on [JLCPCB Design Capabilities](https://jlcpcb.com/capabilities/Capabilities).
 	- PCBs use the [FR-4](https://en.wikipedia.org/wiki/FR-4) material.
--
 - ## Trace Width
 	- [Calculator](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
 	- Inputs:
@@ -39,7 +38,6 @@
 	- Add the simulation file path to the schematic.
 	- Use global labels.
 	- Don't use units i.e. 1 uF, use 1u.
--
 - ## PCB Layout
 	- Place decoupling and bulk capacitors as close to the chip as possible.
 		- Also, route capacitors to V_{cc} directly and not through another pin.
@@ -53,14 +51,18 @@
 	- Test pads should be inline with signals as best practice.
 		- If not it means you have an antena.
 	- Low frequency signals are ok with vias.
--
 - ## Tips and General Info
 	- Route power first!
 	- Can do Front layer vertical and Back layer horizontal.
--
+	- Make sure high speed signals have a ground plane below them for the return path and do not overlap other signals.
+	- Keep analogue and digital traces separate to reduce noise affecting the digital signals.
+	- Avoid right angles for high frequencies.
+	- Place vias in a grid to avoid hotspots.
+- ## Stackup
+	-
 - ## Links
 	- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
--
-- ## Techniques
+- ## Considerations
 	- [[Impedance Matching]]
--
+	- [[Crosstalk]]
+	- [[Signal Ringing]]

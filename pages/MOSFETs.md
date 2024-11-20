@@ -11,17 +11,17 @@
 		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
 	-
 	- ### Common MOSFET Symbols
-	- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
+		- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
 	-
 	- ### Enhancement Mode
-	- Normally Open/Off, does not conduct at V_{GS} = 0.
-	- NMOS: V_{GS} > V_{TH}, will turn it on.
-	- PMOS: V_{GS} < V_{TH}, will turn it on.
+		- Normally Open/Off, does not conduct at V_{GS} = 0.
+		- NMOS: V_{GS} > V_{TH}, will turn it on.
+		- PMOS: V_{GS} < V_{TH}, will turn it on.
 	-
 	- ### Depletion Mode
-	- Normally Closed/On, conducts at V_{GS} = 0.
-	- NMOS: -V_{GS} will turn it off.
-	- PMOS: +V_{GS} will turn it off.
+		- Normally Closed/On, conducts at V_{GS} = 0.
+		- NMOS: -V_{GS} will turn it off.
+		- PMOS: +V_{GS} will turn it off.
 -
 - ## Extra
 	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
@@ -31,3 +31,8 @@
 - ## Usage
 	- Common to have a pull up/down ([[Pullups and Pulldowns]]) at the gate which can then be driven by another IC/MCU pin.
 		- In this scenario if a pMOSFET is open and continuously powered then there would be V_{cc} at both G and S, therefore with no current flowing through the resistor.
+	- Used for ORing a PWM signal,
+		- PWM pins go into n-MOSFETs then both outputs go into a pMOS to be inverted again.
+		- ![image.png](../assets/image_1732032192913_0.png){:height 288, :width 559}
+		- Second pullup here is not needed.
+		- All MOSFETs are NO.

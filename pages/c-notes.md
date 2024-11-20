@@ -110,3 +110,14 @@ title:: c-notes
 - ## Endinaness
 	- C is little endian.
 	- Apparent when writing the entire value as a binary in a file (`wb`) and the LSB is written first.
+-
+- ## Flexibility of `void*`
+	- Pointers of type `void` can be casted and have memory allocated to them for any data type.
+	- For example a `void* x` variable can be passed in the function and casted internally to a data type depending on the function.
+	- This is good for using function pointers which demand the same definition for each function set to them.
+	- Can be used to pass an array to the function. The array type changes depending on the function.
+		- Passing the address of a `void*` using a `void**` parameter.
+		- Memory and datatype gets allocated depending on the function like so,
+			- ```
+			  *samples = (double*) malloc(total_number_of_samples * sizeof(double));
+			  ```
