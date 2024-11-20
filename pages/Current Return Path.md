@@ -1,0 +1,6 @@
+- Current follows the path of least impedance.
+	- Least resistance at low frequencies.
+	- Least inductance at high frequencies.
+- Even though the [[Current Loops]] can be shorter for the low freq. path, if the inductance is very high then high freq. current won't flow through the same path and will choose to return under the trace (under?).
+-
+- [(PCB) Design Tip: Resistive vs. Inductive Return Current Paths](..\assets\design_tips.pdf)
