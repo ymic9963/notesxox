@@ -15,21 +15,25 @@
 	- Common-mode signals (or current) accounts for the minor differences between expected and actual current through a load.
 	- Another definition,
 		- If we have two conductors, the current that flows on both conductors in the same direction is the common-mode current.
-		- In the case of AC, the noise between Live/Neutral and Earth is common-mode noise.
 	- ### Common Mode Noise
 		- Noise caused by the common-mode currents that flow in the same direction.
+			- Could be the two op-amp inputs, data lines, or pos/neg wires to a load.
+		- Ideally there should be zero common mode noise.
 		- Path taken by the common-mode current is usually through the parasitic capacitance.
 		- Usually use [[Ferrite Beads]] or ferrite chokes (on the driver side) to create a high impedance to the common mode signal.
 		- Can be caused by,
-			- Differential pairs that don't switch at exactly the same time.
+			- Differential pairs that don't switch at exactly the same time, therefore the difference between them is not 0.
 			- Outside interference.
 		- Important if EMC testing is something to consider,
 			- Common to use a commercial RF probe, e.g. TBCP1 with a LISN.
 		- In terms of AC power, common mode noise is the noise signal between the neutral and ground.
 			- Not to be confused with normal mode noise which is between the live and neutral.
+		- Choosing components like op-amps with a high Common Mode Rejection (CMR) Ratio helps deal with this type of noise.
 -
 - ### Sources
-	- [(PDF) UNDERSTANDING COMMON MODE NOISE](../assets/Pulse-Power-BU-Understanding-Common-Mode-Noise.pdf)
+	- [(PDF) UNDERSTANDING COMMON MODE NOISE - Pulse](../assets/Pulse-Power-BU-Understanding-Common-Mode-Noise.pdf)
+	- [(PDF) A Survey of Common-Mode Noise - TI](..\assets\slla057.pdf)
+	- [(PDF) Differential and Common Mode Noise - Murata](..\assets\26to30.pdf)
 	- [Differential Signalling](https://en.wikipedia.org/wiki/Differential_signalling)
 	- [Common-mode Signal](https://en.wikipedia.org/wiki/Common-mode_signal)
 	- [What is "common-mode" noise?](https://electronics.stackexchange.com/a/601074)
