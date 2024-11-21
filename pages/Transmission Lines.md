@@ -1,4 +1,5 @@
 - **Transmission line** is basically two wires that act as a component due to the interactions they have between each other.
+- All traces on a PCB can be thought of as transmission lines because of the planes/pours between the layers.
 - The two lines between them have,
 	- Capacitance because they are two conductors separated by an insulating medium.
 	- Inductance due to the current through the conductor creating a magnetic field.

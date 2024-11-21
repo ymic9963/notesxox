@@ -6,6 +6,7 @@
 	- [[Component Packages]]
 	- [[Connectors]]
 	- [[PCB Design]]
+	- [[Mechanical Index]]
 	- [[Open Hardware Licenses]]
 	- [[DSP Processors]]
 	- [[Communications Busses]]
