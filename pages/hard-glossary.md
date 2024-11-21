@@ -2,7 +2,6 @@
 - **Hi-z** = open = floating = a pin state.
 - **Tri-state** = Three-state = an output that has three states, high, low and hi-z.
 - **μP/μC** = microprocessor/microcontroller.
-	- [More info](https://www.geeksforgeeks.org/whats-difference-between-microcontoller-%C2%B5c-and-microprocessor-%C2%B5p/)
 - **DAQ** = Data Acquisition.
 - **EMC** = Electromagnetic Compatibility.
 - **RFI** = Radio Frequency Interference.
@@ -15,6 +14,10 @@
 - **Rectification** = Allow the current to flow in one specific direction.
 - **Harmonics** = Integer multiples of the fundamental wave frequency.
 - **1oo2D** = 1 out of 2 Diagnostic. One of the two inputs must be on for the signal to be valid. Called a system with a voting principle and multiple XooYD are implemented.
+- **Microstrip** = Trace on the surface layer of a PCB.
+- **Stripline** = Trace on the inner layers of a PCB, between two reference planes. Only exist in multi-layer boards.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
+	- [Microstrip & Stripline Info](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/)
+	- [μP & μC Info](https://www.geeksforgeeks.org/whats-difference-between-microcontoller-%C2%B5c-and-microprocessor-%C2%B5p/)

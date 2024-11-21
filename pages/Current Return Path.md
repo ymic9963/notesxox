@@ -2,5 +2,7 @@
 	- Least resistance at low frequencies.
 	- Least inductance at high frequencies.
 - Even though the [[Current Loops]] can be shorter for the low freq. path, if the inductance is very high then high freq. current won't flow through the same path and will choose to return under the trace (under?).
+- In high frequencies, the supply to the ICs is the bulk capacitor and the current path travels back under the trace.
 -
 - [(PCB) Design Tip: Resistive vs. Inductive Return Current Paths](..\assets\design_tips.pdf)
+- [Understand the AC and DC Return Path on a High-Performance Mixed-Signal PCB](https://resources.altium.com/p/understand-ac-and-dc-return-path-high-performance-mixed-signal-pcb)

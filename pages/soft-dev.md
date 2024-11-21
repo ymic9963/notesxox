@@ -18,6 +18,10 @@
 - ## Current Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
 		- TWC
+		- Via calculator
+		- Impedance calculator (CZ)?
+			- Characteristic impedance,
+				- [For microstrip and stripline](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/).
 	- [[swavgen]] - General audio programming notes.
 -
 - ## Code Editors

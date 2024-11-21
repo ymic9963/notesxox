@@ -81,3 +81,22 @@
 - ## Pushing to multiple repos simultaneously
 	- [Link](https://jeffkreeftmeijer.com/git-multiple-remotes/#fn.2)
 	- This could help explain the concept of `origin` and how that can be modified from the dault behaviour to accomplish certain needs, like pushing to multuple repos at the same time.
+-
+- ## Rebase
+	- The command `git rebase <branch>` is used in place of the aforementioned `git merge <branch>` . Its main use is for creating linear repo histories, whereas when using the typical `merge`, the repo's commit history happens in parallel with other branches (it forks). Need to experiment with this a bit more but here's some reading to help understand, [Stack Overflow Question](https://stackoverflow.com/questions/13193787/why-would-i-want-to-do-git-rebase), [Atlassian](https://www.atlassian.com/git/tutorials/merging-vs-rebasing).
+-
+- ## Undo pushed commits
+	- A case where this may be necessary is when pushing to the wrong branch. The  command to use is `git revert <COMMIT> ` where `<COMMIT>` is the commit code either retrieved by using `git reflog`, or with `git log`, or by looking in the repo commits and figuring out which one you want to revert back to. This command also adds to the commit history showing that you reverted back.
+	- Another method is executing `git reset --hard <COMMIT>` and then doing `git push --force <repo> <branch>` or most commonly `git push --force origin main`. This may be helpful if there are merges involved with the undo. Note that this method does not leave a paper trail of the revert - it acts more like a rollback in time.
+-
+- ## Cancelling an unpushed but staged commit
+	- This is useful when you realise you should have pulled before attempting to push. There are three options:
+		- Undo commit and keep all files staged: `git reset --soft HEAD~` .
+		- Undo commit and unstage all files: `git reset HEAD~` ,
+		- Undo the commit and completely remove all changes - **beware data loss**!!:  `git reset --hard HEAD~` .
+-
+- ## Cleaning up repos
+	- After using and making edits, branches, merges etc. on a repo, unreachable objects or references that don't point to anything anymore should be cleaned up. The recommended method is to use the built-in git garbage collector with `git gc` .
+	- Other methods are available for more specific cleanups such as using `git prune` to cleanup objects that don't refer to anything anymore (such as old branches). Before running that command it is useful to execute `git prune --dry-run` to see what will get removed first.
+	- Lastly, using `git remote prune <remote>` removes all the refs that don't point to anything anymore.
+	- Docs: [git-gc](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem),
