@@ -46,7 +46,7 @@
 
  ;; Display all lines of a block when referencing ((block)).
  ;; Default value: false
- :ui/show-full-blocks? true
+ :ui/show-full-blocks? false
 
  ;; Automatically expand block references when zooming in.
  ;; Default value: true
@@ -424,3 +424,4 @@
  :journal/page-title-format "MMMM do, yyyy"
  :editor/preferred-pasting-file? true
  :feature/enable-journals? true}
+ :graph/settings {:orphan-pages? true}}

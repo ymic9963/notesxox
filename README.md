@@ -1,1 +1,2 @@
-Logseq notes.
+## Notes
+Personal notes using Logseq.

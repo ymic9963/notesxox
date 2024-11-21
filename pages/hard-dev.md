@@ -21,6 +21,7 @@
 	- [[Programming ATmega with Prog Headers]]
 	- [[Ground Loops]]
 	- [[Power System ORing]]
+	- [[Current Return Path]]
 -
 - ### Glossary: [[hard-glossary]]
 -
