@@ -2,7 +2,6 @@
 - **Hi-z** = open = floating = a pin state.
 - **Tri-state** = Three-state = an output that has three states, high, low and hi-z.
 - **μP/μC** = microprocessor/microcontroller.
-	- [More info](https://www.geeksforgeeks.org/whats-difference-between-microcontoller-%C2%B5c-and-microprocessor-%C2%B5p/)
 - **DAQ** = Data Acquisition.
 - **EMC** = Electromagnetic Compatibility.
 - **RFI** = Radio Frequency Interference.
@@ -21,3 +20,4 @@
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
 	- [Microstrip & Stripline Info](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/)
+	- [μP & μC Info](https://www.geeksforgeeks.org/whats-difference-between-microcontoller-%C2%B5c-and-microprocessor-%C2%B5p/)
