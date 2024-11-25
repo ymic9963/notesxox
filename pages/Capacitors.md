@@ -29,7 +29,8 @@
 		- total capacitance is the sum of $$\frac{1}{C_{n}}$$.
 	- Voltage across the capacitor is at its max when the current going through it is zero,
 		- and vice versa.
-	- Current lags by 90 degrees to the Voltage.
+	- Voltage lags the current by 90 degrees.
+		- Think of +$$j$$ and -$$j$$ on a Re/Im diagram.
 	- ### Sources
 		- [Electrical reactance](https://en.wikipedia.org/wiki/Electrical_reactance)
 		- [Capacitors 1](https://www.electronics-tutorials.ws/capacitor/cap_1.html)
@@ -58,8 +59,9 @@
 	- [[Decoupling and Bulk Capacitors]]
 	- [[Capacitive Voltage Divider]]
 	- [[RC Circuits]]
+	- [[RLC Circuits]]
 	- [[EMI]] Filtering Capacitors
-	- Remove the [[DC Offset]] in an AC signals,
+	- Remove the [[DC Offset]] in an AC signal.
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance ([[ESR]]).

@@ -26,6 +26,8 @@
 	- Two Parallel Opposing Inductors, $$L_{T} = \frac{L_{1}L_{2} - M^{2}}{L_{1}+ L_{2} + 2M}$$
 -
 - ## Description
+	- Voltage leads the current by 90 degrees.
+		- Think of +$$j$$ and -$$j$$ on a Re/Im diagram.
 	- Used to introduce inductance into a circuit which opposes the change of current flow.
 	- Even a trace or a wire can have some amount of inductance due to the current flowing through it.
 	- Also called a **choke**.
@@ -43,3 +45,4 @@
 -
 - ## Uses
 	- [[RL Circuits]]
+	- [[RLC Circuits]]
