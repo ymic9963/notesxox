@@ -5,7 +5,7 @@
 	- Use [[MOSFETs]] instead which dissipate a lot less power and have less voltage drop.
 - There are possible discrete solutions with [[MOSFETs]] and normal [[Diodes]] as well.
 	- Because of the MOSFET body diode, some current will leak from one of the supplies when ORing with MOSFETs.
-		- This is okay when it's not important to have charge from one supply go into the
+		- This is okay when it's not important to have charge from one supply go into the system.
 	- Solution to this is to use back-to-back MOSFETs.
 	- Some ORing ICs can control b2b MOSFETs for this purpose.
 -
