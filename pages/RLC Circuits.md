@@ -13,7 +13,17 @@
 	- Eqn, $$V_{S} = \sqrt{V_{R}^{2} + (V_{L} - V_{C})^{2}}$$.
 	- Using $$V = IR$$ or $$V = IX$$ the impedance and current can be found.
 - Described as a second order circuit, therefore it can be described by a second order differential eqn.
--
+- Resonant frequency, $$\omega_{0} = 2 \pi f_{0}$$.
+	- Defined as the frequency at which the circuit is at a minimum (or purely resistive due to capacitive and inductive reactance being the same).
+- Natural frequency, $$\omega_{0} = \frac{1}{\sqrt{LC}}$$.
+	- Frequency of which the circuit still oscillates after the source has been removed.
+	- Same as the resonance frequency of a lossless LC circuit (no R present).
+- [[Damping Resistors]] are used to damp the oscillation (add power losses) if there is no driving AC source.
+- Damping factor. $$\zeta = \frac{\alpha}{\omega_{0}}$$.
+	- Units are neperrs or $$Np$$.
 - ## Uses
 	- Used as a bandpass filter.
 	- Used in oscillator circuits.
+-
+- [Wikipedia](https://en.wikipedia.org/wiki/RLC_circuit)
+- [Electronics-tutorials](https://www.electronics-tutorials.ws/accircuits/parallel-circuit.html)

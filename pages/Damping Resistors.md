@@ -1,0 +1,3 @@
+- Behave like source [[Terminating Resistors]] but have different functions.
+- Used to damp oscillations and to reduce [[Signal Ringing]] or over/under-shoots.
+- Check [[RLC Circuits]].

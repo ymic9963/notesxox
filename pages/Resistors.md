@@ -6,3 +6,4 @@
 	- [[Terminating Resistors]]
 	- [[RTD]]
 	- [[Thermistors]]
+	- [[Damping Resistors]]
