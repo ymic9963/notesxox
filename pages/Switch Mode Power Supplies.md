@@ -6,7 +6,8 @@
 - Can provide be a Buck (step-down), Boost (step-up), or Buck-Boost (inverted, > or <V_{out}).
 	- Unlike [[Linear Regulators]] which are only step down.
 - Can run on Current Continuous ($I$ never 0) or Discontinuous Mode (equations below change in this mode).
-- [Source](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
+- A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance
+- Having multiple regulators at different phases reduces the power loss.
 -
 - ## Buck SMPS
 	- Step-down converter.
@@ -61,8 +62,7 @@
 	- Can have multiple secondary coils to have multiple outputs.
 	- Large voltage ratios possible.
 	- ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
-	- Equations, $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$
-	- ##
+	- Equations, $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$.
 - # Ćuk SMPS
 	- Type of Buck-Boost converter, has the same output behaviour.
 	- Low ripple current.
@@ -75,3 +75,7 @@
 	- **Off-state (switch open):** L1 and C1 get charged up; $$V_{L2} = V_{out}$$; at an active duty cycle state L_{2} is discharging;
 		- At $$t = 0$$ no current flows in L_{2} so $$I_{L2} = 0$$.
 	- **On-state (switch closed):** C1 discharges;  L2 is charging and induces an emf in the reverse direction which means $$V_{out} = V_{c} + V_{L2}$$.
+-
+- ### Sources
+	- [Electronics-Tutorials](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
+	- [(PDF) Switch Mode Power Supply Topologies (Part I)](..\assets\01114A.pdf)

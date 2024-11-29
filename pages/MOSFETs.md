@@ -11,6 +11,7 @@
 		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
 	- Body diode is between source and drain due to the MOSFET structure.
 		- Conducts current during its OFF state.
+		- From source to drain on nMOS, drain to source on pMOS.
 	- General pneumonic,
 		- **n**MOS needs **n**egative V_{GS} to turn off, whereas **p**MOS needs **p**ositive V_{GS} to turn off. (Compared to V_{TH}).
 	-
