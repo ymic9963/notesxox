@@ -9,7 +9,8 @@
 	- Two types,
 		- Depletion Type: V_{GS} required to switch the device off, i.e. a normally closed switch
 		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
-	- Body diode is between source and drain.
+	- Body diode is between source and drain due to the MOSFET structure.
+		- Conducts current during its OFF state.
 	-
 	- ### Common MOSFET Symbols
 		- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
@@ -38,4 +39,8 @@
 		- Second pullup here is not needed.
 		- All MOSFETs are NO.
 	- Bidirectional Power Switch by using back-to-back MOSFETs.
-		- [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](..\assets\slva948.pdf)
+	- Push-Pull or Totem-pole configurations.
+-
+- [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
+- [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
+- [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](..\assets\slva948.pdf)

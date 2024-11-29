@@ -18,6 +18,9 @@
 - **Stripline** = Trace on the inner layers of a PCB, between two reference planes. Only exist in multi-layer boards.
 - **V_{CC}** = Supply voltage of the circuit. Historically used for BJT collector voltage.
 - **V_{DD}** = Supply voltage of the device. Historically used for FET drain voltage.
+- **FFC** = Flat Flexible Cable.
+- **FPC** = Flexible Printed Circuit. FFCs use FPC connectors.
+- **Push-pull** = Output structure that uses
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
