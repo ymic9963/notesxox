@@ -6,7 +6,7 @@
 - There are possible discrete solutions with [[MOSFETs]] and normal [[Diodes]] as well.
 	- Because of the MOSFET body diode, some current will leak from one of the supplies when ORing with MOSFETs.
 		- This is okay when it's not important to have charge from one supply go into the system.
-	- Solution to this is to use back-to-back MOSFETs.
+	- Solution to this is to use back-to-back MOSFETs, as a bidirectional power switch.
 	- Some ORing ICs can control b2b MOSFETs for this purpose.
 -
 - [Fundamentals of power system ORing](https://www.eetimes.com/fundamentals-of-power-system-oring/)
