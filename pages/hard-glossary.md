@@ -20,7 +20,9 @@
 - **V_{DD}** = Supply voltage of the device. Historically used for FET drain voltage.
 - **FFC** = Flat Flexible Cable.
 - **FPC** = Flexible Printed Circuit. FFCs use FPC connectors.
-- **Push-pull** = Output structure that uses
+- **TTL** = Transistor-Transistor Logic.
+- **Push-pull** = Output structure that uses one active device to source current and the other to sink current. Does not need an external pullup. Used in amplifiers.
+- **Totem-pole** = A type of push-pull. Usually used in TTL logic with resistor in series with the top transistor and a diode in-between. Transistors are the same polarity.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

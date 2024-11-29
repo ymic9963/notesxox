@@ -11,19 +11,21 @@
 		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
 	- Body diode is between source and drain due to the MOSFET structure.
 		- Conducts current during its OFF state.
+	- General pneumonic,
+		- **n**MOS needs **n**egative V_{GS} to turn off, whereas **p**MOS needs **p**ositive V_{GS} to turn off. (Compared to V_{TH}).
 	-
 	- ### Common MOSFET Symbols
 		- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
 	-
 	- ### Enhancement Mode
 		- Normally Open/Off, does not conduct at V_{GS} = 0.
-		- NMOS: V_{GS} > V_{TH}, will turn it on.
-		- PMOS: V_{GS} < V_{TH}, will turn it on.
+		- nMOS: V_{GS} > V_{TH}, will turn it on.
+		- pMOS: V_{GS} < V_{TH}, will turn it on.
 	-
 	- ### Depletion Mode
 		- Normally Closed/On, conducts at V_{GS} = 0.
-		- NMOS: -V_{GS} will turn it off.
-		- PMOS: +V_{GS} will turn it off.
+		- nMOS: -V_{GS} will turn it off.
+		- pMOS: +V_{GS} will turn it off.
 -
 - ## Extra
 	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
@@ -35,11 +37,14 @@
 		- In this scenario if a pMOSFET is open and continuously powered then there would be V_{cc} at both G and S, therefore with no current flowing through the resistor.
 	- Used for ORing a PWM signal,
 		- PWM pins go into n-MOSFETs then both outputs go into a pMOS to be inverted again.
-		- ![image.png](../assets/image_1732032192913_0.png){:height 288, :width 559}
+		- ![image.png](../assets/image_1732032192913_0.png){:height 351, :width 718}
 		- Second pullup here is not needed.
 		- All MOSFETs are NO.
 	- Bidirectional Power Switch by using back-to-back MOSFETs.
 	- Push-Pull or Totem-pole configurations.
+		- ![image.png](../assets/image_1732901326402_0.png){:height 438, :width 387}
+		- 0V at gates makes V_{out} high, 5V makes V_{out} low.
+	- Open-drain is when the pMOS is not implemented and you only have the nMOS pulling the signal low.
 -
 - [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
 - [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
