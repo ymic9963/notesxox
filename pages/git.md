@@ -54,7 +54,7 @@
 		- Documentation links here for [git merge](https://git-scm.com/docs/git-merge), [git diff](https://git-scm.com/docs/git-diff)
 -
 - ## List and delete branches
-	- To list the local branches execute `git branch` and to list the remote branches do `git branch -r`.
+	- To list the local branches execute `git branch` and to list the remote branches do `git branch -r`. To get a more detailed list of the branches do `git branch -v` or `git branch -vv` to show the upstream branch (will show if the command `git push --set-upstream <remote> <branch>` was used for the branch).
 	- To delete a local branch do `git branch -d <branch name>` and do `git push <repo> -d <branch name>` to delete the remote branch. The `<repo>`  is usually `origin`.
 	-
 - ## Undo a pull
@@ -98,5 +98,5 @@
 - ## Cleaning up repos
 	- After using and making edits, branches, merges etc. on a repo, unreachable objects or references that don't point to anything anymore should be cleaned up. The recommended method is to use the built-in git garbage collector with `git gc` .
 	- Other methods are available for more specific cleanups such as using `git prune` to cleanup objects that don't refer to anything anymore (such as old branches). Before running that command it is useful to execute `git prune --dry-run` to see what will get removed first.
-	- Lastly, using `git remote prune <remote>` removes all the refs that don't point to anything anymore.
-	- Docs: [git-gc](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem),
+	- Using `git remote prune <remote>` removes all the refs that don't point to anything anymore. After a local branch has been deleted locally and remotely, it may still appear when listing branches using `git branch -a`. To remove all such stale references from this list run `git remote prune origin.`
+	- Docs: [git-gc](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem), [git-prune](https://git-scm.com/docs/git-prune), [git-remote prune](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem).
