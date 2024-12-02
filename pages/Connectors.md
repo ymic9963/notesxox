@@ -1,5 +1,5 @@
 - **Shrouded**: surrounded for protection.
-- **Pitch**: distance between headers, usually 2.54 mm.
+- **Pitch**: distance between the centre of two headers, usually 2.54 mm.
 - **Polarized**: usually made to be inserted only one way.
 - **Positions**: Number of headers.
 -

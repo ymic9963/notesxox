@@ -8,6 +8,7 @@
 - Can run on Current Continuous ($I$ never 0) or Discontinuous Mode (equations below change in this mode).
 - A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance
 - Having multiple regulators at different phases reduces the power loss.
+- Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
 -
 - ## Buck SMPS
 	- Step-down converter.
