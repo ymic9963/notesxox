@@ -79,8 +79,11 @@
 	- Another method is executing `git reset --hard <COMMIT>` and then doing `git push --force <repo> <branch>` or most commonly `git push --force origin main`. This may be helpful if there are merges involved with the undo.
 -
 - ## Pushing to multiple repos simultaneously
-	- [Link](https://jeffkreeftmeijer.com/git-multiple-remotes/#fn.2)
-	- This could help explain the concept of `origin` and how that can be modified from the dault behaviour to accomplish certain needs, like pushing to multuple repos at the same time.
+	- To push to multiple repos at the same time, the remote repo must first be added with `git remote add <repo>`. Just by doing this command, another remote has been set up, meaning you can push and fetch from this repo with the corresponding commands. To push to two simultaneously another URL must be added to an existing remote, therefore the command `git repo set-url --add <existing remote> <second remote>`.
+	- For example, create the remote called `all` with `git remote add all <repo>`, then add to it the URL of a second repo, `git repo set-url --add all <second remote>`. Now using `git push all` would push everything to the two repos using one remote name.
+	- [StackOverflow Question](https://stackoverflow.com/questions/14290113/git-pushing-code-to-two-remotes).
+	- If pulling from the second repo outputs the error about unrelated histories, use `git pull` with the `--allow-unrelated-histories` option. This may not be appropriate for some cases so use with caution.
+	- [StackOverflow Question](https://stackoverflow.com/questions/45272492/git-is-refusing-to-merge-unrelated-histories-what-are-unrelated-histories).
 -
 - ## Rebase
 	- The command `git rebase <branch>` is used in place of the aforementioned `git merge <branch>` . Its main use is for creating linear repo histories, whereas when using the typical `merge`, the repo's commit history happens in parallel with other branches (it forks). Need to experiment with this a bit more but here's some reading to help understand, [Stack Overflow Question](https://stackoverflow.com/questions/13193787/why-would-i-want-to-do-git-rebase), [Atlassian](https://www.atlassian.com/git/tutorials/merging-vs-rebasing).
