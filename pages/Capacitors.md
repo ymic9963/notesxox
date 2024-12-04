@@ -3,6 +3,11 @@
 	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
 		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
 	- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
+	- Capacitor charging formula, $$V_{c} = V_{s} ( 1 - e^{-t/RC})$$.
+		- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{s} + V_{c}V_{s}}}$$.
+	- Capacitor discharge formula, $$V_{c} = V_{s} e^{-t/RC}$$.
+		- Can be rearranged to $$I = \frac{V_{s}}{R}e^{-t/RC}$$.
+		- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{c}}}$$.
 	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage.
 		- [Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)
 -

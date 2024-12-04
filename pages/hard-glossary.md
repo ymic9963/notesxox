@@ -23,6 +23,7 @@
 - **TTL** = Transistor-Transistor Logic.
 - **Push-pull** = Output structure that uses one active device to source current and the other to sink current. Does not need an external pullup. Used in amplifiers.
 - **Totem-pole** = A type of push-pull. Usually used in TTL logic with resistor in series with the top transistor and a diode in-between. Transistors are the same polarity.
+- **Inrush current** = the large amount of current drawn by an electrical device when it's first turned on. It's also known as the input surge current, switch-on surge, or start-up current.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
