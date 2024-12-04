@@ -1,3 +1,6 @@
-### [[Zener Diodes]]
+- Regular diodes are silicon diodes.
+- Forward voltage V_{f} is the voltage across the diode when forward biased.
+- Forward current I_{f} is the max current you can continuously pass through the diode without damage.
+- ### [[Zener Diodes]]
 - ### [[TVS Diodes]]
 - ### [[Schottky Diodes]]
