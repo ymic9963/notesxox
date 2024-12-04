@@ -30,6 +30,27 @@
 - ## Language Notes
 	- [[c-notes]]
 -
+- ## Code Formatting
+	- [Uncrustify](https://github.com/uncrustify/uncrustify) for C/C++.
+	- [black](https://github.com/psf/black) for Python.
+	-
+- ## Linters
+	- [clang-tidy](https://clang.llvm.org/extra/clang-tidy/), for C/C++.
+-
+- ## Static Analysis Tools
+	- [Coverity Scan](https://scan.coverity.com/dashboard)
+-
+- ## Testing
+	- C/C++,
+		- [[Unity]]
+		- [[CMock]]
+		- [[CTest]]
+-
+- ## Coverage
+	- C/C++
+		- [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for `gcc`.
+		- [llvm-cov](https://llvm.org/docs/CommandGuide/llvm-cov.html) for `clang`.
+-
 - ## To Read
 	- Kconfig
 		- [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
