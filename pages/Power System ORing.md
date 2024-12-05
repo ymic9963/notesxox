@@ -1,7 +1,6 @@
 - If having multiple power sources (e.g. a backup battery and a main battery) power systems ORing with Schottky diodes is implemented to switch between the two supplies.
 - Using Schottky diodes reduces the available supply voltage and dissipates a lot of power.
-- Can instead be done with ICs called **ORing diodes**.
-	- Also called **ideal diodes**, **ORing controllers**.
+- Can instead be done with ICs called **ORing controllers**.
 	- Use [[MOSFETs]] instead which dissipate a lot less power and have less voltage drop.
 - There are possible discrete solutions with [[MOSFETs]] and normal [[Diodes]] as well.
 	- Because of the MOSFET body diode, some current will leak from one of the supplies when ORing with MOSFETs.

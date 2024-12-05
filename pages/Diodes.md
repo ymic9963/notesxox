@@ -4,3 +4,4 @@
 - ### [[Zener Diodes]]
 - ### [[TVS Diodes]]
 - ### [[Schottky Diodes]]
+- ### [[Ideal Diodes]]
