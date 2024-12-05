@@ -1,6 +1,7 @@
 - A **supercapacitor** or an **ultracapacitor** is a high capacity capacitor that bridges the gap between electrolytic capacitors and rechargeable batteries.
 - Do not use a conventional dielectric, the use electrostatic double-layer capacitance and electrochemical pseudocapacitance (idk what these mean).
 - Can use ICs like the BQ25173 or LTC4415 to charge them with the supply rail of the device its functioning as a backup power source for.
+- If using batteries of 2.7 or 2.45 V, something like the LTC4425 is a good choice.
 - To check how long they need to be on for use,
 	- Time to discharge $$t = RC \ln{\frac{V_{s}}{V_c}}$$.
 -

@@ -8,7 +8,6 @@
 	- [[PCB Design]]
 	- [[Mechanical Index]]
 	- [[Open Hardware Licenses]]
-	- [[DSP Processors]]
 	- [[Communications Busses]]
 	- [[Voltage Divisor With Low-Z ICs]]
 	- [[Common and Differential Mode Signals]]

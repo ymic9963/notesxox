@@ -23,6 +23,7 @@
 			- Characteristic impedance,
 				- [For microstrip and stripline](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/).
 	- [[swavgen]] - General audio programming notes.
+	- [[DSP Processors]]
 -
 - ## Code Editors
 	- [[nvim]]

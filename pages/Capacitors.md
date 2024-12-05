@@ -10,6 +10,7 @@
 		- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{c}}}$$.
 	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage.
 		- [Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)
+	- [Schoolphysics](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html)
 -
 - ## Description
 	- Has [[Reactance]] to oppose the current flow.
