@@ -12,8 +12,6 @@
 		  CLOCK: [2024-04-24 Wed 20:24:53]--[2024-04-29 Mon 17:02:50] =>  116:37:57
 		  CLOCK: [2024-04-29 Mon 17:02:58]
 		  :END:
-		- DONE
--
 -
 - ## Requirements
 	- ADC and DAC
