@@ -58,11 +58,16 @@
 	- Keep analogue and digital traces separate to reduce noise affecting the digital signals.
 	- Avoid right angles for high frequencies.
 	- Place vias in a grid to avoid hotspots.
+	- Good read on high-power [PCB layout, Role of PCB Trace Current Capacity in Design](https://www.protoexpress.com/blog/trace-current-capacity-pcb-design/).
 - ## Stackup
 	-
 - ## Links
 	- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
+	- [Right-angle PCB Traces: It’s Time to Kill the Myths](https://www.nwengineeringllc.com/article/right-angle-pcb-traces-its-time-to-kill-the-myths.php)
+	- [PCB Design, Simulation, and Analysis: Which Tools to Use](https://www.nwengineeringllc.com/article/pcb-design-simulation-and-analysis-which-tools-to-use.php)
+-
 - ## Considerations
 	- [[Impedance Matching]]
 	- [[Crosstalk]]
 	- [[Signal Ringing]]
+	- [[Current Return Path]]
