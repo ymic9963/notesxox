@@ -22,6 +22,7 @@
 		- Impedance calculator (CZ)?
 			- Characteristic impedance,
 				- [For microstrip and stripline](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/).
+				- Is is the same as the resistance with resistivity calculation?
 	- [[swavgen]] - General audio programming notes.
 	- [[DSP Processors]]
 -

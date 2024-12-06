@@ -70,14 +70,14 @@
 	- Remove the [[DC Offset]] in an AC signal.
 -
 - ## Ideal Capacitor
-	- An ideal capacitor has parasitic inductance (ESL) and parasitic resistance ([[ESR]]).
+	- An ideal capacitor has parasitic inductance ([[ESL]]) and parasitic resistance ([[ESR]]).
 		- ![image.png](../assets/image_1726477296138_0.png)
 			- Generally, larger cap => larger ESL and [[ESR]].
 			- Leak R is the resistance of the dielectric because it's not a perfect inductor.
 				- Sometimes ignored.
+				- It is a large R and a small G.
+				- Has a greater effect at lower frequencies.
 				- [Source](https://resources.pcb.cadence.com/blog/2019-capacitor-self-resonant-frequency-and-signal-integrity)
-	- ###  [[ESL]]
-	- ###  [[ESR]]
 	- At the boundary between its Capacitive and Inductive behaviour, the capacitor forms an LC resonance circuit with itself (self-resonance).
 		- Before this point, it behaves as a capacitor, and after it starts behaving like an inductor which resists AC current.
 	- The Q factor is a ratio of $$\frac{X_{C}}{ESR}$$, and it reaches a minimum at this point.
@@ -89,6 +89,13 @@
 		- [Role of Resonant Capacitors in Power Electronics](https://blog.knowlescapacitors.com/blog/role-of-resonant-capacitors-in-power-electronics)
 		- [Parasitic Inductance](https://eepower.com/capacitor-guide/fundamentals/parasitic-inductance/#)
 -
+- ## Q Factor
+	- Quality factor **Q** which is the ratio of the capacitors reactance and resistance at a specific frequency.
+		- Equation, $$Q = \frac{X_{c}}{ESR}$$.
+	- Measure of the capacitors efficiency,
+		- The higher the Q factor, the closer it approaches the behaviour of an ideal capacitor.
+	- Dissipation factor is its reciprocal.
+	- [Source](https://en.wikipedia.org/wiki/Capacitor#Q_factor)
 -
 - ## Notes on [The Myth of Three Capacitor Values](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values)
 	- Values of 10 uF, 1 uF, and 0.1 uF.

@@ -1,4 +1,6 @@
 - You know who it is!
+- **Conductance** is reciprocal of resistance (i.e. a resistor in parallel) and measured in Siemens [S].
+	- Measures the ease at which current passes.
 -
 - ## Usage
 	- [[Shunt Resistors]]
