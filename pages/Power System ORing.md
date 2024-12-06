@@ -1,4 +1,4 @@
-- If having multiple power sources (e.g. a backup battery and a main battery) power systems ORing with Schottky diodes is implemented to switch between the two supplies.
+- If having multiple [[Power Sources]] (e.g. a backup battery and a main battery) power systems ORing with Schottky diodes is implemented to switch between the two supplies.
 - Using [[Schottky Diodes]] reduces the available supply voltage and dissipates a lot of power.
 - Can instead be done with ICs called **ORing controllers** (e.g. LTC4355).
 	- Use [[MOSFETs]] instead which dissipate a lot less power and have less voltage drop.

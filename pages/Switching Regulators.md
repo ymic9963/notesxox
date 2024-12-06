@@ -1,6 +1,6 @@
-- **SMPS**, have replaced in most cases the traditional linear AC-to-DC power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
-- DC-to-DC
-- Used for high efficiency situations
+- Switching Regulators, also called Switch Mode Power Supplies (**SMPS**), have replaced in most cases the traditional linear power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
+- AC-to-DC or DC-to-DC.
+- Used for high efficiency situations.
 - Uses semiconductor switching to provide the required voltage.
 - Consists of a power switching stage and a control circuit.
 - Can provide be a Buck (step-down), Boost (step-up), or Buck-Boost (inverted, > or <V_{out}).
@@ -9,6 +9,10 @@
 - A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance
 - Having multiple regulators at different phases reduces the power loss.
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
+- Ripple current equation, $$\Delta I_{L} = \frac{1}{fL} V_{out}(1 - \frac{V_{out}}{V_{in}})$$.
+	- Reasonable starting point is $$\Delta I_{L} = 0.3 I_{max}$$.
+- Efficiency, $$\eta = P_{out}/P_{in}$$.
+- [(PDF) Input and Output Capacitor Selection](..\assets\slta055.pdf).
 -
 - ## Buck SMPS
 	- Step-down converter.

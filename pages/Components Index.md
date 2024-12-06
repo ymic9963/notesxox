@@ -4,7 +4,7 @@
 - ### [[Transistors]]
 - ### [[Resistors]]
 - ### [[Diodes]]
-- ### [[Switch Mode Power Supplies]]
+- ### [[Switching Regulators]]
 - ### [[Unregulated Power Supplies]]
 - ### [[Crystal Oscillators]]
 - ### [[Ferrite Beads]]

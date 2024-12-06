@@ -9,7 +9,7 @@
 	- [[Mechanical Index]]
 	- [[Open Hardware Licenses]]
 	- [[Communications Busses]]
-	-
+	- [[Power Sources]]
 	- [[Voltage Divisor With Low-Z ICs]]
 	- [[Common and Differential Mode Signals]]
 	- [[AC-DC]]
