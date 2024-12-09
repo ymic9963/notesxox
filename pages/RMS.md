@@ -1,0 +1,2 @@
+- RMS Equation, $$RMS = V_{peak}/\sqrt{2}$$.
+- Peak to Peak Equation, $$PP = 2\sqrt{2} \times RMS$$.

@@ -10,6 +10,7 @@
 - Having multiple regulators at different phases reduces the power loss.
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
 - [[Choosing a Switching Regulator]]
+- [(PDF) Switching regulator fundamentals](..\assets\snva559c.pdf)
 -
 - ## Buck SMPS
 	- Step-down converter.

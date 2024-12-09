@@ -13,6 +13,7 @@
 		- For boost, $$D = (1 - \frac{V_{i}}{V_{o}})/\eta$$.
 		- Using efficiency in the calculation considers the power dissipation losses. If we don't care about that then it can be ommited.
 	- [(PDF) Input and Output Capacitor Selection](..\assets\slta055.pdf).
+	- [(PDF) Basic Calculation of a Buck Converter's Power Stage](..\assets\slva477b.pdf).
 -
 - ## Steps
 	- Decide on V_{in}, V_{out}, I_{out, max}, $$f_{sw}$$ of the regulator.
