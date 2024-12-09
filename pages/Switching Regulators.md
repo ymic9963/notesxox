@@ -9,12 +9,7 @@
 - A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance
 - Having multiple regulators at different phases reduces the power loss.
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
-- Ripple current equation, $$\Delta I_{L} = \frac{1}{fL} V_{out}(1 - \frac{V_{out}}{V_{in}})$$.
-	- Reasonable starting point is $$\Delta I_{L} = 0.3 I_{max}$$.
-	- Can also be between 0.2 and 0.4.
-- Efficiency, $$\eta = P_{out}/P_{in}$$.
-- Duty cycle, $$D = V_{o}/V_{i}$$.
-- [(PDF) Input and Output Capacitor Selection](..\assets\slta055.pdf).
+- [[Choosing a Switching Regulator]]
 -
 - ## Buck SMPS
 	- Step-down converter.
