@@ -2,18 +2,21 @@
 - Equations below are for current continuous mode (never $$I = 0$$).
 -
 - ## Equations
-	- Ripple current equation, $$\Delta I_{L} = \frac{1}{fL} V_{out}(1 - \frac{V_{out}}{V_{in}})$$.
+	- Ripple current equation, $$\Delta I_{L} = \frac{(V_{in} - V_{out})D}{fL}$$.
+		- Another form of the equation not taking into account efficiency,  $$\Delta I_{L} = \frac{1}{fL} V_{out}(1 - \frac{V_{out}}{V_{in}})$$.
 		- Reasonable starting point is $$\Delta I_{L} = 0.3 I_{max}$$.
 		- Can also be between 0.2 and 0.4.
 		- Rearranging in terms of $$L = \frac{1}{f\Delta I_{L} } V_{out}(1 - \frac{V_{out}}{V_{in}})$$.
 	- Efficiency, $$\eta = P_{out}/P_{in}$$.
 	- Duty cycle,
-		- For buck, $$D = V_{o}/V_{i}$$.
-		- For boost, $$D = 1 - \frac{V_{i}}{V_{o}}$$.
+		- For buck, $$D = V_{o}/(V_{i}\eta)$$.
+		- For boost, $$D = (1 - \frac{V_{i}}{V_{o}})/\eta$$.
+		- Using efficiency in the calculation considers the power dissipation losses. If we don't care about that then it can be ommited.
 	- [(PDF) Input and Output Capacitor Selection](..\assets\slta055.pdf).
 -
 - ## Steps
 	- Decide on V_{in}, V_{out}, I_{out, max}, $$f_{sw}$$ of the regulator.
 	- Initially find efficiency $$\eta$$ through the graphs provided in the datasheet.
 	- Find input current by rearranging the efficiency formula, $$I_{in} = P_{out}/V_{in}$$.
-	- Use the ripple current formula to decide on an inductor value depending on the desired ripple current, $$L = \frac{1}{f\Delta I_{L} } V_{out}(1 - \frac{V_{out}}{V_{in}})$$.
+	- Use the ripple current formula to decide on an inductor value depending on the desired ripple current, $$L = \frac{(V_{in} - V_{out})D}{f\Delta I_{L} }$$.
+		- Advised to use $$D$$ without the efficiency consideration but shouldn't really matter.
