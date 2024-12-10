@@ -12,6 +12,8 @@
 		- For buck, $$D = V_{o}/(V_{i}\eta)$$.
 		- For boost, $$D = (1 - \frac{V_{i}}{V_{o}})/\eta$$.
 		- Using efficiency in the calculation considers the power dissipation losses. If we don't care about that then it can be ommited.
+	- Output capacitor, $$ C_{out} = \frac{\Delta I_{L}}{8 \times f_{s} \times \Delta V_{out}}$$.
+		- Desired output voltage ripple $$\Delta V_{out}$$.
 	- [(PDF) Input and Output Capacitor Selection](..\assets\slta055.pdf).
 	- [(PDF) Basic Calculation of a Buck Converter's Power Stage](..\assets\slva477b.pdf).
 -
@@ -19,5 +21,7 @@
 	- Decide on V_{in}, V_{out}, I_{out, max}, $$f_{sw}$$ of the regulator.
 	- Initially find efficiency $$\eta$$ through the graphs provided in the datasheet.
 	- Find input current by rearranging the efficiency formula, $$I_{in} = P_{out}/V_{in}$$.
-	- Use the ripple current formula to decide on an inductor value depending on the desired ripple current, $$L = \frac{(V_{in} - V_{out})D}{f\Delta I_{L} }$$.
-		- Advised to use $$D$$ without the efficiency consideration but shouldn't really matter.
+	- Use the ripple current formula to decide on an inductor value depending on the desired ripple current, $$ L = \frac{1}{f\Delta I_{L}} V_{out}(1 - \frac{V_{out}}{V_{in}})$$.
+	- Input capacitor selection is normally given in the datasheet.
+		- Choose a low ESR MLCC cap. with dielectric of X5R or better.
+	- Output capacitor selection should be same as input, but should follow the equation above.
