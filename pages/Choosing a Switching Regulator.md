@@ -14,6 +14,7 @@
 		- Using efficiency in the calculation considers the power dissipation losses. If we don't care about that then it can be ommited.
 	- Output capacitor, $$ C_{out} = \frac{\Delta I_{L}}{8 \times f_{s} \times \Delta V_{out}}$$.
 		- Desired output voltage ripple $$\Delta V_{out}$$.
+		- Also equation with overshoot in sources.
 	- [(PDF) Input and Output Capacitor Selection](..\assets\slta055.pdf).
 	- [(PDF) Basic Calculation of a Buck Converter's Power Stage](..\assets\slva477b.pdf).
 -
@@ -25,3 +26,4 @@
 	- Input capacitor selection is normally given in the datasheet.
 		- Choose a low ESR MLCC cap. with dielectric of X5R or better.
 	- Output capacitor selection should be same as input, but should follow the equation above.
+	- For the feedback path, best to check the datasheet of the regulator.
