@@ -1,2 +1,4 @@
-- RMS Equation, $$RMS = V_{peak}/\sqrt{2}$$.
-- Peak to Peak Equation, $$PP = 2\sqrt{2} \times RMS$$.
+- RMS Equations,
+	- Using peak values, $$RMS = \frac{1}{\sqrt{2}}P = 0.707 P$$.
+	- Using peak-peak values, $$RMS = \frac{1}{2\sqrt{2}}PP$$.
+	- Using average values, $$RMS = \frac{\pi}{2\sqrt{2}}AVG$$.
