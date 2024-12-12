@@ -1,4 +1,10 @@
-- RMS Equations,
+- Sinusoidal waves,
 	- Using peak values, $$RMS = \frac{1}{\sqrt{2}}P = 0.707 P$$.
+	- Using peak-peak values, $$RMS = \frac{1}{2\sqrt{2}}PP$$.
+	- Using average values, $$RMS = \frac{\pi}{2\sqrt{2}}AVG$$.
+- Triangle waves,
+	- Using peak values, $$RMS = \sqrt{\frac{D}{3}}P$$.
+		- Where $$RMS = \frac{1}{\sqrt{3}}P$$, at 100% duty cycle.
+		- Duty cycle $$D = On / On + Off$$
 	- Using peak-peak values, $$RMS = \frac{1}{2\sqrt{2}}PP$$.
 	- Using average values, $$RMS = \frac{\pi}{2\sqrt{2}}AVG$$.
