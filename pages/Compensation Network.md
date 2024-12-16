@@ -1,0 +1,8 @@
+- A frequency compensation technique Used to ensure [[Op-Amps]] stability by creating an additional network of poles.
+- This moves the gain curve to the left so that at unity gain the phase shift is less than $$360 \degree$$.
+- Also called dominant pole compensation.
+- Downside is that the desired gain is at a lower frequency, which reduces the bandwidth.
+- Also used in [[Switching Regulators]].
+-
+- Sources,
+	- [Microchip](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/compensation-network/)

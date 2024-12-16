@@ -13,14 +13,14 @@
 	- Error is a function of how large the $$\beta A$$ term is.
 		- In near unity the "1 +" in the denominator is significant.
 	- The difference between the close loop curve and open loop curve is $$\beta A_{0}$$ or on the log scale is $$\log{\beta A_{0}}$$.
--
--
 - Values usually specified in decibels [dB] by $$20 log(x)$$.
 - When $$\beta = 1$$ it is called unity feedback.
 - When $$A = 1$$ it is called unity gain.
 - Closely linked with [[Control Systems]] due to OAs being a negative feedback system.
 - [Non-inverting Op-Amp formula proof](https://electronics.stackexchange.com/a/343052) assumes infinite open loop gain.
 	- [Open-loop gain](https://en.wikipedia.org/wiki/Open-loop_gain) and non-ideal gain.
+- [[Phase Shift]] is proportional to increased frequency at the input.
+- [Loop Gain and its Effect on Analog Control Systems](https://www.analog.com/en/resources/technical-articles/loop-gain-and-its-effect-on-analog-control-systems.html)
 - [(PDF) Op Amps For Everyone](..\assets\op_amps_everyone.pdf)
 -
 - ## Integrator and Active LP Filter Op-Amp Configurations

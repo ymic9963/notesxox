@@ -9,6 +9,8 @@
 	- [[Mechanical Index]]
 	- [[Open Hardware Licenses]]
 	- [[Control Systems]]
+	- [[Phase Shift]]
+	- [[Compensation Network]]
 	- [[Simple Filters]]
 	- [[Communications Busses]]
 	- [[Power Sources]]

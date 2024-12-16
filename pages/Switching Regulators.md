@@ -9,7 +9,7 @@
 - A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance
 - Having multiple regulators at different phases reduces the power loss.
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
-- [[Choosing a Switching Regulator]]
+- [[Designing a Switching Regulator]]
 - [(PDF) Switching regulator fundamentals](..\assets\snva559c.pdf)
 -
 - ## Buck SMPS

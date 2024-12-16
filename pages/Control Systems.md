@@ -22,21 +22,19 @@
 	- Open-loop system.
 		- No feedback, output does not influence input.
 		- Can have feed forward control (or predictive control) which help the system react before an error actually occurs.
-- Equations,
+- Equations (used in [[Op-Amps]] ),
 	- Open loop voltage gain, $$A_{ol} = \frac{V_{o}}{V_{i}}$$.
-		- Sometimes $$G$$ instead of $$A$$ is used.
-		- Open-loop gain is a complex function of frequency with both magnitude and phase.
 	- Loop gain $$\beta A$$.
 	- Closed loop voltage gain, $$A_{fb} = \frac{A_{ol}}{1 + \beta A_{ol}}$$.
-		- This implies that when the loop gain $$\beta A = -1$$ (unity loop gain and phase of $$-180 \degree$$), the system has infinite gain (instability).
-			- Also called the [Barkhausen stability criterion](https://en.wikipedia.org/wiki/Barkhausen_stability_criterion), where the circuit will sustain steady state oscillations only at frequencies which,
-				- Absolute loop gain is unity, $$|\beta A| = 1$$.
-				- Phase shift around the loop is zero or an an $$n$$-integer multiple of $$2\pi n$$.
 		- Due to $$A_{ol}$$ usually being very high, the closed loop gain can be approximated by $$A_{fb} = 1/\beta$$.
 	- Values usually specified in decibels [dB] by $$20 log(x)$$.
 	- When $$\beta = 1$$ it is called unity feedback.
 	- When $$A = 1$$ it is called unity gain.
--
--
 - Sources,
 	- [ElectronicsTutorials](https://www.electronics-tutorials.ws/systems/electronic-system.html)
+-
+- ## Bode Plots
+	- A pole decreases signal phase by $$90 \degree$$ and changes the gain slope by $$-20 dB/Dec$$.
+	- A zero increases signal phase by $$90 \degree$$ and changes the gain slope by $$+20 dB/Dec$$.
+	- If the phase of the signal is decreased by $$-180 \degree$$, a negative feedback loop can turn into a positive feedback loop and oscillate.
+	- For a stable design, aim for a phase margin of more than $$45 \degree$$.
