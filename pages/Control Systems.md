@@ -1,0 +1,23 @@
+- **System** means it has inputs which get processed and are given as outputs.
+	- If there is a direct relationship between the inputs and outputs then the system is **causal**.
+	- The processing of the inputs is done by a **transfer function (H)**, which also describes the relationship of the inputs to the outputs.
+- Two types,
+	- **Continuous Time (CT)** with x(t) and y(t).
+	- **Discrete Time (DT)** with x[n] and y[n].
+- Different configurations,
+	- Series connected system,
+		- Has the inputs going to one transfer function, then the outputs of that to another transfer function, etc.
+			- Output is H1 * H2.
+	- Parallel connected system,
+		- Each subsystem receives the same input and the outputs of those systems are summed into a single output.
+			- Output is H1 + H2.
+- Types,
+	- Closed-loop feedback system,
+		- Has a feedback loop where the output feeds back to the input. Usually used to help stabilise the system.
+		- If the feedback reduces the input value, it is called **negative feedback**, if it adds to the input value it is called **positive feedback**.
+	- Open-loop system.
+		- No feedback, output does not influence input.
+-
+-
+- Sources,
+	- [ElectronicsTutorials](https://www.electronics-tutorials.ws/systems/electronic-system.html)

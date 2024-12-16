@@ -8,6 +8,7 @@
 	- [[PCB Design]]
 	- [[Mechanical Index]]
 	- [[Open Hardware Licenses]]
+	- [[Control Systems]]
 	- [[Communications Busses]]
 	- [[Power Sources]]
 	- [[Voltage Divisor With Low-Z ICs]]
