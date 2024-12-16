@@ -26,6 +26,7 @@
 - **Inrush current** = the large amount of current drawn by an electrical device when it's first turned on. It's also known as the input surge current, switch-on surge, or start-up current.
 - **Nominal level** = The level the device is designed to operate.
 - **RMS** = Used in AC power since the average value of the wave is zero. It is essentially the equivalent value of an AC source to DC. E.g. a 5V RMS source and a 5VDC source will heat up the element the same way. See [[RMS]].
+- **EA** = Error Amplifier. Seen in [[Switching Regulators]].
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
