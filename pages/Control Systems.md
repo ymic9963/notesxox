@@ -35,7 +35,7 @@
 		- Due to $$A_{ol}$$ usually being very high, the closed loop gain can be approximated by $$A_{fb} = 1/\beta$$.
 	- Values usually specified in decibels [dB] by $$20 log(x)$$.
 	- When $$\beta = 1$$ it is called unity feedback.
-	- When $$A = 1$$ is called unity gain.
+	- When $$A = 1$$ it is called unity gain.
 -
 -
 - Sources,
