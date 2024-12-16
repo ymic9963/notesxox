@@ -1,3 +1,3 @@
 - https://www.allaboutcircuits.com/technical-articles/understanding-phase-shift-in-analog-circuits/
 - https://www.analog.com/en/resources/technical-articles/loop-gain-and-its-effect-on-analog-control-systems.html
--
+- A time delay is a linear phase shift (a straight diagonal line in a phase response).
