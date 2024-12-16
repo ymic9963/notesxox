@@ -32,7 +32,10 @@
 	- [[DIY Pedals]]
 	- [[MIDIFootswitchScheduler]]
 	- [[Proximity MIDI Controller]]
-	-
+-
+- ## Useful Links
+	- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
+-
 - ## Other Projects
 	- [[Onboarding Notes]]
 	- [[Server]]

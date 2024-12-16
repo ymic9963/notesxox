@@ -1,4 +1,14 @@
-## Integrator and Active LP Filter Op-Amp Configurations
+- Operational amplifier output $$V_{out} = A (V_{in+} - V_{in-})$$.
+- Open loop gain $$A = \frac{V_{o}}{V_{E}}$$ where $$V_{E} = V_{in+} - V_{in-}$$.
+	- It is obtained when no feedback is used in the circuit.
+	- Normally feedback is added to keep the gain of the circuit to a more useable amount.
+	- [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/open-loop-gain/).
+- Closely linked with [[Control Systems]] due to OAs being a negative feedback system.
+- [Non-inverting Op-Amp formula proof](https://electronics.stackexchange.com/a/343052) assumes infinite open loop gain.
+	- [Open-loop gain](https://en.wikipedia.org/wiki/Open-loop_gain) and non-ideal gain.
+- [(PDF) Op Amps For Everyone](..\assets\op_amps_everyone.pdf)
+-
+- ## Integrator and Active LP Filter Op-Amp Configurations
 	- [Integrator](https://www.electronics-tutorials.ws/opamp/opamp_6.html) and the [Active LP Filter](https://www.electronics-tutorials.ws/filter/filter_5.html) are the exact same configurations.
 	- Maybe values can be different?
 	- Difference between them is that in the Integrator the input is a Square Wave whereas in the Active LP filter the input is a sinusoidal wave.

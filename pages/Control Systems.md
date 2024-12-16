@@ -23,12 +23,19 @@
 		- No feedback, output does not influence input.
 		- Can have feed forward control (or predictive control) which help the system react before an error actually occurs.
 - Equations,
-	- Open loop voltage gain, $$A = \frac{V_{o}}{V_{i}}$$.
+	- Open loop voltage gain, $$A_{ol} = \frac{V_{o}}{V_{i}}$$.
 		- Sometimes $$G$$ instead of $$A$$ is used.
+		- Open-loop gain is a complex function of frequency with both magnitude and phase.
 	- Loop gain $$\beta A$$.
 	- Closed loop voltage gain, $$A_{fb} = \frac{A_{ol}}{1 + \beta A_{ol}}$$.
+		- This implies that when the loop gain $$\beta A = -1$$ (unity loop gain and phase of $$-180 \degree$$), the system has infinite gain (instability).
+			- Also called the [Barkhausen stability criterion](https://en.wikipedia.org/wiki/Barkhausen_stability_criterion), where the circuit will sustain steady state oscillations only at frequencies which,
+				- Absolute loop gain is unity, $$|\beta A| = 1$$.
+				- Phase shift around the loop is zero or an an $$n$$-integer multiple of $$2\pi n$$.
+		- Due to $$A_{ol}$$ usually being very high, the closed loop gain can be approximated by $$A_{fb} = 1/\beta$$.
 	- Values usually specified in decibels [dB] by $$20 log(x)$$.
-	- When $$\beta = 1$$ it is called unity feedback, and when $$A = 1$$ is called unity gain.
+	- When $$\beta = 1$$ it is called unity feedback.
+	- When $$A = 1$$ is called unity gain.
 -
 -
 - Sources,
