@@ -18,10 +18,17 @@
 		- If the feedback reduces the input value, it is called **negative feedback**, if it adds to the input value it is called **positive feedback**.
 		- A common use case is where the error gets calculated at the summing point and inputted into the main transfer function.
 		- Different types of [feedback systems](https://www.electronics-tutorials.ws/systems/feedback-systems.html).
-		- Feedback is sometimes called $$\beta$$.
+		- Feedback transfer function is usually called $$\beta$$ with $$\beta A$$ being the loop gain.
 	- Open-loop system.
 		- No feedback, output does not influence input.
 		- Can have feed forward control (or predictive control) which help the system react before an error actually occurs.
+- Equations,
+	- Open loop voltage gain, $$A = \frac{V_{o}}{V_{i}}$$.
+		- Sometimes $$G$$ instead of $$A$$ is used.
+	- Loop gain $$\beta A$$.
+	- Closed loop voltage gain, $$A_{fb} = \frac{A_{ol}}{1 + \beta A_{ol}}$$.
+	- Values usually specified in decibels [dB] by $$20 log(x)$$.
+	- When $$\beta = 1$$ it is called unity feedback, and when $$A = 1$$ is called unity gain.
 -
 -
 - Sources,

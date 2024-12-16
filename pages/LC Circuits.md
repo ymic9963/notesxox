@@ -1,0 +1,1 @@
+- Also called a resonant circuit, tank circuit, or tuned circuit.
