@@ -13,10 +13,15 @@
 			- Output is H1 + H2.
 - Types,
 	- Closed-loop feedback system,
-		- Has a feedback loop where the output feeds back to the input. Usually used to help stabilise the system.
+		- Has a feedback loop where the output feeds back to the input.
+			- Usually used to help stabilise the system.
 		- If the feedback reduces the input value, it is called **negative feedback**, if it adds to the input value it is called **positive feedback**.
+		- A common use case is where the error gets calculated at the summing point and inputted into the main transfer function.
+		- Different types of [feedback systems](https://www.electronics-tutorials.ws/systems/feedback-systems.html).
+		- Feedback is sometimes called $$\beta$$.
 	- Open-loop system.
 		- No feedback, output does not influence input.
+		- Can have feed forward control (or predictive control) which help the system react before an error actually occurs.
 -
 -
 - Sources,
