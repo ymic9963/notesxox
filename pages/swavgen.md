@@ -1,12 +1,55 @@
 - Simple wave.WAV file generator.
 - Tool to generate different wave types in .wav files with no dependencies.
+- Maybe should have used the Microsoft headers?
 - [Repo](https://github.com/ymich9963/swavgen)
+- wValidBitsPerSample does nothing!
+- Gave up on more formats, here's some links for the IMA ADPCM,
+	- [MultimediaWiki](https://wiki.multimedia.cx/index.php/Microsoft_IMA_ADPCM)
+	- [Microchip](https://ww1.microchip.com/downloads/en/AppNotes/00643b.pdf)
+	- [TI](https://www.ti.com/lit/ml/slap122/slap122.pdf?ts=1734620136097&ref_url=https%253A%252F%252Fduckduckgo.com%252F)
+	- [IMA](http://www.cs.columbia.edu/~hgs/audio/dvi/IMA_ADPCM.pdf)
+	- [TI](https://www.ti.com/lit/an/slaa361a/slaa361a.pdf?ts=1735158776639&ref_url=https%253A%252F%252Fduckduckgo.com%252F)
+- Music notes webpages,
+	- [UNSW](https://newt.phys.unsw.edu.au/jw/notes.html)
+	- [Lutherie Information](https://www.liutaiomottola.com/formulae/freqtab.htm)
 - ## How
 	- Creating the WAVE file chunks by following the first resource.
 	- Simplified the chunk size by using typedefs to signify one, two, four, or eight bytes.
 	- Reducing the output size of the format chunk when writing to file to minimise padding issues.
+- ### Channel Mappings
+	- Done by ORing the different hex values found [here](https://learn.microsoft.com/en-us/previous-versions/windows/hardware/design/dn653308(v=vs.85)?redirectedfrom=MSDN).
+	- Different channel amounts mean different mappings so must figure that out.
+		- 2 channels and value of 513 (0x200 | 0x1) maps both channels to the left.
+		- 4 channels and value of 51 (0x1 | 0x2 | 0x10 | 0x20) gives FL FR BL BR.
+		- 1 channel and FR or FL pans it left or right.
+	- |Location|Hex Code|Decimal Code|
+	  |--|--|--|
+	  |SPEAKER_FRONT_LEFT|0x1|1|
+	  |SPEAKER_FRONT_RIGHT|0x2|2|
+	  |SPEAKER_FRONT_CENTER|0x4|4|
+	  |SPEAKER_LOW_FREQUENCY|0x8|8|
+	  |SPEAKER_BACK_LEFT|0x10|16|
+	  |SPEAKER_BACK_RIGHT|0x20|32|
+	  |SPEAKER_FRONT_LEFT_OF_CENTER|0x40|64|
+	  |SPEAKER_FRONT_RIGHT_OF_CENTER|0x80|128|
+	  |SPEAKER_BACK_CENTER|0x100|256|
+	  |SPEAKER_SIDE_LEFT|0x200|512|
+	  |SPEAKER_SIDE_RIGHT|0x400|1024|
+	  |SPEAKER_TOP_CENTER|0x800|2048|
+	  |SPEAKER_TOP_FRONT_LEFT|0x1000|4096|
+	  |SPEAKER_TOP_FRONT_CENTER|0x2000|8192|
+	  |SPEAKER_TOP_FRONT_RIGHT|0x4000|16384|
+	  |SPEAKER_TOP_BACK_LEFT|0x8000|32768|
+	  |SPEAKER_TOP_BACK_CENTER|0x10000|65536|
+	  |SPEAKER_TOP_BACK_RIGHT|0x20000|131072|
+	  |SPEAKER_RESERVED|0x80000000|2147483648|
+	- Only combinations of up to 1024 work with headphones. Unsure if they work with other systems.
+		- Therefore a max channel mask of 2047 with 11 channels can be achieved.
+		- Channel mask also does not affect the number of channels, but if using a channel mask of 2048 and over, the channels covered by the 2048+ channel masks will not be played (even though the data is there).
 - ## Resources
 	- [WAVE File format](https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html)
+	- [WaveFileGem](https://wavefilegem.com/how_wave_files_work.html)
+	- [Multiple channel audio data and WAVE files](https://learn.microsoft.com/en-us/previous-versions/windows/hardware/design/dn653308(v=vs.85))
 	- [Creating a sine wave with PCM](http://www.topherlee.com/software/pcm-tut-sine.html)
 	- [ITU-T G.191](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=G.191)
 	- [ITU-T STL](https://github.com/openitu/STL/tree/dev)
@@ -14,6 +57,7 @@
 	- [Waveform Coding Techniques](https://www.cisco.com/c/en/us/support/docs/voice/h323/8123-waveform-coding.html)
 	- [Mu-Law and A-Law Compression Tutorial](https://web.archive.org/web/20110719132013/http://hazelware.luggle.com/tutorials/mulawcompression.html)
 	- [Basic Waveforms](https://thewolfsound.com/sine-saw-square-triangle-pulse-basic-waveforms-in-synthesis/)
+	- [Additive Synthesis](https://pytorch.org/audio/stable/tutorials/additive_synthesis_tutorial.html)
 	- [Sine Wave](https://en.wikipedia.org/wiki/Sine_wave)
 	- [Square Wave](https://en.wikipedia.org/wiki/Square_wave)
 	- [Triangle Wave](https://en.wikipedia.org/wiki/Triangle_wave)

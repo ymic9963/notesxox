@@ -23,7 +23,30 @@
 			- Characteristic impedance,
 				- [For microstrip and stripline](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/).
 				- Is is the same as the resistance with resistivity calculation?
-	- [[swavgen]] - General audio programming notes.
+		- Resistor helper (rezr)
+			- Help with ratios and finding the proper values to get as close to the ratio as possible
+			- Give closest standard values
+			- Put in colours to give value
+	- Audio tools,
+		- Panning tool
+			- Cool [SO answer](https://stackoverflow.com/questions/67062207/how-to-pan-audio-sample-data-naturally)
+		- Convolution tool
+		- Modulation tool, AM, FM, QPSK?
+			- [What is AM](https://electricalworkbook.com/amplitude-modulation/)
+			- [Geeksforgeeks](https://www.geeksforgeeks.org/amplitude-modulation-definition-types-expression/)
+		- Filter tool
+		- FFT tool (fftt)
+			- Output fourier coeffs for a given file.
+		- **Next:** Waveform image tool
+			- [Competition](https://github.com/bbc/audiowaveform)
+			- Create waveform images from a sound file.
+			- Links,
+				- [BMP](https://en.wikipedia.org/wiki/BMP_file_format)
+				- [Simplest format](https://stackoverflow.com/questions/16636311/what-is-the-simplest-rgb-image-format)
+				- [PPM Spec](https://people.computing.clemson.edu/~dhouse/courses/405/notes/ppm-files.pdf)
+				- [Write a PPM file](https://rosettacode.org/wiki/Bitmap/Write_a_PPM_file#C)
+		- [[swavgen]]
+		- sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
 	- [[DSP Processors]]
 -
 - ## Code Editors
@@ -53,7 +76,14 @@
 		- [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for `gcc`.
 		- [llvm-cov](https://llvm.org/docs/CommandGuide/llvm-cov.html) for `clang`.
 -
+- ## Fuzzing?
+	- [OSS Fuzz](https://github.com/google/oss-fuzz)
+	- [Clusterfuzz](https://github.com/google/clusterfuzz)
+	- [ClusterfuzzLite](https://google.github.io/clusterfuzzlite/)
+-
 - ## To Read
+	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
+	- [CSound](https://flossmanual.csound.com/introduction/preface)?
 	- Kconfig
 		- [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
 		- [Kconfig extensions](https://pypi.org/project/kconfiglib/#kconfig-extensions)

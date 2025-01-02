@@ -1,6 +1,5 @@
-# C Notes
-title:: c-notes
 - Notes for using the C language!
+- [How to Write Portable C Without Complicating Your Build](https://nullprogram.com/blog/2017/03/30/).
 - C++ book on SO [here](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list/388282#388282)
 - C documentation,
 	- [Devdocks.io](https://devdocs.io/c/)
@@ -126,4 +125,6 @@ title:: c-notes
 	- [TutorialsPoint](https://www.tutorialspoint.com/cprogramming/c_bit_fields.htm)
 	- [StackOverflow](https://stackoverflow.com/questions/24933242/when-to-use-bit-fields-in-c)
 	- [cpp-reference](https://en.cppreference.com/w/cpp/language/bit_field)
-	-
+-
+- ## Platform Independent Data Types
+	- Make sure to use types from `stdint.h` like `int8_t` so that the size of the variable is specified and not left to the interpretation of `char`.
