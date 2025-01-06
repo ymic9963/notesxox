@@ -1,13 +1,19 @@
 ## Decoupling and Bulk Capacitors
-- **Bulk** Capacitors Used to store charge for a steady voltage supply in the circuit. Due to different amounts of current being drawn at different times per second.
-- **Decoupling** Capacitors send these high frequency changes (noise) to GND and therefore remove [[Circuit Noise]].
-	- Placed as close as possible to the component being decoupled.
-- Usual combos include 1 uF, 100 nF, 10 nF etc.
-- Place the smallest one (i.e. the decoupling cap.) the closest to the IC.
-- [Source](https://www.reddit.com/r/electronics/comments/q8piq/why_do_many_boards_have_capacitors_tied_between/)
-- Usually rated for double the voltage rail, e.g. Vcc = 5 V, Decoupling Cap. = 1 nF, 10 V.
-	- This is to have enough headroom to handle spikes.
-	- And for [DC Biasing](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.) where the capacitance changes based on the inputted voltage.
-- With multiple ICs,
-	- Can have the same bulk cap, e.g. 10 uF or more.
-	- Have the decoupling caps, e.g. 1 uF and 100 nF at as close as possible to each chip.
+	- **Bulk** Capacitors,
+		- Used to store charge for a steady voltage supply in the circuit. Due to different amounts of current being drawn at different times per second.
+	- **Decoupling** Capacitors
+		- Reduce the circuit impedance, and therefore the voltage drop across that impedance, before it reaches the desired device.
+			- Therefore they minimise the effect of high frequency changes on the device, thus appearing as it's removing noise.
+			- Think of Z_{s} = 100 Ohms @ 100 kHz without any decoupling and by adding a parallel impedance Z_{c} where C = 10 uF, therefore, Z_{s} || Z_{c} = ~0.
+			- Nice SO answer to this [here](https://electronics.stackexchange.com/a/186483).
+		- Send these high frequency changes (noise) to GND and therefore remove [[Circuit Noise]].
+		- Placed as close as possible to the component being decoupled.
+	- Usual combos include 1 uF, 100 nF, 10 nF etc.
+	- Place the smallest one (i.e. the decoupling cap.) the closest to the IC.
+	- [Source](https://www.reddit.com/r/electronics/comments/q8piq/why_do_many_boards_have_capacitors_tied_between/)
+	- Usually rated for double the voltage rail, e.g. Vcc = 5 V, Decoupling Cap. = 1 nF, 10 V.
+		- This is to have enough headroom to handle spikes.
+		- And for [DC Biasing](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.) where the capacitance changes based on the inputted voltage.
+	- With multiple ICs,
+		- Can have the same bulk cap, e.g. 10 uF or more.
+		- Have the decoupling caps, e.g. 1 uF and 100 nF at as close as possible to each chip.

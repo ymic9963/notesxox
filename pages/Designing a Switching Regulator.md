@@ -1,6 +1,7 @@
 - For [[Switching Regulators]].
 - Equations below are for current continuous mode (never $$I = 0$$).
 - May also need a [[Compensation Network]].
+- [(XLSX) Switching Regulator Helper Spreadsheet](..\assets\switching-reg-calc.xlsx)
 -
 - ## Equations
 	- Ripple current equation, $$\Delta I_{L} = \frac{(V_{in} - V_{out})D}{fL}$$.
