@@ -37,6 +37,10 @@
 -
 - ## Useful Links
 	- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
+	- [Online Standards Search](http://everyspec.com/specifications-standards-search.php)
+	- [Analog DC-DC Tool](https://analog.transim.com/Loader/New.aspx)
+	- [ST eDesignSuite](https://www.st.com/content/st_com/en/support/resources/edesign.html)
+	- [TI Webench Power Designer](https://webench.ti.com/power-designer/)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]
