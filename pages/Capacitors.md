@@ -69,6 +69,7 @@
 	- [[RLC Circuits]]
 	- [[EMI]] Filtering Capacitors
 	- Remove the [[DC Offset]] in an AC signal.
+	- [[Three Terminal Capacitors]]
 -
 - ## Ideal Capacitor
 	- An ideal capacitor has parasitic inductance ([[ESL]]) and parasitic resistance ([[ESR]]).

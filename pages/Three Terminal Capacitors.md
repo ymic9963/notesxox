@@ -1,0 +1,3 @@
+- Also called **Feedthrough Capacitors**.
+- [3-terminal Capacitor Benefits to Suppress EMI Noise](https://passive-components.eu/3-terminal-capacitor-benefits-to-suppress-emi-noise/)
+- [(PDF) Three Terminal Capacitor Structure ](..\assets\20to22.pdf)
