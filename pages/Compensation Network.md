@@ -1,6 +1,6 @@
 - A frequency compensation technique Used to ensure [[Op-Amps]] stability by creating an additional network of poles.
 - This moves the gain curve to the left so that at unity gain the phase shift is less than $$360 \degree$$.
-	- In op-amps the inverting input adds another $$-180 \degree$$ therefore the phase shift at uni9ty gain must be less than $$-180 \degree$$.
+	- In op-amps the inverting input adds another $$-180 \degree$$ therefore the phase shift at unity gain must be less than $$-180 \degree$$.
 - Also called dominant pole compensation.
 - Downside is that the desired gain is at a lower frequency, which reduces the bandwidth.
 - Also used in [[Switching Regulators]].
