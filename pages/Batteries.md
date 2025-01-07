@@ -1,2 +1,9 @@
 - 1 cell of a battery is 1S and is 4V.
 	- e.g. 3S is 12V.
+- **SoC** is the State Of Charge and reflects the current charge stored in the battery.
+	- Expressed with percentages i.e. 0% is empty, 100% is full.
+- **DoD** is the Depth Of Discharge and reflects the percentage of the battery discharged relative to the capacity of the battery.
+	- Expressed in Amp hours [Ah] or percentages i.e. 0% is full and 100% is empty.
+- **Cycle life** is the number of charge/discharge cycles the battery can sustain.
+	- There is a correlation between the DoD and the cycle life where the the higher the DoD percentage, the less the cycles.
+- [What is Depth of Discharge and why is it so important?](https://federalbatteries.com.au/news/what-depth-discharge-and-why-it-so-important)
