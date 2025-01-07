@@ -1,5 +1,9 @@
 - 1 cell of a battery is 1S and is 4V.
 	- e.g. 3S is 12V.
+- **C Rating** normalises the discharge current against battery capacity.
+	- Defined by the rate of time it takes to charge or discharge.
+	- e.g. A 10 Ah battery rated at 1C will be able to provide 10 A for 1 hour. Same battery with 2C rating will be able to provide 5 A for 30 minutes.
+	- Time per C rating $$t = 60 \times 1 / C$$ [minutes].
 - **SoC** is the State Of Charge and reflects the current charge stored in the battery.
 	- Expressed with percentages i.e. 0% is empty, 100% is full.
 - **DoD** is the Depth Of Discharge and reflects the percentage of the battery discharged relative to the capacity of the battery.
@@ -7,3 +11,5 @@
 - **Cycle life** is the number of charge/discharge cycles the battery can sustain.
 	- There is a correlation between the DoD and the cycle life where the the higher the DoD percentage, the less the cycles.
 - [What is Depth of Discharge and why is it so important?](https://federalbatteries.com.au/news/what-depth-discharge-and-why-it-so-important)
+- [What Is A Battery C Rating](https://www.power-sonic.com/blog/what-is-a-battery-c-rating/)
+- [(PDF) A Guide to Understanding Battery Specifications](..\assets\summary_battery_specifications.pdf)
