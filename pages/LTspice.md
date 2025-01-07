@@ -5,5 +5,6 @@
 - [LTspice Information Centre](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html)
 - [LTspice Recommended Reading List](https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator/ltspice-recommended-reading-list.html)
 - [LTspice Cheat Sheet](https://www.analog.com/media/en/news-marketing-collateral/solutions-bulletins-brochures/ltspice-keyboard-shortcuts-ink-saver.pdf)
+- [Loads of example circuits](https://github.com/mick001/Circuits-LTSpice)
 - [(PDF) ROHM - How to Use LTspice Models](../assets/how_to_use_ltspice_models_an-e.pdf)
 	- [link](https://fscdn.rohm.com/en/products/databook/applinote/common/how_to_use_ltspice_models_an-e.pdf)
