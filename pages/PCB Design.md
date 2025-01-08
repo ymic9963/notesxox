@@ -60,7 +60,13 @@
 	- Place vias in a grid to avoid hotspots.
 	- Good read on high-power [PCB layout, Role of PCB Trace Current Capacity in Design](https://www.protoexpress.com/blog/trace-current-capacity-pcb-design/).
 - ## Stackup
-	-
+	- SIG+PWR/GND/GND/SIG+PWR
+		- Great for high speed digital signals due to return path.
+	- GND/SIG+PWR/SIG+PWR/GND
+		- Provides shielding.
+		- Crosstalk more propable.
+	- SIG/GND/PWR/GND.
+	- [How to Design and Fabricate the Best 4 Layer PCB Stackup with Altium Designer](https://resources.altium.com/p/4-layer-pcb-stackup)
 - ## Links
 	- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
 	- [Right-angle PCB Traces: It’s Time to Kill the Myths](https://www.nwengineeringllc.com/article/right-angle-pcb-traces-its-time-to-kill-the-myths.php)

@@ -41,6 +41,7 @@
 	- [Analog DC-DC Tool](https://analog.transim.com/Loader/New.aspx)
 	- [ST eDesignSuite](https://www.st.com/content/st_com/en/support/resources/edesign.html)
 	- [TI Webench Power Designer](https://webench.ti.com/power-designer/)
+	- [Triac, SCR and ACS Simulator](https://eds.st.com/acswitch/#/)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]

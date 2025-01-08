@@ -25,7 +25,7 @@
 - [Source](https://www.allaboutcircuits.com/textbook/alternating-current/chpt-14/characteristic-impedance/)
 -
 - ## Transmission Line Effects
-	- A **general rule** is if the length of the line is 10% less of the wavelength ($$\lambda = \frac{c}{f}$$), then transmission life effects can be ignored.
+	- A **general rule** is if the length of the line is 10% less of the wavelength ($$\lambda = \frac{c}{f}$$, $$L = 0.1 \lambda$$), then transmission life effects can be ignored.
 	- When the frequency or trace length of an electrical signal surpasses a certain threshold, the signal on a conductor begins to exhibit transmission line effects.
 		- At this point, voltage and current are treated as traveling waves, and factors such as wave speed, signal integrity, and trace impedance become dependent on the characteristics of the transmission medium.
 	- A trace is long if the round trip propagation time (to the load and back) is comparable to the signal rise time in the circuit.
