@@ -67,6 +67,10 @@
 		- Crosstalk more propable.
 	- SIG/GND/PWR/GND.
 	- [How to Design and Fabricate the Best 4 Layer PCB Stackup with Altium Designer](https://resources.altium.com/p/4-layer-pcb-stackup)
+- ## Routing Types
+	- Maze routing.
+	- X-Y routing.
+	- [Source](https://www.terratel.eu/routing-methods.html)
 - ## Links
 	- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
 	- [Right-angle PCB Traces: It’s Time to Kill the Myths](https://www.nwengineeringllc.com/article/right-angle-pcb-traces-its-time-to-kill-the-myths.php)
