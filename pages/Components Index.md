@@ -17,3 +17,4 @@
 - ### [[PID]]
 - ### [[Linear Regulators]]
 - ### [[Supercapacitors]]
+- ### [[Comparators]]

@@ -34,11 +34,13 @@
 - ### Schematic View
 	- For busses make sure to add an alias `File -> Schematic Setup -> Project -> Bus Alias Definitions` with all of the signals in that specific bus.
 		- Use a label `L` with the bus name in curly brackets `{BUSNAME}` to signify where that bus belongs.
--
 - ## Navigation
 	- `Arrow keys` to navigate schematic view
 	- `CTRL + Arrow keys` to move faster
 	- `SHFT + Arrow keys` to scroll
--
+- ## Links
+	- [KiCAD Library Convention (KLC)](https://klc.kicad.org/)
+	- [KiCAD Libraries Wiki](https://gitlab.com/groups/kicad/libraries/-/wikis/home)
+	- [Symbol pin types](https://gitlab.com/groups/kicad/libraries/-/wikis/Symbol-pin-types)
 - ## Other features
 	- [[abom]]

@@ -1,0 +1,5 @@
+- Device that compares two inputs and outputs a logic signal depending on which is larger.
+- Inverting and Non-inverting.
+- Used the TLV703 before.
+- Common for comparators to have **hysteresis**, meaning the output depends on both the current and past input.
+	- For comparators this means that to go from high to low or from low to high, different voltages are needed.
