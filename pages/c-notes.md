@@ -128,3 +128,6 @@
 -
 - ## Platform Independent Data Types
 	- Make sure to use types from `stdint.h` like `int8_t` so that the size of the variable is specified and not left to the interpretation of `char`.
+-
+- ## Declaring variables outside `main()`
+	- Use `extern` to declare the variable in the header file that will link main to the source file where it's defined.

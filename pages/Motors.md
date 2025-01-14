@@ -65,6 +65,8 @@
 		- Used in applications where accuracy is required.
 		- Angle of rotation is limited to 180 degrees
 		- Receive a PWM control signal that represents the output position.
+		- PWM level is usually either 5 V or 3.3 V.
+			- [Source](https://en.wikipedia.org/wiki/Servo_(radio_control)#Connection)
 	-
 	- ### Vibration Motor
 		- Also called an Eccentric Rotating Mass (ERM) vibration motor.
