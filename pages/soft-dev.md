@@ -87,6 +87,7 @@
 -
 - ## To Read
 	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
+	- [National Vulnerability Database](https://nvd.nist.gov/)
 	- [CSound](https://flossmanual.csound.com/introduction/preface)?
 	- Kconfig
 		- [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
