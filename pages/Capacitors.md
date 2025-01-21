@@ -4,7 +4,7 @@
 		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
 	- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
 	- Capacitor charging formula, $$V_{c} = V_{s} ( 1 - e^{-t/RC})$$.
-		- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{s} + V_{c}V_{s}}}$$.
+		- In terms of time, $$t = -RC \ln{1 + \frac{V_{c}}{V_{s}}}$$.
 	- Capacitor discharge formula, $$V_{c} = V_{s} e^{-t/RC}$$.
 		- Can be rearranged to $$I = \frac{V_{s}}{R}e^{-t/RC}$$.
 		- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{c}}}$$.
