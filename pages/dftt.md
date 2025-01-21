@@ -1,0 +1,6 @@
+- Discrete Fourier Transform Tool
+- Using libsndfile
+- To plot use gnuplot or plplot?
+	- [How to plot data by c program?](https://stackoverflow.com/questions/14311640/how-to-plot-data-by-c-program)
+- Frequency bins: Intervals between samples in frequency domain.
+	- [Matlab Answers](https://uk.mathworks.com/matlabcentral/answers/322142-what-are-frequency-bins)

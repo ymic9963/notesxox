@@ -85,6 +85,15 @@
 	- [Clusterfuzz](https://github.com/google/clusterfuzz)
 	- [ClusterfuzzLite](https://google.github.io/clusterfuzzlite/)
 -
+- ## Installers
+	- [NSIS](https://nsis.sourceforge.io/Main_Page)
+	- [Inno Setup](https://jrsoftware.org/isinfo.php)
+	- [WiX](https://wixtoolset.org/)
+		- Probably the best one?
+	- Info
+		- [How to create windows installer?](https://stackoverflow.com/questions/49624070/sql-updates-migrations-how-to-create-windows-installer/49632260#49632260)
+		- [How do I avoid common design flaws in my WiX / MSI deployment solution?](https://stackoverflow.com/questions/45840086/how-do-i-avoid-common-design-flaws-in-my-wix-msi-deployment-solution/45840087#45840087)
+-
 - ## To Read
 	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
 	- [National Vulnerability Database](https://nvd.nist.gov/)
