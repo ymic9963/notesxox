@@ -7,4 +7,4 @@
 -
 - [(PDF) How to Quickly and Safely Charge Supercapacitors](..\assets\sluaao7.pdf)
 - [Supercapacitors](https://en.wikipedia.org/wiki/Supercapacitor)
-- [(XLSX) Supercap Discharge Time Helper Spreadsheet](..\assets\supercap-discharge-time.xlsx)
+- [(XLSX) Supercap Discharge Time Helper Spreadsheet](..\assets\supercap-charge-discharge-time.xlsx)
