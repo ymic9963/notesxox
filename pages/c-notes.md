@@ -131,3 +131,7 @@
 -
 - ## Declaring variables outside `main()`
 	- Use `extern` to declare the variable in the header file that will link main to the source file where it's defined.
+-
+- ## Debugging Tricks
+	- Use `printf("here")` for a basic look at which line gets executed.
+	- For big loops, can declare a testing variable called `char test` and use `scanf("%c",test)` to pause between each loop iteration and press `Enter` to continue the loop.
