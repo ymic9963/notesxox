@@ -53,5 +53,14 @@
 	- Very fast.
 	- Max res.: 16 bits
 	- Max Hz: 1 GHz
-	-
+-
 - [Source](https://dewesoft.com/blog/types-of-adc-converters)
+- ## Current Resolution
+	- When using a [[Current Sense Resistors]] with an ADC, the max current through the resistor will give a specific max voltage across it.
+		- Therefore the resolution of the current measurement depends on the voltage across the resistor.
+	- Resolution is $$Res = I_{max} / D_{max} $$ [A].
+		- 150A mapped to the full range of a 16bit ADC, $$Res = 150 / 2^{16} $$.
+	- If using lower resistor values the whole ADC input range is not used.
+		- Considering $$ V_{sense, max} = I_{max} R_{sense} $$, a ratio of the max ADC voltage with the max sensing voltage is then used to find the actual used resolution.
+		- Therefore, $$D_{max} = 2^{16} \times V_{sense, max} / V_{ADC, max} $$.
+	- Finally, using $$Res = I_{max} / D_{max} $$, and substituting the previous equation, $$Res = I_{max} / (2^{16} \times V_{sense, max} / V_{ADC, max}) $$ [A].
