@@ -3,7 +3,8 @@
 - **C Rating** normalises the discharge current against battery capacity.
 	- Defined by the rate of time it takes to charge or discharge.
 	- e.g. A 10 Ah battery rated at 1C will be able to provide 10 A for 1 hour. Same battery with 2C rating will be able to provide 5 A for 30 minutes.
-	- Time per C rating $$t = 60 \times 1 / C$$ [minutes].
+	- Time per C rating $$t = 60 / C$$ [minutes].
+	- Max amps per C rating = $$Ah / C$$.
 - **SoC** is the State Of Charge and reflects the current charge stored in the battery.
 	- Expressed with percentages i.e. 0% is empty, 100% is full.
 - **DoD** is the Depth Of Discharge and reflects the percentage of the battery discharged relative to the capacity of the battery.
