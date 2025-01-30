@@ -34,4 +34,8 @@
 	- [Source](https://www.electronics-tutorials.ws/supplies/power-supplies-for-beginners-part-3.html)
 	-
 - ## Typically Used Components
-	- Can get components for typical values like the LM117MP-3.3 for 5V to 3V3.
+	- [LM1117](https://www.ti.com/lit/ds/symlink/lm1117.pdf)
+		- Can get it in fixed values e.g. for 5V to 3V3.
+	- [LM340 and LM78xx](https://www.ti.com/lit/ds/symlink/lm7800.pdf).
+	- [TLV761](https://www.ti.com/lit/ds/symlink/tlv761.pdf)
+		- Modern alternative to the 1117 technology.
