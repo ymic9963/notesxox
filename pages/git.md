@@ -101,5 +101,6 @@
 - ## Cleaning up repos
 	- After using and making edits, branches, merges etc. on a repo, unreachable objects or references that don't point to anything anymore should be cleaned up. The recommended method is to use the built-in git garbage collector with `git gc` .
 	- Other methods are available for more specific cleanups such as using `git prune` to cleanup objects that don't refer to anything anymore (such as old branches). Before running that command it is useful to execute `git prune --dry-run` to see what will get removed first.
+	- Cleaning up local branches must be done manually with `git branch -d <branch>`.
 	- Using `git remote prune <remote>` removes all the refs that don't point to anything anymore. After a local branch has been deleted locally and remotely, it may still appear when listing branches using `git branch -a`. To remove all such stale references from this list run `git remote prune origin.`
 	- Docs: [git-gc](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem), [git-prune](https://git-scm.com/docs/git-prune), [git-remote prune](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem).

@@ -5,8 +5,7 @@
 - Finally the two values are added together to find the final temperature, $$T_{J} = T_{A} + \Delta T$$.
 - The heat sink is a polygon on the PCB layout.
 - Read [(PDF) Accurate Thermal Calculations on the Back of a Napkin](../assets/slpa015.pdf)
-	- "The back of the napkin thermal rule is simple to remember: 1 watt dissipated in 1 square inch
-	  of 2-oz copper causes a 100⁰C temperature rise."
+	- "The back of the napkin thermal rule is simple to remember: 1 watt dissipated in 1 square inch of 2-oz copper causes a 100⁰C temperature rise."
 	- 1 sq. inch = 6.45 cm
 -
 - ## Calculation Steps
