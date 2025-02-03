@@ -6,7 +6,7 @@
 	- Time to discharge $$t = RC \ln{\frac{V_{s}}{V_c}}$$. Where $$R = I_{system} / V_{source}$$.
 	- This is sufficient equation to model a circuit, usually the impedance in the circuit will change but this works.
 - When using a charging IC like the BQ25173 , it usually limits the current therefore to find the charge time, use the equation $$I = C \frac{dV}{dt}$$.
-	- Integrate and rearrange to get $$V = \frac{I}{C}t$$, with $$I$$ and $$C$$ being constant, an linear line up to $$V_{max}$$ is observed when plotted.
+	- Integrate and rearrange to get $$V = \frac{I}{C}t$$, with $$I$$ and $$C$$ being constant, a linear line up to $$V_{max}$$ is observed when plotted.
 	- Time taken to charge is therefore $$t = CV_{max}/I_{limit}$$.
 	-
 - [(PDF) Charge Control Methods for SuperCapacitors](..\assets\AVX-Charge-Control-Methods-SuperCapacitors.pdf)
