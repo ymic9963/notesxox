@@ -27,6 +27,7 @@
 	- Process for calculations is documented
 -
 - ## TWC
+	- TODO Maybe make a command like `twc 35um -w 10mA -c` possible? Or even `twc 35u -w 10m -c`?
 	- Trace Width Calculators,
 		- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
 		- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
@@ -51,10 +52,17 @@
 		- Default vals function
 		- Calculation function
 		- Output function
-	-
--
 -
 - ## VECC
 	- Resources,
 		- [Circuit Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
 		- [ProtoExpress](https://www.protoexpress.com/tools/via-current-capacity-temperature-rise-calculator/)
+-
+- ## Impedance calculator?
+	- Characteristic impedance,
+		- [For microstrip and stripline](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/).
+		- Is is the same as the resistance with resistivity calculation?
+- ## Resistor helper (rezer)
+	- Help with ratios and finding the proper values to get as close to the ratio as possible
+	- Give closest standard values
+	- Put in colours to give value

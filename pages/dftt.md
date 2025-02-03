@@ -1,6 +1,31 @@
-- Discrete Fourier Transform Tool
+- **Discrete Fourier Transform Tool**
 - Using libsndfile
 - To plot use gnuplot or plplot?
 	- [How to plot data by c program?](https://stackoverflow.com/questions/14311640/how-to-plot-data-by-c-program)
 - Frequency bins: Intervals between samples in frequency domain.
 	- [Matlab Answers](https://uk.mathworks.com/matlabcentral/answers/322142-what-are-frequency-bins)
+- [Carnegie Mellon University EE791 Lectures](https://course.ece.cmu.edu/~ee791/lectures/)
+- [complex.h docs](https://en.cppreference.com/w/c/numeric/complex)
+-
+- ## DFT
+	- Used [this guy's](https://batchloaf.wordpress.com/2013/12/07/simple-dft-in-c/) DFT implementation as an example to make mine.
+		- Make sure to credit and explain method in docs.
+		- Another [GeeksForGeeks](https://www.geeksforgeeks.org/discrete-fourier-transform-and-its-inverse-using-c/) source.
+-
+- ## FFT
+	- An algorithm to make the DFT happen faster.
+	- [(PDF) FFT Paper by Cooley and Tukey](..\assets\FFT-Cooley-Tukey.pdf)
+	- Sources,
+		- [Fast Fourier Transform (FFT) and C Implementation Using the Octave GNU Tool](https://www.dsp-weimich.com/digital-signal-processing/fast-fourier-transform-fft-and-their-c-realizations-using-the-octave-gnu-tool/)
+	- [FFTW](https://www.fftw.org/)
+	- ### Steps,
+		- Initial step is bit-reversal of the index positions,
+			- Maybe should look into [Bluestein's algorithm](https://en.wikipedia.org/wiki/Chirp_Z-transform), [Rader's algorithm](https://en.wikipedia.org/wiki/Rader%27s_FFT_algorithm), or NTT.
+			- [StackOverflow Question](https://stackoverflow.com/questions/31844446/gold-rader-bit-reversal-algorithm)
+				- *[...] each sequence being made by multiplying the previous version by 2, and then repeating it with 1 added. Or looking at it another way: by repeating the previous sequence, interlaced with the values + n/2 (this more closely describes what happens in the algorithm).*
+				- Did the first part of this answer, need to do the second one as well. But need to look into specific algorithms.
+			- [GeeksForGeeks](https://www.geeksforgeeks.org/write-an-efficient-c-program-to-reverse-bits-of-a-number/)
+			- [(PDF) A new superfast bit reversal algorithm - 2002](..\assets\A new superfast bit reversal algorithm 2002.pdf)
+			- [(PDF) Fast bit-reversal algorithms - 1989](..\assets\Fast bit-reversal algorithms -1989.pdf)
+			- [(PDF) Bit Reversal On Uniprocessors - 2001](..\assets\Bit Reversal On Uniprocessors - 2001.pdf)
+			- [(PDF) DECIMATION IN TIME FOR VALUES OF N THAT ARE NOT A POWER OF 2](../assets\GeneralRadixFFT.pdf)

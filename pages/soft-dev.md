@@ -19,14 +19,6 @@
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
 		- TWC
 		- Via calculator
-		- Impedance calculator (CZ)?
-			- Characteristic impedance,
-				- [For microstrip and stripline](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/).
-				- Is is the same as the resistance with resistivity calculation?
-		- Resistor helper (rezr)
-			- Help with ratios and finding the proper values to get as close to the ratio as possible
-			- Give closest standard values
-			- Put in colours to give value
 	- Audio tools,
 		- Panning tool
 			- Cool [SO answer](https://stackoverflow.com/questions/67062207/how-to-pan-audio-sample-data-naturally)
@@ -50,7 +42,7 @@
 				- [BMP Structure Web Archive](https://web.archive.org/web/20080912171714/http://www.fortunecity.com/skyscraper/windows/364/bmpffrmt.html)
 				- [MagickCore](https://imagemagick.org/script/magick-core.php)
 		- [[swavgen]]
-		- sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
+			- sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
 	- [[DSP Processors]]
 -
 - ## Code Editors

@@ -1,6 +1,7 @@
 - Simple wave.WAV file generator.
 - Tool to generate different wave types in .wav files with no dependencies.
 - Maybe should have used the Microsoft headers?
+- TODO Add a `--notes` option to input things like C4 or C5 etc
 - [Repo](https://github.com/ymich9963/swavgen)
 - wValidBitsPerSample does nothing!
 - Gave up on more formats, here's some links for the IMA ADPCM,
