@@ -63,7 +63,6 @@
 -
 - ## Uses
 	- [[Decoupling and Bulk Capacitors]]
-	- [[Decoupling Capacitors]]
 	- [[Capacitive Voltage Divider]]
 	- [[RC Circuits]]
 	- [[RLC Circuits]]

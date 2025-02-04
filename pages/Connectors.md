@@ -1,7 +1,8 @@
 - **Shrouded**: surrounded for protection.
-- **Pitch**: distance between the centre of two headers, usually 2.54 mm.
+- **Pitch**: distance between the centre of two headers, usually 2.54 mm for the standard.
 - **Polarized**: usually made to be inserted only one way.
 - **Positions**: Number of headers.
+	- Also called circuits.
 -
 - ## Wire2Board
 	- ### Standard Headers
@@ -21,3 +22,4 @@
 			- 2 mm pitch.
 	- ### JST Connectors
 		- Link [here](https://www.mattmillman.com/info/crimpconnectors/common-jst-connector-types/#shsr)
+	- ### Molex

@@ -32,6 +32,8 @@
 -
 - ## Extra
 	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
+		- There is an inrush of current for this reason as well.
+		- In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limit.
 	- When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
 		- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 -
