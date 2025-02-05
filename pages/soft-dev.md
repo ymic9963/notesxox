@@ -94,6 +94,8 @@
 		- [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
 		- [Kconfig extensions](https://pypi.org/project/kconfiglib/#kconfig-extensions)
 		- [Kconfig language](https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html)
+	- [Semantic Versioning](https://semver.org/)
+	  id:: 67a33191-a757-43fa-bd3a-21936da30c68
 	- [[c++notes]]
 -
 -

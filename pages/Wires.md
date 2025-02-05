@@ -1,0 +1,3 @@
+- [AWG Table](https://www.powerstream.com/Wire_Size.htm)
+- Many thin strands of copper make the cable more flexible like multimetre cables.
+- Wider strands make the cable more stiff.

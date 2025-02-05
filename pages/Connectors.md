@@ -3,7 +3,7 @@
 - **Polarized**: usually made to be inserted only one way.
 - **Positions**: Number of headers.
 	- Also called circuits.
--
+- Connectors must support the appropriate [[Wires]], i.e. AWG size and current carrying capacity.
 - ## Wire2Board
 	- ### Standard Headers
 		- 2.54 mm pitch.
