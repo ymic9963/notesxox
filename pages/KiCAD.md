@@ -38,6 +38,8 @@
 	- `Arrow keys` to navigate schematic view
 	- `CTRL + Arrow keys` to move faster
 	- `SHFT + Arrow keys` to scroll
+	- Left->Right Selection selects everything in the box.
+	- Right->Left Selection selects everything touching the box.
 - ## Links
 	- [KiCAD Library Convention (KLC)](https://klc.kicad.org/)
 	- [KiCAD Libraries Wiki](https://gitlab.com/groups/kicad/libraries/-/wikis/home)
