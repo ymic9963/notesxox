@@ -32,7 +32,7 @@
 	- In series,
 		- all have the same current flowing through them,
 		- therefore each capacitor has the same charge on it regardless of capacitance,
-		- total capacitance is the sum of $$\frac{1}{C_{n}}$$.
+		- total capacitance is the sum of $$\frac{1}{C_{T}} = \frac{1}{C_{n}}$$.
 	- Voltage across the capacitor is at its max when the current going through it is zero,
 		- and vice versa.
 	- Voltage lags the current by 90 degrees.
