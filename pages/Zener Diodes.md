@@ -3,14 +3,18 @@
 - Used reverse biased the breakdown voltage is used.
 	- Mostly used in this bias mode.
 - Must make sure I_{z} is between the maximum or minimum ratings so that it continues to regulate its voltage.
+- Z_{ZT} and I_{ZT} is the Zener impedance at that testing current.
+- Z_{ZK} and I_{ZK} is the Zener impedance at that knee current, which is the minimum current because it's at the 'knee' point on the graph.
 - ![diode-diode11.gif](../assets/diode-diode11_1720528965435_0.gif)
 -
 -
 - ## Uses
-	- To regulate or stabilise a voltage source when the R_{L} or I_{L} varies.
+	- To regulate or stabilise a voltage source when the R_{L} (and therefore I_{L}) varies.
 		- Connected in parallel to a load with an R in series to limit the current.
+		- Use I_{ZT} to figure out what R_{s} needs to be to create the voltage divisor.
+		- ![diode-diode24.webp](../assets/diode-diode24_1738851355682_0.webp)
 	- To clip a signal,
-		- ![in-what-types-of-circuits-are-zener-diodes-used_en_01.png](../assets/in-what-types-of-circuits-are-zener-diodes-used_en_01_1720528950994_0.png)
+		- ![in-what-types-of-circuits-are-zener-diodes-used_en_01.png](../assets/in-what-types-of-circuits-are-zener-diodes-used_en_01_1720528950994_0.png){:height 318, :width 380}
 -
 - ### Sources
 	- [Electronics-Tutorials](https://www.electronics-tutorials.ws/diode/diode_7.html)
