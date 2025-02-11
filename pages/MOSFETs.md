@@ -4,6 +4,7 @@
 	- Voltage controlled resistor/switch.
 	- Gait, Drain, and Source.
 	- p-channel (pMOS) and n-channel (nMOS).
+		- nMOS and pMOS are used together in a complimentary fashion to get [[CMOS]].
 	- n-channel can typically carry more current than p-channel, so they are preferred when switching heavy loads.
 		- Therefore they are used in [[High or Low Side switching]]
 	- Two types,
@@ -14,6 +15,7 @@
 		- From source to drain on nMOS, drain to source on pMOS.
 	- General pneumonic,
 		- **n**MOS needs **n**egative V_{GS} to turn off, whereas **p**MOS needs **p**ositive V_{GS} to turn off. (Compared to V_{TH}).
+		- or **n**MOS needs **p**ositive V_{GS} to turn on, whereas **p**MOS needs **n**egative V_{GS} to turn on.
 	- V_{GS(th)} is a property of the MOSFET, whereas V_{GS} is an input to the MOSFET.
 	- [(PDF) Understanding Power MOSFET Parameters](..\assets\an-1001_a1611.pdf)
 	-

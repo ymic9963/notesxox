@@ -27,6 +27,8 @@
 	- [[Ground Loops]]
 	- [[Power System ORing]]
 	- [[Current Return Path]]
+	- [[Skin Effect]]
+	- [[Hardware Testing]]
 -
 - ### Glossary: [[hard-glossary]]
 -
