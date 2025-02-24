@@ -1,2 +1,5 @@
 - [[soft-dev]]
 - [[hard-dev]]
+- [[music]]
+- [[hydra]]
+- [[LaTeX]]

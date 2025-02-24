@@ -1,29 +1,34 @@
-- Switching Regulators, also called Switch Mode Power Supplies (**SMPS**), have replaced in most cases the traditional linear power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
+- **Switching Regulators**, also called **Switch Mode Power Supplies** (**SMPS**), have replaced in most cases the traditional linear power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
 - AC-to-DC or DC-to-DC.
 - Used for high efficiency situations.
 - Uses semiconductor switching to provide the required voltage.
 - Consists of a power switching stage and a control circuit.
-- Can provide be a Buck (step-down), Boost (step-up), or Buck-Boost (inverted, > or <V_{out}).
+- Can provide be a **Buck** (step-down), **Boost** (step-up), or **Buck-Boost** (inverted, > or <V_{out}).
 	- Unlike [[Linear Regulators]] which are only step down.
-- Can run on Current Continuous ($I$ never 0) or Discontinuous Mode (equations below change in this mode).
+- Can run on **Current Continuous** ($I$ never 0) or **Discontinuous Mode** (equations below change in this mode).
 - A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance
 - Having multiple regulators at different phases reduces the power loss.
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
+- [[Bootstrapping]] might be necessary
 - [[Designing a Switching Regulator]]
 - [(PDF) Switching regulator fundamentals](..\assets\snva559c.pdf)
 - [(PDF)  Efficiency and Power Characteristics of Switching Regulator Circuits - 1991](..\assets\an46.pdf)
 -
 - ## Buck SMPS
 	- Step-down converter.
-	- ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif)
-	- [[Transistors]] (usually [[MOSFETs]] , IGBT, or [[BJTs]]) switch on.
-	- Current starts to pass through the inductor, charging it to a steady state and also reaches the other components. Voltage also is induced in the conductor based on **Lenz's Law**: $V_{L} = -L \frac{di}{dt}$
-	- Capacitor charges.
-	- Transistor switches off.
-	- Current does not stop flowing due to inductor becoming the supply. Voltage is again induced in the reverse direction.
-	- Transistor turns on! Repeat.
-	- V_{out} is the average of the on/off states. Think of it like trying to heat something up by trying to use a higher temperature in shorter time intervals.
-		- Equation: $V_{out} = \frac{t_{on}}{t_{on}+t_{off}} \cdot V_{in} = D \cdot V_{in}$
+	- ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif){:height 238, :width 448}
+	- On state,
+		- Switch is on.
+		- Inductor and capacitor charge.
+		- Current supply is the source.
+	- Off state,
+		- Switch is off.
+		- Diode completes circuit.
+		- Current supply is the inductor.
+	- Capacitor helps with the voltage spikes when changing states.
+	- V_{out} is the average of the on/off states, $V_{out} = \frac{t_{on}}{t_{on}+t_{off}} \cdot V_{in} = D \cdot V_{in}$.
+		- Think of it like trying to heat something up by trying to use a higher temperature in shorter time intervals.
+		- Riding a bike by pedalling once and letting the inertia propel you forward before you pedal again.
 	- More diagrams to enhance understanding,
 		- ![Buck_conventions.svg.png](../assets/Buck_conventions.svg_1720542707119_0.png){:height 245, :width 538}
 		- Standard Buck convertor diagram.
@@ -67,7 +72,7 @@
 	- Large voltage ratios possible.
 	- ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
 	- Equations, $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$.
-- # Ćuk SMPS
+- ## Ćuk SMPS
 	- Type of Buck-Boost converter, has the same output behaviour.
 	- Low ripple current.
 	- Reduced [[EMI]].
@@ -83,3 +88,4 @@
 - ### Sources
 	- [Electronics-Tutorials](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
 	- [(PDF) Switch Mode Power Supply Topologies (Part I)](..\assets\01114A.pdf)
+	- [Buck converter](https://en.wikipedia.org/wiki/Buck_converter)

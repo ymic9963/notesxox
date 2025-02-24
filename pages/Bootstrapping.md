@@ -1,0 +1,12 @@
+- Uses a circuit to create a bias when driving the high-side FET (for switching regulators).
+- First find the gate capacitance with, $$C_{g} = \frac{Q_{g}}{V_{Q1g}}$$.
+	- where $$V_{Q1g} = V_{DD} - V_{diode}$$.
+	- then $$C_{boot} \ge 10 \times C_{g}$$.
+- When the low-side FET is on and high-side FET is off, the capacitor charges.
+- When the high-side FET is on and low-side FET is off, the capacitor discharges usually through a pin.
+	- Diode prevents the current flow from going back.
+	- Helps with inrush currents.
+- Also mentions how the input capacitor value selection is based on the bootstrap capacitor selection.
+	- Eqn. $$C_{VDD} \ge 10 \times C_{boot}$$.
+- More equations in source PDF below.
+- [(PDF) Bootstrap Circuitry Selection for Half-Bridge Configurations](..\assets\slua887a.pdf)
