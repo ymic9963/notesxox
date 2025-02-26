@@ -7,6 +7,16 @@
 - [Carnegie Mellon University EE791 Lectures](https://course.ece.cmu.edu/~ee791/lectures/)
 - [complex.h docs](https://en.cppreference.com/w/c/numeric/complex)
 -
+- **Frequency bins**,
+	- Represent the frequencies at which the DFT samples the signal's spectrum.
+	- Bin frequencies, $$f_{k} = \frac{kf_{s}}{N}$$.
+		- Sampling frequency $$f_{s}$$.
+		- (Padded) Signal length $$N$$.
+		- Bin index $$k$$.
+	- Bin spacing/resolution, $$\Delta f = \frac{f_{s}}{N}$$.
+	- Increasing $$N$$ with zero-padding we get higher frequency resolution.
+	- If not enough bins, frequency components leak onto the nearby bins.
+-
 - ## DFT
 	- Used [this guy's](https://batchloaf.wordpress.com/2013/12/07/simple-dft-in-c/) DFT implementation as an example to make mine.
 		- Make sure to credit and explain method in docs.
