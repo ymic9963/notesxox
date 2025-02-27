@@ -13,6 +13,8 @@
 - [[Designing a Switching Regulator]]
 - [(PDF) Switching regulator fundamentals](..\assets\snva559c.pdf)
 - [(PDF)  Efficiency and Power Characteristics of Switching Regulator Circuits - 1991](..\assets\an46.pdf)
+- [(PDF) An Accurate Approach for Calculating the Efficiency of a Synchronous Buck Converter Using the MOSFET Plateau Voltage](..\assets\slvaeq9.pdf)
+- [(PDF) Step Down DC/DC Converter Examination of Losses](..\assets\TWHB-01e.pdf)
 -
 - ## Buck SMPS
 	- Step-down converter.
