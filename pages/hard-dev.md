@@ -37,6 +37,13 @@
 	- [[MIDIFootswitchScheduler]]
 	- [[Proximity MIDI Controller]]
 -
+- ## eBooks
+	- [(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
+		- Introduction to EMI and prevention.
+		- Ideal C/L models.
+		- Differential/Common mode signals.
+		- EMI filter layout recommendations.
+-
 - ## Useful Links
 	- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
 	- [Online Standards Search](http://everyspec.com/specifications-standards-search.php)

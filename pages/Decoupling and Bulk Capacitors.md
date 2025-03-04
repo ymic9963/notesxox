@@ -6,7 +6,6 @@
 			- Therefore they minimise the effect of high frequency changes on the device, thus appearing as it's removing noise.
 			- Think of Z_{s} = 100 Ohms @ 100 kHz without any decoupling and by adding a parallel impedance Z_{c} where C = 10 uF, therefore, Z_{s} || Z_{c} = ~0.
 			- Nice SO answer to this [here](https://electronics.stackexchange.com/a/186483).
-		- Send these high frequency changes (noise) to GND and therefore remove [[Circuit Noise]].
 		- Placed as close as possible to the component being decoupled.
 	- Usual combos include 1 uF, 100 nF, 10 nF etc.
 	- Place the smallest one (i.e. the decoupling cap.) the closest to the IC.
