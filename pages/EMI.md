@@ -1,8 +1,8 @@
-- Means **Electro-Magnetic Interference**.
+- Means **Electro-Magnetic Interference** and prevents products from passing **Electro-Magnetic Compliance (EMC)** tests.
 - Originates from electromagnetic radiation.
 - EMC (Electro-Magnetic Compatibility) describes how well electronic devices and equipment function when exposed to electromagnetic interference.
 	- CE for Europe
--
+- [(PDF) Wurth Electronics - EMC Debugging on Flyback Converters](..\assets\WE_EMC_Debugging_on_Flyback_Converters.pdf)
 - ## Causes
 	- Generation of high-freq. digital signals like those from MCUs.
 	- Analog signals have intrinsic noise.
@@ -20,7 +20,7 @@
 	- **Radiation Emission (RE)**,
 		- Travels in space as EM waves.
 		- To prevent, can utilise shielding, grounding and careful layout design.
-	- **Magnetic Coupling (MS)**,
+	- **Magnetic Coupling (MC)**,
 		- Magnetic field produced by one  circuit causes a voltage in a nearby circuit.
 		- To prevent, can utilise shielding, spacing, and twisted pair.
 -

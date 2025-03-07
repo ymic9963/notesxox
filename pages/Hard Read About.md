@@ -1,6 +1,10 @@
 - Notes on what to read about during downtime,
   title:: Hard Read About
 -
+- X and Y capacitors.
+- MOSFETs in linear region.
+- Miller capacitance
+	- [In MOSFETs](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet)
 - [Waveguides](https://en.wikipedia.org/wiki/Waveguide#Impedance_matching)
 - DC to AC converter (inverter)
 - Push-pull or totem pole transistor configuration
@@ -11,7 +15,7 @@
 		- [RLC Calc](https://www.omnicalculator.com/physics/rlc-circuit)
 		- https://www.ti.com/lit/an/scba012a/scba012a.pdf
 - Parallel Resonance Circuit
-- Isolator
+- [Isolators](https://www.monolithicpower.com/en/learning/mpscholar/isolation-solutions/intro-to-digital-isolation/of-isolation-techniques)
 - Diodes
 	- Schottky
 	- Zener

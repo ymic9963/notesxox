@@ -20,7 +20,7 @@
 	- [[Hand Rules]]
 	- [[Galvanic Isolation]]
 	- [[Transmission Lines]]
-	- [[Thermal Calculations]]
+	- [[Thermal Management]]
 	- [[Current Sensing]]
 	- [[Power Triangle]]
 	- [[Programming ATmega with Prog Headers]]

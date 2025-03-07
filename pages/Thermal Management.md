@@ -1,4 +1,5 @@
 - Thermal Calculations are required to find if a component will overheat in the worst conditions.
+  title:: Thermal Management
 - Usually done for [[Linear Regulators]] or [[Switching Regulators]] , but can be done for other ICs.
 - Find the **Power Dissipated** of the component, and multiply by the temperature resistance.
 - To find the temperature at the junction or $$T_{J}$$, we assume the ambient temperature to be $$T_{A} = 25\space C\degree$$ and we find the temperature change using $$\Delta T = P_{dis} \times \theta _{JA}$$.
@@ -7,6 +8,7 @@
 - Read [(PDF) Accurate Thermal Calculations on the Back of a Napkin](../assets/slpa015.pdf)
 	- "The back of the napkin thermal rule is simple to remember: 1 watt dissipated in 1 square inch of 2-oz copper causes a 100⁰C temperature rise."
 	- 1 sq. inch = 6.45 cm
+- [(PDF) Wurth Electronics - Thermal Management 101](..\assets\Thermal_Management.pdf)
 -
 - ## Calculation Steps
 	- Use $$V_{IN}$$ & $$V_{OUT}$$.
