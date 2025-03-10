@@ -3,6 +3,7 @@
 - C++ book on SO [here](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list/388282#388282)
 - C documentation,
 	- [Devdocks.io](https://devdocs.io/c/)
+- [(PDF) C - A Modern Approach (2nd Edition)](..\assets\C - A Modern Approach (2nd Edition).pdf)
 -
 - ## The `int main(int argc, char** argv)`
 - `int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.
