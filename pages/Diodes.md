@@ -6,3 +6,4 @@
 - ### [[TVS Diodes]]
 - ### [[Schottky Diodes]]
 - ### [[Ideal Diodes]]
+- ## Uses

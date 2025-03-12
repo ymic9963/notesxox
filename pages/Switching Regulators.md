@@ -6,6 +6,7 @@
 - Can provide be a **Buck** (step-down), **Boost** (step-up), or **Buck-Boost** (inverted, > or <V_{out}).
 	- Unlike [[Linear Regulators]] which are only step down.
 - Can run on **Current Continuous** ($I$ never 0) or **Discontinuous Mode** (equations below change in this mode).
+- Can be **Synchronous**, with a MOSFET instead of a diode.
 - A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance
 - Having multiple regulators at different phases reduces the power loss.
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
@@ -64,7 +65,7 @@
 		- ![Buckboost_conventions.svg.png](../assets/Buckboost_conventions.svg_1720605196049_0.png){:height 300, :width 582}
 		-
 		- Standard Buck-Boost convertor diagram.
-		- ![Buckboost_chronogram.svg.png](../assets/Buckboost_chronogram.svg_1720605232053_0.png){:height 363, :width 488}
+		- ![Buckboost_chronogram.svg.png](../assets/Buckboost_chronogram.svg_1720605232053_0.png){:height 234, :width 300}
 		- Buck-Boost convertor timing diagram
 -
 - ## Flyback SMPS

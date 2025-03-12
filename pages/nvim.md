@@ -1,6 +1,7 @@
 # nvim
 	- Repo [here](https://github.com/ymich9963/nvim-config)
-	  Try to **ALWAYS** navigate to the directory and _then_ `nvim .`
+	- Try to **ALWAYS** navigate to the directory and _then_ `nvim .`
+	- [neovimcraft](https://neovimcraft.com/)
 	-
 - ## Resources
 	- [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
@@ -31,6 +32,8 @@
 		- DONE use it with own colorscheme??
 	- [vim-obsession](https://github.com/tpope/vim-obsession)
 	- [hover.nvim](https://github.com/lewis6991/hover.nvim)
+	- [mini.nvim](https://github.com/echasnovski/mini.nvim)
+	- [snacks.nvim](https://github.com/folke/snacks.nvim)
 	-
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.
@@ -51,13 +54,15 @@
 - ## Remaps
 	- `CTRL+i` :: Global Indent (`gg=G`)
 	- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
+	- `<leader>re` :: Types `:%s/<cword>/` which gets the current word under cursor and then the word to replace it is typed. Remember to use `/g` for global or `/gc` to confirm all replacements.
 	-
 - ## Plugin Remaps
 	- `CTRL+x CTRL+g`:: Fuzzy complete path, start typing directory and use command
 	- `CTRL+x CTRL+f`:: Fuzzy complete file, start typing directory and use command
 	- `CTRL+o `:: Fuzzy resume
 	- `CTRL+f `:: Fuzzy find files
-	- `<leader> /` :: Comment
+	- `gc` :: Line comment
+	- `gb` :: Block comment
 	- `<leader> H` :: Alpha home
 	- `<leader> o` :: Oil directory
 	- `~` :: Set Oil to current directory
