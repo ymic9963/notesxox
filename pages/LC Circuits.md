@@ -1,1 +1,5 @@
 - Also called a resonant circuit, tank circuit, or tuned circuit.
+- A condition of resonance will happen when $$X_{L}$$ and $$X_C$$ are equal to each other.
+- Equating $$X_{L}$$ and $$X_{C}$$ gives the resonant frequency $$f_{0} = \frac{1}{2 \pi \sqrt{LC}}$$.
+- ## Series
+	-

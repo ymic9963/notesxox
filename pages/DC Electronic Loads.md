@@ -1,0 +1,16 @@
+- Programmable load for testing DC power delivery from a circuit.
+- Constant Power (CP),
+	- Most commonly used.
+	- Sets the power draw for both voltage-mode or current-mode control.
+	- Allows regulator to adjust to the target power output.
+- Constant Voltage (CV),
+	- Used in current-mode control regulators.
+	- Sets a target voltage drop in the load.
+	- Assumes constant current output from device under test (DUT).
+- Constant Current (CC),
+	- Used in voltage mode controlled regulators.
+	- Sets a target current into the load.
+	- Assumes constant voltage output from DUT.
+- Constant Resistance (CR),
+	- Sets a target resistance and allows DUT to have required voltage and current.
+- [Altium](https://resources.altium.com/p/getting-most-your-dc-electronic-load)
