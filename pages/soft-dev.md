@@ -15,11 +15,18 @@
 	- [[OS]]
 	- [[audio-prog]]
 -
-- ## Current Projects
+- ## Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
-		- TWC
-		- Via calculator
+		- [[twc]]
+	- [[swavgen]]
+	-
+- ## WIPs
+	- Via calculator
+	- Rezhelper
 	- Audio tools,
+		- mix2mono
+		- Audio player? splay, sound play
+		- Figure out something real time?
 		- Panning tool
 			- Cool [SO answer](https://stackoverflow.com/questions/67062207/how-to-pan-audio-sample-data-naturally)
 		- Convolution tool
@@ -30,7 +37,11 @@
 		- DFT tool ([[dftt]])
 			- Output fourier coeffs for a given file.
 			- Implement FFT as well.
-		- Waveform image tool
+		- adx, Audio Data Extractor,
+			- Extract data from audio files
+		- fdca, From Data, Create Audio
+			- Create audio files from data
+		- Waveform image tool, wage?
 			- [Competition](https://github.com/bbc/audiowaveform)
 			- Create waveform images from a sound file.
 			- Links,
@@ -41,8 +52,7 @@
 				- [SO Answer](https://stackoverflow.com/a/47785639/14501587)
 				- [BMP Structure Web Archive](https://web.archive.org/web/20080912171714/http://www.fortunecity.com/skyscraper/windows/364/bmpffrmt.html)
 				- [MagickCore](https://imagemagick.org/script/magick-core.php)
-		- [[swavgen]]
-			- sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
+		- sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
 	- [[DSP Processors]]
 -
 - ## Code Editors

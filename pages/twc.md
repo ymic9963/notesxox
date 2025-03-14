@@ -1,0 +1,26 @@
+# TWC
+	- TODO Maybe make a command like `twc 35um -w 10mA -c` possible? Or even `twc 35u -w 10m -c`?
+	- Trace Width Calculators,
+		- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
+		- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
+		- [Omnicalculator](https://www.omnicalculator.com/other/pcb-trace-width#how-to-calculate-the-width-of-a-pcb-trace)
+		- [SMP.us](https://www.smps.us/pcb-calculator.html)
+		- [NinjaCalc](https://ninjacalc.mbedded.ninja/calculators/electronics/pcb-design/track-current-ipc2152)
+	- Conversion calculators,
+		- [Convert-me](https://www.convert-me.com/en/convert/area/?u=mm2&v=0.0111) for area conversion
+		- [UnitConverters](https://www.unitconverters.net/length/mil-to-millimeter.htm)
+		- [Convert-measurement-units](https://www.convert-measurement-units.com/conversion-calculator-quick.php)
+		- [Metric Conversions](https://www.metric-conversions.org/temperature/fahrenheit-to-celsius.htm) C to F conversion
+	- Other Resources
+		- [Resistivity/Temperature Coefficients](https://www.engineeringtoolbox.com/resistivity-conductivity-d_418.html)
+		- [Standard PCB Thickness – An Important Role in PCB Function](https://www.nextpcb.com/blog/standard-pcb-thickness)
+		- [What is the Thermal Conductivity of Different PCBs](https://www.pcbonline.com/blog/pcb-thermal-conductivity.html)
+		- [How Thick is 1 oz Copper](https://pcbprime.com/pcb-tips/how-thick-is-1oz-copper/)
+		- [PCB Universe](https://www.pcbuniverse.com/pcbu-tech-tips.php?a=4)
+		- [Resistivity and Temp coefficient source](http://hyperphysics.phy-astr.gsu.edu/hbase/Tables/rstiv.html)
+	- For Rigid PCBs only!
+	- Testing with [Unity](https://github.com/ThrowTheSwitch/Unity)
+	- Possible format to make changes easier,
+		- Default vals function
+		- Calculation function
+		- Output function

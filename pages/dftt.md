@@ -26,6 +26,7 @@
 	- Sources,
 		- [Fast Fourier Transform (FFT) and C Implementation Using the Octave GNU Tool](https://www.dsp-weimich.com/digital-signal-processing/fast-fourier-transform-fft-and-their-c-realizations-using-the-octave-gnu-tool/)
 	- [FFTW](https://www.fftw.org/)
+	- To find the FFT bin, $$X(k) = \frac{kf_{s}}{N_{FFT}}$$.
 	- ### Steps,
 		- Initial step is bit-reversal of the index positions,
 			- Maybe should look into [Bluestein's algorithm](https://en.wikipedia.org/wiki/Chirp_Z-transform), [Rader's algorithm](https://en.wikipedia.org/wiki/Rader%27s_FFT_algorithm), or NTT.

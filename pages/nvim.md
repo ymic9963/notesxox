@@ -51,6 +51,32 @@
 	- `CTRL+W h/j/k/l` :: Move in split windows
 	- `g*` :: Find keyword
 	-
+	- ### Cursor Movement
+		- `}` :: Jump to next paragraph (or function/block, when editing code)
+		- `{` :: Jump to previous paragraph (or function/block, when editing code)
+	- ### Indent
+		- `>%` :: Indent a block with () or {} (cursor on brace)
+		- `<%` :: Un-indent a block with () or {} (cursor on brace)
+		- `]p` :: Paste and adjust indent to current line
+		- `u` :: change marked text to lowercase
+		- `U` :: change marked text to uppercase
+	- ### Visual Mode
+		- `aw` :: Mark a word
+		- `ab` :: A block with ()
+		- `aB` :: A block with {}
+		- `ib` :: Inner block with ()
+		- `iB` :: inner block with {}
+		- `o` :: Move to other end of marked area
+	- ### Marks and positions
+		- ``0` :: Go to the position where Vim was previously exited
+		- ``"` :: Go to the position when last editing this file
+		- ``.` :: Go to the position of the last change in this file
+	- ### Registers
+		- `"+y` :: Yank into the system clipboard register
+		- `"+p` :: Paste from the system clipboard register
+	-
+	- [Vim Cheat Sheet](https://vim.rtorr.com/)
+	-
 - ## Remaps
 	- `CTRL+i` :: Global Indent (`gg=G`)
 	- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
