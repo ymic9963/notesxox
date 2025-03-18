@@ -56,7 +56,7 @@
 - ## Buck-Boost SMPS
 	- Produces an inverted output voltage which can be greater or less than the input voltage, depending on the duty cycle.
 	- ![power-switchmode8.gif](../assets/power-switchmode8_1720602301458_0.gif){:height 256, :width 499}
-	- **TR1 = CLSOED** the voltage from the source is the same across the inductor and it charges.
+	- **TR1 = CLOSED** the voltage from the source is the same across the inductor and it charges.
 	- **TR1 = OPEN** inductor becomes the supply outputting towards the bottom.
 	- Voltage is across the load is equal to the inductor voltage
 		- Equation: $V_{out} = \frac{D}{1 - D} \cdot V_{in}$

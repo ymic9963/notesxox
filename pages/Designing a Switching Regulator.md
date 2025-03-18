@@ -34,6 +34,7 @@
 	- Output capacitor, $$ C_{out} = \frac{\Delta I_{L}}{8 \times f_{s} \times \Delta V_{out}}$$.
 		- Desired output voltage ripple $$\Delta V_{out}$$.
 		- Also equation with overshoot in sources.
+		- Make sure to check if output capacitor can handle the current ripple.
 	- [(PDF) Input and Output Capacitor Selection](..\assets\slta055.pdf).
 	- [(PDF) Basic Calculation of a Buck Converter's Power Stage](..\assets\slva477b.pdf).
 -
