@@ -7,3 +7,9 @@
 	- For $$f < f_{0}$$, $$X_{L} \ll X_{C}$$.
 	- For $$f > f_{0}$$, $$X_{L} \gg X_{C}$$.
 	- When connected in series with a load it is a band-pass filter.
+- ## Parallel
+	- Min current at resonance.
+	- Parallel LC circuit connected to a load,
+		- in series will be a band-stop.
+		- in parallel will be a band-pass.
+	-
