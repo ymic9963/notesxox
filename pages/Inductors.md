@@ -37,7 +37,7 @@
 		- Due to the rate of change being maximum.
 		- It also opposes the current flow.
 	- Inductor current slowly increases until it is constant and maximum,
-		- At the same time the induced emf slowly decreases and reaches 0 when the current is constant.
+		- At the same time the induced emf (or voltage across the inductor) slowly decreases and reaches zero when the current is constant.
 	- When the emf is induced in the same circuit of the current flow, then the effect is called self-induction.
 	- ### Mutual Induction
 		- When the emf is induced in an adjacent coil, the effect is called mutual induction,
