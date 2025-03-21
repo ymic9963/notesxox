@@ -43,10 +43,16 @@
 - ## Boost
 	- Step-up converter.
 	- ![power-switchmode6.gif](../assets/power-switchmode6_1720601592631_0.gif)
-	- At the initial state of **TR1 = CLOSED**, the inductor **L1** charges up and a negative emf is induced. Current in the inductor reaches a steady state.
-	- When **TR1 = OPEN**, the inductor discharges and a positive emf is induced, giving $V_{in} + V)_{L}$.
-	- Capacitor supplies all of the load current while the switch is closed.
-		- Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$
+	- On state,
+		- Inductor magnetic fields builds up because of the current flow.
+		- Voltage induced by the inductor is negative polarity to the source, and at max when the switch is initially closed.
+		- Current reaches a constant state and therefore the inductor is a wire with zero voltage drop.
+	- Off state,
+		- Inductor discharges through the diode.
+		- Induced voltage changes polarity because the current is now leaving the inductor.
+		- Now the output voltage is  $$V_{in} + V_{L}$$.
+		- Capacitor supplies all of the load current while the switch is closed.
+	- Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$
 	- More diagrams,
 		- ![Boost_conventions.svg.png](../assets/Boost_conventions.svg_1720601461031_0.png){:height 219, :width 558}
 		- Standard Boost convertor diagram.
