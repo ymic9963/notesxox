@@ -98,6 +98,7 @@
 -
 - ## To Read
 	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
+	- [Semantic Versioning](https://semver.org/)
 	- [National Vulnerability Database](https://nvd.nist.gov/)
 	- [CSound](https://flossmanual.csound.com/introduction/preface)?
 	- Kconfig

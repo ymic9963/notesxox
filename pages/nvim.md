@@ -16,6 +16,11 @@
 		- Can use lazy.nvim and start plugins based on events, file types, and commands.
 	- [lazy.nvim Examples](https://lazy.folke.io/spec/examples)
 	- [lazy.nvim Plugin Spec](https://lazy.folke.io/spec)
+	- [Lazy User Events](https://lazy.folke.io/usage#-user-events)
+	- [NeoVim Events](https://neovim.io/doc/user/autocmd.html#BufEnter)
+	- ['LazyFile' Event](https://github.com/LazyVim/LazyVim/discussions/1583)
+	- ['VeryLazy' Event](https://github.com/folke/lazy.nvim/discussions/518)
+	- [LazyVim Repo for inspo](https://github.com/LazyVim/LazyVim/tree/main/lua/lazyvim/plugins)
 -
 - ## Plugins to Try
 	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
