@@ -8,5 +8,5 @@
 	- [Microchip](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/compensation-network/)
 - [(XLSX) Compensation Network Helper Spreadsheet](..\assets\compensation-network.xlsx)
 - [(PDF) Understanding Compensation Network](..\assets\slva503a.pdf)
-- [Step-by-Step Process to Calculate a DC-to-DC Compensation Network](https://www.analog.com/en/resources/analog-dialogue/articles/step-by-step-process-to-calculate-a-dc-to-dc-compensation-network.html)
+- [(PDF) Step-by-Step Process to Calculate a DC-to-DC Compensation Network](..\assets\step-by-step-process-to-calculate-a-dc-to-dc-compensation-network.pdf)
 - [(PDF) Every Amplifier is Waiting to Oscillate and Every Oscillator is Waiting to Amplify](..\assets\acqt1025.pdf)

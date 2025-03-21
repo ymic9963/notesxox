@@ -17,7 +17,7 @@
 - [(PDF) An Accurate Approach for Calculating the Efficiency of a Synchronous Buck Converter Using the MOSFET Plateau Voltage](..\assets\slvaeq9.pdf)
 - [(PDF) Step Down DC/DC Converter Examination of Losses](..\assets\TWHB-01e.pdf)
 -
-- ## Buck SMPS
+- ## Buck
 	- Step-down converter.
 	- ![power-switchmode3.gif](../assets/power-switchmode3_1720530230693_0.gif){:height 238, :width 448}
 	- On state,
@@ -40,23 +40,29 @@
 		- ![ind5.gif](../assets/ind5_1720543244512_0.gif)
 		- Inductor V and I diagram.
 -
-- ## Boost SMPS
+- ## Boost
 	- Step-up converter.
 	- ![power-switchmode6.gif](../assets/power-switchmode6_1720601592631_0.gif)
-	- At the initial state of **TR1 = CLOSED**, the inductor **L1** charges up and a negative emf is induced. Current in the inductor reaches a steady state.
-	- When **TR1 = OPEN**, the inductor discharges and a positive emf is induced, giving $V_{in} + V)_{L}$.
-	- Capacitor supplies all of the load current while the switch is closed.
-		- Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$
+	- On state,
+		- Inductor magnetic fields builds up because of the current flow.
+		- Voltage induced by the inductor is negative polarity to the source, and at max when the switch is initially closed.
+		- Current reaches a constant state and therefore the inductor is a wire with zero voltage drop.
+	- Off state,
+		- Inductor discharges through the diode.
+		- Induced voltage changes polarity because the current is now leaving the inductor.
+		- Now the output voltage is  $$V_{in} + V_{L}$$.
+		- Capacitor supplies all of the load current while the switch is closed.
+	- Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$
 	- More diagrams,
 		- ![Boost_conventions.svg.png](../assets/Boost_conventions.svg_1720601461031_0.png){:height 219, :width 558}
 		- Standard Boost convertor diagram.
 		- ![Boost_chronogram.svg.png](../assets/Boost_chronogram.svg_1720601488300_0.png){:height 320, :width 440}
 		- Boost convertor timing diagram
 -
-- ## Buck-Boost SMPS
+- ## Buck-Boost
 	- Produces an inverted output voltage which can be greater or less than the input voltage, depending on the duty cycle.
 	- ![power-switchmode8.gif](../assets/power-switchmode8_1720602301458_0.gif){:height 256, :width 499}
-	- **TR1 = CLSOED** the voltage from the source is the same across the inductor and it charges.
+	- **TR1 = CLOSED** the voltage from the source is the same across the inductor and it charges.
 	- **TR1 = OPEN** inductor becomes the supply outputting towards the bottom.
 	- Voltage is across the load is equal to the inductor voltage
 		- Equation: $V_{out} = \frac{D}{1 - D} \cdot V_{in}$
@@ -68,14 +74,14 @@
 		- ![Buckboost_chronogram.svg.png](../assets/Buckboost_chronogram.svg_1720605232053_0.png){:height 234, :width 300}
 		- Buck-Boost convertor timing diagram
 -
-- ## Flyback SMPS
+- ## Flyback
 	- Exact same as Buck-Boost converter but with a transformer, with the secondary winding out of phase with the first.
 	- Transformer creates isolation.
 	- Can have multiple secondary coils to have multiple outputs.
 	- Large voltage ratios possible.
 	- ![Flyback_conventions.svg.png](../assets/Flyback_conventions.svg_1720608463215_0.png){:height 342, :width 420}
 	- Equations, $$\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$$.
-- ## Ćuk SMPS
+- ## Ćuk
 	- Type of Buck-Boost converter, has the same output behaviour.
 	- Low ripple current.
 	- Reduced [[EMI]].

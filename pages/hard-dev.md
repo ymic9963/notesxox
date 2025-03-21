@@ -43,6 +43,15 @@
 		- Ideal C/L models.
 		- Differential/Common mode signals.
 		- EMI filter layout recommendations.
+	- [(PDF) Ferromagnetic-Core Design and Application Handbook](..\assets\Ferromagnetic-Core Design and Application Handbook.pdf)
+	- [(PDF) Wurth Cookbook for Transformer Design](..\assets\Wurth_CookbookforTransformerDesign.pdf)
+	- [(PDF) Transformer and Inductor Design Handbook](..\assets\Transformer_and_Inductor_design_handbook.pdf)
+	- [(PDF) ARRL Solid State Design for the Radio Amateur](..\assets\ARRL Solid State Design for the Radio Amateur.pd)
+	- [(PDF) Synchro Resolver Conversion Handbook](..\assets\SYNCHRORESOLVER-DDC.pdf)
+	- [(PDF) Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions](..\assets\Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions.pdf)
+		- Made by an electronics guru from Analog.
+	- [The Scientist and Engineer's Guide to Digital Signal Processing](..\assets\The Scientist and Engineer's Guide to Digital Signal Processing)
+	- [Synchro and Resolver Conversion - 1980](..\assets\Synchro-and-Resolver-Conversion-1980)
 -
 - ## Useful Links
 	- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)

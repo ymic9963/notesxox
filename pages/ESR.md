@@ -6,6 +6,7 @@
 - High ESR dissipates heat and high current applications.
 	- Leads to capacitor life decrease.
 - Low ESR is essential for high-speed circuits.
+- ESR also is frequency dependent.
 	-
 - ## Power Loss
 	- Power lost by ESR can be calculated with $$P = I^{2}R$$ with $$R$$ being the ESR.
