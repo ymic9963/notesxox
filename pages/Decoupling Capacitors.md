@@ -1,0 +1,20 @@
+- The high impedance of the PDN at high frequency currents can cause [[Crosstalk]] and [[EMI]] issues.
+	- Must ensure stability of power rails.
+	- Use capacitors as a low impedance path for these high frequency currents.
+	- These capacitors **decouple** the high and low frequency currents so only the low frequency currents flow in the PDN.
+- To select a value,
+	- Rule of thumb, $$BW = 0.35 / t_{rise} $$.
+		- Rise time is in seconds and is defined as the time required for a signal to move from 10% to 90% of its waveform.
+		- Bandwidth is in Hz and it is the 3dB bandwidth.
+	- This gives an idea of what frequencies to expect in the PDN.
+- Looking at the [[Ideal Capacitor]] model, it is observed that the ESL doesn't allow a capacitor to be as low impedance at high frequencies.
+	- For this reason it is important to minimise the inductance on a decoupling capacitor by placing it as close to the IC as possible.
+- Reduce the circuit impedance, and therefore the voltage drop across that impedance, before it reaches the desired device.
+	- Therefore they minimise the effect of high frequency changes on the device, thus appearing as it's removing noise.
+	- Think of Z_{s} = 100 Ohms @ 100 kHz without any decoupling and by adding a parallel impedance Z_{c} where C = 10 uF, therefore, Z_{s} || Z_{c} = ~0.
+	- Nice SO answer to this [here](https://electronics.stackexchange.com/a/186483).
+- Placed as close as possible to the component being decoupled.
+- Place the smallest one the closest to the IC.
+- Usually rated for double the voltage rail, e.g. Vcc = 5 V, Decoupling Cap. = 1 nF, 10 V.
+	- This is to have enough headroom to handle spikes.
+- [Proper decoupling practices, and why you should leave 100nF behind](https://codeinsecurity.wordpress.com/2025/01/25/proper-decoupling-practices-and-why-you-should-leave-100nf-behind/)

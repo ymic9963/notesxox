@@ -1,5 +1,4 @@
-# Capacitors
-	- Charge, $$Q = C \times V$$.
+- Charge, $$Q = C \times V$$.
 	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
 		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
 	- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
@@ -13,6 +12,9 @@
 	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage.
 		- [Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)
 	- [Schoolphysics](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html)
+-
+- ### [[Ideal Capacitor]]
+	- A more complex capacitor model.
 -
 - ## Description
 	- Has [[Reactance]] to oppose the current flow.
@@ -64,33 +66,14 @@
 	-
 -
 - ## Uses
-	- [[Decoupling and Bulk Capacitors]]
+	- [[Decoupling Capacitors]]
+	- [[Bulk Capacitors]]
 	- [[Capacitive Voltage Divider]]
 	- [[RC Circuits]]
 	- [[RLC Circuits]]
 	- [[EMI]] Filtering Capacitors
 	- Remove the [[DC Offset]] in an AC signal.
 	- [[X2Y Capacitors]]
--
-- ## Ideal Capacitor
-	- An ideal capacitor has parasitic inductance ([[ESL]]) and parasitic resistance ([[ESR]]).
-		- ![image.png](../assets/image_1726477296138_0.png)
-			- Generally, larger cap => larger ESL and [[ESR]].
-			- Leak R is the resistance of the dielectric because it's not a perfect inductor.
-				- Sometimes ignored.
-				- It is a large R and a small G.
-				- Has a greater effect at lower frequencies.
-				- [Source](https://resources.pcb.cadence.com/blog/2019-capacitor-self-resonant-frequency-and-signal-integrity)
-	- At the boundary between its Capacitive and Inductive behaviour, the capacitor forms an LC resonance circuit with itself (self-resonance).
-		- Before this point, it behaves as a capacitor, and after it starts behaving like an inductor which resists AC current.
-	- The Q factor is a ratio of $$\frac{X_{C}}{ESR}$$, and it reaches a minimum at this point.
-	- For optimal performance, operations should remain below this frequency.
-	- ESL affects the total impedance of the capacitor.
-		- At high freq. the capacitive reactance is very low and the inductive reactance is very high, thus making the total impedance very low.
-	- Typical parasitic impedance of a capacitor is 1 nH.
-	- ### Sources
-		- [Role of Resonant Capacitors in Power Electronics](https://blog.knowlescapacitors.com/blog/role-of-resonant-capacitors-in-power-electronics)
-		- [Parasitic Inductance](https://eepower.com/capacitor-guide/fundamentals/parasitic-inductance/#)
 -
 - ## Q Factor
 	- Quality factor **Q** which is the ratio of the capacitors reactance and resistance at a specific frequency.
@@ -131,6 +114,8 @@
 		- 50 Ohms at V_{S}
 -
 - ## [DC Bias Characteristics of MLCCs](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035#.)
+	- Called **DC bias derating**.
+	- Only applies to Class 2 capacitors.
 	- As the applied DC voltage increases, the capacitor's effective capacitance decreases.
 	- At the same capacitance and voltage rating, the smaller the size the bigger the decrease.
 	- Higher rated voltages doesn't improve its DC bias characteristic.
