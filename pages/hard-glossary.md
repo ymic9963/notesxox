@@ -31,6 +31,7 @@
 - **Phase Margin** = Difference between the phase angle at unity gain and $$-180 \degree$$ phase shift. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
 - **Biasing** = Applying a fixed DC voltage or current to a component where AC signals are also present to ensure proper operating conditions.
 - **PDN** = Power Delivery Network.
+- **3dB Bandwidth** = Amplitude drop by 0.707 ($$1/\sqrt{2}$$) or power drop to 0.5.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)
