@@ -1,0 +1,4 @@
+- Used for manufacture.
+- More detailed than a DRC.
+- Can donwload [HQDFM](https://www.nextpcb.com/dfm).
+- Or use online DFM Software like [JLCDFM](https://jlcdfm.com/).

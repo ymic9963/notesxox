@@ -60,6 +60,8 @@
 	- [ST eDesignSuite](https://www.st.com/content/st_com/en/support/resources/edesign.html)
 	- [TI Webench Power Designer](https://webench.ti.com/power-designer/)
 	- [Triac, SCR and ACS Simulator](https://eds.st.com/acswitch/#/)
+	- [EverySpec](http://everyspec.com/specifications-standards-search.php)
+	- [World Radio History](https://www.worldradiohistory.com/index.htm)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]
@@ -70,6 +72,7 @@
 	- [[KiCAD]]
 	- [[LTspice]]
 	- [[abom]]
+	- [[DFM Software]]
 -
 - ### [[Hard Read About]]
 -

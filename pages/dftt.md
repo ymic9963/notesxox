@@ -1,6 +1,6 @@
 - **Discrete Fourier Transform Tool**
 - Using libsndfile
-- To plot use gnuplot or plplot?
+- To plot use [gnuplot](http://gnuplot.info/) or plplot?
 	- [How to plot data by c program?](https://stackoverflow.com/questions/14311640/how-to-plot-data-by-c-program)
 - [Carnegie Mellon University EE791 Lectures](https://course.ece.cmu.edu/~ee791/lectures/)
 - [complex.h docs](https://en.cppreference.com/w/c/numeric/complex)
@@ -14,6 +14,7 @@
 	- Bin spacing/resolution, $$\Delta f = \frac{f_{s}}{N}$$.
 	- Increasing $$N$$ with zero-padding we get higher frequency resolution.
 	- If not enough bins, frequency components leak onto the nearby bins.
+	- [StackOverflow Question about this](https://dsp.stackexchange.com/questions/59519/definition-of-the-dft-fft-bin-size)
 -
 - ## DFT
 	- Used [this guy's](https://batchloaf.wordpress.com/2013/12/07/simple-dft-in-c/) DFT implementation as an example to make mine.
@@ -38,3 +39,14 @@
 			- [(PDF) Fast bit-reversal algorithms - 1989](..\assets\Fast bit-reversal algorithms -1989.pdf)
 			- [(PDF) Bit Reversal On Uniprocessors - 2001](..\assets\Bit Reversal On Uniprocessors - 2001.pdf)
 			- [(PDF) DECIMATION IN TIME FOR VALUES OF N THAT ARE NOT A POWER OF 2](../assets\GeneralRadixFFT.pdf)
+-
+- ## Some sources
+	- [The Fundamentals of FFT-Based Signal Analysis and Measurement](https://www.sjsu.edu/people/burford.furman/docs/me120/FFT_tutorial_NI.pdf)
+	- [fftshift](https://uk.mathworks.com/help/matlab/ref/fftshift.html)
+	- [fft](https://uk.mathworks.com/help/matlab/ref/fft.html)
+	- [Online DFT calculator](https://engineering.icalculator.com/discrete-fourier-transform-calculator.html)
+	- [FFT Zero Padding](https://www.bitweenie.com/listings/fft-zero-padding/)
+	- [FFT Garden](https://github.com/diaxen/fft-garden)
+	- [Radix 2 FFT](https://riptutorial.com/algorithm/example/27088/radix-2-fft)
+	- [Example FFT in C](https://lloydrochester.com/post/c/example-fft/)
+	- [Appendix C. FFT Code Implementation](https://kstatelibraries.pressbooks.pub/dsp-basics/back-matter/appendix-c-fft-code-implementation/)
