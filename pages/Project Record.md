@@ -1,0 +1,11 @@
+## Hardware
+	- BMS using a BQ76940 battery monitor IC.
+		- 2 x 12S batteries.
+		- Up to 150A with parallel MOSFETs for switching on/off.
+		- Implements current sensing and SPI communication to a uC.
+	- Input switcher using the LTC4359 to switch between two power sources.
+		- Implemented hardware logic using comparators for when the system should switch between the supplies.
+	- Buck DCDC regulators,
+		- Adjustable from 5V - 9V.
+		- Synchronous.
+		-

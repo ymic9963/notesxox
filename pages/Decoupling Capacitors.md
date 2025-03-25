@@ -4,6 +4,7 @@
 	- These capacitors **decouple** the high and low frequency currents so only the low frequency currents flow in the PDN.
 - To select a value,
 	- Rule of thumb, $$BW = 0.35 / t_{rise} $$.
+		- Example of the 0.35 constant calculation shown [here](https://www.fluke.com/en-gb/learn/blog/oscilloscopes/what-is-the-relationship-between-oscilloscope-bandwidth-and-waveform-rise-time).
 		- Rise time is in seconds and is defined as the time required for a signal to move from 10% to 90% of its waveform.
 		- Bandwidth is in Hz and it is the 3dB bandwidth.
 	- This gives an idea of what frequencies to expect in the PDN.
