@@ -21,6 +21,7 @@
 	- [[swavgen]]
 	-
 - ## WIPs
+	- Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
 	- Via calculator
 	- Rezhelper
 	- Audio tools,
