@@ -27,6 +27,9 @@
 		- Have a simple output using KiBoM.
 	- Netlist matrix?
 	- Logseq plugin that downloads webpages and saves them to PDF or just downloads them.
+		- Remove everything in its data folder except the CSS files.
+		- Use [wkhtmltopdf](https://wkhtmltopdf.org/) to convert from html to pdf?
+		- [Typescript plugin exists!](https://github.com/GuiFerrari/html-pdf-node-ts) [or this one](https://github.com/vitorric/html2pdf)
 	- Via calculator
 	- Rezhelper
 	- Audio tools,
