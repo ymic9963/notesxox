@@ -24,6 +24,7 @@
 	- `E`: Edit properties
 	- `R`: Rotate
 	- `Alt + Backspace`: Leave sheet
+	- `O`: Auto-arrange fields
 -
 - ## Settings
 - `Preferences -> Preferences -> Common -> Editing -> First hotkey selects tool`: useful thing to select so that tool doesn't trigger just on selecting it. e.g. clicking the shortcut for the wire tool won't start the wire, just selects the tool.
