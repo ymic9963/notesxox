@@ -24,8 +24,6 @@
 -
 - ## Plugins to Try
 	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
-	- [neovim-session-manager](https://github.com/Shatur/neovim-session-manager)
-	- [harpoon](https://github.com/ThePrimeagen/harpoon/tree/master)
 	- [VimTeX](https://github.com/lervag/vimtex)
 	- [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
 	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
@@ -33,17 +31,23 @@
 	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
 	- [noice.nvim](https://github.com/folke/noice.nvim)
 	- nvim-navic
-	- DONE [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
-		- DONE use it with own colorscheme??
 	- [vim-obsession](https://github.com/tpope/vim-obsession)
 	- [hover.nvim](https://github.com/lewis6991/hover.nvim)
 	- [mini.nvim](https://github.com/echasnovski/mini.nvim)
 	- [snacks.nvim](https://github.com/folke/snacks.nvim)
+	- [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
 	-
 - ## General Future Changes
 	- Try to find a way to show docs with functions inside nvim.
 	- Figure out undotree
 	- [cmp menu appearance](https://github.com/hrsh7th/nvim-cmp/wiki/Menu-Appearance)
+-
+- ## Interesting Stuff
+	- Select text and do `g?` to encode using `rot13`.
+	- Use `:read` to input stuff from another file into the current buffer.
+	- Use `:edit <webpage>` and paste a link to edit the html code.
+	- Use `:TOhtml` to convert current buffer to html.
+-
 - ## Key Combos
 	- `f(` :: find first bracket
 	- `vi(` :: select inside bracket
