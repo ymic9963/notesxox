@@ -22,6 +22,10 @@
 	-
 - ## WIPs
 	- Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
+		- Already figured out how to get the order codes in aBOM.
+		- Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
+		- Have a simple output using KiBoM.
+	- Netlist matrix?
 	- Via calculator
 	- Rezhelper
 	- Audio tools,

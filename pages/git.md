@@ -100,3 +100,6 @@
 	- Cleaning up local branches must be done manually with `git branch -d <branch>`.
 	- Using `git remote prune <remote>` removes all the refs that don't point to anything anymore. After a local branch has been deleted locally and remotely, it may still appear when listing branches using `git branch -a`. To remove all such stale references from this list run `git remote prune origin.`
 	- Docs: [git-gc](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem), [git-prune](https://git-scm.com/docs/git-prune), [git-remote prune](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem).
+-
+- ## Finding the config settings (username, email, etc.)
+	- Do `git config --list`.
