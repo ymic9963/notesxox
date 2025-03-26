@@ -26,6 +26,7 @@
 		- Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
 		- Have a simple output using KiBoM.
 	- Netlist matrix?
+	- Logseq plugin that downloads webpages and saves them to PDF or just downloads them.
 	- Via calculator
 	- Rezhelper
 	- Audio tools,
