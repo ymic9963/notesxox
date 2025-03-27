@@ -91,6 +91,13 @@
 - ## FPGA
 	- enksro
 -
+- ## Microchip DSPICs
+	- [Digital Signal Controllers](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/dspic-dscs)
+	- [Starter Kits](https://www.microchip.com/en-us/development-tools-tools-and-software/development-tools-category-explorer?category=accessories&subcategory=plug-inmodule-explorer16-explorer16-32)
+	- [EXPLORER 16/32 DEVELOPMENT BOARD](https://www.microchip.com/en-us/development-tool/dm240001-2)
+		- [User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mcu-dev-boards/exp16-32/)
+	- [Plug-in Modules](https://www.microchip.com/en-us/development-tools-tools-and-software/development-tools-category-explorer?category=accessories&subcategory=plug-inmodule-explorer16-explorer16-32)
+-
 - ## Other
 	- [This guy](https://www.thegearpage.net/board/index.php?threads/off-the-wall-question-about-pedal-dsp-chip-market-and-development.2460844/post-36868691) said a lot of cool stuff about what chips they used to use.
 		- Copy-pasted here for archiving:

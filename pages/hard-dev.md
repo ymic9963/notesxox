@@ -29,6 +29,7 @@
 	- [[Current Return Path]]
 	- [[Skin Effect]]
 	- [[Hardware Testing]]
+	- [[Development Boards]]
 -
 - ### Glossary: [[hard-glossary]]
 -
@@ -57,7 +58,7 @@
 	- [(PDF) ISO7089 Plain Washers](..\assets\ISO-7089-2000.pdf)
 	- [(PDF) ISO724 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
 -
-- ## Useful Links
+- ## Links
 	- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
 	- [Online Standards Search](http://everyspec.com/specifications-standards-search.php)
 	- [Analog DC-DC Tool](https://analog.transim.com/Loader/New.aspx)
@@ -67,6 +68,7 @@
 	- [EverySpec](http://everyspec.com/specifications-standards-search.php)
 	- [World Radio History](https://www.worldradiohistory.com/index.htm)
 	- [Circuit Simulator Applet](https://www.falstad.com/circuit/)
+	- [Art of PCBs](https://makezine.com/article/craft/fine-art/the-art-of-pcbs/)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]

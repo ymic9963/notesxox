@@ -63,6 +63,7 @@
 				- [MagickCore](https://imagemagick.org/script/magick-core.php)
 		- sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
 	- [[DSP Processors]]
+	- Root TV
 -
 - ## Code Editors
 	- [[nvim]]

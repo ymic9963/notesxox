@@ -19,6 +19,8 @@
 	- Doxygen for documentation?
 	- A rust alternative?
 	- Notes for how to make a good one in [[Creating CLI Tools]].
+	- [Saturn PCB toolkit](https://saturnpcb.com/saturn-pcb-toolkit/)
+	- Crazy amount of calculators here, [Chemandy](https://www.chemandy.com/calculators/calculator-index.htm)
 -
 - ## Motivation
 	- Open source, community oriented toolset
