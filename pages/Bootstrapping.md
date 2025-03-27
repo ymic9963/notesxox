@@ -8,5 +8,8 @@
 	- Helps with inrush currents.
 - Also mentions how the input capacitor value selection is based on the bootstrap capacitor selection.
 	- Eqn. $$C_{VDD} \ge 10 \times C_{boot}$$.
-- More equations in source PDF below.
+- Placing the boot resistor after the diode can be used to slow down high-side FET turn on.
+	- Reduce [[Signal Ringing]].
 - [(PDF) Bootstrap Circuitry Selection for Half-Bridge Configurations](..\assets\slua887a.pdf)
+	- More equations here for boot resistor, diode, etc.
+- [(PDF) Controlling switch-node ringing in synchronous buck converters](..\assets\slyt465.pdf)

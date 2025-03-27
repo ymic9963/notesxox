@@ -15,7 +15,8 @@
 	- In long traces, ringing is more likely caused by signal (frequency) **reflection** due to an impedance mismatch.
 	- Unwanted trace stubs causing reflections.
 	- [[Ground Loops]] can cause ringing due to the different potential between the grounds.
-	- Ringing can be seen from parasitic inductances/capacitances forming a [[LC Circuits]].
+	- Ringing can be seen from the energy remaining in parasitic inductances/capacitances forming [[LC Circuits]].
+		- Seen mostly in [[Switching Regulators]].
 - ## Fixes
 	- Adding dampening resistors near the signal source.
 	- [[Impedance Matching]] with [[Terminating Resistors]].
@@ -26,6 +27,10 @@
 		- See [[Ground Loops]].
 		- Place stitching vias to the ground plane.
 	- Incorporate low ESR decaps.
+	- In the case of [[Switching Regulators]],
+		- Can do [[Bootstrapping]].
+		- Add a gate resistance with or without a diode path for different turn on/off times.
+		- [[RC Snubber]]
 	-
 - ## Issues
 	- Can cause increased [[EMI]], which in turn causes noise and interference.
@@ -37,5 +42,6 @@
 	- Timing errors.
 	- Signal overshoots and undershoots.
 -
+- [(PDF) Controlling switch-node ringing in synchronous buck converters](..\assets\slyt465.pdf)
 - [What Causes Ringing On A PCB And How To Solve It](https://resources.altium.com/p/what-causes-ringing-on-a-pcb-and-how-to-solve-it)
 - [How To Reduce Ringing In PCB Designs](https://www.protoexpress.com/blog/how-to-reduce-ringing-in-pcb-designs/)

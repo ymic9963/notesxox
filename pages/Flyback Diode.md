@@ -8,4 +8,5 @@
 	- Switch is opened and inductor polarity suddenly switches to possibly many times higher than the source.
 	- Current flows through the diode, creating a loop with the inductor until the system subsides.
 	- If no diode, there could be possible arcing on the switch, damaging it.
+- Can be considered a snubber like an [[RC Snubber]] is.
 - [Flyback diode](https://en.wikipedia.org/wiki/Flyback_diode)
