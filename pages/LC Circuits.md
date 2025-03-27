@@ -2,6 +2,7 @@
 - A condition of resonance will happen when $$X_{L}$$ and $$X_C$$ are equal to each other.
 - Equating $$X_{L}$$ and $$X_{C}$$ gives the resonant frequency $$f_{0} = \frac{1}{2 \pi \sqrt{LC}}$$.
 	- At $$\omega_{0}$$, $$X_{L0} = X_{C0} = \sqrt{\frac{L}{C}}$$.
+- Observed in [[Signal Ringing]].
 - ## How
 	- Capacitor discharges and drives inductor.
 	- Inductor builds up its magnetic field and voltage due to current change.

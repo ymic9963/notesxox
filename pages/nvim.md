@@ -87,9 +87,17 @@
 	- [Vim Cheat Sheet](https://vim.rtorr.com/)
 	-
 - ## Remaps
-	- `CTRL+i` :: Global Indent (`gg=G`)
+	- `CTRL+i` :: Auto-indent and go back to position (`gg=G```)
 	- `ESC + ESC` :: Exit terminal mode (`CTRL+\ CTRL+n`)
 	- `<leader>re` :: Types `:%s/<cword>/` which gets the current word under cursor and then the word to replace it is typed. Remember to use `/g` for global or `/gc` to confirm all replacements.
+	-
+	- ### LSP
+		- `gd` :: Go to definition
+		- `K` :: Display info in float window
+		- `<leader>lfr` :: Find references of word under cursor
+		- `<leader>lr` :: Rename word under cursor
+		- `[d` :: Go to next diagnostic
+		- `]d` :: Go to previous diagnostic
 	-
 - ## Plugin Remaps
 	- `CTRL+x CTRL+g`:: Fuzzy complete path, start typing directory and use command

@@ -1,4 +1,4 @@
-- Equation, $$V_{L} = N \frac {d \Phi}{dt} = \frac {\mu N^{2} A}{l} \frac {di}{dt} = -L \frac {di}{dt}$$.
+- Equation, $$V_{L} = -L \frac {di}{dt}$$.
 	- Number of turns $$N$$.
 	  id:: 66e999c7-2273-4fff-962a-77c8d566ca0b
 	- Cross-sectional area in $$A [m^{2}]$$.
@@ -6,8 +6,9 @@
 	- Permeability of the core $$\mu$$.
 	- Length of coil $$l$$.
 	- Rate of change of the current $$\frac {di}{dt}$$.
-- If the the rate of change of current is 0, then there will be no emf produced.
-- Power eqn, $$P = vi = (L \frac{di}{dt}) \times i = \frac {1}{2}L \frac{di^{2}}{dt} = \frac{d}{dt} [\frac{1}{2} L i^{2}] $$.
+- Electromotive force (emf) equation, $$\epsilon = - \frac{d \Phi}{d t}$$.
+	- If the the rate of change of current is 0, then there will be no emf produced.
+	- Voltage across the inductor $$V_{L}$$ is sometimes called emf and vice versa.
 - Energy stored, $$W = \frac {1}{2} L i^{2}$$.
 	- Energy is stored in the magnetic field.
 - Self inductance of a coil, $$L = N \frac {\Phi}{I}$$,
@@ -41,8 +42,11 @@
 	- When the emf is induced in the same circuit of the current flow, then the effect is called self-induction.
 	- ### Mutual Induction
 		- When the emf is induced in an adjacent coil, the effect is called mutual induction,
-	- [Source](https://www.electronics-tutorials.ws/inductor/inductor.html)
 -
 - ## Uses
 	- [[RL Circuits]]
 	- [[RLC Circuits]]
+-
+- ### Sources
+	- [LibreTexts](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)/14%3A_Inductance/14.03%3A_Self-Inductance_and_Inductors)
+	- [Electronics Tutorials](https://www.electronics-tutorials.ws/inductor/inductor.html)

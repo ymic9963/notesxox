@@ -15,6 +15,7 @@
 	- In long traces, ringing is more likely caused by signal (frequency) **reflection** due to an impedance mismatch.
 	- Unwanted trace stubs causing reflections.
 	- [[Ground Loops]] can cause ringing due to the different potential between the grounds.
+	- Ringing can be seen from parasitic inductances/capacitances forming a [[LC Circuits]].
 - ## Fixes
 	- Adding dampening resistors near the signal source.
 	- [[Impedance Matching]] with [[Terminating Resistors]].
