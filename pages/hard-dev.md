@@ -53,6 +53,10 @@
 	- [The Scientist and Engineer's Guide to Digital Signal Processing](..\assets\The Scientist and Engineer's Guide to Digital Signal Processing)
 	- [Synchro and Resolver Conversion - 1980](..\assets\Synchro-and-Resolver-Conversion-1980)
 -
+- ## Standards
+	- [(PDF) ISO7089 Plain Washers](..\assets\ISO-7089-2000.pdf)
+	- [(PDF) ISO724 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
+-
 - ## Useful Links
 	- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
 	- [Online Standards Search](http://everyspec.com/specifications-standards-search.php)
@@ -62,6 +66,7 @@
 	- [Triac, SCR and ACS Simulator](https://eds.st.com/acswitch/#/)
 	- [EverySpec](http://everyspec.com/specifications-standards-search.php)
 	- [World Radio History](https://www.worldradiohistory.com/index.htm)
+	- [Circuit Simulator Applet](https://www.falstad.com/circuit/)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]
