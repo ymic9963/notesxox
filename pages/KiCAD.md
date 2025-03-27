@@ -45,5 +45,8 @@
 	- [KiCAD Library Convention (KLC)](https://klc.kicad.org/)
 	- [KiCAD Libraries Wiki](https://gitlab.com/groups/kicad/libraries/-/wikis/home)
 	- [Symbol pin types](https://gitlab.com/groups/kicad/libraries/-/wikis/Symbol-pin-types)
+	- [awesome-kicad](https://github.com/joanbono/awesome-kicad)
+	- [PcbDraw](https://github.com/yaqwsx/PcbDraw)
+	- [Stretch](https://github.com/JarrettR/Stretch)
 - ## Other features
 	- [[abom]]

@@ -69,6 +69,7 @@
 	- [World Radio History](https://www.worldradiohistory.com/index.htm)
 	- [Circuit Simulator Applet](https://www.falstad.com/circuit/)
 	- [Art of PCBs](https://makezine.com/article/craft/fine-art/the-art-of-pcbs/)
+	- [awesome-electronics](https://github.com/kitspace/awesome-electronics)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]

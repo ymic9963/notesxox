@@ -118,6 +118,8 @@
 	- [Semantic Versioning](https://semver.org/)
 	  id:: 67a33191-a757-43fa-bd3a-21936da30c68
 	- [[c++notes]]
+	- [OpenSCAD](https://github.com/openscad/openscad/)
+	- [CadQuery](https://github.com/CadQuery/cadquery)
 -
 -
 - [[music]]
