@@ -66,7 +66,6 @@
 			- Very expensive
 		- Aluminium electrolytic capacitors
 	- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
-	-
 -
 - ## Uses
 	- [[Decoupling Capacitors]]

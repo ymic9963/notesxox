@@ -40,6 +40,8 @@
 		- Only used in common base configuration.
 - Base-Emitter voltage V_{BE} > 0.7V, like a forward biased diode.
 - Voltage across transistor V_{CE} is 0V when fully open.
+- Use NPN BJTs on the low-side, and PNP BJTs on the high-side (usually).
+	- See [[High or Low Side switching]].
 - [[BJT vs MOSFET]]
 - ## As a Switch
 	- Small current at the base causes a higher current to flow through the emitter.
@@ -54,3 +56,4 @@
 - [Bipolar Transistor](https://www.electronics-tutorials.ws/transistor/tran_1.html)
 - [BJT Beta](https://www.allaboutcircuits.com/technical-articles/all-about-bjt-beta-understanding-terminology/)
 - [Formulas and Equations](https://www.electricaltechnology.org/2020/11/bipolar-junction-transistor-bjt-formulas-and-equations.html)
+- [Switching a Solenoid Using Arduino's 5V Output?](https://arduino.stackexchange.com/questions/77600/switching-a-solenoid-using-arduinos-5v-output/77602#77602)

@@ -69,7 +69,11 @@
 	- [How to Design and Fabricate the Best 4 Layer PCB Stackup with Altium Designer](https://resources.altium.com/p/4-layer-pcb-stackup)
 - ## Routing Types
 	- Maze routing.
+		- Route like a maze.
 	- X-Y routing.
+		- X-direction one layer, Y-direction another layer.
+	- Manhattan routing.
+		- Shortest distance, use a lot of vias.
 	- [Source](https://www.terratel.eu/routing-methods.html)
 - ## Links
 	- [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
@@ -81,3 +85,4 @@
 	- [[Crosstalk]]
 	- [[Signal Ringing]]
 	- [[Current Return Path]]
+	- [[Thermal Management]]
