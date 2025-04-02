@@ -3,7 +3,7 @@
 - ### [[Inductors]]
 - ### [[Transistors]]
 - ### [[Resistors]]
-	- ### [[Diodes]]
+- ### [[Diodes]]
 - ### [[Switching Regulators]]
 - ### [[Unregulated Power Supplies]]
 - ### [[Crystal Oscillators]]
@@ -18,3 +18,6 @@
 - ### [[Linear Regulators]]
 - ### [[Supercapacitors]]
 - ### [[Comparators]]
+-
+- ## Related
+	- [[Component Packages]]

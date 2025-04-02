@@ -9,7 +9,7 @@
 - ## Potential Sources
 	- Source of ringing depends on if the trace is long or short,
 		- See transmission line effects in [[Transmission Lines]].
-	- In short traces, ringing is caused by [[Parasitic Components]].
+	- In short traces, ringing can be caused by [[Parasitic Components]].
 		- A sudden change in the input causes these components to resonate at their characteristic frequency domain.
 		- Faster switching frequency increases parasitic effects.
 	- In long traces, ringing is more likely caused by signal (frequency) **reflection** due to an impedance mismatch.

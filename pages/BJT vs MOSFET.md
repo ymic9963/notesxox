@@ -1,0 +1,21 @@
+- BJT,
+	- High voltage.
+	- Low current.
+	- Low switching speed.
+	- Current driven therefore harder to drive.
+	- Cheaper.
+	- Not easily damaged by ESD.
+	- Easy to bias (?)
+	- Negative temperature coefficient.
+	- Low current applications.
+- MOSFET,
+	- Low voltage.
+	- High current.
+	- High switching speed.
+	- Voltage driven therefore easier to drive.
+	- More expensive.
+	- Easily damaged by ESD.
+	- Difficult to bias (?)
+	- Positive temperature coefficient.
+	- High current high frequency applications.
+- [Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs)

@@ -1,30 +1,42 @@
-## Shortcuts
-- ### PCB Layout
-	- `X`: Wire
-	- `V`: Via
-	- `B`: Re-pour
-	- `U`: Select a trace, pressing it to follow the connections
-	- `F`: Flip item
-	- `R`: Rotate
-	- `+/PgUp/PgDn`: Switch F/B layers
-	- `H`: Change how much the other layers show
-	- `W`: Switch track width
-	- `CTRL-U`: Change units
-	- `N`: Change grid size
-	- `Home`: Fit on screen
-	- `D`: Drag footprint
-	- `G`: Drag trace
-	- `A`: Place footprint
--
-- ### Schematic Layout
-	- `G`: Drag
-	- `X`: Select item, press to mirror item
-	- `A`: Add component
-	- `Q`: No connection
-	- `E`: Edit properties
-	- `R`: Rotate
-	- `Alt + Backspace`: Leave sheet
-	- `O`: Auto-arrange fields
+## Setting Up KiCAD Environment
+	- ### Paths and Variables
+		- From KiCad project screen select `Preferences->Configure Paths`
+		- Change the path of `KICAD_USER_TEMPLATE_DIR` to point to `\ki-cad-libraries\template`
+		- Create two new variables:
+			- `KICAD_USER_SYMBOL_DIR` pointing to `\ki-cad-libraries\symbols`
+			- `KICAD_USER_FOOTPRINT_DIR` pointing to `\ki-cad-libraries\footprints\`
+			- `KICAD_USER_3DMODEL_DIR` pointing to `\ki-cad-libraries\3dmodels\`
+	- ### Adding Symbol and Footprint Libraries
+		- From KiCad project screen select `Preferences>Manage XXXX Libraries`.
+		- Click `Add existing library to the table`.
+		- Select all files related to the selected library table and press OK.
+- ## Shortcuts
+	- ### PCB Layout
+		- `X`: Wire
+		- `V`: Via
+		- `B`: Re-pour
+		- `U`: Select a trace, pressing it to follow the connections
+		- `F`: Flip item
+		- `R`: Rotate
+		- `+/PgUp/PgDn`: Switch F/B layers
+		- `H`: Change how much the other layers show
+		- `W`: Switch track width
+		- `CTRL-U`: Change units
+		- `N`: Change grid size
+		- `Home`: Fit on screen
+		- `D`: Drag footprint
+		- `G`: Drag trace
+		- `A`: Place footprint
+	-
+	- ### Schematic Layout
+		- `G`: Drag
+		- `X`: Select item, press to mirror item
+		- `A`: Add component
+		- `Q`: No connection
+		- `E`: Edit properties
+		- `R`: Rotate
+		- `Alt + Backspace`: Leave sheet
+		- `O`: Auto-arrange fields
 -
 - ## Settings
 - `Preferences -> Preferences -> Common -> Editing -> First hotkey selects tool`: useful thing to select so that tool doesn't trigger just on selecting it. e.g. clicking the shortcut for the wire tool won't start the wire, just selects the tool.

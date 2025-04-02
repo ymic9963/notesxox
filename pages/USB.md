@@ -7,7 +7,8 @@
   | USB 3.0  | SuperSpeed  | 5 Gbps |
   | USB 3.1  | SuperSpeed+  | 10 Gbps |
 -
-- ## Best Practice
+- ## Considerations
+	- [(PDF) High-Speed Layout Guidelines for Signal Conditioners and USB Hubs](..\assets\slla414.pdf)
 	- Good to use ESD protection on D+/-.
 		- e.g. bi-directional TVS diodes.
 	- Series [[Terminating Resistors]] to reduce [[Signal Ringing]] .

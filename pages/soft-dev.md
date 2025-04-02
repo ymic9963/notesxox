@@ -14,6 +14,7 @@
 	- [[git]]
 	- [[OS]]
 	- [[audio-prog]]
+	- [[Linux Commands]]
 -
 - ## Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.

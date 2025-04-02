@@ -3,33 +3,27 @@
 -
 - ## Notes Index
 	- [[Components Index]]
-	- [[Component Packages]]
-	- [[Connectors]]
 	- [[PCB Design]]
+	- [[Power Sources]]
 	- [[Mechanical Index]]
-	- [[Open Hardware Licenses]]
 	- [[Control Systems]]
 	- [[Phase Shift]]
 	- [[Compensation Network]]
 	- [[Simple Filters]]
 	- [[Communications Busses]]
-	- [[Power Sources]]
-	- [[Voltage Divisor With Low-Z ICs]]
 	- [[Common and Differential Mode Signals]]
-	- [[AC-DC]]
 	- [[Hand Rules]]
 	- [[Galvanic Isolation]]
 	- [[Transmission Lines]]
 	- [[Thermal Management]]
 	- [[Current Sensing]]
-	- [[Power Triangle]]
 	- [[Programming ATmega with Prog Headers]]
 	- [[Ground Loops]]
-	- [[Power System ORing]]
 	- [[Current Return Path]]
 	- [[Skin Effect]]
 	- [[Hardware Testing]]
 	- [[Development Boards]]
+	- [[Open Hardware Licenses]]
 -
 - ### Glossary: [[hard-glossary]]
 -
@@ -39,6 +33,7 @@
 	- [[Proximity MIDI Controller]]
 -
 - ## eBooks
+	- [(PDF) Microelectronic Circuits](..\assets\Book-Sedra-Smith.pdf)
 	- [(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
 		- Introduction to EMI and prevention.
 		- Ideal C/L models.
