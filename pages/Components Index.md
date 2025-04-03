@@ -21,3 +21,4 @@
 -
 - ## Related
 	- [[Component Packages]]
+	- [Triac vs. Relay](https://electronics.stackexchange.com/questions/3352/triac-versus-relay/3647#3647)

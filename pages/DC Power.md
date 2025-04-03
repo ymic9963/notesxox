@@ -8,5 +8,6 @@
 	- DC frequency is ON/OFF, HIGH/LOW.
 	- Creates a square wave...AC...
 - [[Batteries]]
+- [[DC Offset]]
 - [DC](https://en.wikipedia.org/wiki/Direct_current)
 - #### [Is a square wave still considered DC?](https://electronics.stackexchange.com/questions/112223/is-a-square-wave-still-considered-dc)

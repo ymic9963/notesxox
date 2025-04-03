@@ -2,6 +2,7 @@
 	- Page for indexing and describing anything soft-dev related.
 -
 - ## Notes Index
+	- [[DSP]]
 	- [[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
 	- [[CMake]]
 	- [[Clang]]

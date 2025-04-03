@@ -1,9 +1,0 @@
-- Type of [[Parasitic Components]].
-- Equation, $$C_{Miller} = C (1 + A_{v})$$.
-	- Miller capacitance $$C_{Miller}$$.
-	- Capacitance $$C$$ between the two nodes.
-	- Voltage gain $$A_{v}$$.
-- Miller capacitance is therefore the effective input capacitance experienced by the two nodes.
-- [Miller Effect](https://en.wikipedia.org/wiki/Miller_effect)
-- [Miller Capacitance](https://www.geeksforgeeks.org/miller-capacitance/)
-- [(PDF) Origins of the Miller Effect](..\assets\jmiller.pdf)

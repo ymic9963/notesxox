@@ -21,19 +21,27 @@
 	- In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limit.
 - When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
 	- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
-- ### Common MOSFET Symbols
-	- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
--
-- ### Enhancement Mode
-	- Normally Open/Off, does not conduct at V_{GS} = 0.
-	- nMOS: V_{GS} > V_{TH}, will turn it on.
-	- pMOS: V_{GS} < V_{TH}, will turn it on.
--
-- ### Depletion Mode
-	- Normally Closed/On, conducts at V_{GS} = 0.
-	- nMOS: -V_{GS} will turn it off.
-	- pMOS: +V_{GS} will turn it off.
-- [[BJT vs MOSFET]]
+- ## Capacitances
+	- ![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg){:height 196, :width 196}
+	- Input capacitance is $$C_{gs}$$.
+	- Output capacitance is $$C_{ds}$$.
+	- Reverse transfer capacitance is $$C_{dg}$$.
+		- Also the Miller capacitance, see [[Miller Effect]].
+	- All of these capacitances depend on $$V_{ds}$$.
+	- [Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet)
+- ## Common MOSFET Symbols
+	- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 393, :width 294}
+	- ### Enhancement Mode
+		- Normally Open/Off, does not conduct at V_{GS} = 0.
+		- nMOS: V_{GS} > V_{TH}, will turn it on.
+		- pMOS: V_{GS} < V_{TH}, will turn it on.
+		- Most common.
+	-
+	- ### Depletion Mode
+		- Normally Closed/On, conducts at V_{GS} = 0.
+		- nMOS: -V_{GS} will turn it off.
+		- pMOS: +V_{GS} will turn it off.
+- ### [[BJT vs MOSFET]]
 - ## Usage
 	- Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate which can then be driven by another IC/MCU pin.
 		- In this scenario if a pMOSFET is open and continuously powered then there would be V_{cc} at both G and S, therefore with no current flowing through the resistor.

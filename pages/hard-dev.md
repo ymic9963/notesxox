@@ -39,6 +39,7 @@
 		- Ideal C/L models.
 		- Differential/Common mode signals.
 		- EMI filter layout recommendations.
+	- [(PDF) High-Speed PCB Design Guide](..\assets\High-Speed PCB Design Guide.pdf)
 	- [(PDF) Ferromagnetic-Core Design and Application Handbook](..\assets\Ferromagnetic-Core Design and Application Handbook.pdf)
 	- [(PDF) Wurth Cookbook for Transformer Design](..\assets\Wurth_CookbookforTransformerDesign.pdf)
 	- [(PDF) Transformer and Inductor Design Handbook](..\assets\Transformer_and_Inductor_design_handbook.pdf)
@@ -65,6 +66,10 @@
 	- [Circuit Simulator Applet](https://www.falstad.com/circuit/)
 	- [Art of PCBs](https://makezine.com/article/craft/fine-art/the-art-of-pcbs/)
 	- [awesome-electronics](https://github.com/kitspace/awesome-electronics)
+	- Arm,
+		- [Learning Paths](https://learn.arm.com/)
+		- [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%20and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
+		- [Tools and Software](https://developer.arm.com/Tools%20and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]

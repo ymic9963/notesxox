@@ -12,3 +12,6 @@
 	- [[Voltage Divisor With Low-Z ICs]]
 	- [[Power System ORing]]
 	- [[Power Triangle]]
+	- [[Current Limiting]]
+	- [Power Supply Current Limiter Circuits](https://www.electronics-notes.com/articles/analogue_circuits/power-supply-electronics/current-limiter-circuit.php)
+		- Some nice circuits to eventually do!
