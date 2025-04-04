@@ -120,6 +120,7 @@
 	- [[c++notes]]
 	- [OpenSCAD](https://github.com/openscad/openscad/)
 	- [CadQuery](https://github.com/CadQuery/cadquery)
+	- [Conan C/C++ package manager](https://conan.io/)
 -
 -
 - [[music]]

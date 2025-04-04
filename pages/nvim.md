@@ -21,6 +21,8 @@
 	- ['LazyFile' Event](https://github.com/LazyVim/LazyVim/discussions/1583)
 	- ['VeryLazy' Event](https://github.com/folke/lazy.nvim/discussions/518)
 	- [LazyVim Repo for inspo](https://github.com/LazyVim/LazyVim/tree/main/lua/lazyvim/plugins)
+	- [NVim standard paths](https://neovim.io/doc/user/starting.html#standard-path)
+	- [NVim substitute flags](https://neovim.io/doc/user/change.html#%3As_flags)
 -
 - ## Plugins to Try
 	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
@@ -36,11 +38,16 @@
 	- [mini.nvim](https://github.com/echasnovski/mini.nvim)
 	- [snacks.nvim](https://github.com/folke/snacks.nvim)
 	- [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
+	- [pathfinder.nvim](https://github.com/HawkinsT/pathfinder.nvim)
 	-
 - ## General Future Changes
-	- Try to find a way to show docs with functions inside nvim.
-	- Figure out undotree
+	- DONE Try to find a way to show docs with functions inside nvim.
+		- Using LSP with `K` while hovering over a function in normal mode.
+	- DONE Figure out undotree
+		- Needed to have a `diff.exe`
 	- [cmp menu appearance](https://github.com/hrsh7th/nvim-cmp/wiki/Menu-Appearance)
+	- [Use 0.11 features](https://gpanders.com/blog/whats-new-in-neovim-0-11/)
+		- [Reddit post](https://www.redditmedia.com/r/neovim/comments/1jkd3al/neovim_011_is_here/)
 -
 - ## Interesting Stuff
 	- Select text and do `g?` to encode using `rot13`.
