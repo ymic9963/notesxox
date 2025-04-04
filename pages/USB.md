@@ -6,8 +6,8 @@
   | USB 2.0  | High Speed  | 480 Mbps |
   | USB 3.0  | SuperSpeed  | 5 Gbps |
   | USB 3.1  | SuperSpeed+  | 10 Gbps |
--
-- ## Best Practice
-	- Good to use ESD protection on D+/-.
-		- e.g. bi-directional TVS diodes.
-	- Series [[Terminating Resistors]] to reduce [[Signal Ringing]] .
+- Good to use ESD protection on D+/-.
+	- e.g. bi-directional TVS diodes.
+- Series [[Terminating Resistors]] to reduce [[Signal Ringing]] .
+- [(PDF) High-Speed Layout Guidelines for Signal Conditioners and USB Hubs](..\assets\slla414.pdf)
+- [(PDF) ESD and Surge Protection for USB Interfaces](..\assets\slvaf82b.pdf)

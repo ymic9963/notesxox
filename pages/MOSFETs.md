@@ -1,44 +1,47 @@
-## MOSFET
-	- Metal Oxide Semiconductor Field Effect [[Transistors]]
-	- No current flows into the gate.
-	- Voltage controlled resistor/switch.
-	- Gait, Drain, and Source.
-	- p-channel (pMOS) and n-channel (nMOS).
-		- nMOS and pMOS are used together in a complimentary fashion to get [[CMOS]].
-	- n-channel can typically carry more current than p-channel, so they are preferred when switching heavy loads.
-		- Therefore they are used in [[High or Low Side switching]]
-	- Two types,
-		- Depletion Type: V_{GS} required to switch the device off, i.e. a normally closed switch
-		- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
-	- Body diode is between source and drain due to the MOSFET structure.
-		- Conducts current during its OFF state.
-		- From source to drain on nMOS, drain to source on pMOS.
-	- General pneumonic,
-		- **n**MOS needs **n**egative V_{GS} to turn off, whereas **p**MOS needs **p**ositive V_{GS} to turn off. (Compared to V_{TH}).
-		- or **n**MOS needs **p**ositive V_{GS} to turn on, whereas **p**MOS needs **n**egative V_{GS} to turn on.
-	- V_{GS(th)} is a property of the MOSFET, whereas V_{GS} is an input to the MOSFET.
-	- [(PDF) Understanding Power MOSFET Parameters](..\assets\an-1001_a1611.pdf)
-	-
-	- ### Common MOSFET Symbols
-		- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 552, :width 480}
-	-
+- **Metal Oxide Semiconductor Field Effect Transistor**.
+- No current flows into the gate.
+- Voltage controlled resistor/switch.
+- Gait, Drain, and Source.
+- A p-channel (pMOS) and n-channel (nMOS).
+	- nMOS and pMOS are used together in a complimentary fashion to get [[CMOS]].
+- An n-channel can typically carry more current than p-channel, so they are preferred when switching heavy loads.
+	- Therefore they are used in [[High or Low Side switching]] with nMOS being more common for low-side switching and pMOS more common for high-side switching.
+- Two types,
+	- Depletion Type: V_{GS} required to switch the device off, i.e. a normally closed switch
+	- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
+- Body diode is between source and drain due to the MOSFET structure.
+	- Conducts current during its OFF state.
+	- From source to drain on nMOS, drain to source on pMOS.
+- General pneumonic,
+	- **n**MOS needs **n**egative V_{GS} to turn off, whereas **p**MOS needs **p**ositive V_{GS} to turn off. (Compared to V_{TH}).
+	- or **n**MOS needs **p**ositive V_{GS} to turn on, whereas **p**MOS needs **n**egative V_{GS} to turn on.
+- V_{GS(th)} is a property of the MOSFET, whereas V_{GS} is an input to the MOSFET.
+- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
+	- There is an inrush of current for this reason as well.
+	- In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limit.
+- When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
+	- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
+- ## Capacitances
+	- ![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg){:height 196, :width 196}
+	- Input capacitance is $$C_{gs}$$.
+	- Output capacitance is $$C_{ds}$$.
+	- Reverse transfer capacitance is $$C_{dg}$$.
+		- Also the Miller capacitance, see [[Miller Effect]].
+	- All of these capacitances depend on $$V_{ds}$$.
+	- [Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet)
+- ## Common MOSFET Symbols
+	- ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif){:height 393, :width 294}
 	- ### Enhancement Mode
 		- Normally Open/Off, does not conduct at V_{GS} = 0.
 		- nMOS: V_{GS} > V_{TH}, will turn it on.
 		- pMOS: V_{GS} < V_{TH}, will turn it on.
+		- Most common.
 	-
 	- ### Depletion Mode
 		- Normally Closed/On, conducts at V_{GS} = 0.
 		- nMOS: -V_{GS} will turn it off.
 		- pMOS: +V_{GS} will turn it off.
--
-- ## Extra
-	- Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
-		- There is an inrush of current for this reason as well.
-		- In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limit.
-	- When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
-		- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
--
+- ### [[BJT vs MOSFET]]
 - ## Usage
 	- Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate which can then be driven by another IC/MCU pin.
 		- In this scenario if a pMOSFET is open and continuously powered then there would be V_{cc} at both G and S, therefore with no current flowing through the resistor.
@@ -52,7 +55,15 @@
 		- ![image.png](../assets/image_1732901326402_0.png){:height 438, :width 387}
 		- 0V at gates makes V_{out} high, 5V makes V_{out} low.
 	- Open-drain is when the pMOS is not implemented and you only have the nMOS pulling the signal low.
--
-- [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
-- [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
-- [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](..\assets\slva948.pdf)
+- ## Architecture
+	- ![MOSFET.png](../assets/MOSFET_1743500273456_0.png){:height 166, :width 492}
+	- Between source and drain there's an oxide layer that acts as an insulator.
+	- Metal plate on top of that is the gate, which makes it electrically isolated from the rest of the structure.
+	- Applying a voltage between the gate-source means that an electric field is created between them, which controls the flow of current.
+	- Unlike BJTs, it's unipolar, meaning it either controls the flow of electrons or holes.
+	- [Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs)
+- ### Sources,
+	- [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
+	- [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
+	- [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](..\assets\slva948.pdf)
+	- [(PDF) Understanding Power MOSFET Parameters](..\assets\an-1001_a1611.pdf)

@@ -3,33 +3,27 @@
 -
 - ## Notes Index
 	- [[Components Index]]
-	- [[Component Packages]]
-	- [[Connectors]]
 	- [[PCB Design]]
+	- [[Power Sources]]
 	- [[Mechanical Index]]
-	- [[Open Hardware Licenses]]
 	- [[Control Systems]]
 	- [[Phase Shift]]
 	- [[Compensation Network]]
 	- [[Simple Filters]]
 	- [[Communications Busses]]
-	- [[Power Sources]]
-	- [[Voltage Divisor With Low-Z ICs]]
 	- [[Common and Differential Mode Signals]]
-	- [[AC-DC]]
 	- [[Hand Rules]]
 	- [[Galvanic Isolation]]
 	- [[Transmission Lines]]
 	- [[Thermal Management]]
 	- [[Current Sensing]]
-	- [[Power Triangle]]
 	- [[Programming ATmega with Prog Headers]]
 	- [[Ground Loops]]
-	- [[Power System ORing]]
 	- [[Current Return Path]]
 	- [[Skin Effect]]
 	- [[Hardware Testing]]
 	- [[Development Boards]]
+	- [[Open Hardware Licenses]]
 -
 - ### Glossary: [[hard-glossary]]
 -
@@ -39,11 +33,13 @@
 	- [[Proximity MIDI Controller]]
 -
 - ## eBooks
+	- [(PDF) Microelectronic Circuits](..\assets\Book-Sedra-Smith.pdf)
 	- [(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
 		- Introduction to EMI and prevention.
 		- Ideal C/L models.
 		- Differential/Common mode signals.
 		- EMI filter layout recommendations.
+	- [(PDF) High-Speed PCB Design Guide](..\assets\High-Speed PCB Design Guide.pdf)
 	- [(PDF) Ferromagnetic-Core Design and Application Handbook](..\assets\Ferromagnetic-Core Design and Application Handbook.pdf)
 	- [(PDF) Wurth Cookbook for Transformer Design](..\assets\Wurth_CookbookforTransformerDesign.pdf)
 	- [(PDF) Transformer and Inductor Design Handbook](..\assets\Transformer_and_Inductor_design_handbook.pdf)
@@ -70,6 +66,10 @@
 	- [Circuit Simulator Applet](https://www.falstad.com/circuit/)
 	- [Art of PCBs](https://makezine.com/article/craft/fine-art/the-art-of-pcbs/)
 	- [awesome-electronics](https://github.com/kitspace/awesome-electronics)
+	- Arm,
+		- [Learning Paths](https://learn.arm.com/)
+		- [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%20and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
+		- [Tools and Software](https://developer.arm.com/Tools%20and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]

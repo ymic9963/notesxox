@@ -3,7 +3,7 @@
 - ### [[Inductors]]
 - ### [[Transistors]]
 - ### [[Resistors]]
-	- ### [[Diodes]]
+- ### [[Diodes]]
 - ### [[Switching Regulators]]
 - ### [[Unregulated Power Supplies]]
 - ### [[Crystal Oscillators]]
@@ -18,3 +18,7 @@
 - ### [[Linear Regulators]]
 - ### [[Supercapacitors]]
 - ### [[Comparators]]
+-
+- ## Related
+	- [[Component Packages]]
+	- [Triac vs. Relay](https://electronics.stackexchange.com/questions/3352/triac-versus-relay/3647#3647)

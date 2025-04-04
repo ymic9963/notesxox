@@ -7,6 +7,7 @@
 	- Capacitor discharge formula, $$V_{c} = V_{s} e^{-t/RC}$$.
 		- Can be rearranged to $$I = \frac{V_{s}}{R}e^{-t/RC}$$.
 		- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{c}}}$$.
+	- Reactance, $$X_{C} = \frac{1}{2\pi f C}$$.
 	- Capacitors have a current ripple rating for how fast the current can leave and enter.
 	- The $$\tan(\delta)$$ rating is used to calculate the ESR of a capacitor, because it's dependent on frequency.
 	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage.
@@ -22,29 +23,31 @@
 	- Consists of two or more pieces of conducting material separated by an insulating material (dielectric).
 		- Insulating material could be paper, mica, ceramic, plastic or liquid.
 	- Charging current flows until the voltage across the plates is equal to the applied voltage.
-		- strength of charging current is at max when cap plates are fully discharged,
-		- not linear charging.
+		- Strength of charging current is at max when cap plates are fully discharged,
+		- Not linear charging.
 	- Driven by DC,
-		- +ve charge on one side and -ve charge on the other side.
-		- when the voltage across the capacitor is equal to the source voltage, due to the accumulated charge's electric field, the current is 0.
-		- acts like a temporary storage device.
+		- Based on the reactance formula, at 0 Hz frequency the impedance of the capacitor is infinite, therefore no current flows through.
+			- In series, no DC passes through for this reason, therefore it is said that a capacitor removes the DC bias of a signal, and provides AC coupling.
+		- Can be thought how there's no exchange of +ve or -ve charge on either side of the plates.
+		- Acts like a temporary storage device.
 	- Driven by AC,
-		- will only accumulate a limited amount of charge before the voltage changes polarity and it discharges,
-		- the higher the frequency, the less charge will accumulate and the smaller the current opposition.
+		- Will only accumulate a limited amount of charge before the voltage changes polarity and it discharges.
+		- The higher the frequency, the less charge will accumulate and the smaller the current opposition.
+		- Continuous charging/discharging creates a current path due to the electric field forming on the plates.
 	- In parallel,
-		- all have their capacitances added due to each one adding more plate area to the circuit.
+		- All have their capacitances added due to each one adding more plate area to the circuit.
 	- In series,
-		- all have the same current flowing through them,
-		- therefore each capacitor has the same charge on it regardless of capacitance,
-		- total capacitance is the sum of $$\frac{1}{C_{T}} = \frac{1}{C_{n}}$$.
-	- Voltage across the capacitor is at its max when the current going through it is zero,
-		- and vice versa.
+		- All have the same current flowing through them,
+		- Therefore each capacitor has the same charge on it regardless of capacitance,
+		- Total capacitance is the sum of $$\frac{1}{C_{T}} = \frac{1}{C_{n}}$$.
+	- Voltage across the capacitor is at its max when the current going through it is zero, and vice versa.
 	- Voltage lags the current by 90 degrees.
 		- Think of +$$j$$ and -$$j$$ on a Re/Im diagram.
 	- ### Sources
 		- [Electrical reactance](https://en.wikipedia.org/wiki/Electrical_reactance)
 		- [Capacitors 1](https://www.electronics-tutorials.ws/capacitor/cap_1.html)
 		- [Capacitors 8](https://www.electronics-tutorials.ws/capacitor/cap_8.html)
+		- [Coupling Capacitor](https://www.tycorun.com/blogs/news/coupling-capacitor)
 -
 - ## Types
 	- Multi-Layer Ceramic Capacitors
@@ -63,7 +66,6 @@
 			- Very expensive
 		- Aluminium electrolytic capacitors
 	- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
-	-
 -
 - ## Uses
 	- [[Decoupling Capacitors]]

@@ -29,6 +29,7 @@
 - ## Description
 	- Voltage leads the current by 90 degrees.
 		- Think of +$$j$$ and -$$j$$ on a Re/Im diagram.
+		- This is because 0V implies max current across the inductor, whereas with a resistive load they would be in-phase.
 	- Used to introduce inductance into a circuit which opposes the change of current flow.
 	- Even a trace or a wire can have some amount of inductance due to the current flowing through it.
 	- Also called a **choke**.

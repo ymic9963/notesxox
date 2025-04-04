@@ -16,7 +16,4 @@
 	- Find the current consumption.
 	- Find PQS.
 -
--
--
--
 - [Source](https://www.electronics-tutorials.ws/accircuits/power-triangle.html)

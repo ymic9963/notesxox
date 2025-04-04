@@ -2,6 +2,7 @@
 	- Page for indexing and describing anything soft-dev related.
 -
 - ## Notes Index
+	- [[DSP]]
 	- [[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
 	- [[CMake]]
 	- [[Clang]]
@@ -14,6 +15,7 @@
 	- [[git]]
 	- [[OS]]
 	- [[audio-prog]]
+	- [[Linux Commands]]
 -
 - ## Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.

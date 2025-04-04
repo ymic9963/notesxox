@@ -9,14 +9,14 @@
 - ## Potential Sources
 	- Source of ringing depends on if the trace is long or short,
 		- See transmission line effects in [[Transmission Lines]].
-	- In short traces, ringing is caused by [[Parasitic Components]].
+	- In short traces, ringing can be caused by [[Parasitic Components]].
 		- A sudden change in the input causes these components to resonate at their characteristic frequency domain.
 		- Faster switching frequency increases parasitic effects.
 	- In long traces, ringing is more likely caused by signal (frequency) **reflection** due to an impedance mismatch.
 	- Unwanted trace stubs causing reflections.
 	- [[Ground Loops]] can cause ringing due to the different potential between the grounds.
 	- Ringing can be seen from the energy remaining in parasitic inductances/capacitances forming [[LC Circuits]].
-		- Seen mostly in [[Switching Regulators]].
+		- Seen mostly in [[Switching Regulators]] or when [[MOSFETs]] are switching a load on/off.
 - ## Fixes
 	- Adding dampening resistors near the signal source.
 	- [[Impedance Matching]] with [[Terminating Resistors]].
@@ -45,3 +45,4 @@
 - [(PDF) Controlling switch-node ringing in synchronous buck converters](..\assets\slyt465.pdf)
 - [What Causes Ringing On A PCB And How To Solve It](https://resources.altium.com/p/what-causes-ringing-on-a-pcb-and-how-to-solve-it)
 - [How To Reduce Ringing In PCB Designs](https://www.protoexpress.com/blog/how-to-reduce-ringing-in-pcb-designs/)
+- [(PDF) Parasitic Oscillation and Ringing of Power MOSFETs](\assets\application_note_en_20180726_AKX00066.pdf)

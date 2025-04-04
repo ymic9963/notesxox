@@ -5,10 +5,13 @@
 - To find the temperature at the junction or $$T_{J}$$, we assume the ambient temperature to be $$T_{A} = 25\space C\degree$$ and we find the temperature change using $$\Delta T = P_{dis} \times \theta _{JA}$$.
 - Finally the two values are added together to find the final temperature, $$T_{J} = T_{A} + \Delta T$$.
 - The heat sink is a polygon on the PCB layout.
-- Read [(PDF) Accurate Thermal Calculations on the Back of a Napkin](../assets/slpa015.pdf)
+- [(PDF) Accurate Thermal Calculations on the Back of a Napkin](../assets/slpa015.pdf)
 	- "The back of the napkin thermal rule is simple to remember: 1 watt dissipated in 1 square inch of 2-oz copper causes a 100⁰C temperature rise."
 	- 1 sq. inch = 6.45 cm
 - [(PDF) Wurth Electronics - Thermal Management 101](..\assets\Thermal_Management.pdf)
+- [(PDF) Thermal Design θJA and ΨJT](..\assets\theta_ja_and_psi_jt_an-e.pdf)
+	- Argues that $$\theta _{JA}$$ shouldn't be used and that the $$\Psi_{JT}$$ thermal characteristic parameter should be used instead.
+- [(PDF) How to Properly Evaluate Junction Temperature with Thermal Metrics](..\assets\slua844b.pdf)
 -
 - ## Calculation Steps
 	- Use $$V_{IN}$$ & $$V_{OUT}$$.
