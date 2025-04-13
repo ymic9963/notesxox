@@ -55,6 +55,8 @@
 	- [(PDF) ISO724 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
 -
 - ## Links
+	- [Kitspace](https://kitspace.org/)
+	- [Glasgow Interface Explorer](https://glasgow-embedded.org/latest/intro.html#)
 	- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
 	- [Online Standards Search](http://everyspec.com/specifications-standards-search.php)
 	- [Analog DC-DC Tool](https://analog.transim.com/Loader/New.aspx)

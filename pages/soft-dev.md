@@ -33,7 +33,9 @@
 		- Use [wkhtmltopdf](https://wkhtmltopdf.org/) to convert from html to pdf?
 		- [Typescript plugin exists!](https://github.com/GuiFerrari/html-pdf-node-ts) [or this one](https://github.com/vitorric/html2pdf)
 	- Via calculator
-	- Rezhelper
+	- Rezhelper,
+		- [Resistor colour code](https://www.digikey.co.uk/en/resources/conversion-calculators/conversion-calculator-resistor-color-code)
+		- [SMD resistor code calculator](https://www.digikey.co.uk/en/resources/conversion-calculators/conversion-calculator-smd-resistor-code)
 	- Audio tools,
 		- mix2mono
 		- Audio player? splay, sound play
