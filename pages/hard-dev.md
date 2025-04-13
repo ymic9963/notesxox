@@ -53,6 +53,9 @@
 - ## Standards
 	- [(PDF) ISO7089 Plain Washers](..\assets\ISO-7089-2000.pdf)
 	- [(PDF) ISO724 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
+	- [(PDF) IPC-2221 Generic Standard Printed Board Design](..\assets\ipc2221.pdf)
+	- [(PDF) IPC-2221A Generic Standard Printed Board Design](..\assets\ipc2221a.pdf)
+	- [(PDF) IPC-2221B Generic Standard Printed Board Design](..\assets\ipc2221b.pdf)
 -
 - ## Links
 	- [Kitspace](https://kitspace.org/)
