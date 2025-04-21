@@ -1,6 +1,5 @@
 # nvim
-	- Repo [here](https://github.com/ymich9963/nvim-config)
-	- Try to **ALWAYS** navigate to the directory and _then_ `nvim .`
+	- My config repo [here](https://github.com/ymich9963/nvim-config).
 	- [neovimcraft](https://neovimcraft.com/)
 	-
 - ## Resources
@@ -23,6 +22,9 @@
 	- [LazyVim Repo for inspo](https://github.com/LazyVim/LazyVim/tree/main/lua/lazyvim/plugins)
 	- [NVim standard paths](https://neovim.io/doc/user/starting.html#standard-path)
 	- [NVim substitute flags](https://neovim.io/doc/user/change.html#%3As_flags)
+	- **Using MSYS2 clangd with nvim**,
+		- Basically change the path mason automatically sets in `nvim-data\mason\bin\clang.cmd` to the msys2 path.
+		- [My issue to clangd here](https://github.com/clangd/clangd/issues/2088#issuecomment-2218754233)
 -
 - ## Plugins to Try
 	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
@@ -32,8 +34,8 @@
 		- Lazy.plugin example [here](https://www.lazyvim.org/plugins/linting)
 	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
 	- [noice.nvim](https://github.com/folke/noice.nvim)
-	- nvim-navic
-	- [vim-obsession](https://github.com/tpope/vim-obsession)
+	- [nvim-navic](https://github.com/SmiteshP/nvim-navic)
+	- DONE vim-obsession
 	- [hover.nvim](https://github.com/lewis6991/hover.nvim)
 	- [mini.nvim](https://github.com/echasnovski/mini.nvim)
 	- [snacks.nvim](https://github.com/folke/snacks.nvim)
@@ -45,9 +47,22 @@
 		- Using LSP with `K` while hovering over a function in normal mode.
 	- DONE Figure out undotree
 		- Needed to have a `diff.exe`
+	- Ship a tree sitter cli like I do with diff
+	- Have a pwsh script for setting up which would include putting the path variable for the bin path
+	- Have some default LSPs,
+		- cmake-language-server
+		- clangd
+		- lua-language-server
+		- arduino-language-server
+		- markdown-oxide
+		- powershell-editor services
+		- cmakelang
+		- vim-language-server
+	- NVim also needs a compiler to run some parsers, ship that as well?
 	- [cmp menu appearance](https://github.com/hrsh7th/nvim-cmp/wiki/Menu-Appearance)
 	- [Use 0.11 features](https://gpanders.com/blog/whats-new-in-neovim-0-11/)
 		- [Reddit post](https://www.redditmedia.com/r/neovim/comments/1jkd3al/neovim_011_is_here/)
+	- Use a DAP/debugger.
 -
 - ## Interesting Stuff
 	- Select text and do `g?` to encode using `rot13`.

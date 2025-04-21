@@ -16,6 +16,7 @@
 	- [[OS]]
 	- [[audio-prog]]
 	- [[Linux Commands]]
+	- [[Registry]]
 -
 - ## Projects
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
@@ -74,6 +75,7 @@
 -
 - ## Language Notes
 	- [[c-notes]]
+	- [[pwsh-notes]]
 -
 - ## Code Formatting
 	- [Uncrustify](https://github.com/uncrustify/uncrustify) for C/C++.
@@ -84,6 +86,10 @@
 -
 - ## Static Analysis Tools
 	- [Coverity Scan](https://scan.coverity.com/dashboard)
+	- [Cppcheck](https://cppcheck.sourceforge.io/)
+	- [Sonarqube](https://www.sonarsource.com/products/sonarqube/downloads/)
+	- [Free for Open Source Application Security Tools](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools)
+	- [Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools)
 -
 - ## Testing
 	- C/C++,
@@ -112,6 +118,9 @@
 -
 - ## To Read
 	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
+	- [Address Sanitizers (ASAN)](https://clang.llvm.org/docs/AddressSanitizer.html)
+	- [Writing Programs with NCURSES](https://invisible-island.net/ncurses/ncurses-intro.html)
+	- [Open Worldwide Application Security Project (OWASP)](https://owasp.org/about/)
 	- [Semantic Versioning](https://semver.org/)
 	- [National Vulnerability Database](https://nvd.nist.gov/)
 	- [CSound](https://flossmanual.csound.com/introduction/preface)?

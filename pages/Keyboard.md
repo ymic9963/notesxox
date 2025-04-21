@@ -1,0 +1,6 @@
+- Plan,
+	- Split keyboard
+	- Can connect both individually or one through the other
+	- Have another port so that a normal keyboard can be connected
+	- Have a switch to turn off keyboard function.
+- [Keebfolio](https://keebfolio.netlify.app/en/staggered/)

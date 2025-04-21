@@ -29,8 +29,9 @@
 -
 - ## Current Projects
 	- [[DIY Pedals]]
-	- [[MIDIFootswitchScheduler]]
+	- [[Footswitch MIDI Scheduler]]
 	- [[Proximity MIDI Controller]]
+	- [[Keyboard]]
 -
 - ## eBooks
 	- [(PDF) Microelectronic Circuits](..\assets\Book-Sedra-Smith.pdf)
