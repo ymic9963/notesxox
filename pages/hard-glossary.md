@@ -32,6 +32,8 @@
 - **Biasing** = Applying a fixed DC voltage or current to a component where AC signals are also present to ensure proper operating conditions.
 - **PDN** = Power Delivery Network.
 - **3dB Bandwidth** = Amplitude drop by 0.707 ($$1/\sqrt{2}$$) or power drop to 0.5.
+- **Large Signal Analysis** = Analysing a model that is accurate over a large range of signals.
+- **Small Signal Analysis** = Analysing a model the is usually non-linear using small variations at the DC biasing (or quiescent) point.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

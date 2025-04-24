@@ -46,20 +46,22 @@
 	- Add a ground pour.
 	- Make sure the pour isn't bottlenecked anywhere and add stitching if necessary.
 	- Make sure silkscreen is visible.
-		- Can go on top of traces.
-		- Not on top of vias.
 	- Test pads should be inline with signals as best practice.
 		- If not it means you have an antena.
 	- Low frequency signals are ok with vias.
-- ## Tips and General Info
 	- Route power first!
-	- Can do Front layer vertical and Back layer horizontal.
+	- Can try to use different types of routing.
 	- Make sure high speed signals have a ground plane below them for the return path and do not overlap other signals.
 	- Keep analogue and digital traces separate to reduce noise affecting the digital signals.
-	- Avoid right angles for high frequencies.
+	- Avoid right angles for high frequencies. (?)
 	- Place vias in a grid to avoid hotspots.
+	- Can have ground place and ground vias around noise-sensitive traces.
+	- Placing components well makes routing much easier!
+	- If sensitive traces need to be crossed over, do it perpendicularly with ground vias around the crossing point.
+	- Try to group the components together before connecting every sub-circuit together.
 	- Good read on high-power [PCB layout, Role of PCB Trace Current Capacity in Design](https://www.protoexpress.com/blog/trace-current-capacity-pcb-design/).
 - ## Stackup
+	- Use even numbered stack ups!
 	- SIG+PWR/GND/GND/SIG+PWR
 		- Great for high speed digital signals due to return path.
 	- GND/SIG+PWR/SIG+PWR/GND

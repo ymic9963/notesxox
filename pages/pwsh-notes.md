@@ -13,6 +13,9 @@
 		- Same as `echo`.
 	- Move-Item
 		- Same as `mv`.
+	- [Read-Host](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/read-host?view=powershell-7.5)
+		- Get data input from host.
+		- Can be used to prevent PowerShell window from closing.
 	- [Get-ItemProperty](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-itemproperty?view=powershell-7.5)
 		- Get properties of an item.
 		- Can specify the item with `-Name`.
