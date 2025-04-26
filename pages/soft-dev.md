@@ -28,6 +28,15 @@
 		- Already figured out how to get the order codes in aBOM.
 		- Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
 		- Have a simple output using KiBoM.
+	- Binary/Octal/Hex/Decimal converter, called dohb
+		- Allow optional prefix like 0b0101 or 0x1A.
+		- Only have a single line output.
+		- Can choose the byte size of the output.
+		- Can choose MSB or LSB first.
+		- Can choose to have spaces or no spaces between the numbers, e.g. 0000 0001 for every four or every 8.
+		- Best way to use it would be dohb --hex 3A --dec
+			- Check if each option has a value next to it.
+			- Use left to right reading of the options.
 	- Netlist matrix?
 	- Logseq plugin that downloads webpages and saves them to PDF or just downloads them.
 		- Remove everything in its data folder except the CSS files.

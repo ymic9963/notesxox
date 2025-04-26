@@ -24,6 +24,7 @@
 	- [NVim substitute flags](https://neovim.io/doc/user/change.html#%3As_flags)
 	- **Using MSYS2 clangd with nvim**,
 		- Basically change the path mason automatically sets in `nvim-data\mason\bin\clang.cmd` to the msys2 path.
+		- Make sure to download clang-tools-extra for clangd.
 		- [My issue to clangd here](https://github.com/clangd/clangd/issues/2088#issuecomment-2218754233)
 -
 - ## Plugins to Try
@@ -54,6 +55,7 @@
 		- clangd
 		- lua-language-server
 		- arduino-language-server
+			- maybe not for this one because of [this](https://github.com/williamboman/nvim-lsp-installer/tree/main/lua/nvim-lsp-installer/servers/arduino_language_server)
 		- markdown-oxide
 		- powershell-editor services
 		- cmakelang

@@ -23,3 +23,15 @@
 		- `-i` is for the input.
 		- `-w` is for overwriting existing outputs and can be omitted.
 -
+- ## Improvements
+	- Use the Legacy Bill of Materials Generator instead of the netlist generator.
+	- Implement [KiBoM](https://github.com/SchrodingersGat/KiBoM) for better KiCAD netlist reading.
+	- Clean up the code to have it ready for review.
+	- Add to the guide about the .config folder.
+	- Write in the guide that the terminal/KiCAD needs to be restarted if the user added abom to the path.
+	- Maybe make the config.yaml file be in the same directory as the .exe? Or just not need the config file?
+	- Mention bug were it might fail because of not being able to write/delete the temp or output files. Probably due to file path issues or other programs accessing the files. Need to have './' in the output file name for it to be outputed in the current directory.
+	- Add different flag options, (not use KiCost -s/--simple, specify ditributor -l/--distributor-list, download datasheets -d/--download-datasheets, add headers and extra info -h, --headers).
+	- General issues when running it through KiCAD.
+	- Added grouping by value, then by footprint, then by DNP.
+		- Group by MPN so that the mixed valued MPN entries get separated.

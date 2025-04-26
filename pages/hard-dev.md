@@ -21,9 +21,11 @@
 	- [[Ground Loops]]
 	- [[Current Return Path]]
 	- [[Skin Effect]]
+	- [[Thevenin Theroem]]
 	- [[Hardware Testing]]
 	- [[Development Boards]]
 	- [[Open Hardware Licenses]]
+	- [[Equipment]]
 -
 - ### Glossary: [[hard-glossary]]
 -
@@ -32,6 +34,7 @@
 	- [[Footswitch MIDI Scheduler]]
 	- [[Proximity MIDI Controller]]
 	- [[Keyboard]]
+	- USB to SPI node
 -
 - ## eBooks
 	- [(PDF) Microelectronic Circuits](..\assets\Book-Sedra-Smith.pdf)

@@ -12,35 +12,35 @@
 		  ```
 	- The project repos need to be accessed from WSL, but due to some differences between Linux and Windows, the repos need to be cloned inside WSL. That can be accomplished without any ssh key generation by cloning the repos using HTTPS.
 - ## KiRI Installation
-- Install kiri using this command from [the KiRI repository](https://github.com/leoheck/kiri/blob/main/INSTALL.md#installing-kiri),
-	- ```
-	  bash -c "INSTALL_KIRI_REMOTELLY=1; \
-	      $(curl -fsSL https://raw.githubusercontent.com/leoheck/kiri/main/install_kiri.sh)"
-	  ```
-- Open your `.bashrc` by executing `cd ~` to go to your home directory. You can then view all of the files there including hidden ones by doing `ls -a`, which would also list your `.bashrc` file. Then type `nano .bashrc` to start editing the file.
-- Append this in your `~/.bashrc` by copying it, navigating to the end of the file with the arrow keys, and pressing Ctrl+V. Once done, press Ctrl+X to exit and make sure to press the Y key to save when prompted.
-	- ```
-	  # WINDOWS USERS
-	  # KiRI Environment
-	  eval $(opam env)
-	  export KIRI_HOME=${HOME}/.local/share/kiri
-	  export PATH=${KIRI_HOME}/submodules/KiCad-Diff/bin:${PATH}
-	  export PATH=${KIRI_HOME}/bin:${PATH}
-	  
-	  # Set DISPLAY to use X terminal in WSL
-	  # In WSL2 the localhost and network interfaces are not the same than windows
-	  if grep -q "WSL2" /proc/version &> /dev/null; then
-	      # execute route.exe in the windows to determine its IP address
-	      export DISPLAY=$(route.exe print | grep 0.0.0.0 | head -1 | awk '{print $4}'):0.0
-	  
-	  else
-	      # In WSL1 the DISPLAY can be the localhost address
-	      if grep -qi "Microsoft" /proc/version &> /dev/null; then
-	          export DISPLAY=127.0.0.1:0.0
-	      fi
-	  fi
-	  ```
-- Make sure `dos2unix` is installed with `sudo apt install dos2unix`, and that `opam` is installed with `sudo apt install opam`. Optionally run `opam init` to initialise it.
+	- Install kiri using this command from [the KiRI repository](https://github.com/leoheck/kiri/blob/main/INSTALL.md#installing-kiri),
+		- ```
+		  bash -c "INSTALL_KIRI_REMOTELLY=1; \
+		      $(curl -fsSL https://raw.githubusercontent.com/leoheck/kiri/main/install_kiri.sh)"
+		  ```
+	- Open your `.bashrc` by executing `cd ~` to go to your home directory. You can then view all of the files there including hidden ones by doing `ls -a`, which would also list your `.bashrc` file. Then type `nano .bashrc` to start editing the file.
+	- Append this in your `~/.bashrc` by copying it, navigating to the end of the file with the arrow keys, and pressing Ctrl+V. Once done, press Ctrl+X to exit and make sure to press the Y key to save when prompted.
+		- ```
+		  # WINDOWS USERS
+		  # KiRI Environment
+		  eval $(opam env)
+		  export KIRI_HOME=${HOME}/.local/share/kiri
+		  export PATH=${KIRI_HOME}/submodules/KiCad-Diff/bin:${PATH}
+		  export PATH=${KIRI_HOME}/bin:${PATH}
+		  
+		  # Set DISPLAY to use X terminal in WSL
+		  # In WSL2 the localhost and network interfaces are not the same than windows
+		  if grep -q "WSL2" /proc/version &> /dev/null; then
+		      # execute route.exe in the windows to determine its IP address
+		      export DISPLAY=$(route.exe print | grep 0.0.0.0 | head -1 | awk '{print $4}'):0.0
+		  
+		  else
+		      # In WSL1 the DISPLAY can be the localhost address
+		      if grep -qi "Microsoft" /proc/version &> /dev/null; then
+		          export DISPLAY=127.0.0.1:0.0
+		      fi
+		  fi
+		  ```
+	- Make sure `dos2unix` is installed with `sudo apt install dos2unix`, and that `opam` is installed with `sudo apt install opam`. Optionally run `opam init` to initialise it.
 - ## Usage
 	- Run kiri by navigating to your KiCAD project root directory and run the following command,
 		- ```
