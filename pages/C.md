@@ -3,6 +3,8 @@
 - C++ book on SO [here](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list/388282#388282)
 - C documentation,
 	- [Devdocks.io](https://devdocs.io/c/)
+- To Read,
+	- [Arean Allocators](https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/)
 - [(PDF) C - A Modern Approach (2nd Edition)](..\assets\C - A Modern Approach (2nd Edition).pdf)
 -
 - ## The `int main(int argc, char** argv)`
@@ -136,3 +138,4 @@
 - ## Debugging Tricks
 	- Use `printf("here")` for a basic look at which line gets executed.
 	- For big loops, can declare a testing variable called `char test` and use `scanf("%c",test)` to pause between each loop iteration and press `Enter` to continue the loop.
+	- Can use `__LINE__` or `__FILE__` for debugging.

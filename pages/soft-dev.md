@@ -39,7 +39,11 @@
 		- [SMD resistor code calculator](https://www.digikey.co.uk/en/resources/conversion-calculators/conversion-calculator-smd-resistor-code)
 	- Audio tools,
 		- mix2mono
-		- Audio player? splay, sound play
+		- Audio player? splay, sound play, spr,
+			- Play files given to it
+			- Can play a list of files as input - either txt input or string input
+			- Can play the files listed in a directory.
+			- All from the terminal.
 		- Figure out something real time?
 		- Panning tool
 			- Cool [SO answer](https://stackoverflow.com/questions/67062207/how-to-pan-audio-sample-data-naturally)
@@ -74,7 +78,7 @@
 	- [[nvim]]
 -
 - ## Language Notes
-	- [[c-notes]]
+	- [[C]]
 	- [[pwsh-notes]]
 -
 - ## Code Formatting
@@ -116,7 +120,7 @@
 		- [How to create windows installer?](https://stackoverflow.com/questions/49624070/sql-updates-migrations-how-to-create-windows-installer/49632260#49632260)
 		- [How do I avoid common design flaws in my WiX / MSI deployment solution?](https://stackoverflow.com/questions/45840086/how-do-i-avoid-common-design-flaws-in-my-wix-msi-deployment-solution/45840087#45840087)
 -
-- ## To Read
+- ## To Read + Links
 	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
 	- [Address Sanitizers (ASAN)](https://clang.llvm.org/docs/AddressSanitizer.html)
 	- [Writing Programs with NCURSES](https://invisible-island.net/ncurses/ncurses-intro.html)
@@ -134,6 +138,7 @@
 	- [OpenSCAD](https://github.com/openscad/openscad/)
 	- [CadQuery](https://github.com/CadQuery/cadquery)
 	- [Conan C/C++ package manager](https://conan.io/)
+	- [Code Browser](https://codebrowser.dev/)
 -
 -
 - [[music]]
