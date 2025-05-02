@@ -1,5 +1,5 @@
 # PCB Design Notes
-	- Using [[KiCAD]] 8!
+	- Using [[KiCAD]].
 	- Use the [GitHub repository](https://github.com/labtroll/KiCad-DesignRules) to set the JLCPCB design rules.
 		- Based on [JLCPCB Design Capabilities](https://jlcpcb.com/capabilities/Capabilities).
 	- Make sure to add both symbol and footprint libraries.
@@ -58,6 +58,7 @@
 	- Can have ground place and ground vias around noise-sensitive traces.
 	- Placing components well makes routing much easier!
 	- If sensitive traces need to be crossed over, do it perpendicularly with ground vias around the crossing point.
+	- Power traces should be as wide as possible, within reason.
 	- Try to group the components together before connecting every sub-circuit together.
 	- Good read on high-power [PCB layout, Role of PCB Trace Current Capacity in Design](https://www.protoexpress.com/blog/trace-current-capacity-pcb-design/).
 - ## Stackup

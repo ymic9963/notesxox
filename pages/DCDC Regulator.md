@@ -1,5 +1,5 @@
-- **Switching Regulators**, also called **Switch Mode Power Supplies** (**SMPS**), have replaced in most cases the traditional linear power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
-- AC-to-DC or DC-to-DC.
+- **DC-to-DC Regulators**, also called **Switch Mode Power Supplies** (**SMPS**), have replaced in most cases the traditional linear power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
+- Confused with Switching Regulators but a switching regulator is a part of the circuit and not the actual circuit.
 - Used for high efficiency situations.
 - Uses semiconductor switching to provide the required voltage.
 - Consists of a power switching stage and a control circuit.

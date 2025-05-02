@@ -3,7 +3,7 @@
 	- In op-amps the inverting input adds another $$-180 \degree$$ therefore the phase shift at unity gain must be less than $$-180 \degree$$.
 - Also called dominant pole compensation.
 - Downside is that the desired gain is at a lower frequency, which reduces the bandwidth.
-- Also used in [[Switching Regulators]].
+- Also used in [[DCDC Regulator]].
 - Sources,
 	- [Microchip](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/compensation-network/)
 - [(XLSX) Compensation Network Helper Spreadsheet](..\assets\compensation-network.xlsx)

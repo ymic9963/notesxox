@@ -5,7 +5,8 @@
 - Symbol,
 	- ![what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112.webp](../assets/what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112_1743497776483_0.webp){:height 203, :width 244}
 	- Arrow indicates direction of current.
-	- Equations below are for NPN BJTs.
+	- Therefore PNPs are usually biased on the emitter side whereas NPNs are biased on the collector side.
+- **Equations below are for NPN BJTs.**
 - Operate in three different regions,
 	- Active Region, $$I_{c} = \beta I_{b}$$.
 	- Saturation, fully-on switch, $$I_{c} = I_{in}$$.
@@ -47,6 +48,7 @@
 	- Small current at the base causes a higher current to flow through the emitter.
 	- Can be used in the case where an n-channel MOSFET source can't be tied to ground, and due to a BJT being current controlled, it is much easily used in such cases. See LTC4359 nSHDN pin circuit, where there is a resistor between Vss and ground.
 	- To find the resistor value at the base where the BJT is fully open, $$R_{B} = \frac{V_{in} - V_{BE}}{I_{B}}$$.
+	- [[Level Shifting]]
 	- [Transistor as a Switch](https://www.electronics-tutorials.ws/transistor/tran_4.html)
 - ## Architecture
 	- ![Bipolar-Junction-Transistor.jpg](../assets/Bipolar-Junction-Transistor_1743499585337_0.jpg){:height 225, :width 477}

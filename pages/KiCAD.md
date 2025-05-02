@@ -28,7 +28,7 @@
 		- `G`: Drag trace
 		- `A`: Place footprint
 	-
-	- ### Schematic Layout
+	- ### Schematic View
 		- `G`: Drag
 		- `X`: Select item, press to mirror item
 		- `A`: Add component
@@ -37,6 +37,7 @@
 		- `R`: Rotate
 		- `Alt + Backspace`: Leave sheet
 		- `O`: Auto-arrange fields
+		- `C`: Unfold bus
 -
 - ## Settings
 - `Preferences -> Preferences -> Common -> Editing -> First hotkey selects tool`: useful thing to select so that tool doesn't trigger just on selecting it. e.g. clicking the shortcut for the wire tool won't start the wire, just selects the tool.
@@ -48,9 +49,11 @@
 	- For busses make sure to add an alias `File -> Schematic Setup -> Project -> Bus Alias Definitions` with all of the signals in that specific bus.
 		- Use a label `L` with the bus name in curly brackets `{BUSNAME}` to signify where that bus belongs.
 - ## Navigation
-	- `Arrow keys` to navigate schematic view
-	- `CTRL + Arrow keys` to move faster
-	- `SHFT + Arrow keys` to scroll
+	- `Arrow keys` to navigate schematic view.
+	- `CTRL + Arrow keys` to move faster.
+	- `SHIFT + Arrow keys` to scroll.
+	- `SHIFT + SCROLL WHEEL` moves up and down.
+	- `CTRL+ SCROLL WHEEL` moves left to right.
 	- Left->Right Selection selects everything in the box.
 	- Right->Left Selection selects everything touching the box.
 - ## Links
@@ -60,6 +63,6 @@
 	- [awesome-kicad](https://github.com/joanbono/awesome-kicad)
 	- [PcbDraw](https://github.com/yaqwsx/PcbDraw)
 	- [Stretch](https://github.com/JarrettR/Stretch)
-- ## Other features
+- ## Other
 	- [[abom]]
 	- [[KiRI]]

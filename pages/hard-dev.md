@@ -26,6 +26,7 @@
 	- [[Development Boards]]
 	- [[Open Hardware Licenses]]
 	- [[Equipment]]
+	- [[Wires]]
 -
 - ### Glossary: [[hard-glossary]]
 -
@@ -53,6 +54,7 @@
 		- Made by an electronics guru from Analog.
 	- [The Scientist and Engineer's Guide to Digital Signal Processing](..\assets\The Scientist and Engineer's Guide to Digital Signal Processing)
 	- [Synchro and Resolver Conversion - 1980](..\assets\Synchro-and-Resolver-Conversion-1980)
+	- [(PDF) Physics of Electronics for PCB Designers (Without the Formulas)](..\assets\physics.pdf)
 -
 - ## Standards
 	- [(PDF) ISO7089 Plain Washers](..\assets\ISO-7089-2000.pdf)

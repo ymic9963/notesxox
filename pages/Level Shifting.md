@@ -1,0 +1,2 @@
+- Level shifting is usually done with an NPN and a PNP or an nMOS and a pMOS.
+- If using the BJT configuration, it is common to have an nMOS at the end of the circuit to negate the voltage drop caused by the BJTs.

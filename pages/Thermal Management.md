@@ -1,6 +1,6 @@
 - Thermal Calculations are required to find if a component will overheat in the worst conditions.
   title:: Thermal Management
-- Usually done for [[Linear Regulators]] or [[Switching Regulators]] , but can be done for other ICs.
+- Usually done for [[Linear Regulators]] or [[DCDC Regulator]] , but can be done for other ICs.
 - Find the **Power Dissipated** of the component, and multiply by the temperature resistance.
 - To find the temperature at the junction or $$T_{J}$$, we assume the ambient temperature to be $$T_{A} = 25\space C\degree$$ and we find the temperature change using $$\Delta T = P_{dis} \times \theta _{JA}$$.
 - Finally the two values are added together to find the final temperature, $$T_{J} = T_{A} + \Delta T$$.
@@ -16,7 +16,7 @@
 - ## Calculation Steps
 	- Use $$V_{IN}$$ & $$V_{OUT}$$.
 	- Find $$I_{OUT}$$ by adding however many components are on the output rail.
-	- If using a [[Switching Regulators]] find the supply current, $$I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$$, with$$\eta_{SW}$$ being the switching efficiency.
+	- If using a [[DCDC Regulator]] find the supply current, $$I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$$, with$$\eta_{SW}$$ being the switching efficiency.
 	- Find $$I_{QA}$$, quiescent current.
 	- Find the power supplied to the regulator, $$P_{REG} = V_{I}(I_{S} \space + \space I_{Q})$$.
 	- Find $$P_{loss} = P_{REG} \space - \space (V_{O}I_{O}) = V_{I}(I_{S} \space + \space I_{Q}) \space - \space (V_{O}I_{O}) $$.

@@ -9,9 +9,6 @@
 - Two types,
 	- Depletion Type: V_{GS} required to switch the device off, i.e. a normally closed switch
 	- Enhancement Type: V_{GS} required to switch the device on, i.e. a normally open switch
-- Body diode is between source and drain due to the MOSFET structure.
-	- Conducts current during its OFF state.
-	- From source to drain on nMOS, drain to source on pMOS.
 - General pneumonic,
 	- **n**MOS needs **n**egative V_{GS} to turn off, whereas **p**MOS needs **p**ositive V_{GS} to turn off. (Compared to V_{TH}).
 	- or **n**MOS needs **p**ositive V_{GS} to turn on, whereas **p**MOS needs **n**egative V_{GS} to turn on.
@@ -19,7 +16,7 @@
 - Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small.
 	- There is an inrush of current for this reason as well.
 	- In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limit.
-- When using pull up, the gate has  very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
+- When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
 	- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 - ## Capacitances
 	- ![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg){:height 196, :width 196}
@@ -62,8 +59,18 @@
 	- Applying a voltage between the gate-source means that an electric field is created between them, which controls the flow of current.
 	- Unlike BJTs, it's unipolar, meaning it either controls the flow of electrons or holes.
 	- [Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs)
+- ## Body Diode
+	- When V_{GS} = 0V, a MOSFET can still conduct in reverse, because of the body diode.
+		- A reverse current path with the gate off.
+	- Reverse Recovery Charge, Q_{rr}, is the amount of charge that accumulates in the body diode.
+	- Body diode is between source and drain due to the MOSFET structure.
+		- Conducts current during its OFF state.
+		- From source to drain on nMOS, drain to source on pMOS.
+	- Provides a current path for the inductive current to bypass the MOSFET in its off state.
 - ### Sources,
 	- [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
 	- [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
+	- [Enhanced body diode behaviour improves Qrr and Vsd](https://efficiencywins.nexperia.com/efficient-products/enhanced-body-diode-behaviour-improves-qrr-and-vsd)
 	- [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](..\assets\slva948.pdf)
 	- [(PDF) Understanding Power MOSFET Parameters](..\assets\an-1001_a1611.pdf)
+	- [(PDF) Power MOSFET Body Diode Continuous Current Carrying Capability](..\assets\snvaa86.pdf)

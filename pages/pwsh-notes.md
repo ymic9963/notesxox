@@ -6,6 +6,9 @@
 	- [Working with registry entries](https://learn.microsoft.com/en-us/powershell/scripting/samples/working-with-registry-entries?view=powershell-7.5)
 	- [Working with registry keys](https://learn.microsoft.com/en-us/powershell/scripting/samples/working-with-registry-keys?view=powershell-7.5)
 - [Working with files and folders](https://learn.microsoft.com/en-us/powershell/scripting/samples/working-with-files-and-folders?view=powershell-7.5)
+- [Shell Integration](https://learn.microsoft.com/en-us/windows/terminal/tutorials/shell-integration)
+	- Enable the settings shown here for more shell-like features.
+	- Create a profile by executing the code [here](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-7.5#how-to-create-a-profile)
 -
 -
 - ## Commands

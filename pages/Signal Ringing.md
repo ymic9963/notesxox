@@ -16,7 +16,7 @@
 	- Unwanted trace stubs causing reflections.
 	- [[Ground Loops]] can cause ringing due to the different potential between the grounds.
 	- Ringing can be seen from the energy remaining in parasitic inductances/capacitances forming [[LC Circuits]].
-		- Seen mostly in [[Switching Regulators]] or when [[MOSFETs]] are switching a load on/off.
+		- Seen mostly in [[DCDC Regulator]] or when [[MOSFETs]] are switching a load on/off.
 - ## Fixes
 	- Adding dampening resistors near the signal source.
 	- [[Impedance Matching]] with [[Terminating Resistors]].
@@ -27,7 +27,7 @@
 		- See [[Ground Loops]].
 		- Place stitching vias to the ground plane.
 	- Incorporate low ESR decaps.
-	- In the case of [[Switching Regulators]],
+	- In the case of [[DCDC Regulator]],
 		- Can do [[Bootstrapping]].
 		- Add a gate resistance with or without a diode path for different turn on/off times.
 		- [[RC Snubber]]
