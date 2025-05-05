@@ -12,7 +12,7 @@
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
 - [[Bootstrapping]] might be necessary.
 - Consider an [[RC Snubber]].
-- [[Designing a Switching Regulator]]
+- [[Designing a DCDC Regulator]]
 - [(PDF) Switching regulator fundamentals](..\assets\snva559c.pdf)
 - [(PDF)  Efficiency and Power Characteristics of Switching Regulator Circuits - 1991](..\assets\an46.pdf)
 - [(PDF) An Accurate Approach for Calculating the Efficiency of a Synchronous Buck Converter Using the MOSFET Plateau Voltage](..\assets\slvaeq9.pdf)

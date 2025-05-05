@@ -39,11 +39,16 @@
 	- Use global labels.
 	- Don't use units i.e. 1 uF, use 1u.
 - ## PCB Layout
+	- [[Stitching Vias]]
+	- Right angled PCB traces not really a problem anymore but I guess avoid them anyway. See sources.
+	- Remember to length match high-speed lines.
+	- Be careful with [[Ground Loops]]
+	- Try to understand the path the current would take in every scenario.
+		- See [[Current Loops]].
 	- Place decoupling and bulk capacitors as close to the chip as possible.
 		- Also, route capacitors to V_{cc} directly and not through another pin.
 	- Try to have inputs and outputs on either side.
 	- Add vias and the correct track width based on the calculations.
-	- Add a ground pour.
 	- Make sure the pour isn't bottlenecked anywhere and add stitching if necessary.
 	- Make sure silkscreen is visible.
 	- Test pads should be inline with signals as best practice.
@@ -53,7 +58,6 @@
 	- Can try to use different types of routing.
 	- Make sure high speed signals have a ground plane below them for the return path and do not overlap other signals.
 	- Keep analogue and digital traces separate to reduce noise affecting the digital signals.
-	- Avoid right angles for high frequencies. (?)
 	- Place vias in a grid to avoid hotspots.
 	- Can have ground place and ground vias around noise-sensitive traces.
 	- Placing components well makes routing much easier!

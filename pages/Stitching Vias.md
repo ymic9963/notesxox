@@ -1,0 +1,6 @@
+- Add stitching vias to control the return currents of the signals.
+- Recommended especially when changing layers.
+	- Not necessary when having a reference plane between the layers you are switching between.
+- Fencing vias are recommended when having high speed signals.
+	- Vias all around the track of the desired signal.
+- [How GND VIAs Improve Your PCB Layout](https://www.youtube.com/watch?v=nPx2iqmVAHY)

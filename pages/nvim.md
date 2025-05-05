@@ -42,6 +42,14 @@
 	- [snacks.nvim](https://github.com/folke/snacks.nvim)
 	- [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
 	- [pathfinder.nvim](https://github.com/HawkinsT/pathfinder.nvim)
+	- [NeogitOrg/neogit](https://github.com/NeogitOrg/neogit)
+		- [My Neovim Git Setup](https://medium.com/unixification/my-neovim-git-setup-ba918d261cb6)
+	- [stevearc/conform.nvim](https://github.com/stevearc/conform.nvim)
+		- Code formatting
+	- [vuciv/golf](https://github.com/vuciv/golf)
+		- Vim minigames
+	- [folke/zen-mode](https://github.com/folke/zen-mode.nvim)
+		- VS Code zen mode
 	-
 - ## General Future Changes
 	- DONE Try to find a way to show docs with functions inside nvim.
@@ -84,7 +92,11 @@
 	- `CTRL+W h/j/k/l` :: Move in split windows
 	- `g*` :: Find keyword
 	- `[ or ]<SPACE>` :: Adds a line above or below the current line
-	-
+	- Subsitution,
+		- `:.,+4s/foo/bar/g` :: Substitute foo and current line and next 4 lines.
+		- `:s/\<foo\>/bar/` :: Substitute words with the pattern foo.
+		- `:.,$s/foo/bar/` :: Substitute foo from current line until end of line.
+		- `:3,10s/foo/bar/g` :: Substitute foo from line 3 to line 10.
 	- [Vim Cheat Sheet](https://vim.rtorr.com/)
 	-
 - ## Remaps
@@ -118,6 +130,7 @@
 	- To check startup time,
 		- Do `nvim FILE --startuptime ./log.txt`
 		- Use vim-startuptime and do inside vim `:StartupTime --input-file log.txt`
+	- With fugitive use `:Gdiffsplit` to view a nice diff.
 	-
 - ## Colorschemes
 	- Open vim and do `:so $VIMRUNTIME/syntax/hitest.vim`.

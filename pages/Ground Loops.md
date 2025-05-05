@@ -7,5 +7,6 @@
 - Same effect is true for having an analogue ground plane and a digital ground plane.
 - In PCBs, can be fixed with stitching and isn't usually a big issue.
 - Ground loops can also become an issue where a device would have multiple grounds for redundancy.
+- Have the Grounds connect together to a common point instead of having one flow through the other.
 - [Source](https://en.wikipedia.org/wiki/Ground_loop_(electricity))
 - Not to be confused with [[Current Loops]]
