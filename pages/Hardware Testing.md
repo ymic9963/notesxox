@@ -1,3 +1,14 @@
-### Bed Of Nails
-	- https://www.reddit.com/r/embedded/comments/189ay35/what_exactly_do_you_test_with_a_bed_of_nails_test/
-	-
+- Notes related to testing hardware.
+- ## General
+	- Check if all necessary components are soldered.
+	- Check first if polarised components are correctly soldered.
+	- Check diode orientations.
+	- Slowly ramp up voltage at a logical current limit to see if components power on correctly.
+		- Important with regulators.
+	- Test current draws after all voltages are correct.
+- ## PCB Design
+	- Make sure to add test points to probe if necessary.
+	- Add 0R resistors so that components can be replaced or reconfigured.
+	- Add headers near regulator/power outputs to test current draws.
+	- ### Bed Of Nails
+		- [Reddit](https://www.reddit.com/r/embedded/comments/189ay35/what_exactly_do_you_test_with_a_bed_of_nails_test/)
