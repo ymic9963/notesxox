@@ -1,7 +1,7 @@
 - Simple wave.WAV file generator.
 - Tool to generate different wave types in .wav files with no dependencies.
 - Maybe should have used the Microsoft headers?
-- TODO Add a `--notes` option to input things like C4 or C5 etc
+- DONE Add a `--notes` option to input things like C4 or C5 etc
 - [Repo](https://github.com/ymich9963/swavgen)
 - wValidBitsPerSample does nothing!
 - Gave up on more formats, here's some links for the IMA ADPCM,
@@ -17,36 +17,48 @@
 	- Creating the WAVE file chunks by following the first resource.
 	- Simplified the chunk size by using typedefs to signify one, two, four, or eight bytes.
 	- Reducing the output size of the format chunk when writing to file to minimise padding issues.
-- ### Channel Mappings
-	- Done by ORing the different hex values found [here](https://learn.microsoft.com/en-us/previous-versions/windows/hardware/design/dn653308(v=vs.85)?redirectedfrom=MSDN).
-	- Different channel amounts mean different mappings so must figure that out.
-		- 2 channels and value of 513 (0x200 | 0x1) maps both channels to the left.
-		- 4 channels and value of 51 (0x1 | 0x2 | 0x10 | 0x20) gives FL FR BL BR.
-		- 1 channel and FR or FL pans it left or right.
-	- |Location|Hex Code|Decimal Code|
-	  |--|--|--|
-	  |SPEAKER_FRONT_LEFT|0x1|1|
-	  |SPEAKER_FRONT_RIGHT|0x2|2|
-	  |SPEAKER_FRONT_CENTER|0x4|4|
-	  |SPEAKER_LOW_FREQUENCY|0x8|8|
-	  |SPEAKER_BACK_LEFT|0x10|16|
-	  |SPEAKER_BACK_RIGHT|0x20|32|
-	  |SPEAKER_FRONT_LEFT_OF_CENTER|0x40|64|
-	  |SPEAKER_FRONT_RIGHT_OF_CENTER|0x80|128|
-	  |SPEAKER_BACK_CENTER|0x100|256|
-	  |SPEAKER_SIDE_LEFT|0x200|512|
-	  |SPEAKER_SIDE_RIGHT|0x400|1024|
-	  |SPEAKER_TOP_CENTER|0x800|2048|
-	  |SPEAKER_TOP_FRONT_LEFT|0x1000|4096|
-	  |SPEAKER_TOP_FRONT_CENTER|0x2000|8192|
-	  |SPEAKER_TOP_FRONT_RIGHT|0x4000|16384|
-	  |SPEAKER_TOP_BACK_LEFT|0x8000|32768|
-	  |SPEAKER_TOP_BACK_CENTER|0x10000|65536|
-	  |SPEAKER_TOP_BACK_RIGHT|0x20000|131072|
-	  |SPEAKER_RESERVED|0x80000000|2147483648|
-	- Only combinations of up to 1024 work with headphones. Unsure if they work with other systems.
-		- Therefore a max channel mask of 2047 with 11 channels can be achieved.
-		- Channel mask also does not affect the number of channels, but if using a channel mask of 2048 and over, the channels covered by the 2048+ channel masks will not be played (even though the data is there).
+	- #### Channel Mappings
+		- Done by ORing the different hex values found [here](https://learn.microsoft.com/en-us/previous-versions/windows/hardware/design/dn653308(v=vs.85)?redirectedfrom=MSDN).
+		- Different channel amounts mean different mappings so must figure that out.
+			- 2 channels and value of 513 (0x200 | 0x1) maps both channels to the left.
+			- 4 channels and value of 51 (0x1 | 0x2 | 0x10 | 0x20) gives FL FR BL BR.
+			- 1 channel and FR or FL pans it left or right.
+		- |Location|Hex Code|Decimal Code|
+		  |--|--|--|
+		  |SPEAKER_FRONT_LEFT|0x1|1|
+		  |SPEAKER_FRONT_RIGHT|0x2|2|
+		  |SPEAKER_FRONT_CENTER|0x4|4|
+		  |SPEAKER_LOW_FREQUENCY|0x8|8|
+		  |SPEAKER_BACK_LEFT|0x10|16|
+		  |SPEAKER_BACK_RIGHT|0x20|32|
+		  |SPEAKER_FRONT_LEFT_OF_CENTER|0x40|64|
+		  |SPEAKER_FRONT_RIGHT_OF_CENTER|0x80|128|
+		  |SPEAKER_BACK_CENTER|0x100|256|
+		  |SPEAKER_SIDE_LEFT|0x200|512|
+		  |SPEAKER_SIDE_RIGHT|0x400|1024|
+		  |SPEAKER_TOP_CENTER|0x800|2048|
+		  |SPEAKER_TOP_FRONT_LEFT|0x1000|4096|
+		  |SPEAKER_TOP_FRONT_CENTER|0x2000|8192|
+		  |SPEAKER_TOP_FRONT_RIGHT|0x4000|16384|
+		  |SPEAKER_TOP_BACK_LEFT|0x8000|32768|
+		  |SPEAKER_TOP_BACK_CENTER|0x10000|65536|
+		  |SPEAKER_TOP_BACK_RIGHT|0x20000|131072|
+		  |SPEAKER_RESERVED|0x80000000|2147483648|
+		- Only combinations of up to 1024 work with headphones. Unsure if they work with other systems.
+			- Therefore a max channel mask of 2047 with 11 channels can be achieved.
+			- Channel mask also does not affect the number of channels, but if using a channel mask of 2048 and over, the channels covered by the 2048+ channel masks will not be played (even though the data is there).
+- ## Phase Shifting
+	- Can set the start and end of the generated wave depending on the phase shift.
+		- Depending on how many samples are in a full period, delay the generated wave by a specific amount of samples.
+			- This may work to find how many samples are in a $$2\pi$$ period,
+			- Using sine in the sampling domain, $$\sin{\omega t} = \sin{2\pi f t} = \sin{2 \pi f n / f_{s}}$$.
+			- Equate to $$2\pi$$, $$2 \pi f n / f_{s} = 2\pi$$,
+			- Total samples $$n$$ in a $$2\pi$$ period are, $$n = f_{s}/f$$.
+			- Use ratios then to calculate the amount of samples to shift the wave by.
+	- Would need a get_phase_shift() (or get_start_end() ?) function that happens before setting the header data.
+		- This would set the start, end, and total number of samples struct members
+		- The total number of samples would be end - start.
+	- Maybe would have to use memmove() ?
 - ## Resources
 	- [WAVE File format](https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html)
 	- [WaveFileGem](https://wavefilegem.com/how_wave_files_work.html)

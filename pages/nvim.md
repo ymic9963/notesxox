@@ -27,27 +27,29 @@
 		- [My issue to clangd here](https://github.com/clangd/clangd/issues/2088#issuecomment-2218754233)
 -
 - ## Plugins to Try
-	- [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
+	- DONE [CLangd Extensions](https://github.com/p00f/clangd_extensions.nvim)
+		- Extensions don't look too useful.
 	- [VimTeX](https://github.com/lervag/vimtex)
 	- [Compile Commands Generator](https://github.com/leosmaia21/gcompilecommands.nvim)
 	- [nvim-lint](https://github.com/mfussenegger/nvim-lint)
 		- Lazy.plugin example [here](https://www.lazyvim.org/plugins/linting)
-	- [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
+	- DONE [lspkind.nvim](https://github.com/onsails/lspkind.nvim)
 	- [noice.nvim](https://github.com/folke/noice.nvim)
-	- [nvim-navic](https://github.com/SmiteshP/nvim-navic)
+	- DONE [nvim-navic](https://github.com/SmiteshP/nvim-navic)
+		- Added nvim-treesitter-context
 	- DONE vim-obsession
 	- [hover.nvim](https://github.com/lewis6991/hover.nvim)
 	- [mini.nvim](https://github.com/echasnovski/mini.nvim)
 	- [snacks.nvim](https://github.com/folke/snacks.nvim)
 	- [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
-	- [pathfinder.nvim](https://github.com/HawkinsT/pathfinder.nvim)
+	- [**pathfinder.nvim**](https://github.com/HawkinsT/pathfinder.nvim)
 	- [NeogitOrg/neogit](https://github.com/NeogitOrg/neogit)
 		- [My Neovim Git Setup](https://medium.com/unixification/my-neovim-git-setup-ba918d261cb6)
 	- [stevearc/conform.nvim](https://github.com/stevearc/conform.nvim)
 		- Code formatting
-	- [vuciv/golf](https://github.com/vuciv/golf)
+	- [**vuciv/golf**](https://github.com/vuciv/golf)
 		- Vim minigames
-	- [folke/zen-mode](https://github.com/folke/zen-mode.nvim)
+	- [**folke/zen-mode**](https://github.com/folke/zen-mode.nvim)
 		- VS Code zen mode
 	-
 - ## General Future Changes
@@ -55,21 +57,16 @@
 		- Using LSP with `K` while hovering over a function in normal mode.
 	- DONE Figure out undotree
 		- Needed to have a `diff.exe`
-	- Ship a tree sitter cli like I do with diff
+	- DONE Ship a tree sitter cli like I do with diff
 	- Have a pwsh script for setting up which would include putting the path variable for the bin path
-	- Have some default LSPs,
-		- cmake-language-server
-		- clangd
-		- lua-language-server
-		- arduino-language-server
-			- maybe not for this one because of [this](https://github.com/williamboman/nvim-lsp-installer/tree/main/lua/nvim-lsp-installer/servers/arduino_language_server)
-		- markdown-oxide
-		- powershell-editor services
-		- cmakelang
-		- vim-language-server
+	- DONE Have some default LSPs, with Mason Installer Tools
 	- NVim also needs a compiler to run some parsers, ship that as well?
-	- [cmp menu appearance](https://github.com/hrsh7th/nvim-cmp/wiki/Menu-Appearance)
+	- DONE [cmp menu appearance](https://github.com/hrsh7th/nvim-cmp/wiki/Menu-Appearance)
+		- Use `link` with colorscheme like shown here.
+		- DONE Change selection colour or icon colours.
 	- [Use 0.11 features](https://gpanders.com/blog/whats-new-in-neovim-0-11/)
+		- DONE vim.lsp.config() and Mason enables the LSPs
+		- Check for auto completion
 		- [Reddit post](https://www.redditmedia.com/r/neovim/comments/1jkd3al/neovim_011_is_here/)
 	- Use a DAP/debugger.
 -

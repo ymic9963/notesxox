@@ -9,4 +9,6 @@
 	- For battery charging applications, poor ripple voltage management can reduce the lifetime of the battery.
 	- It can even cause the battery to become unexpectedly warm due to the internal resistance of the battery and I3R losses.
 -
+- [(PDF) Thermal Design θJA and ΨJT](..\assets\theta_ja_and_psi_jt_an-e.pdf)
+- [(PDF) THERMAL MANAGEMENT 101 - Wurth Electronics](..\assets\Thermal_Management.pdf)
 - [Source](https://www.componentsbureau.com/latest-news/industrial/what-is-voltage-ripple-and-why-is-it-important)

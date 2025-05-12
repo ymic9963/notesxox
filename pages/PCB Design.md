@@ -32,7 +32,7 @@
 	- Add voltages to component names where required (e.g. capacitors).
 	- Have specific part names with suffixes for chips.
 	- Don't put GND and V_{s} on pins that can be reversed, e.g. first and last!
-	- Add  design name, revision, page name, page number, engineer name, and date.
+	- Add design name, revision, page name, page number, engineer name, and date.
 	- Create a name for the design e.g. Electronics Board (COMPANY-BOARD-XXX), to use it when naming the project, and add it to the schematic.
 	- Group and name the specific components or modules on the schematic.
 	- Add the simulation file path to the schematic.
@@ -45,17 +45,14 @@
 	- Be careful with [[Ground Loops]]
 	- Try to understand the path the current would take in every scenario.
 		- See [[Current Loops]].
-	- Place decoupling and bulk capacitors as close to the chip as possible.
-		- Also, route capacitors to V_{cc} directly and not through another pin.
+	- Place [[Decoupling Capacitors]] and [[Bulk Capacitors]] as close to the chip as possible.
+		- Also, route capacitors to pin directly and not through another pin.
 	- Try to have inputs and outputs on either side.
-	- Add vias and the correct track width based on the calculations.
-	- Make sure the pour isn't bottlenecked anywhere and add stitching if necessary.
+	- Make sure track width and via amount is correct.
 	- Make sure silkscreen is visible.
 	- Test pads should be inline with signals as best practice.
-		- If not it means you have an antena.
-	- Low frequency signals are ok with vias.
+		- If not it means you have an antenna.
 	- Route power first!
-	- Can try to use different types of routing.
 	- Make sure high speed signals have a ground plane below them for the return path and do not overlap other signals.
 	- Keep analogue and digital traces separate to reduce noise affecting the digital signals.
 	- Place vias in a grid to avoid hotspots.
