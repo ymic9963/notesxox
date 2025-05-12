@@ -2,10 +2,14 @@
 - ## General
 	- Check if all necessary components are soldered.
 	- Check first if polarised components are correctly soldered.
+	- Check resistances,
+		- This can be between different nets to ensure no shorts,
+		- or to check if resistance values are correct.
 	- Check diode orientations.
 	- Slowly ramp up voltage at a logical current limit to see if components power on correctly.
 		- Important with regulators.
 	- Test current draws after all voltages are correct.
+	- Important to note the current draw when nothing is running/connected so that when the next board is being switched on you know what to expect.
 - ## PCB Design
 	- Make sure to add test points to probe if necessary.
 	- Add 0R resistors so that components can be replaced or reconfigured.
