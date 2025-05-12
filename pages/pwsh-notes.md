@@ -11,6 +11,9 @@
 	- Create a profile by executing the code [here](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles?view=powershell-7.5#how-to-create-a-profile)
 	- https://learn.microsoft.com/en-us/windows/terminal/tutorials/shell-integration
 -
+- ## General
+	- `$env:USERPROFILE` :: Gets the user directory.
+-
 -
 - ## Commands
 	- Write-Output

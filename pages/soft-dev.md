@@ -37,7 +37,9 @@
 		- Best way to use it would be dohb --hex 3A --dec
 			- Check if each option has a value next to it.
 			- Use left to right reading of the options.
-	- Netlist matrix?
+	- file2audio
+		- Like [file2video](https://github.com/karaketir16/file2video)
+	- KiCAD Netlist matrix?
 	- Logseq plugin that downloads webpages and saves them to PDF or just downloads them.
 		- Remove everything in its data folder except the CSS files.
 		- Use [wkhtmltopdf](https://wkhtmltopdf.org/) to convert from html to pdf?
