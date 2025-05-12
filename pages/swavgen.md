@@ -58,6 +58,7 @@
 	- Would need a get_phase_shift() (or get_start_end() ?) function that happens before setting the header data.
 		- This would set the start, end, and total number of samples struct members
 		- The total number of samples would be end - start.
+	- Maybe would have to use memmove() ?
 - ## Resources
 	- [WAVE File format](https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html)
 	- [WaveFileGem](https://wavefilegem.com/how_wave_files_work.html)
