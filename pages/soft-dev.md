@@ -1,5 +1,12 @@
 # Software Development
 	- Page for indexing and describing anything soft-dev related.
+	- {{renderer :kanbandnd_6821eb6a-f1a7-4c14-a1d6-4468fbfc428a}}
+	  collapsed:: true
+		- TODO
+			- Add phase shift in swavgen
+			- adx testing
+		- DOING
+			- mix2mono testing
 -
 - ## Notes Index
 	- [[DSP]]
@@ -52,8 +59,7 @@
 		- Parallel resistor values
 		- Voltage divisor and parallel equivalent
 		- Ratios
-		-
-	- Audio tools,
+	- ### Audio tools,
 		- mix2mono
 		- Audio player? splay, sound play, spr,
 			- Play files given to it
@@ -73,6 +79,7 @@
 			- Implement FFT as well.
 		- adx, Audio Data Extractor,
 			- Extract data from audio files
+			- Read data as float first and then convert accordingly to other data types
 		- fdca, From Data, Create Audio
 			- Create audio files from data
 		- Waveform image tool, wage?
@@ -100,6 +107,9 @@
 - ## Code Formatting
 	- [Uncrustify](https://github.com/uncrustify/uncrustify) for C/C++.
 	- [black](https://github.com/psf/black) for Python.
+	- [clang-format](https://clang.llvm.org/docs/ClangFormat.html) for C/C++
+		- [Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)
+		- This looks better than uncrustify
 	-
 - ## Linters
 	- [clang-tidy](https://clang.llvm.org/extra/clang-tidy/), for C/C++.
