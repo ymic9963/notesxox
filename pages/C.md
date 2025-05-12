@@ -139,3 +139,9 @@
 	- Use `printf("here")` for a basic look at which line gets executed.
 	- For big loops, can declare a testing variable called `char test` and use `scanf("%c",test)` to pause between each loop iteration and press `Enter` to continue the loop.
 	- Can use `__LINE__` or `__FILE__` for debugging.
+-
+- ## `printf()` Format Specifiers
+	- [Link](https://en.wikipedia.org/wiki/Printf#Format_specifier)
+	- Notable,
+		- `%e` for scientific notation.
+		- `%.*` for dynamic precision.

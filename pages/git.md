@@ -20,7 +20,7 @@
 	- Going again to the `Projects` tab, you should find your new repo somewhere there. Clicking on the repo will open it and will place you in the `main` branch. To use your repo, it must be cloned locally to your PC, this is done by clicking the blue `Code` button, and copying the `Clone with SSH` box contents. Go to the location you want to store your repo and execute the command `git clone <copied SSH link>` where `<copied SSH link>` is replaced by what you just copied. This makes cloning and later pushing to the repo a lot easier since no logging in is required.
 	- Documentation link for [git clone](https://git-scm.com/docs/git-clone/en).
 -
-- # Pushing changes to the remote repo
+- ## Pushing changes to the remote repo
 	- Once local changes have been made, some commands need to be executed in order for them to be stored in the remote repo.
 	- The first command is `git add .` which adds all locally modified files and directories in the repo, to the repo index. The index holds the current state of repo branch, therefore the new changes need to be added to it so that it the index can be ready for the next command. The `.` can be replaced with any path if you require to add singular files or folders.
 	- The next command is `git commit -m "MESSAGE"`, where this records the current state of the index along with a mandatory message for the commit. Replace `MESSAGE` with your messaging relating to the commit.  If no `-m "MESSAGE"` is used then it will force a message by entering the default text editor which is Vim. Best to avoid Vim so make sure to use `-m "MESSAGE"` . If you made a mistake and would like to change the message you can do `git commit --amend -m "NEW MESSAGE"` .
@@ -103,3 +103,8 @@
 -
 - ## Finding the config settings (username, email, etc.)
 	- Do `git config --list`.
+-
+- ## Moving a tag to the newest commit
+	- Make sure you are in the branch with the newest commit and do `git tag -f <tag name>`.
+	- Push the new commit if not already pushed.
+	- Then force push the new tag with `git push origin -f <tag name>`.

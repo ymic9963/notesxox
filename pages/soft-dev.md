@@ -66,6 +66,7 @@
 			- [What is AM](https://electricalworkbook.com/amplitude-modulation/)
 			- [Geeksforgeeks](https://www.geeksforgeeks.org/amplitude-modulation-definition-types-expression/)
 		- Filter tool
+		- Find max peak of file in dB
 		- DFT tool ([[dftt]])
 			- Output fourier coeffs for a given file.
 			- Implement FFT as well.
@@ -73,6 +74,8 @@
 			- Extract data from audio files
 		- fdca, From Data, Create Audio
 			- Create audio files from data
+			- Treat the data as numeric input, e.g. float, double, int16, uint16 etc. with a separator
+			- Treat the data as bytes (uint8) so that you can create audio from pictures or videos
 		- Waveform image tool, wage?
 			- [Competition](https://github.com/bbc/audiowaveform)
 			- Create waveform images from a sound file.

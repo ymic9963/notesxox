@@ -1,7 +1,6 @@
-# nvim
-	- My config repo [here](https://github.com/ymich9963/nvim-config).
-	- [neovimcraft](https://neovimcraft.com/)
-	-
+- My config repo [here](https://github.com/ymich9963/nvim-config).
+- [neovimcraft](https://neovimcraft.com/)
+-
 - ## Resources
 	- [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
 	- [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)
@@ -81,13 +80,23 @@
 	- Use `:TOhtml` to convert current buffer to html.
 -
 - ## Key Combos
-	- `f(` :: find first bracket
+	- `0` :: start of line
+	- `^` :: jump to first non blank character of line
+	- `$` :: jump to end of line
+	- `.` :: repeat last command
+	- `ciw` :: change entire word
+	- `C` :: change till end of line
+	- `ce` :: change to the end of word
+	- `zz` :: centre cursor on screen
+	- `M` :: move to middle of the screen
+	- `fx` :: find first x
 	- `vi(` :: select inside bracket
 	- `di(` :: delete inside bracket
-	- `ci(` :: delete and write inside bracket
+	- `ci(` :: change inside bracket
 	- `va(` :: select block in bracket
 	- `_` :: go to first character
 	- `gt/T` :: next/previous tab
+	- `CTRL+v` :: start visual block mode
 	- `NUM gt` :: Go to tab NUM
 	- `CTRL+W h/j/k/l` :: Move in split windows
 	- `g*` :: Find keyword
@@ -119,6 +128,7 @@
 	- `<leader> H` :: Alpha home
 	- `<leader> o` :: Oil directory
 	- `~` :: Set Oil to current directory
+	- `g\` :: Get trash from current buffer
 -
 - ## Other helpful commands
 	- `:LspInfo`: Check current LSP Server.
