@@ -18,6 +18,7 @@
 - ## Collaborative Projects
 	- Splitting up a main project into sub-projects allows multiple people to work in the same main project schematic or layout.
 	- Hierarchical schematics already allow a degree of collaboration on the schematic view since the engineers essentially work on different files.
+	- This can be accomplished with a version control system such as git.
 	- Creating sub-projects allow multiple engineers to work on the actual layout of the linked hierarchical schematics independently.
 		- To do this, create the layout in the sub-project as you would normally.
 		- Once finished, copy-paste the entire layout to the main board.

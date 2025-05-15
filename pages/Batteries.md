@@ -13,6 +13,7 @@
 	- There is a correlation between the DoD and the cycle life where the the higher the DoD percentage, the less the cycles.
 - Popular connectors is the XT60 or XT30 by AMASS for multiple cell batteries.
 - The role of a Battery Monitoring (or Management) System [[BMS]] is to protect the battery.
+- **Voltage sag** is an effect of the battery chemistry where the voltage drops temporarily during high demand.
 - [What is Depth of Discharge and why is it so important?](https://federalbatteries.com.au/news/what-depth-discharge-and-why-it-so-important)
 - [What Is A Battery C Rating](https://www.power-sonic.com/blog/what-is-a-battery-c-rating/)
 - [(PDF) A Guide to Understanding Battery Specifications](..\assets\summary_battery_specifications.pdf)
