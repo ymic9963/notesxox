@@ -101,8 +101,12 @@
 	- Using `git remote prune <remote>` removes all the refs that don't point to anything anymore. After a local branch has been deleted locally and remotely, it may still appear when listing branches using `git branch -a`. To remove all such stale references from this list run `git remote prune origin.`
 	- Docs: [git-gc](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem), [git-prune](https://git-scm.com/docs/git-prune), [git-remote prune](https://git-scm.com/docs/git-remote#Documentation/git-remote.txt-empruneem).
 -
-- ## Finding the config settings (username, email, etc.)
+- ## Config settings (username, email, etc.)
 	- Do `git config --list`.
+	- To edit directly, can do
+		- Edit system configuration run: `git config --system --edit`.
+		- Edit global configuration run: `git config --global --edit`.
+		- Edit local configuration run: `git config --edit`.
 -
 - ## Moving a tag to the newest commit
 	- Make sure you are in the branch with the newest commit and do `git tag -f <tag name>`.
