@@ -4,7 +4,7 @@
 - Uses semiconductor switching to provide the required voltage.
 - Consists of a power switching stage and a control circuit.
 - Can provide be a **Buck** (step-down), **Boost** (step-up), or **Buck-Boost** (inverted, > or <V_{out}).
-	- Unlike [[Linear Regulators]] which are only step down.
+	- Unlike [[Linear Dropout Regulators]] which are only step down.
 - Can run on **Current Continuous** ($I$ never 0) or **Discontinuous Mode** (equations below change in this mode).
 - Can be **Synchronous**, with a MOSFET instead of a diode.
 - A MOSFET is sometimes used in the place of the diode due to the reduced voltage drop and lower internal resistance

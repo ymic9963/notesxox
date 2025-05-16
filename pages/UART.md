@@ -1,0 +1,2 @@
+- Universal Asynchronous Receiver/Transmitter
+- RX goes to TX and vice versa.

@@ -6,5 +6,6 @@
 - ### [[TVS Diodes]]
 - ### [[Schottky Diodes]]
 - ### [[Ideal Diodes]]
+- ### [[LEDs]]
 - ## Specific Uses
 	- [[Flyback Diode]]

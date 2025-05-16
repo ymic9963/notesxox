@@ -1,0 +1,2 @@
+- Battery Monitoring ICs.
+- BQ76952

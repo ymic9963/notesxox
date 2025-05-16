@@ -25,19 +25,32 @@
 	- Optional Inputs:
 		- Applied Current: 1 A, depends
 		- Plating Resistivity: 1.9E-6, plated copper resisticity
-- ## Schematic Notes
+- ## Schematic Design Notes
+	- A schematic must be as clear as possible to the other person reading it.
+	- Text placement is important.
+	- Power connections go up to +ve voltages and down to -ve voltages or ground.
+	- Making neat schematics allows you (and the reader) to more clearly see common circuit designs.
+	- Group together functions when designing with an IC.
+	- Labels and symbol names should be uppercase so that they can stand out.
+	- Have decoupling close to the IC and not in a corner; this is to symbolise that they should be routed close.
 	- Make sure symbols and footprints are correct.
+	- For comms like UART, specify the direction of the signal in the label name, e.g. *ATMEGA_TX_CH340_RX*, *ATMEGA_RX_CH340_TX*.
+	- Think of how it will be read.
+	- Can have different reference designators for different pages of the schematic, e.g. R10x for page 1, R20x for page 2, etc.
 	- Use generic footprints.
 		- Best to use a bigger one that a small one
-	- Add voltages to component names where required (e.g. capacitors).
-	- Have specific part names with suffixes for chips.
-	- Don't put GND and V_{s} on pins that can be reversed, e.g. first and last!
-	- Add design name, revision, page name, page number, engineer name, and date.
-	- Create a name for the design e.g. Electronics Board (COMPANY-BOARD-XXX), to use it when naming the project, and add it to the schematic.
-	- Group and name the specific components or modules on the schematic.
-	- Add the simulation file path to the schematic.
-	- Use global labels.
-	- Don't use units i.e. 1 uF, use 1u.
+	- Show the specific component's rating on the schematic,
+		- This could be,
+			- the lowest required voltage rating to a capacitor.
+			- resistor tolerance.
+			- crystal frequency.
+			- etc.
+	- Don't put Ground and Voltage on pins that can be reversed, e.g. first and last!
+	- Add schematic information like designer name, date, etc.
+	- Group either functions or modules in different pages of a schematic.
+	- Don't use SI units and use only the prefix with no spaces, e.g. 1 uF -> 1u,
+		- Also replace the decimal point with the prefix for readability, e.g. 4.7k -> 4k7.
+	- [Rules and guidelines for drawing good schematics](https://electronics.stackexchange.com/questions/28251/rules-and-guidelines-for-drawing-good-schematics)
 - ## PCB Layout
 	- [[Stitching Vias]]
 	- Right angled PCB traces not really a problem anymore but I guess avoid them anyway. See sources.

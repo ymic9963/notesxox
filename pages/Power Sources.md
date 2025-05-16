@@ -1,8 +1,7 @@
 - Index to list different notes on power sources,
 -
-- ### [[Linear Regulators]]
-- ### [[DCDC Regulator]]
-- ### [[Linear Regulators]]
+- ### [[Linear Dropout Regulators]]
+- ### [[DCDC Regulators]]
 - ### [[Supercapacitors]]
 - ### [[Batteries]]
 -

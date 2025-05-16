@@ -1,0 +1,28 @@
+- aka **LDO**.
+- Always step-down converters.
+- Used to regulate voltage.
+- Usually use [[BJTs]] internally.
+	- There is a variety called Transistor Series Voltage Regulator but I'm unsure how it works.
+- [[Zener Diodes]] can be used to create a shunt voltage regulator, where they are in parallel with the load.
+	- Common to use the [TL431](https://en.wikipedia.org/wiki/TL431) which replaces the Zener diode in a discrete scenario.
+	- Can also be used in [Undervoltage and Overvoltage Detection](https://www.ti.com/lit/an/slva987a/slva987a.pdf)
+	- Using Zener diodes like this is limited to around 100 mA.
+-
+- ## Variants
+	- Non adjustable,
+		- e.g. 78xx/79xx
+	- Adjustable,
+		- e.g. LM317/337
+-
+- ### Example Equations for Adjustable LDOs
+	- Use $$V_{out} = V_{dropout} + (1 + \frac{R_{2}}{R_{1}})$$ to find $$R_{1}$$ and $$R_{2}$$ where $$V_{dropout}$$ is specified in the datasheet, usually $$1.25 V$$.
+		- For example, to achieve a 5V -> 3V3 output for an oldschool [LM117](https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM117K?qs=cLF1bATpWG14jT22l26iXw%3D%3D), $$R_{1} = 240 \Omega $$ and $$R_{2} = 390 \Omega$$.
+-
+- ## Parts
+	- [LM1117](https://www.ti.com/lit/ds/symlink/lm1117.pdf)
+		- Can get it in fixed values e.g. for 5V to 3V3.
+	- [LM340 and LM78xx](https://www.ti.com/lit/ds/symlink/lm7800.pdf).
+	- [TLV761](https://www.ti.com/lit/ds/symlink/tlv761.pdf)
+		- Modern alternative to the 1117 technology.
+	- [TL431](https://www.ti.com/lit/ds/symlink/tl431.pdf)
+		- Zener diode

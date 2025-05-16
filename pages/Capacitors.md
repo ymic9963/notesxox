@@ -1,18 +1,19 @@
 - Charge, $$Q = C \times V$$.
-	- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
-		- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
-	- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
-	- Capacitor charging formula, $$V_{c} = V_{s} ( 1 - e^{-t/RC})$$.
-		- In terms of time, $$t = -RC \ln{1 + \frac{V_{c}}{V_{s}}}$$.
-	- Capacitor discharge formula, $$V_{c} = V_{s} e^{-t/RC}$$.
-		- Can be rearranged to $$I = \frac{V_{s}}{R}e^{-t/RC}$$.
-		- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{c}}}$$.
-	- Reactance, $$X_{C} = \frac{1}{2\pi f C}$$.
-	- Capacitors have a current ripple rating for how fast the current can leave and enter.
-	- The $$\tan(\delta)$$ rating is used to calculate the ESR of a capacitor, because it's dependent on frequency.
-	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage.
-		- [Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)
-	- [Schoolphysics](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html)
+- Capacitance, $$C = \varepsilon \frac{A}{d} $$, with $$\varepsilon_{0} = 8.854 \times 10^{-12}$$ and $$ \varepsilon = \varepsilon_{0} \times \varepsilon_{r}$$.
+	- Multi-layer Capacitors,  $$C = \frac{\varepsilon_{0} \varepsilon_{r} (n - 1) A}{d} $$
+- Current in a capacitor, $$i = C \frac{dV}{dt}$$.
+- Capacitor charging formula, $$V_{c} = V_{s} ( 1 - e^{-t/RC})$$.
+	- In terms of time, $$t = -RC \ln{1 + \frac{V_{c}}{V_{s}}}$$.
+- Capacitor discharge formula, $$V_{c} = V_{s} e^{-t/RC}$$.
+	- Can be rearranged to $$I = \frac{V_{s}}{R}e^{-t/RC}$$.
+	- In terms of time, $$t = RC \ln{\frac{V_{s}}{V_{c}}}$$.
+- Reactance, $$X_{C} = \frac{1}{2\pi f C}$$.
+- Capacitors have a current ripple rating for how fast the current can leave and enter.
+- The $$\tan(\delta)$$ rating is used to calculate the ESR of a capacitor, because it's dependent on frequency.
+- Selection,
+	- Generally when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage. [Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)
+	- A good rule of thumb is to select the biggest value in the smallest size.
+- [Schoolphysics](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html)
 -
 - ### [[Ideal Capacitor]]
 	- A more complex capacitor model.

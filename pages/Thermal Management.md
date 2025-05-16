@@ -3,7 +3,7 @@
 	- This means the voltage fluctuates between 13.95V to 12.05V, often at the supply frequency (50Hz/60Hz) or a multiple of it.
 - A voltage ripple will also have a corresponding current ripple.
 	- These losses are in the form of heat and are essentially wasted power.
-- Modern day [[DCDC Regulator]] can achieve very low [[Voltage Ripple]] values, using innovative topologies, control schemes or filtering options.
+- Modern day [[DCDC Regulators]] can achieve very low [[Voltage Ripple]] values, using innovative topologies, control schemes or filtering options.
 -
 - ## Issues
 	- For battery charging applications, poor ripple voltage management can reduce the lifetime of the battery.

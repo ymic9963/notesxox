@@ -1,0 +1,3 @@
+- Some ICs exist that can make USB to any available comms bus.
+- [FT4232H](https://ftdichip.com/wp-content/uploads/2024/09/DS_FT4232H.pdf)
+	- Used it before for 2-channel UART to USB conversion.

@@ -1,4 +1,4 @@
-- For [[DCDC Regulator]].
+- For [[DCDC Regulators]].
 - Equations below are for current continuous mode (never $$I = 0$$).
 - May also need a [[Compensation Network]].
 - [(XLSX) Switching Regulator Helper Spreadsheet](..\assets\switching-reg-calc.xlsx)

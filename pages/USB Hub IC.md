@@ -1,0 +1,4 @@
+- Chips that allow breaking out a USB port to multiple USB ports.
+- [TUSB2046](https://www.ti.com/lit/ds/symlink/tusb2046b.pdf)
+	- Can use with it the [TPS2044](https://www.ti.com/lit/ds/symlink/tps2044.pdf) for power distribution.
+	- Other modes for powering are also listed.
