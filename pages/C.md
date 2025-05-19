@@ -142,6 +142,8 @@
 -
 - ## `printf()` Format Specifiers
 	- [Link](https://en.wikipedia.org/wiki/Printf#Format_specifier)
+	- Format is `%[flag][minimumFieldWidth][.precision]conversionSpecifier`
+		- See [this SO answer](https://stackoverflow.com/questions/29919113/e-notation-in-c).
 	- Notable,
 		- `%e` for scientific notation.
 		- `%.*` for dynamic precision.

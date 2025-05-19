@@ -1,3 +1,33 @@
+- **Add**,
+	- **Phase Shifting**
+		- Can set the start and end of the generated wave depending on the phase shift.
+			- Depending on how many samples are in a full period, delay the generated wave by a specific amount of samples.
+				- This may work to find how many samples are in a $$2\pi$$ period,
+				- Using sine in the sampling domain, $$\sin{\omega t} = \sin{2\pi f t} = \sin{2 \pi f n / f_{s}}$$.
+				- Equate to $$2\pi$$, $$2 \pi f n / f_{s} = 2\pi$$,
+				- Total samples $$n$$ in a $$2\pi$$ period are, $$n = f_{s}/f$$.
+				- Use ratios then to calculate the amount of samples to shift the wave by.
+		- Would need a get_phase_shift() (or get_start_end() ?) function that happens before setting the header data.
+			- This would set the start, end, and total number of samples struct members
+			- The total number of samples would be end - start.
+		- Maybe would have to use memmove() ?
+	- Optional PEAK chunk when generating float encoding data
+		- [See here](https://code.google.com/archive/p/awesome-wav/wikis/WAVFormat.wiki)
+		- [And here](https://web.archive.org/web/20081201144551/http://music.calarts.edu/~tre/PeakChunk.html)
+- **Issues and Bugs**,
+	- Check if 24bit implementation for signed and unsigned works. It seems like they might be the same because the signed bit is the MSB of the int32_t but I'm using the first 3 bytes.
+	- Line 1292, add a reminder that only unsigned 8-bit is supported by the wave format.
+	- Could adapt the program so that you can pass a function pointer to convert the value
+		- Unsure how this would work since the conversion functions also have a different data type.
+		- They would probably have to be re-written to accept void pointers and convert them internally.
+		- This would reduce the code by a lot actually since you would need one encode_xxx function for all encodings.
+		- Pointer arithmetic would be needed which should be encoded_samples + (size_of_data_type * n) or something similar.
+		- Actually, how would it differentiate between signed and unsigned if done this way???
+			- I guess you don't care because bits are bits? Yeah I guess you don't care because it's about the encoder and decoder and how they read the data.
+			- The value zero in decimal for signed PCM would be zero, but for unsigned it would be half the max value.
+			- Use adx to extract the data and see!!!!!!!!!!!!!!!
+			- Making the encode functions type agnostic won't work because pointer arithmetic would have to be done  and the compiler needs to know the type.
+-
 - Simple wave.WAV file generator.
 - Tool to generate different wave types in .wav files with no dependencies.
 - Maybe should have used the Microsoft headers?
@@ -47,31 +77,6 @@
 		- Only combinations of up to 1024 work with headphones. Unsure if they work with other systems.
 			- Therefore a max channel mask of 2047 with 11 channels can be achieved.
 			- Channel mask also does not affect the number of channels, but if using a channel mask of 2048 and over, the channels covered by the 2048+ channel masks will not be played (even though the data is there).
-- ## Phase Shifting
-	- Can set the start and end of the generated wave depending on the phase shift.
-		- Depending on how many samples are in a full period, delay the generated wave by a specific amount of samples.
-			- This may work to find how many samples are in a $$2\pi$$ period,
-			- Using sine in the sampling domain, $$\sin{\omega t} = \sin{2\pi f t} = \sin{2 \pi f n / f_{s}}$$.
-			- Equate to $$2\pi$$, $$2 \pi f n / f_{s} = 2\pi$$,
-			- Total samples $$n$$ in a $$2\pi$$ period are, $$n = f_{s}/f$$.
-			- Use ratios then to calculate the amount of samples to shift the wave by.
-	- Would need a get_phase_shift() (or get_start_end() ?) function that happens before setting the header data.
-		- This would set the start, end, and total number of samples struct members
-		- The total number of samples would be end - start.
-	- Maybe would have to use memmove() ?
-- ## Issues
-	- Check if 24bit implementation for signed and unsigned works. It seems like they might be the same because the signed bit is the MSB of the int32_t but I'm using the first 3 bytes.
-	- Line 1292, add a reminder that only unsigned 8-bit is supported by the wave format.
-	- Could adapt the program so that you can pass a function pointer to convert the value
-		- Unsure how this would work since the conversion functions also have a different data type.
-		- They would probably have to be re-written to accept void pointers and convert them internally.
-		- This would reduce the code by a lot actually since you would need one encode_xxx function for all encodings.
-		- Pointer arithmetic would be needed which should be encoded_samples + (size_of_data_type * n) or something similar.
-		- Actually, how would it differentiate between signed and unsigned if done this way???
-			- I guess you don't care because bits are bits? Yeah I guess you don't care because it's about the encoder and decoder and how they read the data.
-			- The value zero in decimal for signed PCM would be zero, but for unsigned it would be half the max value.
-			- Use adx to extract the data and see!!!!!!!!!!!!!!!
-			- Making the encode functions type agnostic won't work because pointer arithmetic would have to be done  and the compiler needs to know the type.
 - ### How it works,
 	- Get options.
 	- Generate wave in type double.
