@@ -1,12 +1,13 @@
 # Software Development
 	- Page for indexing and describing anything soft-dev related.
 	- {{renderer :kanbandnd_6821eb6a-f1a7-4c14-a1d6-4468fbfc428a}}
-	  collapsed:: true
 		- TODO
 			- Add phase shift in swavgen
 			- Fix weird indentation in swavgen main.c
 			- adx testing
 		- DOING
+			- Add docs to mix2mono functions
+		- DONE
 			- mix2mono testing
 -
 - ## Notes Index

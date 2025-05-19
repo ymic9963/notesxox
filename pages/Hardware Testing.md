@@ -10,6 +10,8 @@
 		- Important with regulators.
 	- Test current draws after all voltages are correct.
 	- Important to note the current draw when nothing is running/connected so that when the next board is being switched on you know what to expect.
+		- After this is done, then you connect an actual load and do functional tests.
+	- Be as quantitative as possible and not qualitative when doing developmental testing.
 - ## PCB Design
 	- Make sure to add test points to probe if necessary.
 	- Add 0R resistors so that components can be replaced or reconfigured.
