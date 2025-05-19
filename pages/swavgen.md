@@ -59,6 +59,28 @@
 		- This would set the start, end, and total number of samples struct members
 		- The total number of samples would be end - start.
 	- Maybe would have to use memmove() ?
+- ## Issues
+	- Check if 24bit implementation for signed and unsigned works. It seems like they might be the same because the signed bit is the MSB of the int32_t but I'm using the first 3 bytes.
+	- Line 1292, add a reminder that only unsigned 8-bit is supported by the wave format.
+	- Could adapt the program so that you can pass a function pointer to convert the value
+		- Unsure how this would work since the conversion functions also have a different data type.
+		- They would probably have to be re-written to accept void pointers and convert them internally.
+		- This would reduce the code by a lot actually since you would need one encode_xxx function for all encodings.
+		- Pointer arithmetic would be needed which should be encoded_samples + (size_of_data_type * n) or something similar.
+		- Actually, how would it differentiate between signed and unsigned if done this way???
+			- I guess you don't care because bits are bits? Yeah I guess you don't care because it's about the encoder and decoder and how they read the data.
+			- The value zero in decimal for signed PCM would be zero, but for unsigned it would be half the max value.
+			- Use adx to extract the data and see!!!!!!!!!!!!!!!
+			- Making the encode functions type agnostic won't work because pointer arithmetic would have to be done  and the compiler needs to know the type.
+- ### How it works,
+	- Get options.
+	- Generate wave in type double.
+	- Encode the wave in the chosen encoding.
+	- The variable to store the encoded samples is void* type to make it type-agnostic.
+	- It gets casted according to the encoding function chosen to the appropriate data type.
+	- This makes it easily iterable within the function, without needing data type sizes or item count parameters.
+	- Also makes the code easier to read.
+	- Then because the data is all in the variable, it just gets bulk outputed using the already known data about the wave.
 - ## Resources
 	- [WAVE File format](https://www.mmsp.ece.mcgill.ca/Documents/AudioFormats/WAVE/WAVE.html)
 	- [WaveFileGem](https://wavefilegem.com/how_wave_files_work.html)

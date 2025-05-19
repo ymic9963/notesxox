@@ -1,12 +1,14 @@
 # Software Development
 	- Page for indexing and describing anything soft-dev related.
 	- {{renderer :kanbandnd_6821eb6a-f1a7-4c14-a1d6-4468fbfc428a}}
-	  collapsed:: true
 		- TODO
 			- Add phase shift in swavgen
-			- Fix weird indentation in swavgen main.c
-			- adx testing
+			- Check how signed and unsigned data look in a WAV file because I'm going insane.
 		- DOING
+			- more data types for adx
+			- adx testing
+		- DONE
+			- Fix weird indentation in swavgen main.c
 			- mix2mono testing
 -
 - ## Notes Index

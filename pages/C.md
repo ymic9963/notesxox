@@ -145,3 +145,26 @@
 	- Notable,
 		- `%e` for scientific notation.
 		- `%.*` for dynamic precision.
+-
+- ### Pointer Arithmetic
+	- Let's say there's an array with some numbers, which is a pointer to a memory block.
+	- You can take the address of that memory block and increment the size of the data type in the memory block.
+	- ```
+	      int a[2] = { 1, 2 };
+	      void* ptr = &a;
+	      ptr = ptr + sizeof(int);
+	  ```
+	- For arrays this would be,
+	- ```
+	  int arr[1]
+	  // is same as
+	  *(arr + 1*
+	  ```
+	- The type of pointer tells the compiler how many bytes to move by in each iteration.
+-
+- ### Type Agnostic Functions,
+	- This can be accomplished by passing the item count and data size to the function, and use void pointers or casting for the variables or data blocks.
+	- See the [qsort()](https://en.cppreference.com/w/c/algorithm/qsort) function as an example.
+		- Also this [SO question](https://stackoverflow.com/questions/72469867/how-to-make-c-functions-agnostic-to-data-type).
+	- Arithmetic CANNOT be done on `void*`, therefore there can't be type agnostic functions that use data.
+		- This is because a void pointer has an undefined size and the
