@@ -7,16 +7,17 @@
 	- Common to use the [TL431](https://en.wikipedia.org/wiki/TL431) which replaces the Zener diode in a discrete scenario.
 	- Can also be used in [Undervoltage and Overvoltage Detection](https://www.ti.com/lit/an/slva987a/slva987a.pdf)
 	- Using Zener diodes like this is limited to around 100 mA.
+- ### Equations,
+	- Power loss $$P_{L} = P_{in} - P_{out} = V_{in}(I_{Q} + I_{load}) - V_{out}I_{load}$$.
+		- If $$I_{Q}$$ is negligible, $$P_{L} = (V_{in} - V_{out}) I_{load}$$.
+		- Used to calculate temperature rise of LDO.
+	- Equation is basically the all power going into the regulator subtracted by the power coming out of the regulator and going to the load so you can find the power used up by the regulator.
 -
 - ## Variants
 	- Non adjustable,
 		- e.g. 78xx/79xx
 	- Adjustable,
 		- e.g. LM317/337
--
-- ### Example Equations for Adjustable LDOs
-	- Use $$V_{out} = V_{dropout} + (1 + \frac{R_{2}}{R_{1}})$$ to find $$R_{1}$$ and $$R_{2}$$ where $$V_{dropout}$$ is specified in the datasheet, usually $$1.25 V$$.
-		- For example, to achieve a 5V -> 3V3 output for an oldschool [LM117](https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LM117K?qs=cLF1bATpWG14jT22l26iXw%3D%3D), $$R_{1} = 240 \Omega $$ and $$R_{2} = 390 \Omega$$.
 -
 - ## Parts
 	- [LM1117](https://www.ti.com/lit/ds/symlink/lm1117.pdf)
@@ -26,3 +27,5 @@
 		- Modern alternative to the 1117 technology.
 	- [TL431](https://www.ti.com/lit/ds/symlink/tl431.pdf)
 		- Zener diode
+-
+- [(PDF) Linear and Switching Voltage Regulator Fundamental Part 1](..\assets\snva558.pdf)

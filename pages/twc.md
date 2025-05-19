@@ -1,5 +1,18 @@
-# TWC
-	- TODO Maybe make a command like `twc 35um -w 10mA -c` possible? Or even `twc 35u -w 10m -c`?
+- **Add**,
+	- Have N/A in empty units boxes.
+	- Use the scientific format specifier (%e ?) for the constants listed in the output.
+	- Have headings like -INPUTS- and -OUTPUTS- and change the current ones to -EXTERNAL LAYERS- outputs as well.
+	- Have terminal colours!
+		- Have an option `--no-colours` to not show them.
+	- Add a ternary operator to output a \\n character when outputting to stdout,
+		- `fprintf(file, file == stdout ? "\n" : "\r");`
+	- Make the appendix at the end to not show up by default and have an option like `--show-appendix`
+	- Make sure to have the disclaimer!
+- **Bugs**,
+	- Extra \\n character when executing `twc -c 0.170 -w-oz 1`
+	- Accidentally put the via calculator link instead of the PCB calculator in the IPC2221 output....... use [this one](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
+- DONE Maybe make a command like `twc 35um -w 10mA -c` possible? Or even `twc 35u -w 10m -c`?
+- **Resources**,
 	- Trace Width Calculators,
 		- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
 		- [Circuit Calculator](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)

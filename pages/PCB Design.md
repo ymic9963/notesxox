@@ -26,6 +26,13 @@
 	- Optional Inputs:
 		- Applied Current: 1 A, depends
 		- Plating Resistivity: 1.9E-6, plated copper resisticity
+	- JLCPCB Drilling Capabilities,
+		- 2-layer: 0.15 – 6.3 mm
+		- Min. Via hole size/diameter: 0.15mm / 0.25mm
+			- Via diameter should be 0.1mm(0.15mm preferred) larger than Via hole size.
+			- Preferred Min. Via hole size: 0.2mm
+			- Therefore preferred finished size is 0.2 + 0.15 = 0.35mm
+		- Can only to through holes therefore via length is PCB length.
 - ## Schematic Design Notes
 	- A schematic must be as clear as possible to the other person reading it.
 	- Text placement is important.

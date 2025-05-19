@@ -1,12 +1,27 @@
-- **Voltage ripple** refers to the AC component of the DC output.
-	- For example,  a 14V output may have a 100mV (0.1V) peak to peak ripple.
-	- This means the voltage fluctuates between 13.95V to 12.05V, often at the supply frequency (50Hz/60Hz) or a multiple of it.
-- A voltage ripple will also have a corresponding current ripple.
-	- These losses are in the form of heat and are essentially wasted power.
-- Modern day [[DCDC Regulators]] can achieve very low [[Voltage Ripple]] values, using innovative topologies, control schemes or filtering options.
+- Required to find if a component will overheat in the worst conditions.
+- Usually done for [[Linear Regulators]] or [[DCDC Regulator]] , but can be done for other ICs.
+- Depends on the Power Dissipated (P_{D}), or Power Loss (P_{L}) of a component.
+- Find the **Power Dissipated** of the component, and multiply by the temperature resistance.
+- To find the temperature at the junction or $$T_{J}$$, we assume the ambient temperature to be $$T_{A} = 25\space C\degree$$ and we find the temperature change using $$\Delta T = P_{dis} \times \theta _{JA}$$.
+- Finally the two values are added together to find the final temperature, $$T_{J} = T_{A} + \Delta T$$.
+- The heat sink is a polygon on the PCB layout.
 -
-- ## Issues
-	- For battery charging applications, poor ripple voltage management can reduce the lifetime of the battery.
-	- It can even cause the battery to become unexpectedly warm due to the internal resistance of the battery and I3R losses.
+- ## Resources
+- [(PDF) Accurate Thermal Calculations on the Back of a Napkin](../assets/slpa015.pdf)
+	- "The back of the napkin thermal rule is simple to remember: 1 watt dissipated in 1 square inch of 2-oz copper causes a 100⁰C temperature rise."
+	- 1 sq. inch = 6.45 cm
+- [(PDF) Wurth Electronics - Thermal Management 101](..\assets\Thermal_Management.pdf)
+- [(PDF) Thermal Design θJA and ΨJT](..\assets\theta_ja_and_psi_jt_an-e.pdf)
+	- Argues that $$\theta _{JA}$$ shouldn't be used and that the $$\Psi_{JT}$$ thermal characteristic parameter should be used instead.
+- [(PDF) How to Properly Evaluate Junction Temperature with Thermal Metrics](..\assets\slua844b.pdf)
 -
-- [Source](https://www.componentsbureau.com/latest-news/industrial/what-is-voltage-ripple-and-why-is-it-important)
+- ## Calculation Steps
+	- Use $$V_{IN}$$ & $$V_{OUT}$$.
+	- Find $$I_{OUT}$$ by adding however many components are on the output rail.
+	- If using a [[DCDC Regulator]] find the supply current, $$I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$$, with$$\eta_{SW}$$ being the switching efficiency.
+	- Find $$I_{QA}$$, quiescent current.
+	- Find the power supplied to the regulator, $$P_{REG} = V_{I}(I_{S} \space + \space I_{Q})$$.
+	- Find $$P_{loss} = P_{REG} \space - \space (V_{O}I_{O}) = V_{I}(I_{S} \space + \space I_{Q}) \space - \space (V_{O}I_{O}) $$.
+	- For [[Linear Regulators]], $$I_{S} = I_{O}$$.
+	- Temperature Change, $$\Delta T = P_{loss} \times \theta _{JA}$$.
+	- Find $$R_{\theta JA}$$, make sure to choose based on heat sink area. Try different values for different copper areas and choose the best one.

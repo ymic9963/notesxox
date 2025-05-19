@@ -22,8 +22,8 @@
 -
 - ## Power
 	- ### [[Linear Dropout Regulators]]
-	- ### [[Supercapacitors]]
 	- ### [[DCDC Regulators]]
+	- ### [[Supercapacitors]]
 	- ### [[Unregulated Power Supplies]]
 -
 - ## Comms ICs

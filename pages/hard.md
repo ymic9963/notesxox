@@ -16,6 +16,7 @@
 	- [[Galvanic Isolation]]
 	- [[Transmission Lines]]
 	- [[Thermal Management]]
+	- [[Voltage Ripple]]
 	- [[Current Sensing]]
 	- [[Programming ATmega with Prog Headers]]
 	- [[Ground Loops]]

@@ -1,0 +1,10 @@
+- Power diodes are used in higher voltage scenarios such as rectification.
+- When used in an AC circuit a single power diode can provide a **Half Wave Rectification**.
+	- where $$V_{dc} = 0.45 V_{RMS} = \frac{V_{MAX}}{\pi} = 0.318 V_{MAX}$$.
+- Four diodes are used to provide **Full Wave Rectification**
+	- where $$V_{dc} = 0.9 V_{RMS} = \frac{2V_{MAX}}{\pi} = 0.637 V_{MAX}$$.
+- DC current is $$I = V_{DC} / R$$.
+- Common to add a smoothing capacitor at the output of rectifiers.
+	- Ripple voltage is $$V_{ripple} = \frac{I_{DC}}{2fC}$$.
+- [Power Diodes and Rectifiers](https://www.electronics-tutorials.ws/diode/diode_5.html)
+- [Full Wave Rectifier](https://www.electronics-tutorials.ws/diode/diode_6.html)

@@ -33,6 +33,7 @@
 	- [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
 		- [[twc]]
 	- [[swavgen]]
+	- [[mix2mono]]
 	-
 - ## WIPs
 	- Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
@@ -64,7 +65,6 @@
 		- Voltage divisor and parallel equivalent
 		- Ratios
 	- ### Audio tools,
-		- mix2mono
 		- Audio player? splay, sound play, spr,
 			- Play files given to it
 			- Can play a list of files as input - either txt input or string input
@@ -155,6 +155,8 @@
 -
 - ## To Read + Links
 	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
+	- [PICList](http://www.piclist.com/techref/piclist/index.htm?url=www.)
+		- PIC related stuff!
 	- [Address Sanitizers (ASAN)](https://clang.llvm.org/docs/AddressSanitizer.html)
 	- [Writing Programs with NCURSES](https://invisible-island.net/ncurses/ncurses-intro.html)
 	- [Open Worldwide Application Security Project (OWASP)](https://owasp.org/about/)
