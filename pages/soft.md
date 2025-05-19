@@ -3,11 +3,13 @@
 	- {{renderer :kanbandnd_6821eb6a-f1a7-4c14-a1d6-4468fbfc428a}}
 		- TODO
 			- Add phase shift in swavgen
-			- Fix weird indentation in swavgen main.c
-			- adx testing
+			- Check how signed and unsigned data look in a WAV file because I'm going insane.
 		- DOING
-			- Add docs to mix2mono functions
+			- adx testing
+			- more data types for adx
 		- DONE
+			- Add docs to mix2mono functions
+			- Fix weird indentation in swavgen main.c
 			- mix2mono testing
 -
 - ## Notes Index
