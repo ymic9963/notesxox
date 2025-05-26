@@ -112,3 +112,7 @@
 	- Make sure you are in the branch with the newest commit and do `git tag -f <tag name>`.
 	- Push the new commit if not already pushed.
 	- Then force push the new tag with `git push origin -f <tag name>`.
+-
+- ## Working in a separate branch from main
+	- When wanting to leave main untouched but still continue working on it (especially if multiple people are collaborating on a project), it would be wise to create a separate branch and then slowly push to main each change.
+	- If main is being worked on and those new changes are desired, then merging main to this dev branch first would be best.

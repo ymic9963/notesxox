@@ -14,14 +14,16 @@
 - [(PDF) Thermal Design θJA and ΨJT](..\assets\theta_ja_and_psi_jt_an-e.pdf)
 	- Argues that $$\theta _{JA}$$ shouldn't be used and that the $$\Psi_{JT}$$ thermal characteristic parameter should be used instead.
 - [(PDF) How to Properly Evaluate Junction Temperature with Thermal Metrics](..\assets\slua844b.pdf)
+- [(PDF) Semiconductor and IC Package Thermal Metrics](..\assets\spra953d.pdf)
+	- Talks about $$\Psi$$.
 -
-- ## Calculation Steps
+- ## Generic Calculation Steps
 	- Use $$V_{IN}$$ & $$V_{OUT}$$.
 	- Find $$I_{OUT}$$ by adding however many components are on the output rail.
-	- If using a [[DCDC Regulator]] find the supply current, $$I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$$, with$$\eta_{SW}$$ being the switching efficiency.
-	- Find $$I_{QA}$$, quiescent current.
+	- If using a [[DCDC Regulators]] find the supply current, $$I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$$, with $$\eta_{SW}$$ being the switching efficiency.
+	- For [[Linear Dropout Regulators]] , supply current is the output current, $$I_{S} = I_{O}$$.
+	- Find $$I_{Q}$$, quiescent current.
 	- Find the power supplied to the regulator, $$P_{REG} = V_{I}(I_{S} \space + \space I_{Q})$$.
 	- Find $$P_{loss} = P_{REG} \space - \space (V_{O}I_{O}) = V_{I}(I_{S} \space + \space I_{Q}) \space - \space (V_{O}I_{O}) $$.
-	- For [[Linear Regulators]], $$I_{S} = I_{O}$$.
 	- Temperature Change, $$\Delta T = P_{loss} \times \theta _{JA}$$.
 	- Find $$R_{\theta JA}$$, make sure to choose based on heat sink area. Try different values for different copper areas and choose the best one.
