@@ -1,16 +1,21 @@
 # Software Development
 	- Page for indexing and describing anything soft-dev related.
 	- {{renderer :kanbandnd_6821eb6a-f1a7-4c14-a1d6-4468fbfc428a}}
-		- TODO
+		- TODO.
 			- Add phase shift in swavgen
 			- Check how signed and unsigned data look in a WAV file because I'm going insane.
-		- DOING
-			- adx testing
-			- more data types for adx
-		- DONE
+			- Test new mix2mono version.
+			- Listen to the file outputed by mix2mono with various encodings to make sure the new version works.
+			- Add docs explaining how mix2mono works.
+			- Test ADX.
+			- Do twc additions!
+		- DOOING.
+			-
+		- DONE.
 			- Add docs to mix2mono functions
 			- Fix weird indentation in swavgen main.c
 			- mix2mono testing
+			- Use the ADX implementation to preserve the encoding in the outputed file in mix2mono.
 -
 - ## Notes Index
 	- [[DSP]]
@@ -40,7 +45,7 @@
 		- Already figured out how to get the order codes in aBOM.
 		- Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
 		- Have a simple output using KiBoM.
-	- Binary/Octal/Hex/Decimal converter, called dohb
+	- Binary/Octal/Hex/Decimal converter, called dohb, or hedeboc
 		- Allow optional prefix like 0b0101 or 0x1A.
 		- Only have a single line output.
 		- Can choose the byte size of the output.

@@ -1,14 +1,18 @@
 - **Add**,
-	- Have N/A in empty units boxes.
-	- Use the scientific format specifier (%e ?) for the constants listed in the output.
+	- DONE Have N/A in empty units boxes.
+	- DONE Use the scientific format specifier (%e ?) for the constants listed in the output.
 		- Maube even use it to standardise what length outptu is expected, see [this SO answer](https://stackoverflow.com/questions/29919113/e-notation-in-c)
-	- Have headings like -INPUTS- and -OUTPUTS- and change the current ones to -EXTERNAL LAYERS- outputs as well.
-	- Have terminal colours!
-		- Have an option `--no-colours` to not show them.
-	- Add a ternary operator to output a \\n character when outputting to stdout,
-		- `fprintf(file, file == stdout ? "\n" : "\r");`
-	- Make the appendix at the end to not show up by default and have an option like `--show-appendix`
-		- Make sure to have the disclaimer!
+	- DONE Have headings like -INPUTS- and -OUTPUTS- and change the current ones to -EXTERNAL LAYERS- outputs as well.
+	- DONE Have terminal colours!
+		- DONE Have an option `--no-colours` to not show them.
+	- DONE Add a ternary operator to output a \\n character when outputting to stdout,
+		- DONE `fprintf(file, file == stdout ? "\n" : "\r");`
+	- DONE Make the appendix at the end to not show up by default and have an option like `--show-appendix`
+		- DONE Make sure to have the disclaimer and the length things!
+		- DONE Have a -q or --quiet instead which hides the appendix section at the end except those two above.
+	- Add in the docs that you can do --version
+	- Add a table of contents to the docs
+	- DONE Add --precision, maybe use the `%.*lf` format specifier ?
 - **Bugs**,
 	- Extra \\n character when executing `twc -c 0.170 -w-oz 1`
 	- Accidentally put the via calculator link instead of the PCB calculator in the IPC2221 output....... use [this one](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
