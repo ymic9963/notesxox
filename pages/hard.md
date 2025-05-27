@@ -1,5 +1,5 @@
 # Hardware Development
-	- Page for indexing anything hardware related.
+	- Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Reading list is also [[Hard Reading List]].
 -
 - ## Notes Index
 	- [[Components Index]]
@@ -29,8 +29,6 @@
 	- [[Equipment]]
 	- [[Wires]]
 -
-- ### Glossary: [[hard-glossary]]
--
 - ## Current Projects
 	- [[DIY Pedals]]
 	- [[Footswitch MIDI Scheduler]]
@@ -51,18 +49,18 @@
 	- [(PDF) Transformer and Inductor Design Handbook](..\assets\Transformer_and_Inductor_design_handbook.pdf)
 	- [(PDF) ARRL Solid State Design for the Radio Amateur](..\assets\ARRL Solid State Design for the Radio Amateur.pd)
 	- [(PDF) Synchro Resolver Conversion Handbook](..\assets\SYNCHRORESOLVER-DDC.pdf)
-	- [(PDF) Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions](..\assets\Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions.pdf)
+	- [(PDF) Analog Circuit Design Volume 3 - A tutorial guide to applications and solutions](..\assets\Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions.pdf)
 		- Made by an electronics guru from Analog.
 	- [The Scientist and Engineer's Guide to Digital Signal Processing](..\assets\The Scientist and Engineer's Guide to Digital Signal Processing)
-	- [Synchro and Resolver Conversion - 1980](..\assets\Synchro-and-Resolver-Conversion-1980)
+	- [Synchro and Resolver Conversion - 1982](..\assets\Synchro-and-Resolver-Conversion-1980)
 	- [(PDF) Physics of Electronics for PCB Designers (Without the Formulas)](..\assets\physics.pdf)
 -
 - ## Standards
-	- [(PDF) ISO7089 Plain Washers](..\assets\ISO-7089-2000.pdf)
-	- [(PDF) ISO724 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
-	- [(PDF) IPC-2221 Generic Standard Printed Board Design](..\assets\ipc2221.pdf)
-	- [(PDF) IPC-2221A Generic Standard Printed Board Design](..\assets\ipc2221a.pdf)
-	- [(PDF) IPC-2221B Generic Standard Printed Board Design](..\assets\ipc2221b.pdf)
+	- [(PDF) ISO7091 Plain Washers](..\assets\ISO-7089-2000.pdf)
+	- [(PDF) ISO726 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
+	- [(PDF) IPC-2219 Generic Standard Printed Board Design](..\assets\ipc2221.pdf)
+	- [(PDF) IPC-2219A Generic Standard Printed Board Design](..\assets\ipc2221a.pdf)
+	- [(PDF) IPC-2219B Generic Standard Printed Board Design](..\assets\ipc2221b.pdf)
 -
 - ## Links
 	- [Kitspace](https://kitspace.org/)
@@ -80,8 +78,8 @@
 	- [awesome-electronics](https://github.com/kitspace/awesome-electronics)
 	- Arm,
 		- [Learning Paths](https://learn.arm.com/)
-		- [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%20and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
-		- [Tools and Software](https://developer.arm.com/Tools%20and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
+		- [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%21and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
+		- [Tools and Software](https://developer.arm.com/Tools%21and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
 -
 - ## Other Projects
 	- [[Onboarding Notes]]
@@ -93,7 +91,5 @@
 	- [[LTspice]]
 	- [[abom]]
 	- [[DFM Software]]
--
-- ### [[Hard Read About]]
 -
 - [[music]]
