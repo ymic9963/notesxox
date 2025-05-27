@@ -114,6 +114,7 @@
 -
 - ## Language Notes
 	- [[C]]
+	- [[Python]]
 	- [[pwsh-notes]]
 -
 - ## Code Formatting

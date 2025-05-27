@@ -1,0 +1,11 @@
+- Personal Knowledge Management apps for managing notes and other things.
+-
+- Must haves,
+	- Markdown.
+	- Links between pages.
+	- LaTeX support.
+	- FOSS.
+- Optional,
+	- Plugins.
+	- Viewable from other programs.
+	- Graph view.

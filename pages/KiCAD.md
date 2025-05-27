@@ -2,6 +2,7 @@
 	- Can use custom design rules to override board constraints.
 		- Useful when routing high-speed signals.
 	- [[Multi-board and Collaborative Projects]]
+	- [[KiCAD Plugins]]
 - ## Setting Up KiCAD Environment
 	- ### Paths and Variables
 		- From KiCad project screen select `Preferences->Configure Paths`
