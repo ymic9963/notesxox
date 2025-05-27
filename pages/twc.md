@@ -1,22 +1,7 @@
 - **Add**,
-	- DONE Have N/A in empty units boxes.
-	- DONE Use the scientific format specifier (%e ?) for the constants listed in the output.
-		- Maube even use it to standardise what length outptu is expected, see [this SO answer](https://stackoverflow.com/questions/29919113/e-notation-in-c)
-	- DONE Have headings like -INPUTS- and -OUTPUTS- and change the current ones to -EXTERNAL LAYERS- outputs as well.
-	- DONE Have terminal colours!
-		- DONE Have an option `--no-colours` to not show them.
-	- DONE Add a ternary operator to output a \\n character when outputting to stdout,
-		- DONE `fprintf(file, file == stdout ? "\n" : "\r");`
-	- DONE Make the appendix at the end to not show up by default and have an option like `--show-appendix`
-		- DONE Make sure to have the disclaimer and the length things!
-		- DONE Have a -q or --quiet instead which hides the appendix section at the end except those two above.
-	- Add in the docs that you can do --version
-	- Add a table of contents to the docs
-	- DONE Add --precision, maybe use the `%.*lf` format specifier ?
+	- KiCAD plugin? Use AVRDUDESS style
 - **Bugs**,
-	- Extra \\n character when executing `twc -c 0.170 -w-oz 1`
-	- Accidentally put the via calculator link instead of the PCB calculator in the IPC2221 output....... use [this one](https://circuitcalculator.com/wordpress/2006/01/31/pcb-trace-width-calculator/)
-- DONE Maybe make a command like `twc 35um -w 10mA -c` possible? Or even `twc 35u -w 10m -c`?
+	- A -mm option is in the help.
 - **Resources**,
 	- Trace Width Calculators,
 		- [Advanced PCB](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
