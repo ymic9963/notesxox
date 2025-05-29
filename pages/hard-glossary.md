@@ -34,6 +34,9 @@
 - **3dB Bandwidth** = Amplitude drop by 0.707 ($$1/\sqrt{2}$$) or power drop to 0.5.
 - **Large Signal Analysis** = Analysing a model that is accurate over a large range of signals.
 - **Small Signal Analysis** = Analysing a model the is usually non-linear using small variations at the DC biasing (or quiescent) point.
+- **CT** = Current Transformer. See [[Current Sensing]].
+- **PLC** = Power-line Communications. Modulating data on top of the mains power.
+- **RCD** = Residual Current Device.
 -
 - ### Sources
 	- [Analog Devices](https://www.analog.com/en/resources/glossary.html)

@@ -1,0 +1,96 @@
+# Hardware Development
+Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Reading list is also [[Hard Reading List]].
+
+## Notes Index
+[[Components Index]]
+[[PCB Design]]
+[[Power Sources]]
+[[Mechanical Index]]
+[[Control Systems]]
+[[Phase Shift]]
+[[Compensation Network]]
+[[Simple Filters]]
+[[Communications Busses]]
+[[Common and Differential Mode Signals]]
+[[Hand Rules]]
+[[Galvanic Isolation]]
+[[Transmission Lines]]
+[[Thermal Management]]
+[[Voltage Ripple]]
+[[Current Sensing]]
+[[Programming ATmega with Prog Headers]]
+[[Ground Loops]]
+[[Current Return Path]]
+[[Skin Effect]]
+[[Thevenin Theroem]]
+[[Hardware Testing]]
+[[Development Boards]]
+[[Open Hardware Licenses]]
+[[Equipment]]
+[[Wires]]
+
+## Current Projects
+[[DIY Pedals]]
+[[Footswitch MIDI Scheduler]]
+[[Proximity MIDI Controller]]
+[[Keyboard]]
+USB to SPI node
+
+## eBooks
+[(PDF) Microelectronic Circuits](..\assets\Book-Sedra-Smith.pdf)
+[(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
+    - Introduction to EMI and prevention.
+    - Ideal C/L models.
+    - Differential/Common mode signals.
+    - EMI filter layout recommendations.
+[(PDF) High-Speed PCB Design Guide](..\assets\High-Speed PCB Design Guide.pdf)
+[(PDF) Ferromagnetic-Core Design and Application Handbook](..\assets\Ferromagnetic-Core Design and Application Handbook.pdf)
+[(PDF) Wurth Cookbook for Transformer Design](..\assets\Wurth_CookbookforTransformerDesign.pdf)
+[(PDF) Transformer and Inductor Design Handbook](..\assets\Transformer_and_Inductor_design_handbook.pdf)
+[(PDF) ARRL Solid State Design for the Radio Amateur](..\assets\ARRL Solid State Design for the Radio Amateur.pd)
+[(PDF) Synchro Resolver Conversion Handbook](..\assets\SYNCHRORESOLVER-DDC.pdf)
+[(PDF) Analog Circuit Design Volume 3 - A tutorial guide to applications and solutions](..\assets\Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions.pdf)
+    - Made by an electronics guru from Analog.
+
+- [The Scientist and Engineer's Guide to Digital Signal Processing](..\assets\The Scientist and Engineer's Guide to Digital Signal Processing)
+- [Synchro and Resolver Conversion - 1982](..\assets\Synchro-and-Resolver-Conversion-1980)
+- [(PDF) Physics of Electronics for PCB Designers (Without the Formulas)](..\assets\physics.pdf)
+
+## Standards
+[(PDF) ISO7091 Plain Washers](..\assets\ISO-7089-2000.pdf)
+[(PDF) ISO726 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
+[(PDF) IPC-2219 Generic Standard Printed Board Design](..\assets\ipc2221.pdf)
+[(PDF) IPC-2219A Generic Standard Printed Board Design](..\assets\ipc2221a.pdf)
+[(PDF) IPC-2219B Generic Standard Printed Board Design](..\assets\ipc2221b.pdf)
+
+## Links
+- [Kitspace](https://kitspace.org/)
+- [Glasgow Interface Explorer](https://glasgow-embedded.org/latest/intro.html#)
+- [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
+- [Online Standards Search](http://everyspec.com/specifications-standards-search.php)
+- [Analog DC-DC Tool](https://analog.transim.com/Loader/New.aspx)
+- [ST eDesignSuite](https://www.st.com/content/st_com/en/support/resources/edesign.html)
+- [TI Webench Power Designer](https://webench.ti.com/power-designer/)
+- [Triac, SCR and ACS Simulator](https://eds.st.com/acswitch/#/)
+- [EverySpec](http://everyspec.com/specifications-standards-search.php)
+- [World Radio History](https://www.worldradiohistory.com/index.htm)
+- [Circuit Simulator Applet](https://www.falstad.com/circuit/)
+- [Art of PCBs](https://makezine.com/article/craft/fine-art/the-art-of-pcbs/)
+- [awesome-electronics](https://github.com/kitspace/awesome-electronics)
+- Arm,
+    - [Learning Paths](https://learn.arm.com/)
+    - [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%21and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
+    - [Tools and Software](https://developer.arm.com/Tools%21and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
+
+## Other Projects
+[[Onboarding Notes]]
+[[Server]]
+[[ThinkPad]]
+
+## Software Tools
+[[KiCAD]]
+[[LTspice]]
+[[abom]]
+[[DFM Software]]
+
+[[music]]

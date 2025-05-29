@@ -1,5 +1,6 @@
 **_Alternating Current_**
-- Mains AC is changing polarity at e.g. 60 Hz = 60 times per second.
+- Mains AC is changing polarity at e.g. 60 Hz = 60 times per second at 230 VRMS.
+- In residential homes (in the UK) it is common to have single-phase AC, whereas in more industrial high power applications three-phase is utilised.
 - AC can be modulated signals, audio etc. but only one overall signal can actually exist at a time.
 	- Multiple signals can exist within one signal
 	- [ESE Question](https://electronics.stackexchange.com/questions/149390/how-can-a-phone-wire-have-multiple-frequencies-at-once)
