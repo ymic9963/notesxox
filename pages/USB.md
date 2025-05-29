@@ -8,6 +8,8 @@
   | USB 3.1  | SuperSpeed+  | 10 Gbps |
 - Good to use ESD protection on D+/-.
 	- e.g. bi-directional TVS diodes.
-- Series [[Terminating Resistors]] to reduce [[Signal Ringing]] .
+- Series [[Terminating Resistors]] to reduce [[Signal Ringing]].
+- [USB 2.0 Specification Folder](../assets/usb_20_20240927)
+	- [(PDF) USB 2.0 Specification](..\assets\usb_20_20240927\usb_20.pdf)
 - [(PDF) High-Speed Layout Guidelines for Signal Conditioners and USB Hubs](..\assets\slla414.pdf)
 - [(PDF) ESD and Surge Protection for USB Interfaces](..\assets\slvaf82b.pdf)

@@ -28,3 +28,11 @@
 	- Check the DRC and then you've successfully collaborated!
 	- A downside to this method is that it requires an engineer to import the layout of the sub-project into main, and it is not done automatically. Also any changes made to sub-project layouts will have to be re-imported.
 	- If there are duplicate components from the sub-projects in the main layout, they will show up as an error when importing. Make sure to delete all components related to the sub-project before copy pasting a new layout.
+	- ### Observations
+		- The importer person needs to coordinate what zone clearances the sub-projects must follow.
+		- They must also set the netclass rules according to the sub-projects.
+			- This will be a simple task if the schematic contains net class designators.
+		- By checking the errors when importing from schematic, the importer person can figure out what changes were made in the main schematic, and therefore what sub-project layouts need to be redone.
+		- Best to start a collaborative layout when the schematic is at its most final state.
+		- Renumbering of reference designators won't necessarily affect the layout, but the importer will have to re-import the sub-projects after updating the sub-project layout from its schematic.
+		- There are cases were the reference designators are not annotated in the sub-project and the annotation dialogue pops up. DO NOT annotate and instead delete the hierarchical schematic and re-insert it to the sub-project to re-link the files.

@@ -75,12 +75,9 @@
 	- Useful to do this when a new `.gitignore` is added and the repo needs to be refreshed to remove the necessary files. First remove the cached files with `git rm -r --cached .`. Then add, commit (with a message saying you removed the files), and push normally.
 -
 - ## Pushing to multiple repos simultaneously
-	- To push to multiple repos at the same time, the remote repo must first be added with `git remote add <repo>`. Just by doing this command, another remote has been set up, meaning you can push and fetch from this repo with the corresponding commands. To push to two simultaneously another URL must be added to an existing remote, therefore the command `git repo set-url --add <existing remote> <second remote>`.
-	- For example, create the remote called `all` with `git remote add all <repo>`, then add to it the URL of a second repo, `git repo set-url --add all <second remote>`. Now using `git push all` would push everything to the two repos using one remote name.
-	- [StackOverflow Question](https://stackoverflow.com/questions/14290113/git-pushing-code-to-two-remotes).
-	- If pulling from the second repo outputs the error about unrelated histories, use `git pull` with the `--allow-unrelated-histories` option. This may not be appropriate for some cases so use with caution.
-	- [StackOverflow Question](https://stackoverflow.com/questions/45272492/git-is-refusing-to-merge-unrelated-histories-what-are-unrelated-histories).
--
+	- To push to multiple repos at the same time, the remote repo must first be added with `git remote add <repo>`. Just by doing this command, another remote has been set up, meaning you can push and fetch from this repo with the corresponding commands. To push to two simultaneously another URL (or `pushurl`) must be added to an existing remote, therefore the command `git repo set-url --add --push <existing remote> <second remote>`.
+	- For example, create the remote called `all` with `git remote add all <repo>`, then add to it the URL of a second repo, `git repo set-url --add --push all <second remote>`. Now using `git push all` would push everything to the two repos using one remote name. ([StackOverflow Question](https://stackoverflow.com/questions/14290113/git-pushing-code-to-two-remotes)).
+	- If pulling from the second repo outputs the error about unrelated histories, use `git pull` with the `--allow-unrelated-histories` option. This may not be appropriate for some cases so use with caution. ([StackOverflow Question](https://stackoverflow.com/questions/45272492/git-is-refusing-to-merge-unrelated-histories-what-are-unrelated-histories)).
 - ## Rebase
 	- The command `git rebase <branch>` is used in place of the aforementioned `git merge <branch>` . Its main use is for creating linear repo histories, whereas when using the typical `merge`, the repo's commit history happens in parallel with other branches (it forks). Need to experiment with this a bit more but here's some reading to help understand, [Stack Overflow Question](https://stackoverflow.com/questions/13193787/why-would-i-want-to-do-git-rebase), [Atlassian](https://www.atlassian.com/git/tutorials/merging-vs-rebasing).
 -
@@ -116,3 +113,9 @@
 - ## Working in a separate branch from main
 	- When wanting to leave main untouched but still continue working on it (especially if multiple people are collaborating on a project), it would be wise to create a separate branch and then slowly push to main each change.
 	- If main is being worked on and those new changes are desired, then merging main to this dev branch first would be best.
+-
+- ## Merging and overwriting the conflicts
+	- For example, if working on a local branch and want to merge and overwrite the changes from main, use `git merge -X ours main`. This option resolves conflicts by favouring changes from the current branch.
+	- Another option is `git merge -X theirs branch`. This option resolves conflicts by favouring changes from the branch being merged in.
+	- [git-merge ort strategy docs](https://git-scm.com/docs/git-merge#Documentation/git-merge.txt-ort)
+	- [Merge Strategies](https://www.matillion.com/blog/mastering-git-at-matillion-merge-strategies)

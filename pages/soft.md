@@ -156,6 +156,8 @@
 	- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
 	- [PICList](http://www.piclist.com/techref/piclist/index.htm?url=www.)
 		- PIC related stuff!
+	- [Awesome TUIs](https://github.com/rothgar/awesome-tuis) - list of Terminal User Interfaces
+		- [tuibox](https://github.com/Cubified/tuibox) - Very simple library for a TUI
 	- [Address Sanitizers (ASAN)](https://clang.llvm.org/docs/AddressSanitizer.html)
 	- [Writing Programs with NCURSES](https://invisible-island.net/ncurses/ncurses-intro.html)
 	- [Open Worldwide Application Security Project (OWASP)](https://owasp.org/about/)
