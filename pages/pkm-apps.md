@@ -9,3 +9,9 @@
 	- Plugins.
 	- Viewable from other programs.
 	- Graph view.
+	- Show backlinks.
+-
+- [SIlverbullet](https://silverbullet.md/)
+- [Zettlr](https://www.zettlr.com/)
+- Logseq
+- Obsidian

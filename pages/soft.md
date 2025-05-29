@@ -7,8 +7,8 @@
 			- Test new mix2mono version.
 			- Listen to the file outputed by mix2mono with various encodings to make sure the new version works.
 			- Add docs explaining how mix2mono works.
+			- Add docs to mix2mono equations.
 			- Test ADX.
-			- Do twc additions!
 -
 - ## Notes Index
 	- [[DSP]]
