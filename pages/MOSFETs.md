@@ -18,7 +18,7 @@
 	- In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limit.
 - When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
 	- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
-- The Safe Operating Area in a MOSFET's datasheet shows the currents it can support depending on the  V
+- The Safe Operating Area in a MOSFET's datasheet shows the currents it can support depending on the  $$V_{DS}$$ and $$I_{D}$$ and different turn on times. It shows that turning a MOSFET on faster means it can withs
 - ## Capacitances
 	- ![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg){:height 196, :width 196}
 	- Input capacitance is $$C_{gs}$$.
