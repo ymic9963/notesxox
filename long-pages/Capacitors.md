@@ -12,6 +12,7 @@
     - Can be thought how there's no exchange of +ve or -ve charge on either side of the plates.
     - Acts like a temporary storage device.
 - Driven by AC,
+    - Used for [[Coupling]].
     - Will only accumulate a limited amount of charge before the voltage changes polarity and it discharges.
     - The higher the frequency, the less charge will accumulate and the smaller the current opposition.
     - Continuous charging/discharging creates a current path due to the electric field forming on the plates.
@@ -72,11 +73,12 @@ A more complex capacitor model.
 ## Uses
 - [[Decoupling Capacitors]]
 - [[Bulk Capacitors]]
+- [[Coupling]]
+    - This also removes the [[DC Offset]]
 - [[Capacitive Voltage Divider]]
 - [[RC Circuits]]
 - [[RLC Circuits]]
 - [[EMI]] Filtering Capacitors
-- Remove the [[DC Offset]] in an AC signal.
 - [[X2Y Capacitors]]
 
 ## Q Factor
