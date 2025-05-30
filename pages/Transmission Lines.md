@@ -26,6 +26,7 @@
 -
 - ## Transmission Line Effects
 	- A **general rule** is if the length of the line is 10% less of the wavelength ($$\lambda = \frac{c}{f}$$, $$L = 0.1 \lambda$$), then transmission life effects can be ignored.
+		- To calculate the signal bandwidth, it is 0.35 divided by the rise time, $$BW = 0.35 / t_{rise}$$ ([Source](https://www.signalintegrityjournal.com/blogs/12-fundamentals/post/853-back-to-basics-bandwidth-and-rise-time))
 	- When the frequency or trace length of an electrical signal surpasses a certain threshold, the signal on a conductor begins to exhibit transmission line effects.
 		- At this point, voltage and current are treated as traveling waves, and factors such as wave speed, signal integrity, and trace impedance become dependent on the characteristics of the transmission medium.
 	- A trace is long if the round trip propagation time (to the load and back) is comparable to the signal rise time in the circuit.
