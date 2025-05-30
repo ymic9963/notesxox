@@ -1,1 +1,0 @@
-- To calculate the signal bandwidth, it is the
