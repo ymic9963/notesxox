@@ -1,9 +1,0 @@
-- Notes for using $$\LaTeX$$.
--
-- ## Less/Greater than
-	- $$<$$
-	- $$>$$
-	- $$\le$$
-	- $$\ge$$
-	- $$\ll$$
-	- $$\gg$$
