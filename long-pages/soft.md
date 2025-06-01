@@ -4,10 +4,6 @@ Page for indexing and describing anything soft-dev related.
 - TODO.
     - Add phase shift in swavgen
     - Check how signed and unsigned data look in a WAV file because I'm going insane.
-    - Test new mix2mono version.
-    - Listen to the file outputed by mix2mono with various encodings to make sure the new version works.
-    - Add docs explaining how mix2mono works.
-    - Add docs to mix2mono equations.
     - Test ADX.
 
 ## Notes Index
@@ -85,8 +81,9 @@ Page for indexing and describing anything soft-dev related.
     - Extract data from audio files
     - Read data as float first and then convert accordingly to other data types
 - fdca, From Data, Create Audio
-    - Create audio files from data
-    - Treat the data as numeric input, e.g. float, double, int16, uint16 etc. with a separator
+    - Create audio files from data.
+    - Can have any encoding in the WAV header since that just tells the player how to treat the file.
+    - Have CSV input files, CSV input strings (like in dftt), and other files to be used as hex input.
     - Treat the data as bytes (uint8) so that you can create audio from pictures or videos
 - Waveform image tool, wage?
     - [Competition](https://github.com/bbc/audiowaveform)
