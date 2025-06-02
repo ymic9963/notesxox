@@ -1,3 +1,4 @@
+# RC Snubber
 - Consists of a resistor and capacitor that are connected in series from the switch node to ground.
 - Required when major current path is switched, like in [[DCDC Regulators]].
 - Provides a short-term alternative current path around the current switching device so that the inductive element may be safely discharged.

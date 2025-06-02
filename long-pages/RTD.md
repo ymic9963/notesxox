@@ -1,3 +1,4 @@
+# RTD
 - **RTD** - Resistance Temperature Detectors, are temperature sensors that contain a resistor that changes resistance value as its temperature changes.
 	- As temperature increases, the resistance of the element increases.
 - Change in resistance is measured and is converted to temperature readings using algorithms or conversion tables.
@@ -12,10 +13,10 @@
 	- 2-Wire is simple and cost-effective but least accurate.
 	- 3-Wire is a compromise, balancing accuracy and cost.
 	- 4-Wire offers the highest accuracy, compensating for all lead wire resistances, but comes at the highest cost.
--
-- ### [[RTDs vs. Thermistors]]
--
--
-- ### Sources
-	- [What Is A Pt100 Sensor?](https://peaksensors.com/what-is/what-is-a-pt100-sensor/)
-	- [RTD sensors](https://www.omega.com/en-us/resources/rtd-hub)
+
+### [[RTDs vs. Thermistors]]
+
+
+### Sources
+- [What Is A Pt100 Sensor?](https://peaksensors.com/what-is/what-is-a-pt100-sensor/)
+- [RTD sensors](https://www.omega.com/en-us/resources/rtd-hub)
