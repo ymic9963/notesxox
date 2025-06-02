@@ -6,7 +6,7 @@
 		- This is okay when it's not important to have charge from one supply go into the system.
 		- Solution to this is to use back-to-back MOSFETs, as a bidirectional power switch.
 		- Some ORing ICs can control b2b MOSFETs for this purpose.
--
+
 - [Fundamentals of power system ORing](https://www.eetimes.com/fundamentals-of-power-system-oring/)
 - [Ideal diode/ORing Controllers](https://www.ti.com/power-management/power-switches/ideal-diodes-oring-controllers/overview.html)
 - [(PDF) Ideal Diodes and Prioritizers](..\assets\ideal-diodes.pdf)

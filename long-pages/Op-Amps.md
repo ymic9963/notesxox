@@ -1,3 +1,4 @@
+# Op-Amps
 - Operational amplifier output $V_{out} = A (V_{in+} - V_{in-})$.
 - Open loop gain $A_{ol} = \frac{V_{o}}{V_{E}}$ where $V_{E} = V_{in+} - V_{in-}$.
 	- It is obtained when no feedback is used in the circuit.
@@ -21,12 +22,12 @@
 	- [Open-loop gain](https://en.wikipedia.org/wiki/Open-loop_gain) and non-ideal gain.
 - [[Phase Shift]] is proportional to increased frequency at the input.
 	- Output signals of amplifiers exhibit a time delay when compared to the inputs, which causes a phase difference.
-	- In op-amps a phase shift of $-180 \degree$ will cause oscillation due to the inverting input adding another $-180 \degree$.
-	- [Source](https://en.wikipedia.org/wiki/Phase_margin).
+	- In op-amps a phase shift of $-180 \degree$ will cause oscillation due to the inverting input adding another $-180 \degree$. ([Source](https://en.wikipedia.org/wiki/Phase_margin))
+
 - [Loop Gain and its Effect on Analog Control Systems](https://www.analog.com/en/resources/technical-articles/loop-gain-and-its-effect-on-analog-control-systems.html)
-- [(PDF) Op Amps For Everyone](..\assets\op_amps_everyone.pdf)
--
-- ## Integrator and Active LP Filter Op-Amp Configurations
-	- [Integrator](https://www.electronics-tutorials.ws/opamp/opamp_6.html) and the [Active LP Filter](https://www.electronics-tutorials.ws/filter/filter_5.html) are the exact same configurations.
-	- Maybe values can be different?
-	- Difference between them is that in the Integrator the input is a Square Wave whereas in the Active LP filter the input is a sinusoidal wave.
+[(PDF) Op Amps For Everyone](..\assets\op_amps_everyone.pdf)
+
+## Integrator and Active LP Filter Op-Amp Configurations
+- [Integrator](https://www.electronics-tutorials.ws/opamp/opamp_6.html) and the [Active LP Filter](https://www.electronics-tutorials.ws/filter/filter_5.html) are the exact same configurations.
+- Maybe values can be different?
+- Difference between them is that in the Integrator the input is a Square Wave whereas in the Active LP filter the input is a sinusoidal wave.

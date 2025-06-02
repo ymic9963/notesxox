@@ -8,7 +8,6 @@ Continuously calculates an error value as the difference between a desired setpo
     - P  :: proportional to the current value of the SP − PV error e(t)
     - I   :: accounts for past values of the SP − PV error and integrates them over time to produce the I term
     - D :: a best estimate of the future trend of the SP − PV error, based on its current rate of change
-  ![PID_en.svg.png](../assets/PID_en.svg_1715521654799_0.png)
 
 ## Examples
 

@@ -20,61 +20,51 @@
 - When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
 	- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 - The Safe Operating Area in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents.
-
-## Capacitances
-![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)
+- ## Capacitances
+  ![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)
 - Input capacitance is $C_{gs}$.
 - Output capacitance is $C_{ds}$.
 - Reverse transfer capacitance is $C_{dg}$.
 - Also the Miller capacitance, see [[Miller Effect]].
 - All of these capacitances depend on $V_{ds}$.
-([Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet))
-
-## Common MOSFET Symbols
-![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif)
-
-### Enhancement Mode
+  ([Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet))
+- ## Common MOSFET Symbols
+  ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif)
+- ### Enhancement Mode
 - Normally Open/Off, does not conduct at $V_{GS} = 0$.
 - nMOS: $V_{GS} > V_{TH}$, will turn it on.
 - pMOS: $V_{GS} < V_{TH}$, will turn it on.
 - Most common.
-
-### Depletion Mode
+- ### Depletion Mode
 - Normally Closed/On, conducts at $V_{GS} = 0$.
 - nMOS: $-V_{GS}$ will turn it off.
 - pMOS: $+V_{GS}$ will turn it off.
-
-### [[BJT vs MOSFET]]
-
-## Usage
+- ### [[BJT vs MOSFET]]
+- ## Usage
 - Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate which can then be driven by another IC/MCU pin.
-    - In this scenario if a pMOSFET is open and continuously powered then there would be $V_{cc}$ at both G and S, therefore with no current flowing through the resistor.
+	- In this scenario if a pMOSFET is open and continuously powered then there would be $V_{cc}$ at both G and S, therefore with no current flowing through the resistor.
 - Used for ORing a PWM signal. PWM pins go into n-MOSFETs then both outputs go into a pMOS to be inverted again. Example below, second pullup here is not needed and all MOSFETs are NO.
-![image.png](../assets/image_1732032192913_0.png)
-
+  ![image.png](../assets/image_1732032192913_0.png)
 - Bidirectional Power Switch by using back-to-back MOSFETs.
 - Ideal Diodes.
 - Push-Pull or Totem-pole configurations (see below). 0V at gates makes $V_{out}$ high, 5V makes $V_{out}$ low. Open-drain is when the pMOS is not implemented and you only have the nMOS pulling the signal low.
-![image.png](../assets/image_1732901326402_0.png)
-
-## Architecture
-![MOSFET.png](../assets/MOSFET_1743500273456_0.png)
+  ![image.png](../assets/image_1732901326402_0.png)
+- ## Architecture
+  ![MOSFET.png](../assets/MOSFET_1743500273456_0.png)
 - Between source and drain there's an oxide layer that acts as an insulator.
 - Metal plate on top of that is the gate, which makes it electrically isolated from the rest of the structure.
 - Applying a voltage between the gate-source means that an electric field is created between them, which controls the flow of current.
 - Unlike BJTs, it's unipolar, meaning it either controls the flow of electrons or holes.
-([Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs))
-
-## Body Diode
+  ([Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs))
+- ## Body Diode
 - When $V_{GS} = 0V$, a MOSFET can still conduct in reverse, because of the body diode.
-    - A reverse current path with the gate off.
+	- A reverse current path with the gate off.
 - Reverse Recovery Charge, $Q_{rr}$, is the amount of charge that accumulates in the body diode.
 - Body diode is between source and drain due to the MOSFET structure.
-    - Conducts current during its OFF state.
-    - From source to drain on nMOS, drain to source on pMOS.
+	- Conducts current during its OFF state.
+	- From source to drain on nMOS, drain to source on pMOS.
 - Provides a current path for the inductive current to bypass the MOSFET in its off state.
-
-### Sources,
+- ### Sources,
 - [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
 - [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
 - [Enhanced body diode behaviour improves Qrr and Vsd](https://efficiencywins.nexperia.com/efficient-products/enhanced-body-diode-behaviour-improves-qrr-and-vsd)
