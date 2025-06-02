@@ -1,41 +1,37 @@
 Index for the different components I have notes for.
 
-## General
-### [[Capacitors]]
-### [[Inductors]]
-### [[Transistors]]
-### [[Resistors]]
-### [[Diodes]]
-### [[Crystal Oscillators]]
-### [[Ferrite Beads]]
-### [[Thermistors]]
-### [[RTD]]
-### [[Motors]]
-### [[Op-Amps]]
-### [[ADCs]]
-### [[PID]]
-### [[Comparators]]
-### [[Multiplexers]]
-### [[Analogue Switches]]
-### [[BMS IC]]
-### [[Level Shifters]]
-
-## Power
-### [[Linear Dropout Regulators]]
-### [[DCDC Regulators]]
-### [[Supercapacitors]]
-### [[Unregulated Power Supplies]]
-
-## Comms ICs
-### [[USB]]
-#### [[USB to Serial IC]]
-#### [[USB Hub IC]]
-#### [[USB to Multi-purpose]]
-
-### [[CAN]]
-#### [[CAN Transceivers]]
-#### [[CAN Controllers]]
-
-## Related
+- ## General
+- ### [[Capacitors]]
+- ### [[Inductors]]
+- ### [[Transistors]]
+- ### [[Resistors]]
+- ### [[Diodes]]
+- ### [[Crystal Oscillators]]
+- ### [[Ferrite Beads]]
+- ### [[Thermistors]]
+- ### [[RTD]]
+- ### [[Motors]]
+- ### [[Op-Amps]]
+- ### [[ADCs]]
+- ### [[PID]]
+- ### [[Comparators]]
+- ### [[Multiplexers]]
+- ### [[Analogue Switches]]
+- ### [[BMS IC]]
+- ### [[Level Shifters]]
+- ## Power
+- ### [[Linear Dropout Regulators]]
+- ### [[DCDC Regulators]]
+- ### [[Supercapacitors]]
+- ### [[Unregulated Power Supplies]]
+- ## Comms ICs
+- ### [[USB]]
+- #### [[USB to Serial IC]]
+- #### [[USB Hub IC]]
+- #### [[USB to Multi-purpose]]
+- ### [[CAN]]
+- #### [[CAN Transceivers]]
+- #### [[CAN Controllers]]
+- ## Related
 - [[Component Packages]]
 - [Triac vs. Relay](https://electronics.stackexchange.com/questions/3352/triac-versus-relay/3647#3647)

@@ -1,11 +1,11 @@
 - Explains the **Miller Capacitance** which is a type of [[Parasitic Components]].
-- Equation, $$C_{Miller} = C (1 + A_{v})$$.
-	- Miller capacitance $$C_{Miller}$$.
-	- Capacitance $$C$$ between the two nodes.
-	- Voltage gain $$A_{v}$$.
+- Equation, $C_{Miller} = C (1 + A_{v})$.
+	- Miller capacitance $C_{Miller}$.
+	- Capacitance $C$ between the two nodes.
+	- Voltage gain $A_{v}$.
 - Miller capacitance is therefore the effective input capacitance experienced by the two nodes.
 - For [[MOSFETs]],
-	- Once a nMOS is switched on, the falling drain voltage removes charge from the gate via $$C_{dg}$$, which can turn off the device.
+	- Once a nMOS is switched on, the falling drain voltage removes charge from the gate via $C_{dg}$, which can turn off the device.
 	- When it's switched off, the rising drain voltage can drive the gate slightly, and therefore turn the MOSFET slightly on.
 	- [Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet)
 - [Miller Effect](https://en.wikipedia.org/wiki/Miller_effect)

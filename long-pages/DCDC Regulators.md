@@ -12,22 +12,20 @@
 - Switching Controllers are sometimes used in the case of high currents, where the switching happens externally and is controlled by the IC.
 - [[Bootstrapping]] might be necessary.
 - Consider an [[RC Snubber]].
-
-[[Designing a DCDC Regulator]]
-[(PDF) Switching regulator fundamentals](..\assets\snva559c.pdf)
-[(PDF)  Efficiency and Power Characteristics of Switching Regulator Circuits - 1991](..\assets\an46.pdf)
-[(PDF) An Accurate Approach for Calculating the Efficiency of a Synchronous Buck Converter Using the MOSFET Plateau Voltage](..\assets\slvaeq9.pdf)
-[(PDF) Step Down DC/DC Converter Examination of Losses](..\assets\TWHB-01e.pdf)
-[(PDF) Switching Regulators for Poets](..\assets\an25fa.pdf)
-[(PDF) Linear and Switching Voltage Regulator Fundamental Part 2](..\assets\snva559.pdf)
-
-### [[Buck]]
-### [[Boost]]
-### [[Buck-Boost]]
-### [[Flyback]]
-### [[Ćuk]]
-
-### Sources
+  
+  [[Designing a DCDC Regulator]]
+  [(PDF) Switching regulator fundamentals](..\assets\snva559c.pdf)
+  [(PDF)  Efficiency and Power Characteristics of Switching Regulator Circuits - 1991](..\assets\an46.pdf)
+  [(PDF) An Accurate Approach for Calculating the Efficiency of a Synchronous Buck Converter Using the MOSFET Plateau Voltage](..\assets\slvaeq9.pdf)
+  [(PDF) Step Down DC/DC Converter Examination of Losses](..\assets\TWHB-01e.pdf)
+  [(PDF) Switching Regulators for Poets](..\assets\an25fa.pdf)
+  [(PDF) Linear and Switching Voltage Regulator Fundamental Part 2](..\assets\snva559.pdf)
+- ### [[Buck]]
+- ### [[Boost]]
+- ### [[Buck-Boost]]
+- ### [[Flyback]]
+- ### [[Ćuk]]
+- ### Sources
 - [Electronics-Tutorials](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
 - [(PDF) Switch Mode Power Supply Topologies (Part I)](..\assets\01114A.pdf)
 - [Buck converter](https://en.wikipedia.org/wiki/Buck_converter)

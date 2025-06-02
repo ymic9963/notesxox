@@ -1,20 +1,20 @@
-## General
-	- Motors uses electromagnetism to create motion.
-		- Converts electrical energy into mechanical energy.
-	- Uses attraction and repelling properties to create motion.
-	- Has a permanent magnet and an electromagnet.
-	- Definitions,
-		- **Stator** = magnets around the edge of the motor
-		- **Rotor** = thing that spins inside
-		- **Armature** = the winding
-	- Common to use STEP/DIR or CW/CCW for operating stepper (and sometimes servo) motors.
-		- STEP tells the motor how much to move, DIR is the direction.
-			- STEP is square pulses, DIR is high/low.
-		- CW is clockwise movement, CCW is counter-clockwise movement.
-			- Both are square pulse inputs.
-		- [What is STEP/DIR and CW/CCW control?](https://docs.tenet-tech.co/motion-control-primer/what-is-stepdir-and-cwccw-control)
--
-- ## DC Motors
+# Motors
+- Motors uses electromagnetism to create motion.
+    - Converts electrical energy into mechanical energy.
+- Uses attraction and repelling properties to create motion.
+- Has a permanent magnet and an electromagnet.
+- Definitions,
+    - **Stator** = magnets around the edge of the motor
+    - **Rotor** = thing that spins inside
+    - **Armature** = the winding
+- Common to use STEP/DIR or CW/CCW for operating stepper (and sometimes servo) motors.
+    - STEP tells the motor how much to move, DIR is the direction.
+        - STEP is square pulses, DIR is high/low.
+    - CW is clockwise movement, CCW is counter-clockwise movement.
+        - Both are square pulse inputs.
+    - [What is STEP/DIR and CW/CCW control?](https://docs.tenet-tech.co/motion-control-primer/what-is-stepdir-and-cwccw-control)
+
+## DC Motors
 	- ### Types
 		- (Brushed) DC Motor, original design
 		- Brushless DC Motor
