@@ -4,9 +4,8 @@
 - A voltage ripple will also have a corresponding current ripple.
 	- These losses are in the form of heat and are essentially wasted power.
 - Modern day [[DCDC Regulators]] can achieve very low [[Voltage Ripple]] values, using innovative topologies, control schemes or filtering options.
--
-- ## Issues
-	- For battery charging applications, poor ripple voltage management can reduce the lifetime of the battery.
-	- It can even cause the battery to become unexpectedly warm due to the internal resistance of the battery and I3R losses.
--
-- [Source](https://www.componentsbureau.com/latest-news/industrial/what-is-voltage-ripple-and-why-is-it-important)
+
+## Issues
+- For battery charging applications, poor ripple voltage management can reduce the lifetime of the battery.
+- It can even cause the battery to become unexpectedly warm due to the internal resistance of the battery and I3R losses.
+([Source](https://www.componentsbureau.com/latest-news/industrial/what-is-voltage-ripple-and-why-is-it-important))

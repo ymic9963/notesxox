@@ -1,3 +1,4 @@
+# DCDC Regulators
 - **DC-to-DC Regulators**, also called **Switch Mode Power Supplies** (**SMPS**), have replaced in most cases the traditional linear power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
 - Confused with Switching Regulators but a switching regulator is a part of the circuit and not the actual circuit.
 - Used for high efficiency situations.
@@ -20,12 +21,14 @@
   [(PDF) Step Down DC/DC Converter Examination of Losses](..\assets\TWHB-01e.pdf)
   [(PDF) Switching Regulators for Poets](..\assets\an25fa.pdf)
   [(PDF) Linear and Switching Voltage Regulator Fundamental Part 2](..\assets\snva559.pdf)
-- ### [[Buck]]
-- ### [[Boost]]
-- ### [[Buck-Boost]]
-- ### [[Flyback]]
-- ### [[Ćuk]]
-- ### Sources
+  
+### [[Buck]]
+### [[Boost]]
+### [[Buck-Boost]]
+### [[Flyback]]
+### [[Ćuk]]
+
+### Sources
 - [Electronics-Tutorials](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)
 - [(PDF) Switch Mode Power Supply Topologies (Part I)](..\assets\01114A.pdf)
 - [Buck converter](https://en.wikipedia.org/wiki/Buck_converter)

@@ -1,0 +1,30 @@
+# Thermal Management
+- Required to find if a component will overheat in the worst conditions.
+- Usually done for [[Linear Regulators]] or [[DCDC Regulator]] , but can be done for other ICs.
+- Depends on the Power Dissipated ($P_{D}$), or Power Loss ($P_{L}$) of a component.
+- Find the **Power Dissipated** of the component, and multiply by the temperature resistance.
+- To find the temperature at the junction or $T_{J}$, we assume the ambient temperature to be $T_{A} = 25 C\degree$ and we find the temperature change using $\Delta T = P_{dis} \times \theta _{JA}$.
+- Finally the two values are added together to find the final temperature, $T_{J} = T_{A} + \Delta T$.
+- The heat sink is a polygon on the PCB layout.
+
+## Resources
+[(PDF) Accurate Thermal Calculations on the Back of a Napkin](../assets/slpa015.pdf)
+    - "The back of the napkin thermal rule is simple to remember: 1 watt dissipated in 1 square inch of 2-oz copper causes a 100⁰C temperature rise."
+    - 1 sq. inch = 6.45 cm
+[(PDF) Wurth Electronics - Thermal Management 101](..\assets\Thermal_Management.pdf)
+[(PDF) Thermal Design θJA and ΨJT](..\assets\theta_ja_and_psi_jt_an-e.pdf)
+    - Argues that $\theta _{JA}$ shouldn't be used and that the $\Psi_{JT}$ thermal characteristic parameter should be used instead.
+[(PDF) How to Properly Evaluate Junction Temperature with Thermal Metrics](..\assets\slua844b.pdf)
+[(PDF) Semiconductor and IC Package Thermal Metrics](..\assets\spra953d.pdf)
+    - Talks about $\Psi$.
+
+## Generic Calculation Steps
+- Use $V_{IN}$ & $V_{OUT}$.
+- Find $I_{OUT}$ by adding however many components are on the output rail.
+- If using a [[DCDC Regulators]] find the supply current, $I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$, with $\eta_{SW}$ being the switching efficiency.
+- For [[Linear Dropout Regulators]] , supply current is the output current, $I_{S} = I_{O}$.
+- Find $I_{Q}$, quiescent current.
+- Find the power supplied to the regulator, $P_{REG} = V_{I}(I_{S}  +  I_{Q})$.
+- Find $P_{loss} = P_{REG}  -  (V_{O}I_{O}) = V_{I}(I_{S}  +  I_{Q})  -  (V_{O}I_{O})$.
+- Temperature Change, $\Delta T = P_{loss} \times \theta _{JA}$.
+- Find $R_{\theta JA}$, make sure to choose based on heat sink area. Try different values for different copper areas and choose the best one.

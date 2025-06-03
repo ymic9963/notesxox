@@ -2,9 +2,9 @@
 - Released in 2007.
 - [TAPR OHL](https://tapr.org/the-tapr-open-hardware-license/)
 - Ship the documentation with the license in a text file and declare it on the PCBs.
--
-- ## Summary
-- ```
+
+## Summary
+```
   *  You may modify the documentation and make products based upon it.
   
   *  You may use products for any legal purpose without limitation.
@@ -59,4 +59,4 @@
       *  You may include files in proprietary formats, but you must also
          include open format versions (such as Gerber, ASCII, Postscript,
          or PDF) if your tools can create them.
-  ```
+```

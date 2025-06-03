@@ -77,7 +77,6 @@
 - Make sure silkscreen is visible.
 - Test pads should be inline with signals as best practice.
     - If not it means you have an antenna.
-- Route power first!
 - Make sure high speed signals have a ground plane below them for the return path and do not overlap other signals.
 - Keep analogue and digital traces separate to reduce noise affecting the digital signals.
 - Place vias in a grid to avoid hotspots.
