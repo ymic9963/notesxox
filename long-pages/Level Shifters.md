@@ -1,5 +1,5 @@
 - aka **Level Translators**
-- Some don't support certain comms interfaces, e.g. I2C because of open-drain.
+- Some don't support certain comms interfaces, e.g. [[I2C]] because of open-drain.
 - [TXB0102](https://www.ti.com/lit/ds/symlink/txb0102.pdf)
 	- 2-bit, bidirectional.
 	- Better for push-pull applications.

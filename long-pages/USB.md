@@ -11,8 +11,8 @@ Maximum data rate for each specification,
 | USB 3.0  | SuperSpeed  | 5 Gbps |
 | USB 3.1  | SuperSpeed+  | 10 Gbps |
 
-- Good to use ESD protection on D+/-.
-	- e.g. bi-directional TVS diodes.
+- Good to use ESD protection on the USB lines (Vbus and D+/-).
+	- e.g. bi-directional [[TVS Diodes]] like the CDSOT23-T05LC-Q for Vbus and the TPD2E2U06 for D+/-.
 - Series [[Terminating Resistors]] to reduce [[Signal Ringing]].
 
 ### Specification

@@ -45,7 +45,7 @@
 - Labels and symbol names should be uppercase so that they can stand out.
 - Have decoupling close to the IC and not in a corner; this is to symbolise that they should be routed close.
 - Make sure symbols and footprints are correct.
-- For comms like UART, specify the direction of the signal in the label name, e.g. *ATMEGA_TX_CH340_RX*, *ATMEGA_RX_CH340_TX*.
+- For comms like UART, specify the direction of the signal in the label name, e.g. _ATMEGA_TX_CH340_RX_, _ATMEGA_RX_CH340_TX_.
 - Think of how it will be read.
 - Can have different reference designators for different pages of the schematic, e.g. R10x for page 1, R20x for page 2, etc.
 - Use generic footprints.
