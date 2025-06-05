@@ -1,3 +1,4 @@
+# Keyboard
 - Video that inspired me,
 	- [I Built My Dream Keyboard from Absolute Scratch by Christian Selig](https://www.youtube.com/watch?v=7UXsD7nSfDY)
 - Plan,
@@ -19,12 +20,19 @@
 	- Can use arrow keys to move keys around.
 	- Keycool 84 seems cool.
 	- Use [swillkb](http://builder.swillkb.com/) to generate a case and a plate from KLE.
+    - Can use with [Keyboard Firmware Builder](https://kbfirmware.com/).
 - [Ergogen](https://ergogen.xyz/#)
 	- To generate ergonomic keyboard layouts.
 	- [GitHub](https://github.com/ergogen/ergogen)
 	- [Absolem Keyboard Example](https://zealot.hu/absolem/)
 	- [Ergogen Tutorial](https://flatfootfox.com/ergogen-introduction/)
 - [mb kits](https://mechboards.co.uk/collections/kits?sort_by=best-selling&filter.v.m.custom.kits-size=Split)
+
+## Microcontroller
+See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers).
+### Programming
+- See [[Programming ATmega with Prog Headers]]
+- Use [USBasp](https://www.fischl.de/usbasp/). Can buy online [here](https://www.amazon.co.uk/Hobby-Components-USBASP-Programmer-Adapter/dp/B06XYV162N?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A2RXZ7AVVSC60B&gQT=3) and [here](https://www.amazon.co.uk/DollaTek-Aluminum-USBISP-USBASP-Programmer/dp/B0BGPG1VZ6?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A3SCFTIO8CSK1X&gQT=3).
 
 ## KiCAD
 - Plugins available that help design,
