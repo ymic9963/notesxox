@@ -80,14 +80,16 @@ USB to SPI node
 	- [Learning Paths](https://learn.arm.com/)
 	- [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%21and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
 	- [Tools and Software](https://developer.arm.com/Tools%21and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
-- ## Other Projects
+
+## Other Projects
   [[Onboarding Notes]]
   [[Server]]
   [[ThinkPad]]
-- ## Software Tools
+
+## Software Tools
   [[KiCAD]]
   [[LTspice]]
   [[abom]]
   [[DFM Software]]
   
-  [[music]]
+[[music]]

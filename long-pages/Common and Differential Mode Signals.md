@@ -6,7 +6,8 @@
 	- The opposite current polarities, assuming they are equal, will produce equal and opposite magnetic fields that cancel each other out.
 	- They should also be identically wound.
 - Examples include [[USB]].
-- ## Common Mode
+
+## Common Mode
 - Voltage is equal in magnitude and polarity in both wires.
 - Instantaneous sum of signals would be non-zero.
 	- Meaning the instantaneous subtraction should be zero, so it shouldn't even exist in the signal.
@@ -14,7 +15,8 @@
 - Common-mode signals (or current) accounts for the minor differences between expected and actual current through a load.
 - Another definition,
 	- If we have two conductors, the current that flows on both conductors in the same direction is the common-mode current.
-- ### Common Mode Noise
+
+### Common Mode Noise
 - Noise caused by the common-mode currents that flow in the same direction.
 	- Could be the two op-amp inputs, data lines, or pos/neg wires to a load.
 - Ideally there should be zero common mode noise.

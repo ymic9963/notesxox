@@ -12,7 +12,7 @@
 - [Calculator](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)
 - Inputs:
     - Current: Current Used
-    - Thickness: 1 or 2 oz/ft^{2} copper, standard
+    - Thickness: 1 or 2 oz/ft2 copper, standard
 - Optional Inputs:
     - Temperature Rise: 10 C, usually
     - Ambient Temperature: 25 C, room temperature
@@ -64,8 +64,9 @@
 - [Rules and guidelines for drawing good schematics](https://electronics.stackexchange.com/questions/28251/rules-and-guidelines-for-drawing-good-schematics)
 
 ## PCB Layout
+- Prioritise power traces over all other signals. Exception only for differential or high-speed signals.
 - [[Stitching Vias]]
-- Right angled PCB traces not really a problem anymore but I guess avoid them anyway. See sources.
+- Right angled PCB traces not really a problem anymore but I guess avoid them anyway. See [Right-angle PCB Traces: It’s Time to Kill the Myths](https://www.nwengineeringllc.com/article/right-angle-pcb-traces-its-time-to-kill-the-myths.php).
 - Remember to length match high-speed lines.
 - Be careful with [[Ground Loops]]
 - Try to understand the path the current would take in every scenario.
@@ -108,7 +109,6 @@
 
 ## Links
 - [How to generate gerbers and drill files in KiCAD 7 (JLCPCB)](https://jlcpcb.com/help/article/362-how-to-generate-gerber-and-drill-files-in-kicad-7)
-- [Right-angle PCB Traces: It’s Time to Kill the Myths](https://www.nwengineeringllc.com/article/right-angle-pcb-traces-its-time-to-kill-the-myths.php)
 - [PCB Design, Simulation, and Analysis: Which Tools to Use](https://www.nwengineeringllc.com/article/pcb-design-simulation-and-analysis-which-tools-to-use.php)
 
 ## Considerations

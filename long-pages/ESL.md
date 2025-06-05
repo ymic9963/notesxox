@@ -12,11 +12,13 @@
 	- 0603 capacitor or smaller may not have sufficient space between the pads for the vias, so it’s mandatory that they be placed adjacent to the pad edges.
 - ESL can also contribute to [[Voltage Ripple]], which is proportional to the ESL value.
 - Large ESL values can also induce [[Signal Ringing]].
-- ## Measuring ESL of a Capacitor
+
+## Measuring ESL of a Capacitor
 - Examining the Z vs. Freq. plot provided by the capacitor manufacturer,
 - Using the knee point frequency in the formula below,
 	- Knee point is when ESL and [[ESR]] are equal, and therefore X_{C} is almost 0.
 	- Formula $f = \frac{1}{2 \pi \sqrt{ESL \times C}}$.
-- ### Sources
+
+### Sources
 - [How Capacitor Mounting Impacts Total Inductance](https://resources.altium.com/p/how-do-capacitor-mounting-structures-and-footprints-impact-total-inductance)
 - [Understanding ESR and ESL in Capacitors](https://circuitdigest.com/tutorial/understanding-esr-and-esl-in-capacitors)

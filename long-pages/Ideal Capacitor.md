@@ -1,3 +1,4 @@
+# Ideal Capacitor
 - An ideal capacitor has parasitic inductance ([[ESL]]) and parasitic resistance ([[ESR]]).
 ![image.png](../assets/image_1726477296138_0.png)
 - Generally, larger cap => larger [[ESL]] and [[ESR]].

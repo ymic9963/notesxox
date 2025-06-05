@@ -4,28 +4,31 @@ Page for indexing and describing anything soft-dev related.
 	- Add phase shift in swavgen
 	- Check how signed and unsigned data look in a WAV file because I'm going insane.
 	- Test ADX.
-- ## Notes Index
-  [[DSP]]
-  [[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
-  [[CMake]]
-  [[Clang]]
-  [[ninja]]
-  [[Make]]
-  [[Docker]]
-  [[Hydra]] - Cool visuals
-  [[sw-testing]]
-  [[Hexadecimal]]
-  [[git]]
-  [[OS]]
-  [[audio-prog]]
-  [[Linux Commands]]
-  [[Registry]]
-- ## Projects
-  [[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
-  [[twc]]
-  [[swavgen]]
-  [[mix2mono]]
-- ## WIPs
+
+## Notes Index
+[[DSP]]
+[[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
+[[CMake]]
+[[Clang]]
+[[ninja]]
+[[Make]]
+[[Docker]]
+[[Hydra]] - Cool visuals
+[[sw-testing]]
+[[Hexadecimal]]
+[[git]]
+[[OS]]
+[[audio-prog]]
+[[Linux Commands]]
+[[Registry]]
+
+## Projects
+[[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
+[[twc]]
+[[swavgen]]
+[[mix2mono]]
+
+## WIPs
 - Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
 	- Already figured out how to get the order codes in aBOM.
 	- Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
@@ -54,7 +57,8 @@ Page for indexing and describing anything soft-dev related.
 	- Parallel resistor values
 	- Voltage divisor and parallel equivalent
 	- Ratios
-- ### Audio tools,
+
+### Audio tools,
 - Audio player? splay, sound play, spr,
 	- Play files given to it
 	- Can play a list of files as input - either txt input or string input
@@ -94,40 +98,49 @@ Page for indexing and describing anything soft-dev related.
 - sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
 - [[DSP Processors]]
 - Root TV
-- ## Code Editors
-  [[nvim]]
-- ## Language Notes
-  [[C]]
-  [[Python]]
-  [[pwsh-notes]]
-- ## Code Formatting
+
+## Code Editors
+[[nvim]]
+
+## Language Notes
+[[C]]
+[[Python]]
+[[pwsh-notes]]
+
+## Code Formatting
 - [Uncrustify](https://github.com/uncrustify/uncrustify) for C/C++.
 - [black](https://github.com/psf/black) for Python.
 - [clang-format](https://clang.llvm.org/docs/ClangFormat.html) for C/C++
 	- [Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)
 	- This looks better than uncrustify
-- ## Linters
+
+## Linters
 - [clang-tidy](https://clang.llvm.org/extra/clang-tidy/), for C/C++.
-- ## Static Analysis Tools
+
+## Static Analysis Tools
 - [Coverity Scan](https://scan.coverity.com/dashboard)
 - [Cppcheck](https://cppcheck.sourceforge.io/)
 - [Sonarqube](https://www.sonarsource.com/products/sonarqube/downloads/)
 - [Free for Open Source Application Security Tools](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools)
 - [Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools)
-- ## Testing
+
+## Testing
   C/C++,
 	- [[Unity]]
 	- [[CMock]]
 	- [[CTest]]
-- ## Coverage
+
+## Coverage
   C/C++
 	- [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for `gcc`.
 	- [llvm-cov](https://llvm.org/docs/CommandGuide/llvm-cov.html) for `clang`.
-- ## Fuzzing?
+
+## Fuzzing?
 - [OSS Fuzz](https://github.com/google/oss-fuzz)
 - [Clusterfuzz](https://github.com/google/clusterfuzz)
 - [ClusterfuzzLite](https://google.github.io/clusterfuzzlite/)
-- ## Installers
+
+## Installers
 - [NSIS](https://nsis.sourceforge.io/Main_Page)
 - [Inno Setup](https://jrsoftware.org/isinfo.php)
 - [WiX](https://wixtoolset.org/)
@@ -135,7 +148,8 @@ Page for indexing and describing anything soft-dev related.
 - Info
 	- [How to create windows installer?](https://stackoverflow.com/questions/49624070/sql-updates-migrations-how-to-create-windows-installer/49632260#49632260)
 	- [How do I avoid common design flaws in my WiX / MSI deployment solution?](https://stackoverflow.com/questions/45840086/how-do-i-avoid-common-design-flaws-in-my-wix-msi-deployment-solution/45840087#45840087)
-- ## To Read + Links
+
+## To Read + Links
 - [Clay](https://github.com/nicbarker/clay) - GUI in C ?
 - [PICList](http://www.piclist.com/techref/piclist/index.htm?url=www.)
 	- PIC related stuff!
@@ -158,4 +172,4 @@ Page for indexing and describing anything soft-dev related.
 - [Conan C/C++ package manager](https://conan.io/)
 - [Code Browser](https://codebrowser.dev/)
   
-  [[music]]
+[[music]]

@@ -1,4 +1,5 @@
-- [[CAN]] Transmitter/receivers.
+[[CAN]] Transmitter/receivers.
+
 - [MCP2551](https://ww1.microchip.com/downloads/en/devicedoc/20001667g.pdf),
 	- The classic
 - [ATA6561](https://ww1.microchip.com/downloads/en/DeviceDoc/ATA6560-ATA6561-High-Speed-CAN-Transceiver-DS20005991A.pdf),

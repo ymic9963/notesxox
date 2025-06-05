@@ -1,5 +1,5 @@
 # Galvanic Isolation
-- Using **galvanic isolation** means to isolate the electrical circuit to prevent current flow, but information can still be transmitted via coupling.
+- Using **galvanic isolation** means to isolate the electrical circuit to prevent current flow, but information can still be transmitted.
 
 ## Transformers
 - Most common means of galvanic isolation.

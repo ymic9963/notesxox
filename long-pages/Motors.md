@@ -13,8 +13,9 @@
 	- CW is clockwise movement, CCW is counter-clockwise movement.
 		- Both are square pulse inputs.
 	- [What is STEP/DIR and CW/CCW control?](https://docs.tenet-tech.co/motion-control-primer/what-is-stepdir-and-cwccw-control)
-- ## DC Motors
-- ### Types
+
+## DC Motors
+### Types
 - (Brushed) DC Motor, original design
 - Brushless DC Motor
 - Shunt DC Motor
@@ -22,7 +23,8 @@
 - Servo Motor
 - Vibrating Motor
 - Stepper Motor
-- ### (Brushed) DC Motor
+
+### (Brushed) DC Motor
 - First motor design!
 - Stator supplies a rotating magnetic field that drives the armature.
 - Set of magnets in the stator, and a coil of wire in the centre with current going through it.
@@ -33,7 +35,8 @@
 	- Commutator and the brushes replace the wire connection to the metal coil in the centre.
 - Centre coils are turned off/on in sequence which causes torque.
 - Only has two wires.
-- ### Brushless DC Motor
+
+### Brushless DC Motor
 - The rotor is the permanent magnet and the coils do not rotate.
 	- Due to no rotation, no commutator or brushes are required.
 - Torque is achieved by sequentially changing which coil on the stator is on.
@@ -51,26 +54,31 @@
 	- Can be controlled with feedback mechanisms to deliver precise torque and speed.
 		- This in turn reduces wasting energy of unnecessary usage.
 	- Lower noise and higher durability.
-- ### Shunt DC Motor
+
+### Shunt DC Motor
 - Variety of brushed motor that has field windings connected in parallel (shunt) with the armature.
 	- Have a low current because of that
 - Used for applications that require a constant torque.
-- ### Series DC Motor
+
+### Series DC Motor
 - Like the shunt motor, but the field windings are connected in series instead.
 	- Entire armature current passes to the winding, creating much faster speeds.
 - Can't regulate the speed because the supply voltage can't be adjusted.
 - Good for applications that require high starting torque.
-- ### Servo Motor
+
+### Servo Motor
 - Usually contain a DC motor, a control circuit, and gears (?).
 - Used in applications where accuracy is required.
 - Angle of rotation is limited to 180 degrees
 - Receive a PWM control signal that represents the output position.
 - PWM level is usually either 5 V or 3.3 V.
 	- [Source](https://en.wikipedia.org/wiki/Servo_(radio_control)#Connection)
-- ### Vibration Motor
+
+### Vibration Motor
 - Also called an Eccentric Rotating Mass (ERM) vibration motor.
 - Non-symmetric mass attached to the shaft.
-- ### Stepper Motors
+
+### Stepper Motors
 - Multiple toothed electromagnets are around a central gear.
 - The magnets are turned on or off to align the gear with the teeth at that electromagnet.
 - Each rotation to the next sequential electromagnet is called a step.
@@ -84,7 +92,8 @@
 		- Two sets of coils.
 		- Usually 4 or 8 wires.
 		- Steps are achieved by changing the direction of current within those coils.
-- ## Sources
+
+## Sources
 - [How To Motors](https://www.instructables.com/How-To-Motors/)
 - [DC Motors Guide](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/dc-motors-guide)
 - [How does an Electric Motor work?  (DC Motor)](https://youtu.be/CWulQ1ZSE3c?si=d-WEOai9bs3hDhPO)

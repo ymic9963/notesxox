@@ -3,7 +3,8 @@
 - EMC (Electro-Magnetic Compatibility) describes how well electronic devices and equipment function when exposed to electromagnetic interference.
 	- CE for Europe
 	  [(PDF) Wurth Electronics - EMC Debugging on Flyback Converters](..\assets\WE_EMC_Debugging_on_Flyback_Converters.pdf)
-- ## Causes
+
+## Causes
 - Generation of high-freq. digital signals like those from MCUs.
 - Analog signals have intrinsic noise.
 - Power supply noise.
@@ -12,7 +13,8 @@
 - Lightning strikes.
 - Radio sources.
 - Environmental factors
-- ## Types
+
+## Types
 - **Conducted Emission (CE)**,
 	- EMI that travels along the conductors of a PCB.
 	- Can be mitigated through filters, ferrite beads, and suitable grounding.
@@ -22,7 +24,8 @@
 - **Magnetic Coupling (MC)**,
 	- Magnetic field produced by one  circuit causes a voltage in a nearby circuit.
 	- To prevent, can utilise shielding, spacing, and twisted pair.
-- ## Reducing EMI
+
+## Reducing EMI
 - Shielding,
 	- Surrounding sensitive components with a conductive material.
 	- Metal enclosures, conductive coatings, metalized fabrics.
@@ -40,5 +43,5 @@
 	- Differential signalling.
 	  ([Source](https://www.nextpcb.com/blog/what-is-emi-and-emc-in-pcb))
 	  
-	  [(PDF) PCB Design Techniques to Reduce EMI](../assets/Altium - PCB Design Techniques to Reduce EMI.pdf)
-	  [(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
+[(PDF) PCB Design Techniques to Reduce EMI](../assets/Altium - PCB Design Techniques to Reduce EMI.pdf)
+[(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)

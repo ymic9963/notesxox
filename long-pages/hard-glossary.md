@@ -27,11 +27,11 @@
 - **Nominal level** = The level the device is designed to operate.
 - **RMS** = Used in AC power since the average value of the wave is zero. It is essentially the equivalent value of an AC source to DC. E.g. a 5V RMS source and a 5VDC source will heat up the element the same way. See [[RMS]].
 - **EA** = Error Amplifier. Seen in [[DCDC Regulators]].
-- **Gain Margin** = Difference between unity loop gain, and the loop gain at $$-180 \degree$$ phase shift, expressed in dB. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
-- **Phase Margin** = Difference between the phase angle at unity gain and $$-180 \degree$$ phase shift. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
+- **Gain Margin** = Difference between unity loop gain, and the loop gain at $-180 \degree$ phase shift, expressed in dB. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
+- **Phase Margin** = Difference between the phase angle at unity gain and $-180 \degree$ phase shift. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
 - **Biasing** = Applying a fixed DC voltage or current to a component where AC signals are also present to ensure proper operating conditions.
 - **PDN** = Power Delivery Network.
-- **3dB Bandwidth** = Amplitude drop by 0.707 ($$1/\sqrt{2}$$) or power drop to 0.5.
+- **3dB Bandwidth** = Amplitude drop by 0.707 ($1/\sqrt{2}$) or power drop to 0.5.
 - **Large Signal Analysis** = Analysing a model that is accurate over a large range of signals.
 - **Small Signal Analysis** = Analysing a model the is usually non-linear using small variations at the DC biasing (or quiescent) point.
 - **CT** = Current Transformer. See [[Current Sensing]].
