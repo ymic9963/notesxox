@@ -1,3 +1,6 @@
+# Equipment
+Notes for the different types of equipment to use when doing [[Hardware Testing]] or just general electronics.
+
 - Bench Power Supplies
 - Multimeters
 - DC eLoads
@@ -5,6 +8,7 @@
 - Solder
 - Solder braid
 - Tweezers
+
 ### Soldering Iron
 - Pinecil,
     - [PINECIL – Smart Mini Portable Soldering Iron (Version 2)](https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/)

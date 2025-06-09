@@ -1,0 +1,2 @@
+- [USB 2.0 Specification Folder](../assets/usb_20_20240927)
+	- [(PDF) USB 2.0 Specification](..\assets\usb_20_20240927\usb_20.pdf)

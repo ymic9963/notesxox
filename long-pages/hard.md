@@ -56,8 +56,6 @@ USB to SPI node
 - [(PDF) Physics of Electronics for PCB Designers (Without the Formulas)](..\assets\physics.pdf)
 
 ## Standards
-[(PDF) ISO7091 Plain Washers](..\assets\ISO-7089-2000.pdf)
-[(PDF) ISO726 General-purpose Metric Screw Threads](..\assets\ISO-724-1993.pdf)
 [(PDF) IPC-2219 Generic Standard Printed Board Design](..\assets\ipc2221.pdf)
 [(PDF) IPC-2219A Generic Standard Printed Board Design](..\assets\ipc2221a.pdf)
 [(PDF) IPC-2219B Generic Standard Printed Board Design](..\assets\ipc2221b.pdf)
