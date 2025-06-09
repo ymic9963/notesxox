@@ -2,8 +2,7 @@
 Page for indexing and describing anything soft-dev related.
 - TODO.
 	- Add phase shift in swavgen
-	- Check how signed and unsigned data look in a WAV file because I'm going insane.
-	- Test ADX.
+	- Add 24-bit signed PCM data extraction to ADX.
 
 ## Notes Index
 [[DSP]]
@@ -23,10 +22,9 @@ Page for indexing and describing anything soft-dev related.
 [[Registry]]
 
 ## Projects
-[[electronics-tools-cli]] - CLI toolset for various electronics related calculations.
-[[twc]]
-[[swavgen]]
-[[mix2mono]]
+[[edect]] = [[twc]]
+
+[[act]] = [[swavgen]], [[mix2mono]], [[adx]], [[dftt]]
 
 ## WIPs
 - Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
@@ -76,9 +74,6 @@ Page for indexing and describing anything soft-dev related.
 - DFT tool ([[dftt]])
 	- Output fourier coeffs for a given file.
 	- Implement FFT as well.
-- adx, Audio Data Extractor,
-	- Extract data from audio files
-	- Read data as float first and then convert accordingly to other data types
 - fdca, From Data, Create Audio
 	- Create audio files from data.
 	- Can have any encoding in the WAV header since that just tells the player how to treat the file.

@@ -1,4 +1,4 @@
-- elecli?
+# Electronics Design CLI Tools (EDeCT)
 ## Existing Software
 - KiCAD PCB calculator
 - Saturn PCB Design Toolkit
