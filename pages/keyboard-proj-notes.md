@@ -1,4 +1,4 @@
-## Keyboard Connections
+## Keyboard B2B Connections
 - One male and one female on each keyboard seems the best way.
 	- Gives symmetry.
 	- Spreads the connection weight.
@@ -9,3 +9,4 @@
 	- Total of 14 connections between the two keyboards.
 - Use 3-pole solder jumpers to choose which connector to use for which connections (?).
 	- Maybe use all 4 of them?
+- The left one will house the uC and therefore connections from the right keyboard would go to the left one.
