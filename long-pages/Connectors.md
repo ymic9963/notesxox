@@ -1,5 +1,7 @@
 # Connectors
-Notes about connectors
+Notes about connectors.
+
+[Connector Book Identification tool](https://connectorbook.com/identification.html)
 
 - **Shrouded**: surrounded for protection.
 - **Pitch**: distance between the centre of two headers, usually 2.54 mm for the standard.

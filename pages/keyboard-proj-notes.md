@@ -1,0 +1,11 @@
+## Keyboard Connections
+- One male and one female on each keyboard seems the best way.
+	- Gives symmetry.
+	- Spreads the connection weight.
+	- Allows to connect the wire wherever.
+	- Lots of connections.
+- uC needs all connections.
+- Between the two sides, you need ROW0/1/2/3/4, and COL6/7/8/9/10/11/12/13/14 to connect to complete the circuit.
+	- Total of 14 connections between the two keyboards.
+- Use 3-pole solder jumpers to choose which connector to use for which connections (?).
+	- Maybe use all 4 of them?

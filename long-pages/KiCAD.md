@@ -1,8 +1,20 @@
+# KiCAD
+- [KiCAD](https://www.kicad.org/)
+- [KiCAD Library Convention (KLC)](https://klc.kicad.org/)
+- [KiCAD Libraries Wiki](https://gitlab.com/groups/kicad/libraries/-/wikis/home)
+- [Symbol pin types](https://gitlab.com/groups/kicad/libraries/-/wikis/Symbol-pin-types)
+- [awesome-kicad](https://github.com/joanbono/awesome-kicad)
+- [PcbDraw](https://github.com/yaqwsx/PcbDraw)
+- [Stretch](https://github.com/JarrettR/Stretch)
+
+[[Multi-board and Collaborative Projects]]
+[[KiCAD Plugins]]
+[[abom]]
+[[KiRI]]
+
 ## General Info
 - Can use custom design rules to override board constraints.
     - Useful when routing high-speed signals.
-- [[Multi-board and Collaborative Projects]]
-- [[KiCAD Plugins]]
 
 ## Setting Up KiCAD Environment
 
@@ -50,10 +62,12 @@
 
 ## Settings
 - `Preferences -> Preferences -> Common -> Editing -> First hotkey selects tool`: useful thing to select so that tool doesn't trigger just on selecting it. e.g. clicking the shortcut for the wire tool won't start the wire, just selects the tool.
+
 ### PCB Layout
 - `Route -> Interactive Router Settings -> Remove redundant tracks`: used to e.g. allow connecting the top and bottom layer of a multi-pin through-hole.
 - `Bottom right panel -> Selection Filter -> Locked items`: Select locked items on the board.
 - `Preferences -> Common -> Accelerated Graphics -> No Anti-aliasing`: to make KiCAD run faster on slower systems.
+
 ### Schematic View
 - For busses make sure to add an alias `File -> Schematic Setup -> Project -> Bus Alias Definitions` with all of the signals in that specific bus.
     - Use a label `L` with the bus name in curly brackets `{BUSNAME}` to signify where that bus belongs.
@@ -64,17 +78,16 @@
 - `SHIFT + Arrow keys` to scroll.
 - `SHIFT + SCROLL WHEEL` moves up and down.
 - `CTRL+ SCROLL WHEEL` moves left to right.
-- Left->Right Selection selects everything in the box.
-- Right->Left Selection selects everything touching the box.
+- `Left-> Right Selection` selects everything in the box.
+- `Right-> Left` Selection selects everything touching the box.
 
-## Links
-- [KiCAD Library Convention (KLC)](https://klc.kicad.org/)
-- [KiCAD Libraries Wiki](https://gitlab.com/groups/kicad/libraries/-/wikis/home)
-- [Symbol pin types](https://gitlab.com/groups/kicad/libraries/-/wikis/Symbol-pin-types)
-- [awesome-kicad](https://github.com/joanbono/awesome-kicad)
-- [PcbDraw](https://github.com/yaqwsx/PcbDraw)
-- [Stretch](https://github.com/JarrettR/Stretch)
+## Contributing to the KiCAD Parts Libraries
+- [Contribute](https://www.kicad.org/libraries/contribute/)
+- [Libraries](https://gitlab.com/kicad/libraries)
 
-## Other
-- [[abom]]
-- [[KiRI]]
+Process,
+    - Create a fork of the library locally.
+    - Create a branch for the change.
+    - Create a merge request for the change in the original repo.
+
+

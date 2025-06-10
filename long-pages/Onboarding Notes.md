@@ -13,13 +13,7 @@ Simulating this circuit with a current source from -5 A to 5 A gives the followi
 Vo, VIout, and Vref are probed.
 
 ## Simplified Circuit
-- To simplify simulations, the ACS723 will be substituted with a voltage source from $0.5 V$ to $4.5 V$ (shown in above simulation in blue). This also removes all components relating to the ACS723.
-- Vref will be changed to a voltage source instead of a pot for the biased inverting configuration to make it easier to visualise.
-- Gain will also be a single resistor to make it easier to understand. Pot will be skipped as only one side is added in series with $R1$.
-  id:: 66b33651-3e48-432a-81f7-246abb8490b5
-- A universal Op-Amp will also be used instead of the OPA2334.
-- No real reason to remove the capacitors but are ignored in calculations.
-- Gain for the pictures below is set to 1 ($R2 / R1$).
+To simplify simulations, the ACS723 will be substituted with a voltage source from $0.5 V$ to $4.5 V$ (shown in above simulation in blue). This also removes all components relating to the ACS723. Vref will be changed to a voltage source instead of a pot for the biased inverting configuration to make it easier to visualise. Gain will also be a single resistor to make it easier to understand. Pot will be skipped as only one side is added in series with $R1$. A universal Op-Amp will also be used instead of the OPA2334. No real reason to remove the capacitors but are ignored in calculations. Gain for the pictures below is set to 1 ($R2 / R1$).
 
 ## Biased Inverting Configuration
 ![image.png](../assets/image_1723024877519_0.png)
