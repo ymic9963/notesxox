@@ -1,3 +1,5 @@
+# Harware Glossary
+
 - **Open-drain** = Open-collector = pin driven by a single transistor which pulls the pin up or down. Signal usually needs a pullup and it gets pulled low by the transistor. If the output device is off, the pin is left floating.
 - **Hi-z** = open = floating = a pin state.
 - **Tri-state** = Three-state = an output that has three states, high, low and hi-z.
@@ -27,7 +29,7 @@
 - **Nominal level** = The level the device is designed to operate.
 - **RMS** = Used in AC power since the average value of the wave is zero. It is essentially the equivalent value of an AC source to DC. E.g. a 5V RMS source and a 5VDC source will heat up the element the same way. See [[RMS]].
 - **EA** = Error Amplifier. Seen in [[DCDC Regulators]].
-- **Gain Margin** = Difference between unity loop gain, and the loop gain at $-180 \degree$ phase shift, expressed in dB. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
+- **Gain Margin** = Difference between unity loop gain, and the loop gain at $-180 \degree$ phase shift, expressed in dB. ([Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/))
 - **Phase Margin** = Difference between the phase angle at unity gain and $-180 \degree$ phase shift. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
 - **Biasing** = Applying a fixed DC voltage or current to a component where AC signals are also present to ensure proper operating conditions.
 - **PDN** = Power Delivery Network.
@@ -37,7 +39,9 @@
 - **CT** = Current Transformer. See [[Current Sensing]].
 - **PLC** = Power-line Communications. Modulating data on top of the mains power.
 - **RCD** = Residual Current Device.
-- Ohmic = A conductor that follows Ohms Law of $R = \frac{V}{I}$. A conductor that doesn't follow that is non-ohmic.
+- **Ohmic** = A conductor that follows Ohms Law of $R = \frac{V}{I}$. A conductor that doesn't follow that is non-ohmic.
+- **Full-bridge** = In terms of diodes and MOSFETs it implies using 4 components to handle the voltage polarity.
+- **Half-bridge** = In terms of diodes and MOSFETs it implies using two components. 
 
 ### Sources
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)
