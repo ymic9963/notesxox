@@ -19,16 +19,18 @@
 	- In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limit.
 - When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
 	- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
-- The Safe Operating Area in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents.
+- A MOSFET has a **Linear Region** where the device is ohmic ($I_{DS}$ and $V_{DS}$ increase proportionally at the same rate, see glossary), and a **Saturation Region** where $I_{DS}$ only increases slightly with increased $V_{DS}$.
+- The **Safe Operating Area** (**SOA**) in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents. See [(PDF) Using MOSFET Safe Operating Area Curves in Your Design](..\assets\sluaao2.pdf)
 
 ## Capacitances
 ![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)
+
 - Input capacitance is $C_{gs}$.
 - Output capacitance is $C_{ds}$.
 - Reverse transfer capacitance is $C_{dg}$.
 - Also the Miller capacitance, see [[Miller Effect]].
 - All of these capacitances depend on $V_{ds}$.
-  ([Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet))
+([Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet))
 
 ## Common MOSFET Symbols
   ![transistor-tran20a.gif](../assets/transistor-tran20a_1721291289676_0.gif)
@@ -64,7 +66,7 @@
 - Unlike BJTs, it's unipolar, meaning it either controls the flow of electrons or holes.
   ([Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs))
 
-## Body Diode
+## Body Diode 
 - When $V_{GS} = 0V$, a MOSFET can still conduct in reverse, because of the body diode.
 	- A reverse current path with the gate off.
 - Reverse Recovery Charge, $Q_{rr}$, is the amount of charge that accumulates in the body diode.

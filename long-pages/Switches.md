@@ -27,3 +27,7 @@ Can either be relays or regular switches.
 - Reed switches,
     - Use magnetic fields to turn on/off.
     - [More info](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/reed-switches-guide).
+
+## Design Considerations
+- For relays, a [[Flyback Diode]] might be necessary.
+- For buttons when used for a uC reset, a capactor across the button can be connected for a debounce effect.
