@@ -1,6 +1,5 @@
 # Diodes
 Regular diodes are silicon diodes.
-
 ## Specs
 - Forward voltage $V_{f}$ is the voltage across the diode when forward biased.
 - Forward current $I_{f}$ is the max current you can continuously pass through the diode without damage.
@@ -16,8 +15,9 @@ Regular diodes are silicon diodes.
 ### [[LEDs]]
 
 ## Specific Uses
-[[Flyback Diode]]
+  [[Flyback Diodes]]
+  [[Signal Diodes]]
 
 ## Effect of Heat
-Semiconductor devices are sensitive to temperature. As temperature increases, $V_{f}$ decreases, and $I_{r}$ increases. This is because of the heat adding energy to the electrons allowing them to cross the PN-juntion, therefore requiring less voltage. 
-([Source](https://toshiba.semicon-storage.com/ap-en/semiconductor/knowledge/faq/diode/are-there-any-special-considerations-for-temperature.html))
+  Semiconductor devices are sensitive to temperature. As temperature increases, $V_{f}$ decreases, and $I_{r}$ increases. This is because of the heat adding energy to the electrons allowing them to cross the PN-juntion, therefore requiring less voltage. 
+  ([Source](https://toshiba.semicon-storage.com/ap-en/semiconductor/knowledge/faq/diode/are-there-any-special-considerations-for-temperature.html))

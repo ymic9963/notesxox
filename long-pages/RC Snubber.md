@@ -5,7 +5,7 @@
 - Used to damp the parasitic inductances and capacitances during the switching transitions.
 	- Reduces the ringing voltage and frequency and also reduces the number of ringing cycles.
 	- Helps to reduce the EMI emitted by the system.
-- A [[Flyback Diode]] is also a snubber.
+- A [[Flyback Diodes]] is also a snubber.
 - [Snubber](https://en.wikipedia.org/wiki/Snubber)
 - [(PDF) Controlling switch-node ringing in synchronous buck converters](..\assets\slyt465.pdf)
 - [(PDF) Power Tips: Calculate an R-C Snubber in Seven Steps](..\assets\ssztbc7.pdf)
