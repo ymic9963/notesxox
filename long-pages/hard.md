@@ -18,7 +18,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 [[Thermal Management]]
 [[Voltage Ripple]]
 [[Current Sensing]]
-[[Programming ATmega with Prog Headers]]
+[[Programming ATmega]]
 [[Ground Loops]]
 [[Current Return Path]]
 [[Skin Effect]]

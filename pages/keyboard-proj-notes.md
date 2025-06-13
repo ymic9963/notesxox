@@ -4,6 +4,11 @@
 	- Add decoupling.
 	- Fix crystals.
 	- Peripherals.
+- ## Parts
+	- Bought these [Gateron G Pro V3](https://www.aliexpress.com/item/1005006376024657.html?spm=a2g0o.productlist.main.1.605072adiAvOlK&algo_pvid=d61302fd-4a3e-4621-9b25-2586d2310526&algo_exp_id=d61302fd-4a3e-4621-9b25-2586d2310526-0&pdp_ext_f=%7B%22order%22%3A%221854%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%2121.38%2121.00%21%21%21202.63%21199.03%21%40210390c217497208645757005e8ffc%2112000036949493892%21sea%21UK%210%21ABX&curPageLogUid=XK9SpElfnDSy&utparam-url=scene%3Asearch%7Cquery_from%3A) for the switches.
+- ## MCU
+	- Using the ATmega32U4, datasheet [here](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf).
+	- See Section 10.3.1 for using PWM outputs.
 - ## Keyboard B2B Connections
 	- One male and one female on each keyboard seems the best way.
 		- Gives symmetry.
@@ -19,6 +24,7 @@
 - ## Peripherals
 	- GPIO headers on the right keyboard.
 		- Maybe 3?
+		- CAN ALSO use PWM for the GPIOs.
 	- Caps Lock LED.
 	- Back light?
 		- Can have mounting holes with LEDs underneath so that the light comes through?

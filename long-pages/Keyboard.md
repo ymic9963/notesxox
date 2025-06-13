@@ -31,7 +31,7 @@
 ## Microcontroller
 See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers).
 ### Programming
-- See [[Programming ATmega with Prog Headers]]
+- See [[Programming ATmega]]
 - Use [USBasp](https://www.fischl.de/usbasp/). Can buy online [here](https://www.amazon.co.uk/Hobby-Components-USBASP-Programmer-Adapter/dp/B06XYV162N?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A2RXZ7AVVSC60B&gQT=3) and [here](https://www.amazon.co.uk/DollaTek-Aluminum-USBISP-USBASP-Programmer/dp/B0BGPG1VZ6?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A3SCFTIO8CSK1X&gQT=3).
 
 ## KiCAD

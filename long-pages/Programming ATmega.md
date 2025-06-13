@@ -1,14 +1,17 @@
-## Programmer
-- Used a [USBasp](https://www.fischl.de/usbasp/) to use In-Serial Programming ([ISP](https://en.wikipedia.org/wiki/In-system_programming)), to program the chip.
-- Can use either the 11-pin or 10-pin header.
-    - 11-pin just removes the GND/NC connections in the 10-pin.
+# Programming ATmega
+Notes for programming ATmega family chips.
+
+## ISP
+### Programmer
+- Used a [USBasp](https://www.fischl.de/usbasp/) to use In-System Programming ([ISP](https://en.wikipedia.org/wiki/In-system_programming)), to program the chip.
+- Can use either the 10-pin or 6-pin header, which just removes the GND/NC connections in the 10-pin.
 - For any driver issues, install `zadig` and install the `libusb-win36` drivers.
 - Can use `AVRDUDESS` or `avrdude` to program with `USBasp`.
 - Bootloader is located in,
     - `C:\Users\USER\AppData\Local\Arduino18\packages\arduino\hardware\avr\1.8.6\bootloaders\atmega`
     - Choose the correct bootloader for the chip, e.g. `ATmega328P` is the file named `ATmegaBOOT_168_atmega328_pro_8MHz.hex`.
 
-## How to Program
+### Procedure
 - Find the programming header, should either be a 8-pin or 10-pin SPI header.
 - Connect `USBasp` to the PC and to the programming header.
 - Open `AVRDUDESS`.
@@ -30,7 +33,7 @@
 - Under the `Flash` section, click on the three dots on the side and select the provided (or compiled) `.hex` file.
 - Press `Program!` and it should be successful.
 
-## Shorter Guide
+### Shorter Guide
 - Detect the chip.
     - If not detected, set the bit clock initially 33 kHz bit clock or to a frequency that detects the chip.
 - Find the fuse values using the website to change the settings and use the external oscillator.
@@ -40,7 +43,7 @@
 - Compile the code using `arduino-cli` or the IDE and find the `.hex` file.
 - Use that file to program the microcontroller.
 
-## Known Issues
+### Known Issues
 - `USBasp` has driver issues and `AVRDUDESS` can't program it or Windows doesn't recognise it correctly.
     - **SOLUTION:** Use `zadig` and go to `Options -> List All Devices`, select USBasp from the dropdown list. Different PCs need different drivers but the ones confirmed to work were `libusb-win33 (v1.4.0.0)` and `libusbK (v3.1.0.0)`. The driver that was actually correctly installed should appear on the left dialogue box upon re-opening the program to refresh the list.
 - `AVRDUDESS` cannot detect the chip after a flash,
