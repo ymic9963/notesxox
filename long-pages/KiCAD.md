@@ -86,7 +86,7 @@
 - [Libraries](https://gitlab.com/kicad/libraries)
 
 Process,
-    - Create a fork of the library locally.
+    - Create a fork of the library locally. Maybe move the fork into the default KiCAD libraries to more easily manage it.
     - Create a branch for the change.
     - Create a merge request for the change in the original repo.
 

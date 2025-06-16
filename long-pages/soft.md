@@ -5,30 +5,31 @@ Page for indexing and describing anything soft-dev related.
 	- Add 24-bit signed PCM data extraction to ADX.
 
 ## Notes Index
-[[DSP]]
-[[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
-[[CMake]]
-[[Clang]]
-[[ninja]]
-[[Make]]
-[[Docker]]
-[[Hydra]] - Cool visuals
-[[sw-testing]]
-[[Hexadecimal]]
-[[git]]
-[[OS]]
-[[audio-prog]]
-[[Linux Commands]]
-[[Registry]]
+- [[DSP]]
+- [[MSYS2, Cygwin and MinGW-w64]] - Info regarding these compilers/environments
+- [[CMake]]
+- [[Clang]]
+- [[ninja]]
+- [[Make]]
+- [[Docker]]
+- [[Hydra]] - Cool visuals
+- [[sw-testing]]
+- [[Hexadecimal]]
+- [[git]]
+- [[OS]]
+- [[audio-prog]]
+
+## OS
+- [[Windows]]
+- [[Linux]]
 
 ## Projects
-[[edect]] = [[twc]]
-
-[[act]] = [[swavgen]], [[mix2mono]], [[adx]], [[dftt]]
+- [[edect]] = [[twc]]
+- [[act]] = [[swavgen]], [[mix2mono]], [[adx]], [[dftt]]
 
 ## Programming Processor Families
-[[Programming TI]]
-[[Programming ATmega]]
+- [[Programming TI]]
+- [[Programming ATmega]]
 
 ## WIPs
 - Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
@@ -99,77 +100,77 @@ Page for indexing and describing anything soft-dev related.
 - Root TV
 
 ## Code Editors
-[[nvim]]
+- [[nvim]]
 
 ## Language Notes
-[[C]]
-[[Python]]
-[[pwsh-notes]]
+- [[C]]
+- [[Python]]
+- [[pwsh-notes]]
 
 ## Code Formatting
-[Uncrustify](https://github.com/uncrustify/uncrustify) for C/C++.
-[black](https://github.com/psf/black) for Python.
-[clang-format](https://clang.llvm.org/docs/ClangFormat.html) for C/C++
+- [Uncrustify](https://github.com/uncrustify/uncrustify) for C/C++.
+- [black](https://github.com/psf/black) for Python.
+- [clang-format](https://clang.llvm.org/docs/ClangFormat.html) for C/C++
 	- [Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)
 	- This looks better than uncrustify
 
 ## Linters
-[clang-tidy](https://clang.llvm.org/extra/clang-tidy/), for C/C++.
+- [clang-tidy](https://clang.llvm.org/extra/clang-tidy/), for C/C++.
 
 ## Static Analysis Tools
-[Coverity Scan](https://scan.coverity.com/dashboard)
-[Cppcheck](https://cppcheck.sourceforge.io/)
-[Sonarqube](https://www.sonarsource.com/products/sonarqube/downloads/)
-[Free for Open Source Application Security Tools](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools)
-[Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools)
+- [Coverity Scan](https://scan.coverity.com/dashboard)
+- [Cppcheck](https://cppcheck.sourceforge.io/)
+- [Sonarqube](https://www.sonarsource.com/products/sonarqube/downloads/)
+- [Free for Open Source Application Security Tools](https://owasp.org/www-community/Free_for_Open_Source_Application_Security_Tools)
+- [Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools)
 
 ## Testing
-  C/C++,
+- C/C++,
 	- [[Unity]]
 	- [[CMock]]
 	- [[CTest]]
 
 ## Coverage
-  C/C++
-	- [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for `gcc`.
+- C/C++
+    - [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for `gcc`.
 	- [llvm-cov](https://llvm.org/docs/CommandGuide/llvm-cov.html) for `clang`.
 
 ## Fuzzing?
-[OSS Fuzz](https://github.com/google/oss-fuzz)
-[Clusterfuzz](https://github.com/google/clusterfuzz)
-[ClusterfuzzLite](https://google.github.io/clusterfuzzlite/)
+- [OSS Fuzz](https://github.com/google/oss-fuzz)
+- [Clusterfuzz](https://github.com/google/clusterfuzz)
+- [ClusterfuzzLite](https://google.github.io/clusterfuzzlite/)
 
 ## Installers
-[NSIS](https://nsis.sourceforge.io/Main_Page)
-[Inno Setup](https://jrsoftware.org/isinfo.php)
-[WiX](https://wixtoolset.org/)
+- [NSIS](https://nsis.sourceforge.io/Main_Page)
+- [Inno Setup](https://jrsoftware.org/isinfo.php)
+- [WiX](https://wixtoolset.org/)
     - Probably the best one?
-[InstallBuilder](https://installbuilder.com/) (paid)
-Info
+- [InstallBuilder](https://installbuilder.com/) (paid)
+- Info
 	- [How to create windows installer?](https://stackoverflow.com/questions/49624070/sql-updates-migrations-how-to-create-windows-installer/49632260#49632260)
 	- [How do I avoid common design flaws in my WiX / MSI deployment solution?](https://stackoverflow.com/questions/45840086/how-do-i-avoid-common-design-flaws-in-my-wix-msi-deployment-solution/45840087#45840087)
 
 ## To Read + Links
-[Clay](https://github.com/nicbarker/clay) - GUI in C ?
-[PICList](http://www.piclist.com/techref/piclist/index.htm?url=www.)
+- [Clay](https://github.com/nicbarker/clay) - GUI in C ?
+- [PICList](http://www.piclist.com/techref/piclist/index.htm?url=www.)
     - PIC related stuff!
-[Awesome TUIs](https://github.com/rothgar/awesome-tuis) - list of Terminal User Interfaces
+- [Awesome TUIs](https://github.com/rothgar/awesome-tuis) - list of Terminal User Interfaces
 	- [tuibox](https://github.com/Cubified/tuibox) - Very simple library for a TUI
-[Address Sanitizers (ASAN)](https://clang.llvm.org/docs/AddressSanitizer.html)
-[Writing Programs with NCURSES](https://invisible-island.net/ncurses/ncurses-intro.html)
-[Open Worldwide Application Security Project (OWASP)](https://owasp.org/about/)
-[Semantic Versioning](https://semver.org/)
-[National Vulnerability Database](https://nvd.nist.gov/)
-[CSound](https://flossmanual.csound.com/introduction/preface)?
-Kconfig
+- [Address Sanitizers (ASAN)](https://clang.llvm.org/docs/AddressSanitizer.html)
+- [Writing Programs with NCURSES](https://invisible-island.net/ncurses/ncurses-intro.html)
+- [Open Worldwide Application Security Project (OWASP)](https://owasp.org/about/)
+- [Semantic Versioning](https://semver.org/)
+- [National Vulnerability Database](https://nvd.nist.gov/)
+- [CSound](https://flossmanual.csound.com/introduction/preface)?
+- Kconfig
     - [Kconfig lib repo](https://github.com/ulfalizer/Kconfiglib)
 	- [Kconfig extensions](https://pypi.org/project/kconfiglib/#kconfig-extensions)
 	- [Kconfig language](https://www.kernel.org/doc/html/latest/kbuild/kconfig-language.html)
-[Semantic Versioning](https://semver.org/)
-[[c++notes]]
-[OpenSCAD](https://github.com/openscad/openscad/)
-[CadQuery](https://github.com/CadQuery/cadquery)
-[Conan C/C++ package manager](https://conan.io/)
-[Code Browser](https://codebrowser.dev/)
+- [Semantic Versioning](https://semver.org/)
+- [[c++notes]]
+- [OpenSCAD](https://github.com/openscad/openscad/)
+- [CadQuery](https://github.com/CadQuery/cadquery)
+- [Conan C/C++ package manager](https://conan.io/)
+- [Code Browser](https://codebrowser.dev/)
   
 [[music]]

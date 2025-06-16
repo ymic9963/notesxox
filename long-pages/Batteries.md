@@ -16,6 +16,6 @@
 - The role of a Battery Monitoring (or Management) System [[BMS]] is to protect the battery.
 - **Voltage sag** is an effect of the battery chemistry where the voltage drops temporarily during high demand.
 
-[What is Depth of Discharge and why is it so important?](https://federalbatteries.com.au/news/what-depth-discharge-and-why-it-so-important)
-[What Is A Battery C Rating](https://www.power-sonic.com/blog/what-is-a-battery-c-rating/)
-[(PDF) A Guide to Understanding Battery Specifications](..\assets\summary_battery_specifications.pdf)
+- [What is Depth of Discharge and why is it so important?](https://federalbatteries.com.au/news/what-depth-discharge-and-why-it-so-important)
+- [What Is A Battery C Rating](https://www.power-sonic.com/blog/what-is-a-battery-c-rating/)
+- [(PDF) A Guide to Understanding Battery Specifications](..\assets\summary_battery_specifications.pdf)

@@ -16,7 +16,6 @@
 
 ### [[RTDs vs. Thermistors]]
 
-
 ### Sources
 - [What Is A Pt100 Sensor?](https://peaksensors.com/what-is/what-is-a-pt100-sensor/)
 - [RTD sensors](https://www.omega.com/en-us/resources/rtd-hub)

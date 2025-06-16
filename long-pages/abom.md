@@ -7,7 +7,8 @@
 - The recommended way to use aBOM is through KiCAD, to set this up, first open the schematic editor. This can be the schematic in any project.
 - Go to `File -> Export -> Netlist...` and click `Add Generator`, add the title `aBOM` and add the command `abom "%I" "%O".csv`. This automatically allows KiCAD to use the current schematic as input to aBOM. It also allows you to set the name of the output files.
 - Clicking export netlist should then output the auto-generated BOM in the specified directory.
-- ### Extra Notes,
+
+### Extra Notes,
 - For the script to be able to automatically get manufacturer, order-codes, supplier, and price details, the schematic needs to have an MPN field. It must be listed as `MPN` all caps!
 
 ## KiCost Notes

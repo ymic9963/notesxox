@@ -1,0 +1,52 @@
+# Arch
+
+## Basic Installation
+- [Download](https://archlinux.org/download/) the Arch ISO and use [Rufus](https://rufus.ie/en/) to create an installation image. ([ArchWiki Entry](https://wiki.archlinux.org/title/USB_flash_installation_medium#Using_Rufus)).
+- Make sure to disable `Boot Order Lock` and `Secure Boot` if your BIOs has that feature.
+- Boot from the image.
+- Connect to the internet. If using a wireless connection then use `iwctl`. ArchWiki Entry for `iwctl` [here](https://wiki.archlinux.org/title/Iwd#iwctl). Make sure to `ping` to a website to confirm the connection.
+- Partition the disks ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Partition_the_disks)) by doing,
+```bash
+fdisk /dev/the_disk_to_be_partitioned
+```
+and use the following table to use a UEFI with GPT layout,
+
+|Mount point on the installed system 	|Partition 	|Partition type 	|Suggested size|
+|--|--|--|--|
+|/boot1 |	/dev/efi_system_partition 	|EFI system partition |	1 GiB|
+|[SWAP] |	/dev/swap_partition 	|Linux swap |	At least 4 GiB
+|/ 	|/dev/root_partition 	|Linux x86-64 root (/) |	Remainder of the device. At least 23–32 GiB. |
+
+In my case I partition the drives sequentially so it ends up being something like this,
+
+| Mount point on the installed system | Partition |
+|-|-|
+| /boot1                              | /dev/sda1 |
+| [SWAP]                              | /dev/sda2 |
+| /                                   | /dev/sda3 |
+
+- Format the partitions ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Format_the_partitions)) depending on what partitions were done.
+- Download the basic packages using,
+```bash
+pacstrap -K /mnt base linux linux-firmware
+```
+Choose to install any packages at this stage, which will be used later when you do `arch-chroot \mnt`. If you don't dowload a later required package here, you will have to install it with `pacman -S` at the `arch-chroot /mnt` stage.
+
+Good examples to download at this stage is a text editor which in this case will be `vim`. Some more things that might be worth to download like the microcode which would be `intel-ucode` or `amd-ucode`, `sudo` to execute admin commands as other users, and `man` for manpages.
+
+- Configure the system ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Configure_the_system)),
+    - Generate `fstab`.
+    - Change root with `arch-chroot /mnt` (STAY IN ROOT UNTIL STATED).
+    - Set the time zone, Region is Europe and City is London.
+    - Edit `/etc/locale.gen` and uncomment the needed locales. For me it's `en_GB.UTF-8 UTF-8` and `el_GR.UTF-8 UTF-8`.
+- Set the hostname.
+- Set the password
+- Install bootloader, which in this case is [GRUB](https://wiki.archlinux.org/title/GRUB). To install GRUB ([ArchWiki Entry](https://wiki.archlinux.org/title/GRUB#Installation)) make sure to download `grub` and `efibootmgr` first, then execute,
+```bash
+grub-install --target=x86_64-efi --efi-directory=esp --bootloader-id=GRUB
+```
+where `esp` is the EFI mount point, which in this case is `/dev/sda1/`. Then generate the grub configuration file ([ArchWiki Entry](https://wiki.archlinux.org/title/GRUB#Generate_the_main_configuration_file)) using,
+```bash
+grub-mkconfig -o /boot/grub/grub.cfg
+```
+Then Arch should be installed! (?)
