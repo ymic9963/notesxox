@@ -16,8 +16,8 @@ Page for indexing and describing anything soft-dev related.
 - [[sw-testing]]
 - [[Hexadecimal]]
 - [[git]]
-- [[OS]]
 - [[audio-prog]]
+- [[ssh]]
 
 ## OS
 - [[Windows]]

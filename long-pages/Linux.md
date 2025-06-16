@@ -1,12 +1,20 @@
 # Linux
 Linux notes index.
 
-- Multiple distros.
-    - PopOS seems nice.
-    - Arch?
-    - Bazzite for gaming?
 - Can use Wine or Bottles for using Windows software on Linux.
     - See [FL Studio Linux Setup Guide](https://github.com/Torbuntu/fl-studio-linux-setup).
 
+## Distros
 - [[Ubuntu]]
 - [[Arch]]
+- PopOS seems nice.
+- Bazzite for gaming?
+
+# Utilities
+- Use `sudo lsusb` to list USB devices, and do `sudo mount <device partition> <location>` to mount a USB flash drive to access it.
+    - Usually you would make a new directory under `/mnt`, e.g. `/mnt/usb` and mount the device partition there. 
+- To use the Serial ports,
+    - Execute `ls -l /dev/serial/by-id/` to list the serial ports.
+    - On a second terminal execute the command `cat -v < /dev/ttyX`  which reads the data from one of the ports listed in the previous command.
+    - On the first terminal execute the command `screen /dev/ttyUSB0 19200,cs` which allows us to write to the serial port. A blank screen should appear but typing the letters should make them show up in the second temrinal that was opened.
+    - To exit the screen utility do CTRL+A and then press \\. Confirm by pressing `y`.
