@@ -1,0 +1,12 @@
+- Should I call it **VIG board**?
+- Want to be able to get the I2C output from a ThnkPad's VGA port, and use it to communicate with an I2C GPIO extender device.
+- [VGA on WIkipedia](https://en.wikipedia.org/wiki/VGA_connector)
+- [This guy](https://blog.atx.name/twilight-vga-i2c-breakout-board/) did something similar, article [here](https://hackaday.com/2014/06/18/i2c-from-your-vga-port/).
+- Would use [i2c-tools](https://github.com/oudream/i2c-tools) to communicate.
+- Only part for the male VGA I found is [this one on LCSC](https://lcsc.com/product-detail/D-Sub-VGA-Connectors_CONNFLY-Elec-DS1038-15MBNSIA74-0CC_C77842.html).
+	- Make the footprint in KiCAD and contribute to the libraries.
+- Use the [PCAL6408A](https://www.mouser.co.uk/ProductDetail/NXP-Semiconductors/PCAL6408APWJ?qs=1sbE9T7hb3ayrs2xEWMTlg%3D%3D) for the IO expansion because of the separate Vdd-I2C and Vdd-GPIO.
+- Features,
+	- IO Expansion of the VGA port
+	- 5V I2C and 3V3 I2C breakout - use a level shifter
+	- 5V or 3V3 GPIO outputs/inputs - use a switch to change the power on the PCAL Vdd-GPIO

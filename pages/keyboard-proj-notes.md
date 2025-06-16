@@ -1,9 +1,14 @@
+- The name is 69SPLIT
 - Todo,
 	- Add MPNs for everything.
 	- Fix prog connector labels.
 	- Add decoupling.
 	- Fix crystals.
 	- Peripherals.
+- # Features
+	- Have some [Quantum Keycodes](https://docs.qmk.fm/quantum_keycodes).
+	- Have a [Mouse Key](https://docs.qmk.fm/features/mouse_keys) for clicking.
+	-
 - ## Parts
 	- Bought these [Gateron G Pro V3](https://www.aliexpress.com/item/1005006376024657.html?spm=a2g0o.productlist.main.1.605072adiAvOlK&algo_pvid=d61302fd-4a3e-4621-9b25-2586d2310526&algo_exp_id=d61302fd-4a3e-4621-9b25-2586d2310526-0&pdp_ext_f=%7B%22order%22%3A%221854%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%2121.38%2121.00%21%21%21202.63%21199.03%21%40210390c217497208645757005e8ffc%2112000036949493892%21sea%21UK%210%21ABX&curPageLogUid=XK9SpElfnDSy&utparam-url=scene%3Asearch%7Cquery_from%3A) for the switches.
 - ## MCU
@@ -21,6 +26,8 @@
 	- Use 3-pole solder jumpers to choose which connector to use for which connections (?).
 		- Maybe use all 4 of them?
 	- The left one will house the uC and therefore connections from the right keyboard would go to the left one.
+	- **End up using two USB C receptacles at the top of the two keyboards.**
+		- This is because of the lack of USB C plugs that have 24 pins, are horizontal, and can be actually on the PCB and not on the edge.
 - ## Peripherals
 	- GPIO headers on the right keyboard.
 		- Maybe 3?
@@ -28,3 +35,35 @@
 	- Caps Lock LED.
 	- Back light?
 		- Can have mounting holes with LEDs underneath so that the light comes through?
+- ## Setup
+	- [Setting Up Your QMK Environment](https://docs.qmk.fm/newbs_getting_started)
+		- Make sure to install MSYS2 correctly as instructed.
+		- Because this is a custom keyboard, make sure to make a fork as instructed.
+	- [Building Your First Firmware](https://docs.qmk.fm/newbs_building_firmware)
+		- Here you create a `keymap.c` file, which is the layout of the keyboard and the different layers. Example [here](https://github.com/qmk/qmk_firmware/blob/master/keyboards/clueboard/66/keymaps/default/keymap.c).
+		- Then you compile.
+	- [Flashing Your Keyboard](https://docs.qmk.fm/newbs_flashing)
+		- Flashing your keyboard.
+		- Test it [here](https://config.qmk.fm/#/test/).
+	- Also see,
+		- [Configuring QMK](https://docs.qmk.fm/config_options)
+			- Explains `ruke.mk` [here](https://docs.qmk.fm/config_options#the-rules-mk-file)
+			- Explains `config.h` [here](https://docs.qmk.fm/config_options#the-config-h-file).
+			- Add an `info.json` as shown [here](https://docs.qmk.fm/reference_info_json).
+		- [QMK Configurator: Step by Step](https://docs.qmk.fm/configurator_step_by_step)
+		- **Documentation**,
+			- Should be done with [Documentation Templates](https://docs.qmk.fm/documentation_templates).
+			- Also see [Documentation Best Practices](https://docs.qmk.fm/documentation_best_practices).
+		- [Make Documentation](https://docs.qmk.fm/getting_started_make_guide) (?)
+- ## Generating the Layout
+	- Use KLE and download the json.
+	- Use [keyboard-tools.xyz](https://keyboard-tools.xyz/) to generate the layout file.
+	- Place layout file in project directory and rename file to the project name.
+	- Manually change the reference designators to match the schematic.
+	- This is done so that the generated layout stays as it is with no overwrites.
+-
+- # Questions
+	- How do you know what pins are assigned?
+		- Done in `config.h`.
+	- How do you create a `keyboard.json`?
+		- From the configurator thing but we will use config.h.

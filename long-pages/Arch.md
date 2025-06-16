@@ -19,13 +19,15 @@ and use the following table to use a UEFI with GPT layout,
 
 In my case I partition the drives sequentially so it ends up being something like this,
 
-| Mount point on the installed system | Partition |
-|-|-|
-| /boot1                              | /dev/sda1 |
-| [SWAP]                              | /dev/sda2 |
-| /                                   | /dev/sda3 |
+| Mount point on the installed system | Partition | Partition type|
+|-|-|-|
+| /boot1                              | /dev/sda1 |EFI system partition|
+| [SWAP]                              | /dev/sda2 |Linux swap|
+| /                                   | /dev/sda3 |Linux file system|
 
-- Format the partitions ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Format_the_partitions)) depending on what partitions were done.
+**Remember to set the partition type!**
+
+- Format the partitions and mount them ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Format_the_partitions)) depending on what partitions were done.
 - Download the basic packages using,
 ```bash
 pacstrap -K /mnt base linux linux-firmware
@@ -45,7 +47,7 @@ Good examples to download at this stage is a text editor which in this case will
 ```bash
 grub-install --target=x86_64-efi --efi-directory=esp --bootloader-id=GRUB
 ```
-where `esp` is the EFI mount point, which in this case is `/dev/sda1/`. Then generate the grub configuration file ([ArchWiki Entry](https://wiki.archlinux.org/title/GRUB#Generate_the_main_configuration_file)) using,
+where `esp` is the EFI mount point, which in this case is `/boot`. Then generate the grub configuration file ([ArchWiki Entry](https://wiki.archlinux.org/title/GRUB#Generate_the_main_configuration_file)) using,
 ```bash
 grub-mkconfig -o /boot/grub/grub.cfg
 ```

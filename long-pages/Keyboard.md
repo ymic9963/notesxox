@@ -27,6 +27,7 @@
 	- [Absolem Keyboard Example](https://zealot.hu/absolem/)
 	- [Ergogen Tutorial](https://flatfootfox.com/ergogen-introduction/)
 - [mb kits](https://mechboards.co.uk/collections/kits?sort_by=best-selling&filter.v.m.custom.kits-size=Split)
+- [QMK Configurator](https://config.qmk.fm/)
 
 ## Microcontroller
 See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers).
