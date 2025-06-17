@@ -9,7 +9,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
 - Solder braid
 - Tweezers
 
-### Soldering Iron
+## Soldering Iron
 - Pinecil,
     - [PINECIL – Smart Mini Portable Soldering Iron (Version 2)](https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/)
     - [Schematics and datasheets](https://pine64.org/documentation/Pinecil/Further_information/Schematics_and_datasheets/)
@@ -17,6 +17,9 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
     - Flash with [blisp](https://github.com/pine64/blisp) to update.
     - [Bob](https://pine64.com/product/pinecil-break-out-board/)
 
-### Prototyping
+## Prototyping
 - Can buy double-sided copper plate like ([AliExpress](https://www.aliexpress.com/item/1005008057504877.html?spm=a2g0o.productlist.main.21.209dQBBbQBBbyx&algo_pvid=0afe9be2-085f-438b-bf69-ac600952bb8f&algo_exp_id=0afe9be2-085f-438b-bf69-ac600952bb8f-10&pdp_ext_f=%7B%22order%22%3A%2214%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%212.71%210.78%21%21%2125.14%217.25%21%402103963717436875063307583eb49f%2112000043481761389%21sea%21UK%210%21ABX&curPageLogUid=pki9nnMPR4rz&utparam-url=scene%3Asearch%7Cquery_from%3A)) and use 7x10 copper PCBs ([AliExpress](https://www.aliexpress.com/w/wholesale-7x10-copper-pcb.html?spm=a2g0o.home.search.0)) for Manhattan style prototyping.
-- Can also buy perforated boards, also called perfboards ([AliExpress](https://www.aliexpress.com/item/1005008561836803.html?spm=a2g0o.productlist.main.1.209dxmnCxmnCqE&algo_pvid=7e50fcea-2f93-43a0-95d0-5236b2b4c25e&algo_exp_id=7e50fcea-2f93-43a0-95d0-5236b2b4c25e-0&pdp_ext_f=%7B%22order%22%3A%2265%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%211.82%211.31%21%21%2117.15%2112.34%21%40211b618e17491345911896537e9498%2112000045729347191%21sea%21UK%210%21ABX&curPageLogUid=z8NUNKWBV2fZ&utparam-url=scene%3Asearch%7Cquery_from%3A)).  
+- Can also buy perforated boards, also called perfboards ([AliExpress](https://www.aliexpress.com/item/1005008561836803.html?spm=a2g0o.productlist.main.1.209dxmnCxmnCqE&algo_pvid=7e50fcea-2f93-43a0-95d0-5236b2b4c25e&algo_exp_id=7e50fcea-2f93-43a0-95d0-5236b2b4c25e-0&pdp_ext_f=%7B%22order%22%3A%2265%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%211.82%211.31%21%21%2117.15%2112.34%21%40211b618e17491345911896537e9498%2112000045729347191%21sea%21UK%210%21ABX&curPageLogUid=z8NUNKWBV2fZ&utparam-url=scene%3Asearch%7Cquery_from%3A)).
+
+## Parts 
+- Best to buy part sample books ([AliExpress](https://www.aliexpress.com/item/1005006207356204.html?spm=a2g0o.productlist.main.11.3a6aPS1jPS1jex&algo_pvid=9ef9fd47-4a39-4cb1-b35b-c6fc7185d738&algo_exp_id=9ef9fd47-4a39-4cb1-b35b-c6fc7185d738-10&pdp_ext_f=%7B%22order%22%3A%22105%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%215.94%213.30%21%21%2156.11%2131.20%21%40210385a817501655480208202edf92%2112000036281041968%21sea%21UK%210%21ABX&curPageLogUid=4wyiCoCBNAiV&utparam-url=scene%3Asearch%7Cquery_from%3A)) and to fill them up with part kits ([AliExpress](https://www.aliexpress.com/item/1005002782324319.html?spm=a2g0o.productlist.main.2.3a6a5ecf2jdbcL&algo_pvid=4b43cf0f-b8a4-42c7-bf11-a8bffdbfc0d3&algo_exp_id=4b43cf0f-b8a4-42c7-bf11-a8bffdbfc0d3-1&pdp_ext_f=%7B%22order%22%3A%221357%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%212.78%212.40%21%21%2126.23%2122.64%21%40211b61a417501728250932630ef8b4%2112000035928984600%21sea%21UK%210%21ABX&curPageLogUid=QHQRhyrmlHPG&utparam-url=scene%3Asearch%7Cquery_from%3A)).

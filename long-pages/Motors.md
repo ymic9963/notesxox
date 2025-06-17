@@ -92,6 +92,7 @@
 		- Two sets of coils.
 		- Usually 4 or 8 wires.
 		- Steps are achieved by changing the direction of current within those coils.
+- To connect to a stepper usually you have the 4 pins (A1/A2, and B1/B2) from the driver, and then you have the 6-pin servo connector. Check the datasheet of the driver but usually the servo inputs are grouped by the letter, so A1/A2 would be one phase the B1/B2 would be the other. On a 6-pin servo, pins 2 and 5 are not connected.
 
 ## Sources
 - [How To Motors](https://www.instructables.com/How-To-Motors/)
