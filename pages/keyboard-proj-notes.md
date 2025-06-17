@@ -8,7 +8,9 @@
 - # Features
 	- Have some [Quantum Keycodes](https://docs.qmk.fm/quantum_keycodes).
 	- Have a [Mouse Key](https://docs.qmk.fm/features/mouse_keys) for clicking.
-	-
+	- [Documentation for using GPIOs](https://docs.qmk.fm/drivers/gpio).
+	- [Key Lock](https://docs.qmk.fm/features/key_lock#key-lock)
+	- [Caps Lock LED Indicator](https://docs.qmk.fm/features/led_indicators)
 - ## Parts
 	- Bought these [Gateron G Pro V3](https://www.aliexpress.com/item/1005006376024657.html?spm=a2g0o.productlist.main.1.605072adiAvOlK&algo_pvid=d61302fd-4a3e-4621-9b25-2586d2310526&algo_exp_id=d61302fd-4a3e-4621-9b25-2586d2310526-0&pdp_ext_f=%7B%22order%22%3A%221854%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%2121.38%2121.00%21%21%21202.63%21199.03%21%40210390c217497208645757005e8ffc%2112000036949493892%21sea%21UK%210%21ABX&curPageLogUid=XK9SpElfnDSy&utparam-url=scene%3Asearch%7Cquery_from%3A) for the switches.
 - ## MCU
@@ -50,6 +52,8 @@
 			- Explains `ruke.mk` [here](https://docs.qmk.fm/config_options#the-rules-mk-file)
 			- Explains `config.h` [here](https://docs.qmk.fm/config_options#the-config-h-file).
 			- Add an `info.json` as shown [here](https://docs.qmk.fm/reference_info_json).
+				- This file is the same as `keyboard.json`!
+		- The [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) page also talks about the files needed by QMK.
 		- [QMK Configurator: Step by Step](https://docs.qmk.fm/configurator_step_by_step)
 		- **Documentation**,
 			- Should be done with [Documentation Templates](https://docs.qmk.fm/documentation_templates).
@@ -61,9 +65,14 @@
 	- Place layout file in project directory and rename file to the project name.
 	- Manually change the reference designators to match the schematic.
 	- This is done so that the generated layout stays as it is with no overwrites.
--
 - # Questions
 	- How do you know what pins are assigned?
 		- Done in `config.h`.
 	- How do you create a `keyboard.json`?
 		- From the configurator thing but we will use config.h.
+- ## Keyboard Development
+	- [QMK Keyboard Guidelines](https://docs.qmk.fm/hardware_keyboard_guidelines)
+	- The line`#include QMK_KEYBOARD_H` at the top in `config.h` includes all keyboard files. ([Source](https://docs.qmk.fm/feature_layouts#tips-for-making-layouts-keyboard-agnostic))
+- ## Examples
+	- [sx60](https://github.com/qmk/qmk_firmware/tree/master/keyboards/sx60)
+	- [clueboard/66](https://github.com/qmk/qmk_firmware/tree/master/keyboards/clueboard/66)
