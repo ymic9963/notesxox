@@ -20,7 +20,7 @@
 	- Can use arrow keys to move keys around.
 	- Keycool 84 seems cool.
 	- Use [swillkb](http://builder.swillkb.com/) to generate a case and a plate from KLE.
-    - Can use with [Keyboard Firmware Builder](https://kbfirmware.com/).
+		- Can use with [Keyboard Firmware Builder](https://kbfirmware.com/).
 - [Ergogen](https://ergogen.xyz/#)
 	- To generate ergonomic keyboard layouts.
 	- [GitHub](https://github.com/ergogen/ergogen)
@@ -28,9 +28,10 @@
 	- [Ergogen Tutorial](https://flatfootfox.com/ergogen-introduction/)
 - [mb kits](https://mechboards.co.uk/collections/kits?sort_by=best-selling&filter.v.m.custom.kits-size=Split)
 - [QMK Configurator](https://config.qmk.fm/)
-
+  
 ## Microcontroller
-See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers).
+  See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers).
+
 ### Programming
 - See [[Programming ATmega]]
 - Use [USBasp](https://www.fischl.de/usbasp/). Can buy online [here](https://www.amazon.co.uk/Hobby-Components-USBASP-Programmer-Adapter/dp/B06XYV162N?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A2RXZ7AVVSC60B&gQT=3) and [here](https://www.amazon.co.uk/DollaTek-Aluminum-USBISP-USBASP-Programmer/dp/B0BGPG1VZ6?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A3SCFTIO8CSK1X&gQT=3).
@@ -49,9 +50,9 @@ See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microc
 
 ## QMK
 - [Compatible Microcontrollers](https://docs.qmk.fm/compatible_microcontrollers)
-    - Low power STM32 would be nice
-        - [STM32L422RBT6](https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STM32L422RBT6?qs=%252BEew9%252B0nqrA04K9eD8DXcg%3D%3D)
-        - [STM32L4x2](https://www.st.com/en/microcontrollers-microprocessors/stm32l4x2/products.html)
+	- Low power STM32 would be nice
+		- [STM32L422RBT6](https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STM32L422RBT6?qs=%252BEew9%252B0nqrA04K9eD8DXcg%3D%3D)
+		- [STM32L4x2](https://www.st.com/en/microcontrollers-microprocessors/stm32l4x2/products.html)
 - [Intro](https://docs.qmk.fm/newbs)
 - [VIA](https://caniusevia.com/docs/specification) can be used with QMK.
 

@@ -1,10 +1,7 @@
 - The name is 69SPLIT
 - Todo,
-	- Add MPNs for everything.
-	- Fix prog connector labels.
-	- Add decoupling.
-	- Fix crystals.
-	- Peripherals.
+	- Think I'm done with design?
+	- Figure out QMK.
 - # Features
 	- Have some [Quantum Keycodes](https://docs.qmk.fm/quantum_keycodes).
 	- Have a [Mouse Key](https://docs.qmk.fm/features/mouse_keys) for clicking.
@@ -14,6 +11,7 @@
 - ## Parts
 	- Bought these [Gateron G Pro V3](https://www.aliexpress.com/item/1005006376024657.html?spm=a2g0o.productlist.main.1.605072adiAvOlK&algo_pvid=d61302fd-4a3e-4621-9b25-2586d2310526&algo_exp_id=d61302fd-4a3e-4621-9b25-2586d2310526-0&pdp_ext_f=%7B%22order%22%3A%221854%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%2121.38%2121.00%21%21%21202.63%21199.03%21%40210390c217497208645757005e8ffc%2112000036949493892%21sea%21UK%210%21ABX&curPageLogUid=XK9SpElfnDSy&utparam-url=scene%3Asearch%7Cquery_from%3A) for the switches.
 	- Right angled [Female Headers](https://www.aliexpress.com/item/1005008210852764.html?spm=a2g0o.productlist.main.11.5951RDpTRDpTDy&algo_pvid=97b5e9f2-4d46-494e-8d51-9394c2b8fe5a&algo_exp_id=97b5e9f2-4d46-494e-8d51-9394c2b8fe5a-10&pdp_ext_f=%7B%22order%22%3A%22157%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%210.72%210.69%21%21%210.95%210.91%21%40210390b817501769764347498e95de%2112000044248658299%21sea%21UK%210%21ABX&curPageLogUid=mr5WulFFzTTN&utparam-url=scene%3Asearch%7Cquery_from%3A) for the GPIO outputs.
+	- [Rubber feet](https://www.aliexpress.com/item/1005005315398342.html?spm=a2g0o.productlist.main.3.4748375aiK7Q6P&algo_pvid=0eb16b67-2bd8-4d60-8ca0-8935b1df2172&algo_exp_id=0eb16b67-2bd8-4d60-8ca0-8935b1df2172-2&pdp_ext_f=%7B%22order%22%3A%221184%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%211.36%210.77%21%21%211.78%211.00%21%40211b876717502407321936814e95f2%2112000032599811957%21sea%21UK%210%21ABX&curPageLogUid=ai25pIIcWdIf&utparam-url=scene%3Asearch%7Cquery_from%3A) for the PCB.
 - ## MCU
 	- Using the ATmega32U4, datasheet [here](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf).
 	- See Section 10.3.1 for using PWM outputs.
