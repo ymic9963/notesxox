@@ -1,5 +1,5 @@
 # Linux
-Linux notes index.
+Linux notes index. See here for [[Linux Glossary]].
 
 - Can use Wine or Bottles for using Windows software on Linux.
     - See [FL Studio Linux Setup Guide](https://github.com/Torbuntu/fl-studio-linux-setup).
@@ -7,8 +7,18 @@ Linux notes index.
 ## Distros
 - [[Ubuntu]]
 - [[Arch]]
+- [Manjaro](https://manjaro.org/)
 - PopOS seems nice.
 - Bazzite for gaming?
+
+## Desktop Environments
+- [KDE Plasma](https://wiki.archlinux.org/title/KDE#Plasma) - Wayland default but X11 support (for now).
+- GNOME
+- [Hyprland](https://github.com/hyprwm/Hyprland) - uses Wayland and says it's 'a set of tools to allow you to create your own Desktop Environment'.
+
+## Window Managers
+- [i3](https://i3wm.org/)
+- [sway](https://swaywm.org/) - i3 but with Wayland.
 
 # Utilities
 - Use `sudo lsusb` to list USB devices, and do `sudo mount <device partition> <location>` to mount a USB flash drive to access it.

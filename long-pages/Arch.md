@@ -1,5 +1,10 @@
 # Arch
 
+## AUR Helpers
+- [ArchWiki Article](https://wiki.archlinux.org/title/AUR_helpers)
+
+Help automate using the Arch User Repository. An AUR helper does more than what `pacman` does by resolving dependencies and re-building packages. An example of that is `yay`.
+
 ## Basic Installation
 - [Download](https://archlinux.org/download/) the Arch ISO and use [Rufus](https://rufus.ie/en/) to create an installation image. ([ArchWiki Entry](https://wiki.archlinux.org/title/USB_flash_installation_medium#Using_Rufus)).
 - Make sure to disable `Boot Order Lock` and `Secure Boot` if your BIOs has that feature.
