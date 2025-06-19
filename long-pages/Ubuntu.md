@@ -6,3 +6,4 @@
 - `sudo apt update` :: Update package list.
 - `sudo apt upgrade` :: Install new versions of packages.
 - `ls -a` :: List all directories and files including hidden ones.
+- `sudo apt-get install ./package.deb` to install a package from a .deb file. This also installs dependencies.
