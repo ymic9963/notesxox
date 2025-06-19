@@ -28,3 +28,7 @@ Linux notes index. See here for [[Linux Glossary]].
     - On a second terminal execute the command `cat -v < /dev/ttyX`  which reads the data from one of the ports listed in the previous command.
     - On the first terminal execute the command `screen /dev/ttyUSB0 19200,cs` which allows us to write to the serial port. A blank screen should appear but typing the letters should make them show up in the second temrinal that was opened.
     - To exit the screen utility do CTRL+A and then press \\. Confirm by pressing `y`.
+- Find files and directories,
+    - Note that the option order effects how the command is processed,
+    - `find <dir> -type d -name "foo"` finds in `<dir>` all of the directories with the name `foo`.
+    -  `find <dir> -type f -name “*.dtsi”` find in `<dir>` all files with the extension `.dtsi`.
