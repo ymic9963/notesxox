@@ -4,6 +4,17 @@ Linux notes index. See here for [[Linux Glossary]].
 - Can use Wine or Bottles for using Windows software on Linux.
     - See [FL Studio Linux Setup Guide](https://github.com/Torbuntu/fl-studio-linux-setup).
 
+## Software
+- [Bottles](https://usebottles.com/) ([flatpak](https://flathub.org/apps/com.usebottles.bottles))
+- [Lutris](https://lutris.net/)
+    - Can use for games, use FitGirl?
+- [Wine](https://www.winehq.org/)
+
+## FL Studio
+- [On Lutris](https://lutris.net/games/fl-studio/)
+- [On Bottles](https://flathub.org/apps/com.usebottles.bottles)
+- [On Wine](https://appdb.winehq.org/objectManager.php?sClass=application&iId=178)
+
 ## Distros
 - [[Ubuntu]]
 - [[Arch]]
