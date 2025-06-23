@@ -10,3 +10,11 @@
 	- IO Expansion of the VGA port
 	- 5V I2C and 3V3 I2C breakout - use a level shifter
 	- 5V or 3V3 GPIO outputs/inputs - use a switch to change the power on the PCAL Vdd-GPIO
+- ## I2C Comms
+	- Get [i2c-tools](https://kernel.googlesource.com/pub/scm/utils/i2c-tools/i2c-tools.git/) to send data to the IO expander.
+		- Contains a library that could be used for development maybe?
+		- I'm sure there used to be a GitHub repo but I can't find it anymore...
+		- [i2c-tools on Kali.org](https://www.kali.org/tools/i2c-tools/).
+	- [libi2c](https://github.com/amaork/libi2c) is an actual C/C++ and Python library for Linux I2C.
+		- Might be worth writing a [curses](https://docs.python.org/3/howto/curses.html) program with Python to interface with the board? Or would the I2C tools be enough?
+	-
