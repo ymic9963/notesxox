@@ -33,21 +33,21 @@ In my case I partition the drives sequentially so it ends up being something lik
 **Remember to set the partition type!**
 
 - Format the partitions and mount them ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Format_the_partitions)) depending on what partitions were done.
-- Download the basic packages using,
+- Download the basic packages and other important packages using,
 ```bash
-pacstrap -K /mnt base linux linux-firmware
+pacstrap -K /mnt base linux linux-firmware vim git iwctl interl-ucode sudo man grub efibootmgr networkmanager
 ```
 Choose to install any packages at this stage, which will be used later when you do `arch-chroot \mnt`. If you don't dowload a later required package here, you will have to install it with `pacman -S` at the `arch-chroot /mnt` stage.
 
-Good examples to download at this stage is a text editor which in this case will be `vim`. Some more things that might be worth to download like the microcode which would be `intel-ucode` or `amd-ucode`, `sudo` to execute admin commands as other users, and `man` for manpages.
+Good examples to download at this stage is a text editor which in this case will be `vim`. Some more things that might be worth to download like the microcode which would be `intel-ucode` or `amd-ucode`, `sudo` to execute admin commands as other users, `man` for manpages, `iwctl` for WiFi.
 
 - Configure the system ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Configure_the_system)),
     - Generate `fstab`.
     - Change root with `arch-chroot /mnt` (STAY IN ROOT UNTIL STATED).
     - Set the time zone, Region is Europe and City is London.
     - Edit `/etc/locale.gen` and uncomment the needed locales. For me it's `en_GB.UTF-8 UTF-8` and `el_GR.UTF-8 UTF-8`.
-- Set the hostname.
-- Set the password
+- Set the hostname, which is the machine name.
+- Add a new user with `useradd -mG wheel USERNAME` and create a password with `passwd`.
 - Install bootloader, which in this case is [GRUB](https://wiki.archlinux.org/title/GRUB). To install GRUB ([ArchWiki Entry](https://wiki.archlinux.org/title/GRUB#Installation)) make sure to download `grub` and `efibootmgr` first, then execute,
 ```bash
 grub-install --target=x86_64-efi --efi-directory=esp --bootloader-id=GRUB
@@ -57,3 +57,21 @@ where `esp` is the EFI mount point, which in this case is `/boot`. Then generate
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
 Then Arch should be installed! (?)
+
+## Installing a DE
+Install KDE with,
+```bash
+pacman -S plasma 
+```
+and then make sure a display manager is installed. Install SDDM with,
+```bash
+pacman -S sddm
+```
+and enable the SDDM service to start on boot,
+```bash
+systemctl enable sddm
+```
+Recommended if using KDE to install this to set the SDDM configuration from the KDE settings,
+```bash
+pacman -S --needed sddm-kcm
+```
