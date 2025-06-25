@@ -5,7 +5,7 @@
 
 Help automate using the Arch User Repository. An AUR helper does more than what `pacman` does by resolving dependencies and re-building packages. An example of that is `yay`.
 
-## Basic Installation
+## Installation
 - [Download](https://archlinux.org/download/) the Arch ISO and use [Rufus](https://rufus.ie/en/) to create an installation image. ([ArchWiki Entry](https://wiki.archlinux.org/title/USB_flash_installation_medium#Using_Rufus)).
 - Make sure to disable `Boot Order Lock` and `Secure Boot` if your BIOs has that feature.
 - Boot from the image.
@@ -33,21 +33,35 @@ In my case I partition the drives sequentially so it ends up being something lik
 **Remember to set the partition type!**
 
 - Format the partitions and mount them ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Format_the_partitions)) depending on what partitions were done.
+- Now it's time to connect to the internet using `iwctl`. Follow this process,
+
+First scan for networks
+```bash
+station name scan
+```
+You can then list all available networks:
+```bash
+[iwd]# station name get-networks
+```
+Finally, to connect to a network:
+```bash
+station name connect SSID
+```
 - At this point, download the basic packages and other important packages. This could be ucode, manpages, sudo, network manager, bootloader,  wireless daemon, git, vim, shell, curl, etc. Do this by using,
 ```bash
-pacstrap -K /mnt base linux linux-firmware vim git iwd intel-ucode sudo man grub efibootmgr networkmanager zsh curl
+pacstrap -K /mnt base linux linux-firmware vim git intel-ucode sudo man grub efibootmgr networkmanager zsh curl
 ```
 Choose to install any packages at this stage, which will be used later when you do `arch-chroot \mnt`. If you don't dowload a later required package here, you will have to install it with `pacman -S` at the `arch-chroot /mnt` stage. If installing a new shell (e.g. zsh), make sure to switch to it by using `chsh -s $(which zsh)` and it will be selected at next login. Maybe even install [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) with,
 ```bash
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 - Configure the system ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Configure_the_system)),
-    - Generate `fstab`.
+    - Generate `fstab` with `genfstab -U /mnt >> /mnt/etc/fstab`.
     - Change root with `arch-chroot /mnt` (STAY IN ROOT UNTIL STATED).
     - Set the time zone, Region is Europe and City is London.
     - Edit `/etc/locale.gen` and uncomment the needed locales. For me it's `en_GB.UTF-8 UTF-8` and `el_GR.UTF-8 UTF-8`.
 - Set the hostname, which is the machine name.
-- Add a new user with `useradd -mG wheel USERNAME` and create a password with `passwd`.
+- Add a new user with `useradd -mG wheel USERNAME` and create a password with `passwd USERNAME`.
 - Install bootloader, which in this case is [GRUB](https://wiki.archlinux.org/title/GRUB). To install GRUB ([ArchWiki Entry](https://wiki.archlinux.org/title/GRUB#Installation)) make sure to download `grub` and `efibootmgr` first, then execute,
 ```bash
 grub-install --target=x86_64-efi --efi-directory=esp --bootloader-id=GRUB
@@ -56,7 +70,20 @@ where `esp` is the EFI mount point, which in this case is `/boot`. Then generate
 ```bash
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
-Then Arch should be installed! (?)
+**Then Arch should be installed!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! (?)**
+
+- Finally, exit from arch-chroot with `exit`, unmount everything with `umount -R /mnt`, and `restart now`.
+
+- Enable and start NetworkManager with,
+```bash
+systemctl enable NetworkManager
+systemctl start NetworkManager
+```
+- Then to connect to the internet use `nmcli`,
+```bash
+nmcli device wifi connect "SSID" password "password"
+```
+Show device and connection status with `nmcli device status` and scan for WiFi networks with `nmcli device wifi list`. Check active connections with `nmcli connection show --active`. Disconnect from a network with `nmcli device disconnect wlan0`. Connect to a wired network with `nmcli device connect eth0`. 
 
 ## Installing a DE
 Install KDE with,
