@@ -33,14 +33,14 @@ In my case I partition the drives sequentially so it ends up being something lik
 **Remember to set the partition type!**
 
 - Format the partitions and mount them ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Format_the_partitions)) depending on what partitions were done.
-- Download the basic packages and other important packages using,
+- At this point, download the basic packages and other important packages. This could be ucode, manpages, sudo, network manager, bootloader,  wireless daemon, git, vim, shell, curl, etc. Do this by using,
 ```bash
-pacstrap -K /mnt base linux linux-firmware vim git iwctl interl-ucode sudo man grub efibootmgr networkmanager
+pacstrap -K /mnt base linux linux-firmware vim git iwd intel-ucode sudo man grub efibootmgr networkmanager zsh curl
 ```
-Choose to install any packages at this stage, which will be used later when you do `arch-chroot \mnt`. If you don't dowload a later required package here, you will have to install it with `pacman -S` at the `arch-chroot /mnt` stage.
-
-Good examples to download at this stage is a text editor which in this case will be `vim`. Some more things that might be worth to download like the microcode which would be `intel-ucode` or `amd-ucode`, `sudo` to execute admin commands as other users, `man` for manpages, `iwctl` for WiFi.
-
+Choose to install any packages at this stage, which will be used later when you do `arch-chroot \mnt`. If you don't dowload a later required package here, you will have to install it with `pacman -S` at the `arch-chroot /mnt` stage. If installing a new shell (e.g. zsh), make sure to switch to it by using `chsh -s $(which zsh)` and it will be selected at next login. Maybe even install [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) with,
+```bash
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+```
 - Configure the system ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Configure_the_system)),
     - Generate `fstab`.
     - Change root with `arch-chroot /mnt` (STAY IN ROOT UNTIL STATED).

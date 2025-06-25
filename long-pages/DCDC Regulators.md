@@ -22,11 +22,15 @@
   [(PDF) Switching Regulators for Poets](..\assets\an25fa.pdf)
   [(PDF) Linear and Switching Voltage Regulator Fundamental Part 2](..\assets\snva559.pdf)
   
-### [[Buck]]
-### [[Boost]]
-### [[Buck-Boost]]
-### [[Flyback]]
-### [[Ćuk]]
+ [[Buck]]
+
+ [[Boost]]
+
+ [[Buck-Boost]]
+
+ [[Flyback]]
+
+ [[Ćuk]]
 
 ### Sources
 - [Electronics-Tutorials](https://www.electronics-tutorials.ws/power/switch-mode-power-supply.html)

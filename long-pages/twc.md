@@ -1,5 +1,8 @@
 - **Add**,
 	- KiCAD plugin? Use AVRDUDESS style
+        - Use wxFormBuilder. Can use a wxTextCtrl with black bg and white fg to mimick the terminal.
+        - Have a function to collect all values from all boxes.
+        - Have options to use long options or short options.
 - **Bugs**,
 	- A -mm option is in the help.
 - **Resources**,

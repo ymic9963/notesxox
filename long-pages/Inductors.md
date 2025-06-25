@@ -45,9 +45,9 @@
 	- Two Parallel Opposing Inductors, $L_{T} = \frac{L_{1}L_{2} - M^{2}}{L_{1}+ L_{2} + 2M}$.
 
 ## Uses
-[[RL Circuits]]
-[[RLC Circuits]]
-[[DCDC Regulators]]
+- [[RL Circuits]]
+- [[RLC Circuits]]
+- [[DCDC Regulators]]
 
 ### Sources
 - [LibreTexts](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)/14%3A_Inductance/14.03%3A_Self-Inductance_and_Inductors)

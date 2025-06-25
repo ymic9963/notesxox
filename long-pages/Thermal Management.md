@@ -15,6 +15,8 @@
 [(PDF) Thermal Design θJA and ΨJT](..\assets\theta_ja_and_psi_jt_an-e.pdf)
     - Argues that $\theta _{JA}$ shouldn't be used and that the $\Psi_{JT}$ thermal characteristic parameter should be used instead.
 [(PDF) How to Properly Evaluate Junction Temperature with Thermal Metrics](..\assets\slua844b.pdf)
+    - Talks about how $\theta _{JA}$ is heavily dependent on the PCB characteristics, whereas with $\Psi_{JT}$ it uses a much more complex thermal model.
+    - $\theta _{JA}$ was used back in the day with components in cans which were not as in contact with the PCB as modern SMDs.
 [(PDF) Semiconductor and IC Package Thermal Metrics](..\assets\spra953d.pdf)
     - Talks about $\Psi$.
 

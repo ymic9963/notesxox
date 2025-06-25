@@ -18,6 +18,7 @@ Page for indexing and describing anything soft-dev related.
 - [[git]]
 - [[audio-prog]]
 - [[ssh]]
+- [[regex]]
 
 ## OS
 - [[Windows]]
