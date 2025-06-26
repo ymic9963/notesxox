@@ -4,6 +4,9 @@
 - Until now the [kicad-python](https://github.com/atait/kicad-python) fork made by atait was used.
 - After KiCAD v9, they recommend to use their own [kicad-python](https://gitlab.com/kicad/code/kicad-python).
 
+## Directory Structure
+See the [round tracks example](https://gitlab.com/kicad/code/kicad-python/-/tree/main/examples/round_tracks) for how the directory should look like. Needs a `plugin.json` and `icon.png`. To check if it works from KiCAD place this entire directory in `C:\Users\<username>\Documents\KiCad\9.0\plugins`.
+
 ## How To Develop
 - Use [kicad-python](https://gitlab.com/kicad/code/kicad-python) by doing `pip install kicad-python`.
 - Use the Python bindings by enabling the option in Preferences -> Plugins.

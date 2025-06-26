@@ -17,4 +17,9 @@
 		- [i2c-tools on Kali.org](https://www.kali.org/tools/i2c-tools/).
 	- [libi2c](https://github.com/amaork/libi2c) is an actual C/C++ and Python library for Linux I2C.
 		- Might be worth writing a [curses](https://docs.python.org/3/howto/curses.html) program with Python to interface with the board? Or would the I2C tools be enough?
-	-
+- ## Using it on Windows
+    - To use on Windows it would require something to be written for Windows specifically. See the answers [here](https://learn.microsoft.com/en-us/answers/questions/1190845/windows-i2c-open-source-libraries-and-tools-availa) and [here](https://learn.microsoft.com/en-us/answers/questions/1181554/is-there-a-tool-that-windows-offers-to-display-i2c).
+    - Check [here](https://learn.microsoft.com/en-us/windows/uwp/devices-sensors/enable-usermode-access) for enabling user access using the UWP (?) API. Another link [here](https://learn.microsoft.com/en-us/uwp/api/windows.devices.i2c?view=winrt-26100).
+    - [.NET I2cDevice Class](https://learn.microsoft.com/en-us/dotnet/api/system.device.i2c.i2cdevice?view=iot-dotnet-latest)
+    - [System.Device.I2c Namespace](https://learn.microsoft.com/en-us/dotnet/api/system.device.i2c?view=iot-dotnet-latest)
+    - [Code Sample](https://github.com/Microsoft/Windows-universal-samples/tree/main/Samples/IoT-I2C)?
