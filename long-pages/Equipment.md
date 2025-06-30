@@ -4,6 +4,10 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
 - Bench Power Supplies
 - Multimeters
 - DC eLoads
+- Oscilloscope
+    - Passive probe
+    - Differential probe
+    - Current probe ([Source](https://www.allaboutcircuits.com/technical-articles/an-introduction-to-oscilloscope-probes/))
 - Heat gun
 - Solder
 - Solder braid
