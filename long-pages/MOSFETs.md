@@ -20,7 +20,11 @@
 - When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO).
 	- Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 - A MOSFET has a **Linear Region** where the device is ohmic ($I_{DS}$ and $V_{DS}$ increase proportionally at the same rate, see glossary), and a **Saturation Region** where $I_{DS}$ only increases slightly with increased $V_{DS}$.
-- The **Safe Operating Area** (**SOA**) in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents. See [(PDF) Using MOSFET Safe Operating Area Curves in Your Design](..\assets\sluaao2.pdf)
+- The **Safe Operating Area** (**SOA**) in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents.
+    - To use these curves, it would be best if an oscilloscope is used to inspect the power signal (voltage and current using the appropriate probes) and then integrating to get the total energy of the curve (total energy is the area under a power curve).
+    - Then to find the equivalent time of the signal rather than the actual time you would divide this energy by the max power.
+    - At the max power point, note down the  $V_{DS}$ and $I_{D}$ and then all the data required to understand whether the MOSFET is in the SOA is gathered.
+    - See [(PDF) Using MOSFET Safe Operating Area Curves in Your Design](..\assets\sluaao2.pdf)
 
 ## Capacitances
 ![QA_0506_Byers_MOSFET_equiv.jpg](../assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)

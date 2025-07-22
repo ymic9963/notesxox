@@ -4,6 +4,9 @@
 - Until now the [kicad-python](https://github.com/atait/kicad-python) fork made by atait was used.
 - After KiCAD v9, they recommend to use their own [kicad-python](https://gitlab.com/kicad/code/kicad-python).
 
+## Directory Structure
+See the [round tracks example](https://gitlab.com/kicad/code/kicad-python/-/tree/main/examples/round_tracks) for how the directory should look like. Needs a `plugin.json` and `icon.png`. To check if it works from KiCAD place this entire directory in `C:\Users\<username>\Documents\KiCad\9.0\plugins`.
+
 ## How To Develop
 - Use [kicad-python](https://gitlab.com/kicad/code/kicad-python) by doing `pip install kicad-python`.
 - Use the Python bindings by enabling the option in Preferences -> Plugins.
@@ -40,3 +43,12 @@ class RoundTracks(MainFrame):
 		...
 ```
 This is done using `super()`. Passing the two arguements is the same as just calling `super()`, but better to pass them to show what is happening ([Source](https://peps.python.org/pep-3135/)). The functions that were also defined before must be defined within this new class. In the example above this would be `RoundTracks`.
+
+Just a note because this took me hours to figure out. Use this below to refresh the window if new data is loaded,
+```python
+# Gets the best size based on the new grid size
+self.SetSizeHints(self.GetBestSize(), self.GetBestSize())
+
+# Fits the window to the new size
+self.Fit()
+```
