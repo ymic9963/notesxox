@@ -1,6 +1,10 @@
 - The name is 69SPLIT
 - Todo,
-	- Think I'm done with design?
+	- Add option for 3V3 and 5V operation with a solder jumper and an LDO.
+		- Solder jumper so that you don't accidentally change the operation. Or side switch? Or just go by the higher potential? Or just a 3-way solder jumper to choose 3V3 and 5V.
+		- This would remove the need for an LDO and level shifter for the GPIOs.
+		- This would mean that all components must be 5V compatible.
+	- Change crystal to an SMD crystal for height considerations.
 	- Figure out QMK.
 - # Features
 	- Have some [Quantum Keycodes](https://docs.qmk.fm/quantum_keycodes).
