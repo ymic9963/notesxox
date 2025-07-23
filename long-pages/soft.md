@@ -27,32 +27,46 @@ Page for indexing and describing anything soft-dev related.
 ## Projects
 - [[edect]] = [[twc]]
 - [[act]] = [[swavgen]], [[mix2mono]], [[adx]], [[dftt]]
+- KiCAD Net Class Clearance Matrix
 
 ## Programming Processor Families
 - [[Programming TI]]
 - [[Programming ATmega]]
 
 ## WIPs
+
+### aBOM
 - Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
-	- Already figured out how to get the order codes in aBOM.
-	- Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
-	- Have a simple output using KiBoM.
+    - Already figured out how to get the order codes in aBOM.
+    - Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
+    - Have a simple output using KiBoM.
+    - Might not be necessary to combine them because I'm not sure whether KiBoM's features are really that useful.
+
+### hebodec
 - Binary/Octal/Hex/Decimal converter, called dohb, or hedeboc
-	- Allow optional prefix like 0b0101 or 0x1A.
-	- Only have a single line output.
-	- Can choose the byte size of the output.
-	- Can choose MSB or LSB first.
-	- Can choose to have spaces or no spaces between the numbers, e.g. 0000 0001 for every four or every 8.
-	- Best way to use it would be dohb --hex 3A --dec
-		- Check if each option has a value next to it.
-		- Use left to right reading of the options.
-- file2audio
-	- Like [file2video](https://github.com/karaketir16/file2video)
-- KiCAD Netlist matrix?
+    - Allow optional prefix like 0b0101 or 0x1A.
+    - Only have a single line output.
+    - Can choose the byte size of the output.
+    - Can choose MSB or LSB first.
+    - Can choose to have spaces or no spaces between the numbers, e.g. 0000 0001 for every four or every 8.
+    - Best way to use it would be dohb --hex 3A --dec
+        - Check if each option has a value next to it.
+        - Use left to right reading of the options.
+
+### Other
 - Logseq plugin that downloads webpages and saves them to PDF or just downloads them.
 	- Remove everything in its data folder except the CSS files.
 	- Use [wkhtmltopdf](https://wkhtmltopdf.org/) to convert from html to pdf?
 	- [Typescript plugin exists!](https://github.com/GuiFerrari/html-pdf-node-ts) [or this one](https://github.com/vitorric/html2pdf)
+- Demoscene, cracktos, warez scene
+- Research Slow Scan TV.
+- x32 debug and crackmes.
+- Study Aphex Twin's sample brain.
+- Understand Docker
+- Create cool QR codes
+- [[Server]]
+
+### edect
 - Via calculator
 - Rez Value Helper, rezvh,
 	- [Resistor colour code](https://www.digikey.co.uk/en/resources/conversion-calculators/conversion-calculator-resistor-color-code)
@@ -63,6 +77,8 @@ Page for indexing and describing anything soft-dev related.
 	- Ratios
 
 ### Audio tools,
+- Audio CLI Tools - ACT,
+    - Can make a UI for it and call it ACTion or ACTUI.
 - Audio player? splay, sound play, spr,
 	- Play files given to it
 	- Can play a list of files as input - either txt input or string input
@@ -76,7 +92,10 @@ Page for indexing and describing anything soft-dev related.
 	- [What is AM](https://electricalworkbook.com/amplitude-modulation/)
 	- [Geeksforgeeks](https://www.geeksforgeeks.org/amplitude-modulation-definition-types-expression/)
 - Filter tool
-- Find max peak of file in dB
+- Find max peak of file in dB.
+    - Or find LUFS, great article [here](https://www.izotope.com/en/learn/what-are-lufs).
+    - Paper for measuring audio loudness by the ITU [here](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I!!PDF-E.pdf).
+    - [SO question](https://stackoverflow.com/questions/2445756/how-can-i-calculate-audio-db-level).
 - DFT tool ([[dftt]])
 	- Output fourier coeffs for a given file.
 	- Implement FFT as well.
@@ -85,6 +104,7 @@ Page for indexing and describing anything soft-dev related.
 	- Can have any encoding in the WAV header since that just tells the player how to treat the file.
 	- Have CSV input files, CSV input strings (like in dftt), and other files to be used as hex input.
 	- Treat the data as bytes (uint8) so that you can create audio from pictures or videos
+    - Like [file2video](https://github.com/karaketir16/file2video)
 - Waveform image tool, wage?
 	- [Competition](https://github.com/bbc/audiowaveform)
 	- Create waveform images from a sound file.

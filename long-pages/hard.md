@@ -34,6 +34,8 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Footswitch MIDI Scheduler]]
 - [[Proximity MIDI Controller]]
 - [[Keyboard]]
+- DOD 404 Expression Pedal Mod
+- Shitty Pic Device
 - USB to SPI node
 
 ## eBooks

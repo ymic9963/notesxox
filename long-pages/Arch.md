@@ -32,6 +32,8 @@ In my case I partition the drives sequentially so it ends up being something lik
 
 **Remember to set the partition type!**
 
+This concludes the **Pre-Installation**. Might be worth to checkout [archinstall](https://wiki.archlinux.org/title/Archinstall) but some people recommend to just continue manually.
+
 - Format the partitions and mount them ([ArchWiki Entry](https://wiki.archlinux.org/title/Installation_guide#Format_the_partitions)) depending on what partitions were done.
 - Now it's time to connect to the internet using `iwctl`. Follow this process,
 
