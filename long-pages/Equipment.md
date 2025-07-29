@@ -13,6 +13,10 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
 - Solder braid
 - Tweezers
 
+## Multimeter
+- [EEVblog BM235 Multimeter](https://eevblog.store/products/eevblog-bm235-multimeter)
+- [Crenova MS8233D Digital Multimeter ](https://www.amazon.co.uk/Crenova-Multimeter-Auto-Ranging-Resistance-Continuity/dp/B0967M4J1C?crid=1QDKB89PTYTOF&dib=eyJ2IjoiMSJ9.GMoWxDsdxB9y2TrsYb5yPIIi2J3li3mPsuZgQ9qJT6eyheUxKs9IcB4oAIzuIyV6VQ-W9LpSCDoUoCDS1LKjTQgdbPS3VFeb7YbAavtXKGjAtfXJmgDReWZRwWekSXE_ukCXxaO18ZaD6R9mdCpHU05gu-VCKNUBVciko1aqRNpaAsUjNBboVUz4GZOeQDsn2ELktmP67dvdkRwZOkVJXQ52ZgYJNP9K1jeDktlNFnJMPYf99lO6SqUxM8226mccvG1PzqwmZ5BVnBc7uidudhUA_QJPEaOeJJrigC2z-JU.KIrpHhY-9lIUAteuHs0vKUkDCPeK7bMCiv6dno5c0KE&dib_tag=se&keywords=multimeter&qid=1753783572&sprefix=multimete%2Caps%2C82&sr=8-9&th=1)
+
 ## Soldering Iron
 - Pinecil,
     - [PINECIL – Smart Mini Portable Soldering Iron (Version 2)](https://pine64.com/product/pinecil-smart-mini-portable-soldering-iron/)

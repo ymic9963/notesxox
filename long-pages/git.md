@@ -30,7 +30,7 @@
 ## Pull new changes from remote
 - When someone makes changes to a branch and you want to get the latest version of the repo, you don't have to re-clone the repo and can just do `git pull`.
 
-### *Some notes*
+### _Some notes_
 - So far the guide covers basic `git` usage with one-branch repos. There are other ways of setting up a repo (i.e. using `git init`) but this method was decided on being the most hassle-free. The following information is for use based on the situation and not an actual set-up guide.
 
 ## Checking current branch status
@@ -125,4 +125,7 @@
 - Then add all files which will use the new .gitignore, `git add .`.
 - Then commit for new .gitignore to apply refresh `git commit -m ".gitignore refresh"`, and then push.
 - [SO Answer](https://stackoverflow.com/questions/7075923/resync-git-repo-with-new-gitignore-file)
+
+## Exploring Another Commit
+- If you want to explore another commit and not just reset to it do `git branch <branch name> <commit>` which will create a new branch on that commit.
 ```
