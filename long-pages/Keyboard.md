@@ -28,6 +28,7 @@
 	- [Ergogen Tutorial](https://flatfootfox.com/ergogen-introduction/)
 - [mb kits](https://mechboards.co.uk/collections/kits?sort_by=best-selling&filter.v.m.custom.kits-size=Split)
 - [QMK Configurator](https://config.qmk.fm/)
+- [A cool guide](https://www.masterzen.fr/2020/05/03/designing-a-keyboard-part-1/) (unfinished unfortunately) 
   
 ## Microcontroller
   See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers).

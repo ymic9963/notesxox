@@ -36,11 +36,7 @@ Page for indexing and describing anything soft-dev related.
 ## WIPs
 
 ### aBOM
-- Try and combine [KiBoM](https://github.com/SchrodingersGat/KiBoM) and [KiCost](https://github.com/hildogjr/KiCost)
-    - Already figured out how to get the order codes in aBOM.
-    - Try to use the BOM output capabilities of KiBoM while getting the prices with KiCost.
-    - Have a simple output using KiBoM.
-    - Might not be necessary to combine them because I'm not sure whether KiBoM's features are really that useful.
+- Publish aBOM/KiABOM.
 
 ### hebodec
 - Binary/Octal/Hex/Decimal converter, called dohb, or hedeboc
