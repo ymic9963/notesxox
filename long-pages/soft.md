@@ -1,8 +1,5 @@
 # Software Development
 Page for indexing and describing anything soft-dev related.
-- TODO.
-	- Add phase shift in swavgen
-	- Add 24-bit signed PCM data extraction to ADX.
 
 ## Notes Index
 - [[DSP]]
