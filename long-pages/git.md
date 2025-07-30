@@ -128,4 +128,7 @@
 
 ## Exploring Another Commit
 - If you want to explore another commit and not just reset to it do `git branch <branch name> <commit>` which will create a new branch on that commit.
-```
+
+## Using a .gitignore
+- By inputting any file name or folder name (e.g. `test.txt` and `build/`) it ignores those folders anywhere in the repo.
+- Here's a[ collection of useful .gitignore templates](https://github.com/github/gitignore).

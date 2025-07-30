@@ -14,3 +14,14 @@ Adding Third-party models [link](https://www.analog.com/en/resources/media-cente
 ### MOSFETs
 [SPICE MODEL PARAMETERS OF MOSFETS](https://www.seas.upenn.edu/~jan/spice/spice.MOSparamlist.html)
 [MOSFET Simulation Guide](https://www.seas.upenn.edu/~jan/LTspice/ESE216LTSpiceMOSGuide.pdf)
+
+### Switches
+Use voltage control switches to emulate switching behaviour it LTspice. Use this SPICE directive to define the switch,
+```
+.model MYSW SW(Ron=1 Roff=1Meg Vt=.5 Vh=-.4)
+```
+and then use `MYSW` as the reference for the switch.
+([Source](https://www.analog.com/en/resources/technical-articles/ltspiceiv-voltage-controlled-switches.html))
+
+### OpAmps
+Use the universal opamp with the supply rails and if possible use the actual component.
