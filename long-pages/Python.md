@@ -17,6 +17,11 @@ Notes about Python.
 	- To uninstall, use `pip uninstall -r requirements.txt`.
 - If outputing symbols, sometimes the output file needs to be encoded with `utf-8-sig` ([Source](https://stackoverflow.com/questions/57061645/why-is-%C3%82-printed-in-front-of-%C2%B1-when-code-is-run)).
 
+## Classes
+- If having multiple classes with duplicate code, then the code they share can be in another base class, and then they can inherit from that class.
+- If the class members use a lot of `self` values in function arguements, consider making them function members.
+- If the function members might be overwritten by other subclasses (or want cleaner code) consider making them into private members by using an underscore like `_function_name()`, and they return the non-member function.
+
 ## Project Structure
 Project structure should be like this,
 ```
