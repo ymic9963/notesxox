@@ -4,9 +4,10 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
-- [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)
+    - [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)
+- [The Rad Lectures: You Don't Need Plugins: A NeoVim Config for Minimalists](https://www.youtube.com/watch?v=skW3clVG5Fo)
+    - [init.lua shown in video](https://github.com/radleylewis/nvim-lite/blob/youtube_demo/init.lua)
 - [Why I Cant Stand IDE's After Using VIM (Good tips at the end)](https://www.youtube.com/watch?v=zPMPqzjM0Fw)
-- [LSP Zero with lazy.vim](https://lsp-zero.netlify.app/v3.x/guide/lazy-loading-with-lazy-nvim.html)
 - [Cursor Width](https://vi.stackexchange.com/questions/25757/changing-cursor-to-block-in-insert-mode-on-neovim)
 - [nvim-tree sitter Windows support](https://github.com/nvim-treesitter/nvim-treesitter/wiki/Windows-support)
 - [nvim-lspconfig Configurations](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md)
