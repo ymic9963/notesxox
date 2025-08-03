@@ -151,7 +151,7 @@ Integrates the code of the inline function in the place of the call. Faster perf
     - `%e` for scientific notation.
     - `%.*` for dynamic precision.
 
-### Pointer Arithmetic
+## Pointer Arithmetic
 - Let's say there's an array with some numbers, which is a pointer to a memory block.
 - You can take the address of that memory block and increment the size of the data type in the memory block.
  ```
@@ -167,9 +167,23 @@ int arr[1]
 ```
 - The type of pointer tells the compiler how many bytes to move by in each iteration.
 
-### Type Agnostic Functions,
+## Type Agnostic Functions,
 - This can be accomplished by passing the item count and data size to the function, and use void pointers or casting for the variables or data blocks.
 - See the [qsort()](https://en.cppreference.com/w/c/algorithm/qsort) function as an example.
     - Also this [SO question](https://stackoverflow.com/questions/72469867/how-to-make-c-functions-agnostic-to-data-type).
 - Arithmetic CANNOT be done on `void*`, therefore there can't be type agnostic functions that use data.
     - This is because a void pointer has an undefined size and the
+ 
+## Include Guards
+This is using, 
+```c
+#ifndef GRANDPARENT_H
+#define GRANDPARENT_H
+
+struct Foo {
+    int member;
+};
+
+#endif /* GRANDPARENT_H */
+```
+An alternative to this is to use `#pragma once` which is not a standard implementation but is widely supported.

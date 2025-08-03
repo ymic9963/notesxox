@@ -26,6 +26,7 @@
 - [(PDF) FFT Paper by Cooley and Tukey](..\assets\FFT-Cooley-Tukey.pdf)
 - Sources,
     - [Fast Fourier Transform (FFT) and C Implementation Using the Octave GNU Tool](https://www.dsp-weimich.com/digital-signal-processing/fast-fourier-transform-fft-and-their-c-realizations-using-the-octave-gnu-tool/)
+    - In assets [here](..\assets\fft-website).
 - [FFTW](https://www.fftw.org/)
 - To find the FFT bin, $X(k) = \frac{kf_{s}}{N_{FFT}}$.
     
