@@ -16,6 +16,7 @@ Notes about Python.
 - Use a `requirements.txt` file to install project dependencies using,`pip install -r requirements.txt`.
 	- To uninstall, use `pip uninstall -r requirements.txt`.
 - If outputing symbols, sometimes the output file needs to be encoded with `utf-8-sig` ([Source](https://stackoverflow.com/questions/57061645/why-is-%C3%82-printed-in-front-of-%C2%B1-when-code-is-run)).
+- The [`yeild`](https://www.w3schools.com/python/ref_keyword_yield.asp) keyword returns a value from a function but does not `return` from the function. It gives a list of values. 
 
 ## Classes
 - If having multiple classes with duplicate code, then the code they share can be in another base class, and then they can inherit from that class.
@@ -52,5 +53,29 @@ else:
     # Use relative imports if it is imported as a package
     from . import kicad_netlist_reader
 ```
+The above is necessary if the `kicad_netlist_reader` module is a file. If it is then that code can be ignored and the module can just be imported at the top.
 ## Coverage
 To get the coverage of the code use `pytest-cov` which is a coverage plugin for pytest. Install with `pip install pytest-cov` and run with `pytest --cov`. Generate an html report by doing `pytest --cov --cov-report=html:abom-cov`.
+
+## GUI
+`wxPython` is a good option for a GUI since you can build apps with wxFormBuilder. See [[KiCAD Plugins]] for an example. It can also be tested with `pytest`. To test a GUI app you would need to use pytest fixtures like so,
+```python
+import pytest
+import wx
+from my_app import MyFrame
+
+@pytest.fixture(scope="module")
+def app():
+    app = wx.App()
+    yield app
+    app.Destroy()
+
+@pytest.fixture
+def frame(app):
+    frame = MyFrame()
+    yield frame
+    frame.Destroy()
+
+def test_frame_title(frame):
+    assert frame.GetTitle() == "My wxPython App"
+```

@@ -1,7 +1,7 @@
 # Galvanic Isolation
 - Using **galvanic isolation** means to isolate the electrical circuit to prevent current flow, but information can still be transmitted.
 
-## Transformers
+## [[Transformers]]
 - Most common means of galvanic isolation.
 - Used in Ethernet cables.
 - Couple via magnetic flux.
