@@ -21,6 +21,9 @@ Linux notes index. See here for [[Linux Glossary]].
 - [Manjaro](https://manjaro.org/)
 - PopOS seems nice.
 - Bazzite for gaming?
+- AV Linux MX Edition
+    - [Bandshed](https://www.bandshed.net/avlinux/)
+    - [Distrowatch](https://distrowatch.com/table.php?distribution=avlinux)
 
 ## Desktop Environments
 - [KDE Plasma](https://wiki.archlinux.org/title/KDE#Plasma) - Wayland default but X11 support (for now).

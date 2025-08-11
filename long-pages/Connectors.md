@@ -10,6 +10,9 @@ Notes about connectors.
 	- Also called circuits.
 - Connectors must support the appropriate [[Wires]], i.e. AWG size and current carrying capacity.
 
+## Wire2Wire
+- Wago connectors.
+
 ## Wire2Board
 
 ### Standard Headers

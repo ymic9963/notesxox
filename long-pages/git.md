@@ -121,8 +121,8 @@
 - [Merge Strategies](https://www.matillion.com/blog/mastering-git-at-matillion-merge-strategies)
 
 ## Refresh Repo with new .gitignore
-- Remove files from cache with `git rm -r --cached`.
-- Then add all files which will use the new .gitignore, `git add .`.
+- Remove files from cache with `git rm . -r --cached`.
+- Then add all files `git add .` which will use the new .gitignore.
 - Then commit for new .gitignore to apply refresh `git commit -m ".gitignore refresh"`, and then push.
 - [SO Answer](https://stackoverflow.com/questions/7075923/resync-git-repo-with-new-gitignore-file)
 
