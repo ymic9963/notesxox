@@ -1,27 +1,17 @@
-- The name is 70SPLIT
+- The name is 69SPLIT
 - Todo,
-	- Add option for 3V3 and 5V operation with a solder jumper and an LDO.
-		- Solder jumper so that you don't accidentally change the operation. Or side switch? Or just go by the higher potential? Or just a 3-way solder jumper to choose 3V3 and 5V.
-		- This would remove the need for an LDO and level shifter for the GPIOs.
-		- This would mean that all components must be 5V compatible.
-		- Make sure to check all the resistors!
-	- Figure out QMK.
-	- Make the edges of the keyboard line up?
-	- Fix schematic with new matrix on both left and right.
-	- Find power consumption of system.
-		- pg.384 of datasheet says 27mA.
-		- Take into account GPIOs and LEDs... 50mA?
-		- Considering everything it should be a 100mA @ 5V device with everything on.
-	- USB C for connecting keyboards needs new part num, found [this](https://www.mouser.co.uk/ProductDetail/GCT/USB4230-03-A?qs=olJun0bQHM%252Bu4IPLMt2%252Bzg%3D%3D) but footprint needs to be checked.
-	- Import or check JLCPCBs capabilities for things.
-	- Make a layout of the keyboard that maps it to its reversed coordinates?
-	- Make footprint for [USB4230-03-A](https://www.mouser.co.uk/ProductDetail/GCT/USB4230-03-A?qs=olJun0bQHM%252Bu4IPLMt2%252Bzg%3D%3D) based on USB_C_Receptacle_Amphenol_12401610E4-2A
+	- Breakout 20/2138/39/40/41
 -
 - # General Notes
-- The units are compared to 1.00u, so 2.00u is twice the size of 1.00u, etc.
-- Keys 2.00u and above need stabilisers!
-- Right side has 40 keys while left side has 30. Left side has been extended to be approximately the same length as the right side, and this extended length has been used as extra space for layout.
--
+	- The units are compared to 1.00u, so 2.00u is twice the size of 1.00u, etc.
+	- Keys 2.00u and above need stabilisers!
+	- Right side has 40 keys while left side has 30. Left side has been extended to be approximately the same length as the right side, and this extended length has been used as extra space for layout.
+	- PB7, PB6, ROW0/1/2/3/4, COL6/7/8/9/10/11/12/13/14 are now on the I2C line because I want to use a reversible USB C connector.
+- # Future work
+	- Implement the [PCAL6416A](https://www.nxp.com/docs/en/data-sheet/PCAL6416A.pdf) so that the output level of the GPIOs can be changed on the right keyboard only.
+		- This would therefore remove the need for a 3V3 LDO on the left side which can just be DNP.
+		- Right side would implement the LDO.
+	- Breakout the remaining pins of the ATmega. I already saved RX/TX and 3 ADC pins. Also 5V, 3V3, GND, PB0.
 - # Features
 	- Have some [Quantum Keycodes](https://docs.qmk.fm/quantum_keycodes).
 	- Have a [Mouse Key](https://docs.qmk.fm/features/mouse_keys) for clicking.
