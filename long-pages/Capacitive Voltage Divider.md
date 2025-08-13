@@ -1,4 +1,4 @@
-- Frequency dependent voltage divisor?
+Frequency dependent voltage divisor?
 
 #### Sources
 - [Electronics Tutorials](https://www.electronics-tutorials.ws/capacitor/capacitive-voltage-divider.html)
