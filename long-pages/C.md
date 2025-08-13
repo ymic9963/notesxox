@@ -126,7 +126,6 @@ Integrates the code of the inline function in the place of the call. Faster perf
  ```
 *samples = (double*) malloc(total_number_of_samples * sizeof(double));
 ```
-
 ## Bitfields
 - [TutorialsPoint](https://www.tutorialspoint.com/cprogramming/c_bit_fields.htm)
 - [StackOverflow](https://stackoverflow.com/questions/24933242/when-to-use-bit-fields-in-c)
@@ -187,3 +186,8 @@ struct Foo {
 #endif /* GRANDPARENT_H */
 ```
 An alternative to this is to use `#pragma once` which is not a standard implementation but is widely supported.
+
+## Testing
+- For testing I use [[Unity]] with LLVM-COV for coverage.
+- To make any `*alloc()` fail, allocate a really large number like `(size_t) -1` and it will fail. This allows you to test failure conditions.
+- When handling files, do `FILE* file = fopen(".", "w");` to open a directory to force it to fail to check the failure condition.

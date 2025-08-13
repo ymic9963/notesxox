@@ -28,8 +28,11 @@
 	- [Ergogen Tutorial](https://flatfootfox.com/ergogen-introduction/)
 - [mb kits](https://mechboards.co.uk/collections/kits?sort_by=best-selling&filter.v.m.custom.kits-size=Split)
 - [QMK Configurator](https://config.qmk.fm/)
-- [A cool guide](https://www.masterzen.fr/2020/05/03/designing-a-keyboard-part-1/) (unfinished unfortunately) 
-  
+- [A cool guide](https://www.masterzen.fr/2020/05/03/designing-a-keyboard-part-1/) (unfinished unfortunately)
+- This guy [here](https://mark-story.com/posts/view/building-a-split-keyboard-part-2) also created a split keyboard using USB-C and I2C IO expander.
+    - His repo is [here](https://github.com/markstory/qmk_firmware/blob/breadboard-split-prototype/keyboards/handwired/breadboard/matrix.c).
+    - The Ferris keyboard he talks about is [here](https://github.com/qmk/qmk_firmware/blob/master/keyboards/ferris/0_1/matrix.c).
+
 ## Microcontroller
   See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers).
 
