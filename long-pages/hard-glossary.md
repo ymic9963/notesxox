@@ -37,8 +37,6 @@
 - **Large Signal Analysis** = Analysing a model that is accurate over a large range of signals.
 - **Small Signal Analysis** = Analysing a model the is usually non-linear using small variations at the DC biasing (or quiescent) point.
 - **CT** = Current Transformer. See [[Current Sensing]].
-- **PLC** = Power-line Communications. Modulating data on top of the mains power.
-- **RCD** = Residual Current Device.
 - **Ohmic** = A conductor that follows Ohms Law of $R = \frac{V}{I}$. A conductor that doesn't follow that is non-ohmic.
 - **Full-bridge** = In terms of diodes and MOSFETs it implies using 4 components to handle the voltage polarity.
 - **Half-bridge** = In terms of diodes and MOSFETs it implies using two components. 

@@ -20,6 +20,8 @@ Index for the different components I have notes for.
 - [[BMS IC]]
 - [[Level Shifters]]
 - [[Transformers]]
+- [[RCD]]
+- [[PLC]]
 
 ## Power
 - [[Linear Dropout Regulators]]
