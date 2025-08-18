@@ -12,6 +12,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
 - Solder
 - Solder braid
 - Tweezers
+- Kapton tape
 
 ## Multimeter
 - [EEVblog BM235 Multimeter](https://eevblog.store/products/eevblog-bm235-multimeter)
@@ -24,6 +25,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
     - [IronOS](https://github.com/Ralim/IronOS)
     - Flash with [blisp](https://github.com/pine64/blisp) to update.
     - [Bob](https://pine64.com/product/pinecil-break-out-board/)
+- [Solder Tips](https://www.ifixit.com/Wiki/Soldering_Iron_Tips)
 
 ## Prototyping
 - Can buy double-sided copper plate like ([AliExpress](https://www.aliexpress.com/item/1005008057504877.html?spm=a2g0o.productlist.main.21.209dQBBbQBBbyx&algo_pvid=0afe9be2-085f-438b-bf69-ac600952bb8f&algo_exp_id=0afe9be2-085f-438b-bf69-ac600952bb8f-10&pdp_ext_f=%7B%22order%22%3A%2214%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%212.71%210.78%21%21%2125.14%217.25%21%402103963717436875063307583eb49f%2112000043481761389%21sea%21UK%210%21ABX&curPageLogUid=pki9nnMPR4rz&utparam-url=scene%3Asearch%7Cquery_from%3A)) and use 7x10 copper PCBs ([AliExpress](https://www.aliexpress.com/w/wholesale-7x10-copper-pcb.html?spm=a2g0o.home.search.0)) for Manhattan style prototyping.

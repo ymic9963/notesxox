@@ -27,6 +27,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Development Boards]]
 - [[Open Hardware Licenses]]
 - [[Equipment]]
+- [[Soldering]]
 - [[Wires]]
 
 ## Current Projects

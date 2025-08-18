@@ -191,3 +191,9 @@ An alternative to this is to use `#pragma once` which is not a standard implemen
 - For testing I use [[Unity]] with LLVM-COV for coverage.
 - To make any `*alloc()` fail, allocate a really large number like `(size_t) -1` and it will fail. This allows you to test failure conditions.
 - When handling files, do `FILE* file = fopen(".", "w");` to open a directory to force it to fail to check the failure condition.
+
+## Weird Memory Problems
+Use Address Sanitisation (ASan) and don't waste your time!!! ASan doesn't work well on Windows so use a command like this on WSL,
+```bash
+gcc -fsanitize=address -g TestDFTT.c ../dftt.c  -lsndfile -lm -o test.a
+```
