@@ -25,7 +25,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Thevenin Theroem]]
 - [[Hardware Testing]]
 - [[Development Boards]]
-- [[Open Hardware Licenses]]
+- [[Open Source Licences]]
 - [[Equipment]]
 - [[Soldering]]
 - [[Wires]]
