@@ -1,7 +1,8 @@
 ## Batteries
-1 cell of a battery is 1S and is 4V, e.g. 3S is 12V.
+- Battery chargers or BMSs are needed so that batteries are used safely and predictably, i.e. to prevent overcharging. A typical chip to charge a Li-Ion via USB is the [TP4056](https://datasheet.lcsc.com/lcsc/1809261820_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf).
 
 ## Terminology
+- 1 cell of a battery is 1S and is 4V, e.g. 3S is 12V.
 - **C Rating** normalises the discharge current against battery capacity.
 	- Defined by the rate of time it takes to charge or discharge, e.g. A 10 Ah battery rated at 1C will be able to provide 10 A for 1 hour. Same battery with 2C rating will be able to provide 5 A for 30 minutes.
 	- Time per C rating $t = 60 / C$ [minutes].

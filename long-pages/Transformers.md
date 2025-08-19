@@ -9,5 +9,5 @@ which when $a > 1$ it is for a step-down transformer and when it is $a < 1$ it i
 
 ## Uses
 - Step-up or step-down transformers are used to change AC voltage levels.
-- Can be used for [[Galvanic Isolation]].
+- Can be used for [[Digital Isolators]].
 ([Source](https://en.wikipedia.org/wiki/Transformer))

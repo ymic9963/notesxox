@@ -13,7 +13,6 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Communications Busses]]
 - [[Common and Differential Mode Signals]]
 - [[Hand Rules]]
-- [[Galvanic Isolation]]
 - [[Transmission Line Effects]]
 - [[Thermal Management]]
 - [[Voltage Ripple]]
