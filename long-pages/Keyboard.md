@@ -133,4 +133,6 @@ Also see,
 - Implement the [PCAL6416A](https://www.nxp.com/docs/en/data-sheet/PCAL6416A.pdf) so that the output level of the GPIOs can be changed on the right keyboard only.
     - This would therefore remove the need for a 3V3 LDO on the left side which can just be DNP.
     - Right side would implement the LDO.
-- Breakout the remaining pins of the ATmega. I already saved RX/TX and 3 ADC pins. Also 5V, 3V3, GND, PB0.
+    - Might not do this actually since someone might want the broken out GPIOs to be 3V3...
+- More ESD protection? See if it's a problem.
+- Add SP3T switch for 5V/3V3.

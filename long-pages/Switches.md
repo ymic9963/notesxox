@@ -17,6 +17,8 @@ Can either be relays or regular switches.
 	- **DPDT** = Dual Pole Dual Throw
 		- Each input turns on two outputs.
 - **NCNO** = Normally Open, Normally Closed.
+- **Shorting** = The contacts are momentarily connected together during switching.
+- **Non-shorting** = The contacts don't touch during switching. ([Source](https://cantakswitch.com/rotary-switch-short-circuit-and-non-short-circuit/)) 
 ([Source](https://www.arrow.com/en/research-and-events/articles/understand-the-fundamentals-of-switch-poles-and-throws))
 
 ## Types
