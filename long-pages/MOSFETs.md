@@ -29,6 +29,7 @@ Then to find the equivalent time of the signal rather than the actual time you w
 ## Common MOSFET Symbols
 
 ![mosfet-symbols.png](..\assets\mosfet-symbols.png)
+Body and source are usually tied together in symbols.
 
 ### Enhancement Mode
 - Normally Open/Off, does not conduct at $V_{GS} = 0$.
@@ -64,15 +65,16 @@ When using pull up, the gate has very high impedance and therefore its voltage i
 
 ## Architecture
 ![MOSFET.png](../assets/MOSFET_1743500273456_0.png)
-Between source and drain there's an oxide layer that acts as an insulator. Metal plate on top of that is the gate, which makes it electrically isolated from the rest of the structure. Applying a voltage between the gate-source means that an electric field is created between them, which controls the flow of current. Unlike BJTs, it's unipolar, meaning it either controls the flow of electrons or holes. ([Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs))
+An nMOS has a p-type body and a pMOS has an n-type body, therefore the naming is decided based on the doping of the terminals. The body and the source are usually tied together, as shown in the symbols, which means that PN junction (body diode) forms between the terminals. Between source and drain there's an oxide layer that acts as an insulator. Metal plate on top of that is the gate, which makes it electrically isolated from the rest of the structure. Applying a voltage between the gate-source means that an electric field is created between them, which controls the flow of current. Unlike BJTs, it's unipolar, meaning it either controls the flow of electrons or holes. ([Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs))
 
 ## Body Diode 
-When $V_{GS} = 0V$, a MOSFET can still conduct in reverse, because of the body diode. This means there is a reverse current path with the gate off. In datasheets there is the Reverse Recovery Charge, $Q_{rr}$, which is the amount of charge that accumulates in the body diode. Body diode is between source and drain due to the MOSFET structure and it conducts current during its OFF state from source to drain on nMOS, drain to source on pMOS. This also means that it provides a current path for the inductive current to bypass the MOSFET in its off state.
+When $V_{GS} = 0V$, a MOSFET can still conduct in reverse, because of the body diode. This means there is a reverse current path with the gate off. In datasheets there is the Reverse Recovery Charge, $Q_{rr}$, which is the amount of charge that accumulates in the body diode. Body diode is due to the MOSFET structure and the PN junctions forming between the source/body and drain. It conducts current during its OFF state from **source to drain on nMOS** and, **drain to source on pMOS**. This also means that it provides a current path for the inductive current to bypass the MOSFET in its off state.
 
 ### Sources,
 - [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
 - [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
 - [Enhanced body diode behaviour improves Qrr and Vsd](https://efficiencywins.nexperia.com/efficient-products/enhanced-body-diode-behaviour-improves-qrr-and-vsd)
+- [What is the MOSFET body diode?](https://www.powerelectronictips.com/remember-mosfet-body-diode-faq/)
 - [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](..\assets\slva948.pdf)
 - [(PDF) Understanding Power MOSFET Parameters](..\assets\an-1001_a1611.pdf)
 - [(PDF) Power MOSFET Body Diode Continuous Current Carrying Capability](..\assets\snvaa86.pdf)

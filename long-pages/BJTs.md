@@ -4,7 +4,11 @@ Three pins, Emitter, Base, Collector. Symbol shown below where the arrow indicat
 
 Arrow points to direction of current flow. For instance in the PNP case, current will flow from the emitter, out of the base and out of the collector. For the NPN, current flows from the base to the emitter and from collector to emitter.
 
+Pneumonic is PNP = **P**ointing I**N** and NPN = **N**ot **P**ointing I**N**.
+
 See [[BJT vs MOSFET]] for differences of the two FETs.
+
+A Darlington transistor (or pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
 
 ## Equations
 **Equations below are for NPN BJTs.**
