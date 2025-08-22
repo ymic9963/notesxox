@@ -135,4 +135,4 @@ Also see,
     - Right side would implement the LDO.
     - Might not do this actually since someone might want the broken out GPIOs to be 3V3...
 - More ESD protection? See if it's a problem.
-- Add SP3T switch for 5V/3V3.
+- Add SP3T switch for 5V/3V3 and have the off point being the middle. This is to ensure proper switching from 5V to 3V3.
