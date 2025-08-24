@@ -6,6 +6,7 @@
 	- Measures the ease at which current passes.
 
 ## Usage
+[[Current Limiting Resistors]]
 [[Shunt Resistors]]
 [[Current Sense Resistors]]
 [[Terminating Resistors]]

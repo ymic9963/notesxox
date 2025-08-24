@@ -1,0 +1,2 @@
+# Current Limiting Resistors
+Adding a resistor to a GPIO set as an output limits it's output current, meaning it will never be a short to GND. Adding a resistor to an input GPIO will protect it if it ever gets set as an output accidentally. For example, setting an input pin that is to be active low and then accidentally setting it as an output; if that pins gets shorted to GND it might ruin the port if it doesn't have any current limiting implemented. 
