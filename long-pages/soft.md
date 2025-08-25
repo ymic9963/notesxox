@@ -69,35 +69,47 @@ Page for indexing and describing anything soft-dev related.
 	- Voltage divisor and parallel equivalent
 	- Ratios
 
-### Audio tools,
-- Audio CLI Tools - ACT,
-    - Can make a UI for it and call it ACTion or ACTUI.
+### Audio CLI Tools - ACT
+Can make a UI for it and call it ACTion or ACTUI.
+
 - Audio player? splay, sound play, spr,
 	- Play files given to it
 	- Can play a list of files as input - either txt input or string input
 	- Can play the files listed in a directory.
 	- All from the terminal.
-- Figure out something real time?
+
+- Windowing
+    - [[windfcn]]
+
+- Audio concatination/append
+    - auppend? concaud
+
+    - Pitch shifter - pishi
+
 - Panning tool
 	- Cool [SO answer](https://stackoverflow.com/questions/67062207/how-to-pan-audio-sample-data-naturally)
+
 - Convolution tool
+    - [[conv-sum]]
+
 - Modulation tool, AM, FM, QPSK?
 	- [What is AM](https://electricalworkbook.com/amplitude-modulation/)
 	- [Geeksforgeeks](https://www.geeksforgeeks.org/amplitude-modulation-definition-types-expression/)
+
 - Filter tool
+
 - Find max peak of file in dB.
     - Or find LUFS, great article [here](https://www.izotope.com/en/learn/what-are-lufs).
     - Paper for measuring audio loudness by the ITU [here](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I!!PDF-E.pdf).
     - [SO question](https://stackoverflow.com/questions/2445756/how-can-i-calculate-audio-db-level).
-- DFT tool ([[dftt]])
-	- Output fourier coeffs for a given file.
-	- Implement FFT as well.
+
 - fdca, From Data, Create Audio
 	- Create audio files from data.
 	- Can have any encoding in the WAV header since that just tells the player how to treat the file.
 	- Have CSV input files, CSV input strings (like in dftt), and other files to be used as hex input.
 	- Treat the data as bytes (uint8) so that you can create audio from pictures or videos
     - Like [file2video](https://github.com/karaketir16/file2video)
+
 - Waveform image tool, wage?
 	- [Competition](https://github.com/bbc/audiowaveform)
 	- Create waveform images from a sound file.
