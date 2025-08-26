@@ -3,7 +3,7 @@ Notes on hardware and software (software section is WIP) licences. A great websi
 
 ## Open Hardware Licences (OHL)
 ### CERN OHL
-- Released by CERN in 2020 and it is one of the newer licences. The [FAQ](https://gitlab.com/ohwr/project/cernohl/-/wikis/faq) has a lot of info worth reading. It aims to provide a solid legal basis for the sharing of hardware designs.
+- Released by CERN in 2020, and it is one of the newer licences. The [FAQ](https://gitlab.com/ohwr/project/cernohl/-/wikis/faq) has a lot of info worth reading. It aims to provide a solid legal basis for the sharing of hardware designs.
 - Links,
     - [CERN OHL](https://cern-ohl.web.cern.ch/)
     - Homepage on [Open Hardware Repo](https://ohwr.org/project/cernohl/-/wikis/Documents/CERN-OHL-version-2)
