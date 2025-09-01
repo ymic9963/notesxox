@@ -1,0 +1,5 @@
+- Audio player? splay, sound play, spr,
+	- Play files given to it
+	- Can play a list of files as input - either txt input or string input
+	- Can play the files listed in a directory.
+	- All from the terminal.

@@ -1,3 +1,4 @@
+# swavgen
 - **Add**,
     - Optional PEAK chunk when generating float encoding data
 		- [See here](https://code.google.com/archive/p/awesome-wav/wikis/WAVFormat.wiki)

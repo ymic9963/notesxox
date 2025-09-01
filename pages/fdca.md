@@ -1,0 +1,5 @@
+- Create audio files from data.
+- Can have any encoding in the WAV header since that just tells the player how to treat the file.
+- Have CSV input files, CSV input strings (like in dftt), and other files to be used as hex input.
+- Treat the data as bytes (uint8) so that you can create audio from pictures or videos
+- Like [file2video](https://github.com/karaketir16/file2video)

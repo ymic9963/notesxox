@@ -1,10 +1,10 @@
 # A Guide to using `git`
-`git` is a version control system created by Linus Torvalds, the founder of the Linux operating system. To find if you have `git`, open a terminal (Command Prompt or Powershell if on Windows), and type `git --version`. The `git` version should then be outputed, but if not then proceed with the installation below. Please see the `git` [Glossary](https://git-scm.com/docs/gitglossary) for any unknown terms used in this guide. `git` version used was 2.46.
+`git` is a version control system created by Linus Torvalds, the founder of the Linux operating system. To find if you have `git`, open a terminal (Command Prompt or PowerShell if on Windows), and type `git --version`. The `git` version should then be outputed, but if not then proceed with the installation below. Please see the `git` [Glossary](https://git-scm.com/docs/gitglossary) for any unknown terms used in this guide. `git` version used was 2.46.
 
 ## Installation
-To install `git` simply go to the git website by following [this link](https://git-scm.com/download/win), and donwloading the installer for your operating system and installing. Leave all settings to the default and install. Now by opening a terminal and typing `git --version` should output no error and you shold see the `git` version.
+To install `git` simply go to the git website by following [this link](https://git-scm.com/download/win), and donwloading the installer for your operating system and installing. Leave all settings to the default and install. Now by opening a terminal and typing `git --version` should output no error and you should see the `git` version.
 
-For the rest of the guide the commands can be inputted in any terminal, in Windows that would be either Windows Powershell, the newly installed Git Bash, or Windows Command prompt.
+For the rest of the guide the commands can be inputted in any terminal, in Windows that would be either Windows PowerShell, the newly installed Git Bash, or Windows Command prompt.
 
 ## Creating a repository
 To create and use a repo, it must first be created at the remote server where all of the repos and files will be stored. To do that, login to GitLab and make sure you are on the homepage by clicking the logo on the top left. Then, under `Your Work`, click `Projects`, then at the top right click `New Project`, and then create a `Blank Project`.

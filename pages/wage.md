@@ -1,0 +1,11 @@
+- Waveform image tool, wage?
+	- [Competition](https://github.com/bbc/audiowaveform)
+	- Create waveform images from a sound file.
+	- Links,
+		- [BMP](https://en.wikipedia.org/wiki/BMP_file_format)
+		- [Simplest format](https://stackoverflow.com/questions/16636311/what-is-the-simplest-rgb-image-format)
+		- [PPM Spec](https://people.computing.clemson.edu/~dhouse/courses/405/notes/ppm-files.pdf)
+		- [Write a PPM file](https://rosettacode.org/wiki/Bitmap/Write_a_PPM_file#C)
+		- [SO Answer](https://stackoverflow.com/a/47785639/14501587)
+		- [BMP Structure Web Archive](https://web.archive.org/web/20080912171714/http://www.fortunecity.com/skyscraper/windows/364/bmpffrmt.html)
+		- [MagickCore](https://imagemagick.org/script/magick-core.php)

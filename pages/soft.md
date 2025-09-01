@@ -16,6 +16,7 @@ Page for indexing and describing anything soft-dev related.
 - [[audio-prog]]
 - [[ssh]]
 - [[regex]]
+- [[Live Coding]]
 
 ## OS
 - [[Windows]]
@@ -23,7 +24,7 @@ Page for indexing and describing anything soft-dev related.
 
 ## Projects
 - [[edect]] = [[twc]]
-- [[act]] = [[swavgen]], [[mix2mono]], [[adx]], [[dftt]]
+- [[act]]
 - KiCAD Net Class Clearance Matrix
 
 ## Programming Processor Families
@@ -31,6 +32,7 @@ Page for indexing and describing anything soft-dev related.
 - [[Programming ATmega]]
 
 ## WIPs
+**Maybe one day make everything POSIX compliant?** Use POSIX make mainly ([link](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html))
 
 ### aBOM
 - Publish aBOM/KiABOM.
@@ -71,56 +73,6 @@ Page for indexing and describing anything soft-dev related.
 
 ### Audio CLI Tools - ACT
 Can make a UI for it and call it ACTion or ACTUI.
-
-- Audio player? splay, sound play, spr,
-	- Play files given to it
-	- Can play a list of files as input - either txt input or string input
-	- Can play the files listed in a directory.
-	- All from the terminal.
-
-- Windowing
-    - [[windfcn]]
-
-- Audio concatination/append
-    - auppend? concaud
-
-    - Pitch shifter - pishi
-
-- Panning tool
-	- Cool [SO answer](https://stackoverflow.com/questions/67062207/how-to-pan-audio-sample-data-naturally)
-
-- Convolution tool
-    - [[conv-sum]]
-
-- Modulation tool, AM, FM, QPSK?
-	- [What is AM](https://electricalworkbook.com/amplitude-modulation/)
-	- [Geeksforgeeks](https://www.geeksforgeeks.org/amplitude-modulation-definition-types-expression/)
-
-- Filter tool
-
-- Find max peak of file in dB.
-    - Or find LUFS, great article [here](https://www.izotope.com/en/learn/what-are-lufs).
-    - Paper for measuring audio loudness by the ITU [here](https://www.itu.int/dms_pubrec/itu-r/rec/bs/R-REC-BS.1770-5-202311-I!!PDF-E.pdf).
-    - [SO question](https://stackoverflow.com/questions/2445756/how-can-i-calculate-audio-db-level).
-
-- fdca, From Data, Create Audio
-	- Create audio files from data.
-	- Can have any encoding in the WAV header since that just tells the player how to treat the file.
-	- Have CSV input files, CSV input strings (like in dftt), and other files to be used as hex input.
-	- Treat the data as bytes (uint8) so that you can create audio from pictures or videos
-    - Like [file2video](https://github.com/karaketir16/file2video)
-
-- Waveform image tool, wage?
-	- [Competition](https://github.com/bbc/audiowaveform)
-	- Create waveform images from a sound file.
-	- Links,
-		- [BMP](https://en.wikipedia.org/wiki/BMP_file_format)
-		- [Simplest format](https://stackoverflow.com/questions/16636311/what-is-the-simplest-rgb-image-format)
-		- [PPM Spec](https://people.computing.clemson.edu/~dhouse/courses/405/notes/ppm-files.pdf)
-		- [Write a PPM file](https://rosettacode.org/wiki/Bitmap/Write_a_PPM_file#C)
-		- [SO Answer](https://stackoverflow.com/a/47785639/14501587)
-		- [BMP Structure Web Archive](https://web.archive.org/web/20080912171714/http://www.fortunecity.com/skyscraper/windows/364/bmpffrmt.html)
-		- [MagickCore](https://imagemagick.org/script/magick-core.php)
 - sflacgen? - [link](https://xiph.org/flac/documentation_format_overview.html)
 - [[DSP Processors]]
 - Root TV
