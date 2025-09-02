@@ -9,6 +9,7 @@ Adding Third-party models [link](https://www.analog.com/en/resources/media-cente
 [Loads of example circuits](https://github.com/mick001/Circuits-LTSpice)
 [(PDF) ROHM - How to Use LTspice Models](../assets/how_to_use_ltspice_models_an-e.pdf)
 [SPICE Overview](https://www.seas.upenn.edu/~jan/spice/spice.overview.html)
+[Bordodynov's Electronics web page](http://bordodynov.ltwiki.org/)
 
 ## Components
 ### MOSFETs

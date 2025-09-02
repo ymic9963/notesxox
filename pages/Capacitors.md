@@ -13,7 +13,7 @@ Voltage across the capacitor is at its max when the current going through it is 
 
 The $\tan(\delta)$ rating is used to calculate the ESR of a capacitor, because it's dependent on frequency.
 
-Generally, when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage. [(Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)). A good rule of thumb is to select the biggest value in the smallest size. ([Source](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html))
+Generally, when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage. ([Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)). A good rule of thumb is to select the biggest value in the smallest size. ([Source](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html))
 
 Capacitors have a current ripple rating for how fast the current can leave and enter.
 
