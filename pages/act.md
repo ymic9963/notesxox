@@ -23,6 +23,10 @@ Todo,
 - [x] Create extracting data from audio files [[adx]]
 - [x] Create DFT tool [[dftt]]
 - [ ] Create modulation effect (AM/FM)
-- [ ] Create windowing [[windfcn]]
+- [x] Create windowing [[windfcn]]
 - [ ] Create convolution summary [[conv-sum]]
+- [ ] Create audio concatination (auppend or concaud)
 - [ ] Use Python for an initial proof of concept for using the programs together
+- [ ] Create docs/ directory with an index for better documentation.
+- [ ] Properly apply licenses.
+- [ ] Uncrustify.
