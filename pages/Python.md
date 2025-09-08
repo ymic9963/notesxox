@@ -12,6 +12,8 @@ Notes about Python.
 ```
   def func(var1 : str|int, var2: MyClass) -> None
 ```
+and this is a type hint which is not enforced at runtime.
+
 - Specify the return with the `return` keyword.
 - Use a `requirements.txt` file to install project dependencies using,`pip install -r requirements.txt`.
 	- To uninstall, use `pip uninstall -r requirements.txt`.
@@ -79,3 +81,41 @@ def frame(app):
 def test_frame_title(frame):
     assert frame.GetTitle() == "My wxPython App"
 ```
+## Documentation
+To document Python code, docstrings are used after the function declaration. There style guides like the [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html), [Numpy Style Guide](https://numpydoc.readthedocs.io/en/latest/format.html), and [Sphinx](https://sphinx-rtd-tutorial.readthedocs.io/en/latest/docstrings.html). Official ones also exist like [PEP 8](https://peps.python.org/pep-0008/) for Python code and [PEP 257](https://peps.python.org/pep-0257/) for docstring conventions. Professionally, Sphinx should be used with [`autodoc`](https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html#module-sphinx.ext.autodoc). Create a `docs/` directory and specify that with `spinx-quickstart docs`. In the `conf.py` file specify the source path like so,
+```python
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path('..', '.').resolve()))
+```
+This would work if the project source looks like this, with `conf.py` in `docs/` and source files in `src/`.
+```
+C:.
+├───src
+│   ├───docs   
+└───tests
+```
+Then do `sphinx-build -M html . .\_build\ ` to build the docs.
+
+In Neovim, the Neogen plugin can be used to generate the reST docstrings by changing its Python language settings since it defaults to Google docstrings. 
+
+## Virtual Environments
+It is recommended to use virtual environments in Python so that the dependencies for a project are defined locally and not globally on the system's Python. On Linux it is not recommended to install packages ontop of the system Python although that can be overwritten. To use virtual environments, install the `python-venv` module with,
+```
+pip install python-venv
+```
+and then create a `venv` with,
+```
+python -m venv /path/to/new/virtual/environment
+```
+Then it must be activated using (this depends on OS, see docs),
+```
+source <venv>/bin/activate
+```
+and after finishing, deactivated using,
+```
+deactivate
+```
+([Source](https://docs.python.org/3/library/venv.html#))
+[Python Packaging User Guide](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)

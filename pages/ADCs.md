@@ -1,4 +1,4 @@
-# **Analogue to Digital Converters**.
+# Analogue to Digital Converters.
 - Five main architectures are listed below. ([Source](https://dewesoft.com/blog/types-of-adc-converters))
 - Sampling rate of an analogue signal must be at least double the original signal frequency, so as to avoid aliasing.
 	- Aliasing can also be avoided with filtering.
