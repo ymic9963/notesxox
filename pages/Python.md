@@ -99,3 +99,23 @@ C:.
 Then do `sphinx-build -M html . .\_build\ ` to build the docs.
 
 In Neovim, the Neogen plugin can be used to generate the reST docstrings by changing its Python language settings since it defaults to Google docstrings. 
+
+## Virtual Environments
+It is recommended to use virtual environments in Python so that the dependencies for a project are defined locally and not globally on the system's Python. On Linux it is not recommended to install packages ontop of the system Python although that can be overwritten. To use virtual environments, install the `python-venv` module with,
+```
+pip install python-venv
+```
+and then create a `venv` with,
+```
+python -m venv /path/to/new/virtual/environment
+```
+Then it must be activated using (this depends on OS, see docs),
+```
+source <venv>/bin/activate
+```
+and after finishing, deactivated using,
+```
+deactivate
+```
+([Source](https://docs.python.org/3/library/venv.html#))
+[Python Packaging User Guide](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
