@@ -64,6 +64,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [(PDF) IPC-2219B Generic Standard Printed Board Design](..\assets\ipc2221b.pdf)
 
 ## Links
+- [TI Power Supply Design Seminars (PSDS)](https://www.ti.com/about-ti/events/power-supply-design-seminar/psds-library.html)
 - [Kitspace](https://kitspace.org/)
 - [Glasgow Interface Explorer](https://glasgow-embedded.org/latest/intro.html#)
 - [Microchip Developer Help](https://developerhelp.microchip.com/xwiki/bin/view/Main/)
