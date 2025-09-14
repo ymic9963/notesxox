@@ -28,6 +28,7 @@ Todo,
 - [ ] Create docs/ directory with an index for better documentation.
 - [ ] Properly apply licenses.
 - [ ] Uncrustify.
+- [ ] Check all TODOs and note down any notes.
 
 ## v0.0.2
 - [ ] Create distortion effect

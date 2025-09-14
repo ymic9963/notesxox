@@ -2,6 +2,11 @@
 My config repo [here](https://github.com/ymich9963/nvim-config).
 [neovimcraft](https://neovimcraft.com/)
 
+0.12 additions I will use,
+	vim.pack
+    search fuzzy find (see reddit post)
+	netrw imporovements
+    
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
     - [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)

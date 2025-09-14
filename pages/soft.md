@@ -34,6 +34,7 @@ Page for indexing and describing anything soft-dev related.
 
 ## WIPs
 **Maybe one day make everything POSIX compliant?** Use POSIX make mainly ([link](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html))
+[Guide on Portable Makefiles](https://nullprogram.com/blog/2017/08/20/)
 
 ### aBOM
 - Publish aBOM/KiABOM.

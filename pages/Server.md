@@ -6,6 +6,7 @@
 - [r/HomeServer](https://www.reddit.com/r/HomeServer/)
     - [Ideas](https://www.reddit.com/r/HomeServer/comments/95bd8m/what_do_you_use_home_servers_for/)
 - [r/homelab](https://www.reddit.com/r/homelab/)
+- [Introduction to a Self Managed Life](https://wiki.futo.org/index.php/Introduction_to_a_Self_Managed_Life:_a_13_hour_%26_28_minute_presentation_by_FUTO_software)
 
 ## Uses
 - FTP Server
