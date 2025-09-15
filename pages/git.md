@@ -155,3 +155,6 @@ By inputting any file name or folder name (e.g. `test.txt` and `build/`) it igno
 
 ## Connecting to an existing repo from a non-empty directory
 Do `git init` and `git remote add origin <repo>`. Then do `git fetch origin <branch>` to get the repo data, then do `git reset --hard origin/main` to reset to the most recent commit on the remote.
+
+## Diff between files or branches
+Do `git diff <branch or commit or revision or HEAD~x>:path/to/file <branch or commit or revision or HEAD~x>:path/to/file` to compare the same file in different branches. 
