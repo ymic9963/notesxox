@@ -56,7 +56,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - `ce` :: change to the end of word
 - `zz` :: centre cursor on screen
 - `M` :: move to middle of the screen
-- `fx` :: find first x
+- `fx` :: find first x, the use `;` to find the next occurrence on the line
 - `vi(` :: select inside bracket
 - `di(` :: delete inside bracket
 - `ci(` :: change inside bracket
