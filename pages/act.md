@@ -24,13 +24,14 @@ Todo,
 - [x] Create windowing [[windfcn]]
 - [ ] Create convolution summary [[conv]]
 - [ ] Create audio concatenation (auppend or concaud)
+- [ ] Create mix tool (mix)
 - [ ] Use Python for an initial proof of concept for using the programs together
 - [ ] Create docs/ directory with an index for better documentation.
 - [ ] Properly apply licenses.
 - [ ] Uncrustify.
 - [ ] Check all TODOs and note down any notes.
+- [ ] Make sure -lm is used in the makefile for linux if math.h is used
 
 ## v0.0.2
 - [ ] Create distortion effect
 - [ ] Create reverse effect
-- [ ] Create volume control (volctr)

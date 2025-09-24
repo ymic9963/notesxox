@@ -94,6 +94,7 @@ Integrates the code of the inline function in the place of the call. Faster perf
 - Have array of function pointers to choose a function based on the index.
 - Return a function pointer from a function.
 - Format `void (*function)(void,void)`.
+- To return a function pointer from a function, `int (*ret_func_name(void ret_func_par, void ret_func_par)) (void, void);`
 - [Guru99](https://www.guru99.com/c-function-pointers.html)
     - Really good guide
 - [Docs](https://www.gnu.org/software/c-intro-and-ref/manual/html_node/Function-Pointers.html)
