@@ -7,6 +7,9 @@
 ## Directory Structure
 See the [round tracks example](https://gitlab.com/kicad/code/kicad-python/-/tree/main/examples/round_tracks) for how the directory should look like. Needs a `plugin.json` and `icon.png`. To check if it works from KiCAD place this entire directory in `C:\Users\<username>\Documents\KiCad\9.0\plugins`.
 
+## Uploading to Plugin and Content Manager
+To upload to the PCM, ([repo link](https://gitlab.com/kicad/addons/metadata)) you need to have a `metadata.json` file and the directory structure should adhere to the guidelines described [here](https://dev-docs.kicad.org/en/addons/index.html).
+
 ## How To Develop
 - Use [kicad-python](https://gitlab.com/kicad/code/kicad-python) by doing `pip install kicad-python`.
 - Use the Python bindings by enabling the option in Preferences -> Plugins.
