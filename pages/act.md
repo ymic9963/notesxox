@@ -22,7 +22,7 @@ Todo,
 - [x] Create DFT tool [[dftt]]
 - [ ] Create amplitude modulation effect
 - [x] Create windowing [[windfcn]]
-- [ ] Create convolution summary [[conv-sum]]
+- [ ] Create convolution summary [[conv]]
 - [ ] Create audio concatenation (auppend or concaud)
 - [ ] Use Python for an initial proof of concept for using the programs together
 - [ ] Create docs/ directory with an index for better documentation.
