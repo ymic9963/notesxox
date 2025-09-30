@@ -21,6 +21,7 @@ To upload to the PCM, ([repo link](https://gitlab.com/kicad/addons/metadata)) yo
 
 #### wxFormBuilder Tutorial
 - Taken from [here](https://www.slideshare.net/slideshow/wxformbuilder-tutorial-on-a-gui-for-making-guis-for-python/57671742) and [here](https://www.codtronic.com/blog/windows/creating-a-simple-wxwidgets-calculator-form-using-wxformbuilder/) and [here](https://vcansimplify.wordpress.com/2013/04/08/ultra-quick-guis-with-wxformbuilderpython/) and [here](https://www.tutorialspoint.com/wxpython/wxpython_gui_builder_tools.htm).
+- [Docs Class Index for wxWidgets](https://docs.wxwidgets.org/stable/classes.html).
 - Need to add a form dialogue first, then sizers must be added to place the objects.
 - Make sure to give them the correct size, alignments, and borders.
 - Functionalities for the objects is defined in the 'Events' tap, which is next to 'Object Properties'. Add a function there which would be defined later.

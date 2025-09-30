@@ -1,8 +1,15 @@
 # Soldering
+- Temperatures, <350C for leaded and >350C for lead-free.
+- Keep tip shiny at all times (even after use).
+- Heat the pad, not the pin.
+- Maximise contact between pad and tip.
+- Cheap soldering irons are bad.
+- Cheap solder is bad.
 
-## Using Solder Wick or Solder Braid
+## Using Solder Wick/Braid
 - Use a wide tip for heat transfer.
-- Tip the iron a bit for better heat transfer.
+- Tin the iron a bit for better heat transfer.
+- Might need to tin the wick to keep it together and to also help with heat transfer.
 - Cut a piece instead of using the whole thing due to heat mass.
 - Use flux.
 - Bend the braid to an easier to use shape.

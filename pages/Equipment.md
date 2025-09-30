@@ -1,5 +1,5 @@
 # Equipment
-Notes for the different types of equipment to use when doing [[Hardware Testing]] or just general electronics.
+Notes for the different types of equipment to use when doing [[Hardware Testing]] or just general electronics. Also see [[Soldering]].
 
 - Bench Power Supplies
 - Multimeters
@@ -10,7 +10,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
     - Current probe ([Source](https://www.allaboutcircuits.com/technical-articles/an-introduction-to-oscilloscope-probes/))
 - Heat gun
 - Solder
-- Solder braid
+- Solder braid/wick
 - Tweezers
 - Kapton tape
 
