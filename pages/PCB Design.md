@@ -88,6 +88,15 @@
 - Try to group the components together before connecting every sub-circuit together.
 - Good read on high-power [PCB layout, Role of PCB Trace Current Capacity in Design](https://www.protoexpress.com/blog/trace-current-capacity-pcb-design/).
 
+### High Speed Design Considerations
+([Source](https://youtu.be/BlHLmQ2HO1w?si=EK5CdigrbYWCSKmP))
+- Ensure the required trace impedance by keeping the correct width, gap, and clearance when routing.
+- Use waves to length match from via to via.
+- Make sure waves are not narrow and are spread apart enough so that crosstalk doesn't happen.
+- Make sure signals are routed on the same layers by the same amount.
+- Remember vias are a part of the trace length.
+- Keep signals of the same group together and don't split them.
+
 ## Stackup
 - Use even numbered stack ups!
 - SIG+PWR/GND/GND/SIG+PWR
