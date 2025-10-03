@@ -8,8 +8,6 @@
 
  [[music]]
 
- [[hydra]]
-
  [[LaTeX]]
 
  [[Engineering Record]]

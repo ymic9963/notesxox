@@ -1,6 +1,7 @@
 - Waveform image tool, wage?
 	- [Competition](https://github.com/bbc/audiowaveform)
 	- Create waveform images from a sound file.
+    - Maybe add ability to output a small section to the terminal
 	- Links,
 		- [BMP](https://en.wikipedia.org/wiki/BMP_file_format)
 		- [Simplest format](https://stackoverflow.com/questions/16636311/what-is-the-simplest-rgb-image-format)

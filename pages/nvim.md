@@ -68,6 +68,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - `CTRL+W h/j/k/l` :: Move in split windows
 - `g*` :: Find keyword
 - `[ or ]<SPACE>` :: Adds a line above or below the current line
+- `CTRL + ]` :: Go to definition. Use `CTRL + T` to go back.
 - Substitution,
     - `:.,+4s/foo/bar/g` :: Substitute foo and current line and next 4 lines.
     - `:s/\<foo\>/bar/` :: Substitute words with the pattern foo.

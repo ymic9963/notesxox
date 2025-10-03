@@ -57,6 +57,10 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [The Scientist and Engineer's Guide to Digital Signal Processing](..\assets\The Scientist and Engineer's Guide to Digital Signal Processing)
 - [Synchro and Resolver Conversion - 1982](..\assets\Synchro-and-Resolver-Conversion-1980)
 - [(PDF) Physics of Electronics for PCB Designers (Without the Formulas)](..\assets\physics.pdf)
+- [(PDF) High-Speed Digital Design: A Handbook of Black Magic](..\assets\vdoc.pub_high-speed-digital-design-a-handbook-of-black-magic-.pdf)
+- [(PDF) High-Speed Signal Propagation: Advanced Black Magic](..\assets\vdoc.pub_high-speed-signal-propagation-advanced-black-magic.pdf)
+- [(PDF) Motorola MECL System Design Handbook](..\assets\1983_HB205r1_Motorola_MECL_System_Design_Handbook_4ed.pdf)
+- [(PDF) Noise Reduction Techniques In Electronic Systems](..\assets\otto_1988_noisereduction.pdf)
 
 ## Standards
 - [(PDF) IPC-2219 Generic Standard Printed Board Design](..\assets\ipc2221.pdf)
