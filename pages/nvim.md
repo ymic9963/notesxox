@@ -6,6 +6,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 	vim.pack
     search fuzzy find (see reddit post)
 	netrw imporovements
+    [fillchar](https://www.reddit.com/r/neovim/comments/1nxzz9i/new_foldinner_fillchar/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
     
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
