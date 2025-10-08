@@ -7,6 +7,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
     search fuzzy find (see my reddit post)
 	netrw imporovements
     [native fuzzy finder](https://cherryramatis.xyz/posts/native-fuzzy-finder-in-neovim-with-lua-and-cool-bindings/)
+    built-in undo tree
     
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
