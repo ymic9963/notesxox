@@ -42,7 +42,8 @@ project/
 This allows to import the the code in `utils.py` to `test_utils.py` by doing `from src.utils import *`. Any other imports in `utils.py` will be treated as modules and if they are not they should also be made relative imports e.g. in `utils.py` do `from .other.py import *`.
 
 ## Testing
-To to tests on a Python project it is reccomended to use `pytest` which is installed with `pip install pytest`. Then you can use assert statements to test the code. 
+[[Pytest]]
+To do tests on a Python project it is recommended to use `pytest` which is installed with `pip install pytest`. Then you can use assert statements to test the code. 
 
 As shown in the above project structure, the `test_utils.py` file will need to import from the files in `src/`. If the `src/__init__.py` file is empty (or does not exist) and does not expose functions for the module then the following code must be used so that the type of import changes depending on how the file itself is used, i.e. as a script or as a module.
 ```python
@@ -57,7 +58,7 @@ else:
 ```
 The above is necessary if the `kicad_netlist_reader` module is a file. If it is then that code can be ignored and the module can just be imported at the top.
 ## Coverage
-To get the coverage of the code use `pytest-cov` which is a coverage plugin for pytest. Install with `pip install pytest-cov` and run with `pytest --cov`. Generate an html report by doing `pytest --cov --cov-report=html:abom-cov`.
+[[Pytest]]
 
 ## GUI
 `wxPython` is a good option for a GUI since you can build apps with wxFormBuilder. See [[KiCAD Plugins]] for an example. It can also be tested with `pytest`. To test a GUI app you would need to use pytest fixtures like so,
@@ -99,6 +100,8 @@ C:.
 Then do `sphinx-build -M html . .\_build\ ` to build the docs.
 
 In Neovim, the Neogen plugin can be used to generate the reST docstrings by changing its Python language settings since it defaults to Google docstrings. 
+
+To use Sphinx with GitHub pages, see [here](https://www.sphinx-doc.org/en/master/tutorial/deploying.html#id5).
 
 ## Virtual Environments
 It is recommended to use virtual environments in Python so that the dependencies for a project are defined locally and not globally on the system's Python. On Linux it is not recommended to install packages ontop of the system Python although that can be overwritten. To use virtual environments, install the `python-venv` module with,

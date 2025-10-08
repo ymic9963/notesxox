@@ -90,12 +90,15 @@ Can make a UI for it and call it ACTion or ACTUI.
 ## Code Formatting
 - [Uncrustify](https://github.com/uncrustify/uncrustify) for C/C++.
 - [black](https://github.com/psf/black) for Python.
+- ruff for Python
 - [clang-format](https://clang.llvm.org/docs/ClangFormat.html) for C/C++
 	- [Style Options](https://clang.llvm.org/docs/ClangFormatStyleOptions.html)
 	- This looks better than uncrustify
 
 ## Linters
 - [clang-tidy](https://clang.llvm.org/extra/clang-tidy/), for C/C++.
+- pylint for Python.
+- ruff for Python.
 
 ## Static Analysis Tools
 - [Coverity Scan](https://scan.coverity.com/dashboard)
@@ -109,11 +112,14 @@ Can make a UI for it and call it ACTion or ACTUI.
 	- [[Unity]]
 	- [[CMock]]
 	- [[CTest]]
-
+- Python,
+    - [[Pytest]]
 ## Coverage
 - C/C++
     - [gcov](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html) for `gcc`.
 	- [llvm-cov](https://llvm.org/docs/CommandGuide/llvm-cov.html) for `clang`.
+- Python,
+    - [[Pytest]]
 
 ## Fuzzing?
 - [OSS Fuzz](https://github.com/google/oss-fuzz)

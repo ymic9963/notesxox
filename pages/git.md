@@ -158,3 +158,6 @@ Do `git init` and `git remote add origin <repo>`. Then do `git fetch origin <bra
 
 ## Diff between files or branches
 Do `git diff <branch or commit or revision or HEAD~x>:path/to/file <branch or commit or revision or HEAD~x>:path/to/file` to compare the same file in different branches. 
+
+## Resetting commit history
+[link](https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-history-in-github)
