@@ -13,6 +13,7 @@ Todo,
 - [ ] Create frequency modulation effect
 - [ ] Create compressor
 - [ ] Create limiter
+- [ ] audet where you can do audet audio.wav --get-duration. This would help with using if statements when scripting or something. Doing audet audio.wav would just output all possible information about the file.
 
 ## v0.0.1
 - [x] Create wave generation [[swavgen]]
