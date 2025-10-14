@@ -37,3 +37,5 @@ Notes about connectors.
 - Link [here](https://www.mattmillman.com/info/crimpconnectors/common-jst-connector-types/#shsr)
 
 ### Molex
+- Locking variants have physical locking mechanism that needs to be unlatched.
+- KK variants are friction locked.
