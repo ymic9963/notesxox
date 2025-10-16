@@ -13,6 +13,9 @@
 	- CW is clockwise movement, CCW is counter-clockwise movement.
 		- Both are square pulse inputs.
 	- [What is STEP/DIR and CW/CCW control?](https://docs.tenet-tech.co/motion-control-primer/what-is-stepdir-and-cwccw-control)
+    - [Motor Power](http://www.geckodrive.com/support/motor-power/)
+        - Generally more voltage = more power = more torque.
+    - [Stepper Motor Maximum Speed and Power Calculator](https://www.daycounter.com/Calculators/Stepper-Motor-Calculator.phtml)
 
 ## DC Motors
 ### Types
@@ -92,14 +95,15 @@
 		- Two sets of coils.
 		- Usually 4 or 8 wires.
 		- Steps are achieved by changing the direction of current within those coils.
-- To connect to a stepper usually you have the 4 pins (A1/A2, and B1/B2) from the driver, and then you have the 6-pin servo connector. Check the datasheet of the driver but usually the servo inputs are grouped by the letter, so A1/A2 would be one phase the B1/B2 would be the other. On a 6-pin servo, pins 2 and 5 are not connected.
+- To connect to a stepper usually you have the 4 pins (A1/A2 or AOUT1/AOUT2, and B1/B2 or BOUT1/BOUT2) from the driver, and then you have the 6-pin servo connector. Check the datasheet of the driver but usually the servo inputs are grouped by the letter, so A1/A2 would be one phase the B1/B2 would be the other. On a 6-pin servo, pins 2 and 5 are not connected.
 
 ## Sources
 - [How To Motors](https://www.instructables.com/How-To-Motors/)
 - [DC Motors Guide](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/dc-motors-guide)
-- [How does an Electric Motor work?  (DC Motor)](https://youtu.be/CWulQ1ZSE3c?si=d-WEOai9bs3hDhPO)
+- [How does an Electric Motor work? (DC Motor)](https://youtu.be/CWulQ1ZSE3c?si=d-WEOai9bs3hDhPO)
 - [What are Brushless DC Motors](https://www.renesas.com/us/en/support/engineer-school/brushless-dc-motor-01-overview)
 - [Brushless Motor - How they work](https://www.youtube.com/watch?v=yiD5nCfmbV0)
 - [How Brushless DC Motor Works?](https://howtomechatronics.com/how-it-works/how-brushless-motor-and-esc-work/)
 - [Understanding ERM vibration motor characteristics](https://www.precisionmicrodrives.com/ab-004)
 - [What's the Difference Between DC, Servo & Stepper Motors?](https://thepihut.com/blogs/raspberry-pi-tutorials/whats-the-difference-between-dc-servo-amp-stepper-motors)
+- [(PDF) TI Precision Labs - Stepper Motor 1: Basics](..\assets\stepper_motor_1-basics.pdf)

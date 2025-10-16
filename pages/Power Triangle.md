@@ -17,5 +17,7 @@ Diagram,
 - Find the power factor and phase angle.
 - Find the current consumption.
 - Find PQS.
-
 ([Source](https://www.electronics-tutorials.ws/accircuits/power-triangle.html))
+
+## Power Factor Correction
+An inductive load causes a lagging power factor which increases the power losses. In this case we must execute a Power Factor Correction by adding a capacitive reactive component in parallel with the inductive load. This would reduce the phase difference between the voltage and current which in turn reduces the the power factor (the ratio of active to apparent power). The result from this process is that the power delivery of the circuit improves. ([Source](https://www.electronics-tutorials.ws/accircuits/power-factor-correction.html))
