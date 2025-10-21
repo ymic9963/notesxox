@@ -35,6 +35,29 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
 - [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 
+### Markdown plugins
+Some are LSPs some are not,
+
+- https://github.com/jakewvincent/mkdnflow.nvim
+- https://github.com/iwe-org/iwe.nvim
+- https://github.com/OXY2DEV/markview.nvim
+- https://github.com/artempyanykh/marksman
+    - Default TOML https://github.com/artempyanykh/marksman/blob/main/Tests/default.marksman.toml
+    - r/neovim post https://www.reddit.com/r/neovim/comments/1n6pauz/marksman_lsp_replace_obsidian_with_neovim_for/
+- https://github.com/Feel-ix-343/markdown-oxide
+    - Default TOML https://oxide.md/Configuration
+    - Setup example? https://www.markpitblado.me/blog/setting-up-markdown-oxide-to-better-integrate-neovim-with-obsidian/
+- Might make my own?
+    - Need an LSP to handle the LSP stuff which would be
+        - Backlinks
+        - Auto-completion
+        - Renaming references in all notes
+    - Plugin would handle,
+        - Auto-pasting images (saving in a directory and pasting the path)
+        - Viewing images, either with snacks.image or opening the image
+        - Auto-hyperlinks
+        - Set the homepage i.e. index.md
+
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
 - Use `:read` to input stuff from another file into the current buffer.
