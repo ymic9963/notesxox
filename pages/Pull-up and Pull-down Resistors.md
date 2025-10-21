@@ -1,5 +1,0 @@
-- Pullup and pulldown resistors are used to set a pin to a default high or low respectively.
-- If a wire was used, then the pin would not be able to have its state changed because of there being a s/c.
-	- Resistor limits the current to prevent that from happening.
-	- It also makes the current small enough so the device can sink it.
-- [(PDF) Choosing an Appropriate Pull-up/Pull-down Resistor for Open Drain Outputs](..\assets\slva485.pdf)
