@@ -7,4 +7,4 @@ Used the TLV703 before.
 
 The output $V_{O}$ is $1$ if $V_{+} > V_{-}$, and $0$ if $V_{+} < V_{-}$.
 
-[(XLSX) Schmitt Trigger Calculations Spreadsheet](\assets\schmitt-trigger-calcs.xlsx)
+[(XLSX) Schmitt Trigger Calculations Spreadsheet](.\assets\schmitt-trigger-calcs.xlsx)

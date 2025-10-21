@@ -55,4 +55,4 @@
 - Add a common mode choke (CMC).
 	  
 [(PDF) PCB Design Techniques to Reduce EMI](./assets/Altium - PCB Design Techniques to Reduce EMI.pdf)
-[(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
+[(PDF) The Engineers’ Practical Guide to EMI Filters](.\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)

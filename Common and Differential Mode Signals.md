@@ -36,7 +36,7 @@
 - [(PDF) UNDERSTANDING COMMON MODE NOISE - Pulse](./assets/Pulse-Power-BU-Understanding-Common-Mode-Noise.pdf)
 - [(PDF) A Survey of Common-Mode Noise - TI](.\assets\slla057.pdf)
 - [(PDF) Differential and Common Mode Noise - Murata](.\assets\26to30.pdf)
-- [(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
+- [(PDF) The Engineers’ Practical Guide to EMI Filters](.\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
 - [Differential Signalling](https://en.wikipedia.org/wiki/Differential_signalling)
 - [Common-mode Signal](https://en.wikipedia.org/wiki/Common-mode_signal)
 - [What is "common-mode" noise?](https://electronics.stackexchange.com/a/601074)

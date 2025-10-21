@@ -40,7 +40,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 
 ## eBooks
 - [(PDF) Microelectronic Circuits](.\assets\Book-Sedra-Smith.pdf)
-- [(PDF) The Engineers’ Practical Guide to EMI Filters](\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
+- [(PDF) The Engineers’ Practical Guide to EMI Filters](.\assets\the_engineers_practical_guide_to_emi_filters_-_web.pdf)
     - Introduction to EMI and prevention.
     - Ideal C/L models.
     - Differential/Common mode signals.
