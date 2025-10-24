@@ -57,6 +57,10 @@ Some are LSPs some are not,
         - Viewing images, either with snacks.image or opening the image
         - Auto-hyperlinks
         - Set the homepage i.e. index.md
+        - Backlinks can be done with vimgrep and quickfix list
+        - Can have outliner feature
+        - For Windows, can use `start` PowerShell command to open anything with the default viewer.
+        - called markdown-notes.nvim? `mdn`? md-notes?
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
