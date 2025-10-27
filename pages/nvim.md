@@ -61,6 +61,7 @@ Some are LSPs some are not,
         - Can have outliner feature
         - For Windows, can use `start` PowerShell command to open anything with the default viewer.
         - called markdown-notes.nvim? `mdn`? md-notes?
+        - Nice code [here](https://github.com/obsidian-nvim/obsidian.nvim/issues/386#issuecomment-3366111752) for opening images or paths
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
@@ -71,6 +72,7 @@ Some are LSPs some are not,
 - Use `:cope` and `:cl` to open quickfix list, use `:ccl` to close.
 - Use `:make` to execute build scripts and to have the result populate the quickfix list
 - Use the `after/ftplugin` directory for filetype-specific configuration. Name a file `<type>.lua` where `<type>` is the value returned from `:set ft?` from the buffer of the desired filetype.
+- [`exrc`](https://neovim.io/doc/user/options.html#%27exrc%27) for project-specific configs 
 
 ## Key Combos
 - `0` :: start of line
