@@ -54,12 +54,17 @@ Some are LSPs some are not,
         - Renaming references in all notes
     - Plugin would handle,
         - Auto-pasting images (saving in a directory and pasting the path)
+            - Create a Python script and use pyinstaller to make into an exe to ship with the plugin. This exe would return the copied file path in its stdout or None if no file path found.
+            - The Python script would be the cross platform way of detecting the file path and then using that to get the file path of the copied file, and then copying it to the assets folder.
+            - Check ChatGPT chat for how to
+            - Return all file paths but only use one in the plugin
         - Viewing images, either with snacks.image or opening the image
-        - Auto-hyperlinks
-        - Set the homepage i.e. index.md
-        - Backlinks can be done with vimgrep and quickfix list
-        - Can have outliner feature
+        - DONE Auto-hyperlinks
+        - DONE Set the homepage i.e. index.md
+        - DONE Backlinks can be done with vimgrep and quickfix list, also done with `grr`.
+        - DONE Can have outliner feature
         - For Windows, can use `start` PowerShell command to open anything with the default viewer.
+            - See my issue here for vim.ui.open https://github.com/neovim/neovim/issues/36293
         - called markdown-notes.nvim? `mdn`? md-notes?
 
 ## Interesting Stuff
