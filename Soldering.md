@@ -7,10 +7,14 @@
 - Cheap solder is bad.
 
 ## Using Solder Wick/Braid
-- Use a wide tip for heat transfer.
+- Use a wide tip for heat transfer or have the tip as flat as possible.
 - Tin the iron a bit for better heat transfer.
 - Might need to tin the wick to keep it together and to also help with heat transfer.
 - Cut a piece instead of using the whole thing due to heat mass.
 - Use flux.
 - Bend the braid to an easier to use shape.
+- For desoldering through-hole,
+    - Add solder and flux to the hole
+    - Use solder wick with max tip area possible and press down hard
+    - Do the same on other side
 [(Source)](https://www.youtube.com/watch?v=IjOh5ShVX_w)

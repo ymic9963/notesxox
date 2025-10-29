@@ -161,3 +161,6 @@ Do `git diff <branch or commit or revision or HEAD~x>:path/to/file <branch or co
 
 ## Resetting commit history
 [link](https://stackoverflow.com/questions/13716658/how-to-delete-all-commit-history-in-github)
+
+## Changing commit author name
+[link](https://stackoverflow.com/questions/3042437/how-can-i-change-the-commit-author-for-a-single-commit)

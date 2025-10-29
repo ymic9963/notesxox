@@ -10,7 +10,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
     - Current probe ([Source](https://www.allaboutcircuits.com/technical-articles/an-introduction-to-oscilloscope-probes/))
 - Heat gun
 - Solder
-- Solder braid/wick
+- (De)solder braid/wick
 - Tweezers
 - Kapton tape
 
@@ -26,6 +26,13 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
     - Flash with [blisp](https://github.com/pine64/blisp) to update.
     - [Bob](https://pine64.com/product/pinecil-break-out-board/)
 - [Solder Tips](https://www.ifixit.com/Wiki/Soldering_Iron_Tips)
+
+## (De)solder braid/wick
+![s-l500.jpg](assets/s-l500.jpg)
+- Use tin-plated braids like the Edsyn ones shown above.
+    - They can last a lot longer, are generally better, and can be used for lead-free solder.
+- Can pass a regular copper braid through flux which would improve it by a lot.
+- Chinese brands don't usually use good copper and you don't know how long it's been on the shelf.  
 
 ## Prototyping
 - Can buy double-sided copper plate like ([AliExpress](https://www.aliexpress.com/item/1005008057504877.html?spm=a2g0o.productlist.main.21.209dQBBbQBBbyx&algo_pvid=0afe9be2-085f-438b-bf69-ac600952bb8f&algo_exp_id=0afe9be2-085f-438b-bf69-ac600952bb8f-10&pdp_ext_f=%7B%22order%22%3A%2214%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%212.71%210.78%21%21%2125.14%217.25%21%402103963717436875063307583eb49f%2112000043481761389%21sea%21UK%210%21ABX&curPageLogUid=pki9nnMPR4rz&utparam-url=scene%3Asearch%7Cquery_from%3A)) and use 7x10 copper PCBs ([AliExpress](https://www.aliexpress.com/w/wholesale-7x10-copper-pcb.html?spm=a2g0o.home.search.0)) for Manhattan style prototyping.
