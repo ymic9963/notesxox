@@ -18,3 +18,6 @@
     - Use solder wick with max tip area possible and press down hard
     - Do the same on other side
 [(Source)](https://www.youtube.com/watch?v=IjOh5ShVX_w)
+
+## Small Pads/Legs
+When soldering parts like a USB-C connector, the pads are so small you can't even see them. Therefore it is best to not add solder to the pad, but to tin your tip lightly, adding flux to the legs, and then soldering. This is to minimise excess solder on these small legs.
