@@ -38,15 +38,12 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 ### Markdown plugins
 Some are LSPs some are not,
 
-- https://github.com/jakewvincent/mkdnflow.nvim
-- https://github.com/iwe-org/iwe.nvim
-- https://github.com/OXY2DEV/markview.nvim
-- https://github.com/artempyanykh/marksman
-    - Default TOML https://github.com/artempyanykh/marksman/blob/main/Tests/default.marksman.toml
-    - r/neovim post https://www.reddit.com/r/neovim/comments/1n6pauz/marksman_lsp_replace_obsidian_with_neovim_for/
-- https://github.com/Feel-ix-343/markdown-oxide
-    - Default TOML https://oxide.md/Configuration
-    - Setup example? https://www.markpitblado.me/blog/setting-up-markdown-oxide-to-better-integrate-neovim-with-obsidian/
+- [marksman](https://github.com/artempyanykh/marksman)
+    - [Default TOML](https://github.com/artempyanykh/marksman/blob/main/Tests/default.marksman.toml)
+    - [r/neovim post](https://www.reddit.com/r/neovim/comments/1n6pauz/marksman_lsp_replace_obsidian_with_neovim_for/)
+- [markdown-oxide](https://github.com/Feel-ix-343/markdown-oxide)
+    - [Default TOML](https://oxide.md/Configuration)
+    - [Setup example?](https://www.markpitblado.me/blog/setting-up-markdown-oxide-to-better-integrate-neovim-with-obsidian/)
 - Might make my own?
     - Need an LSP to handle the LSP stuff which would be
         - Backlinks
@@ -59,13 +56,8 @@ Some are LSPs some are not,
             - Check ChatGPT chat for how to
             - Return all file paths but only use one in the plugin
         - Viewing images, either with snacks.image or opening the image
-        - DONE Auto-hyperlinks
-        - DONE Set the homepage i.e. index.md
-        - DONE Backlinks can be done with vimgrep and quickfix list, also done with `grr`.
-        - DONE Can have outliner feature
         - For Windows, can use `start` PowerShell command to open anything with the default viewer.
             - See my issue here for vim.ui.open https://github.com/neovim/neovim/issues/36293
-        - called markdown-notes.nvim? `mdn`? md-notes?
         - Nice code [here](https://github.com/obsidian-nvim/obsidian.nvim/issues/386#issuecomment-3366111752) for opening images or paths
 
 ## Interesting Stuff
