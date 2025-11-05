@@ -7,7 +7,7 @@ The Gate is basically a capacitor, and therefore due to the dielectric, the curr
 
 A MOSFET has a **Linear Region** where the device is ohmic ($I_{DS}$ and $V_{DS}$ increase proportionally at the same rate, see glossary), and a **Saturation Region** where $I_{DS}$ only increases slightly with increased $V_{DS}$.
 
-See [[BJT vs MOSFET]] for a comparison with [[BJTs]].
+See [[testfets]] for a comparison with [[BJTs]].
 
 ## SOA
 The **Safe Operating Area** (**SOA**) in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents. 

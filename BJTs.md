@@ -6,7 +6,7 @@ Arrow points to direction of current flow. For instance in the PNP case, current
 
 Pneumonic is PNP = **P**ointing I**N** and NPN = **N**ot **P**ointing I**N**.
 
-See [[BJT vs MOSFET]] for differences of the two FETs.
+See [[testfets]] for differences of the two FETs.
 
 A Darlington transistor (or pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
 
