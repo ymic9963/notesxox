@@ -35,23 +35,25 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
 - [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 
-### Markdown plugins
-Some are LSPs some are not,
+### mdnotes.nvim
+- [Repo](https://github.com/ymich9963/mdnotes.nvim)
+- See my issue here for vim.ui.open https://github.com/neovim/neovim/issues/36293
+- Nice code [here](https://github.com/obsidian-nvim/obsidian.nvim/issues/386#issuecomment-3366111752) for opening images or paths
+- Plugin inspo,
+    - [timantipov/md-table-tidy.nvim](//github.com/timantipov/md-table-tidy.nvim)
+    - [ekickx/clipboard-image.nvim](https://github.com/ekickx/clipboard-image.nvim)
 
+#### LSPs
 - [marksman](https://github.com/artempyanykh/marksman)
     - [Default TOML](https://github.com/artempyanykh/marksman/blob/main/Tests/default.marksman.toml)
     - [r/neovim post](https://www.reddit.com/r/neovim/comments/1n6pauz/marksman_lsp_replace_obsidian_with_neovim_for/)
 - [markdown-oxide](https://github.com/Feel-ix-343/markdown-oxide)
     - [Default TOML](https://oxide.md/Configuration)
     - [Setup example?](https://www.markpitblado.me/blog/setting-up-markdown-oxide-to-better-integrate-neovim-with-obsidian/)
-- Might make my own?
-    - Need an LSP to handle the LSP stuff which would be
-        - Backlinks
-        - Auto-completion
-        - Renaming references in all notes
-    - Plugin would handle,
-            - See my issue here for vim.ui.open https://github.com/neovim/neovim/issues/36293
-        - Nice code [here](https://github.com/obsidian-nvim/obsidian.nvim/issues/386#issuecomment-3366111752) for opening images or paths
+- Need an LSP to handle the LSP stuff which would be
+    - Backlinks
+    - Auto-completion
+    - Renaming references in all notes
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
