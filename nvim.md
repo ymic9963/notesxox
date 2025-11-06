@@ -34,6 +34,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [colorful-menu.nvim](https://github.com/xzbdmw/colorful-menu.nvim)
 - [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
 - [nvim-dap](https://github.com/mfussenegger/nvim-dap)
+- [neovim-tips](https://github.com/saxon1964/neovim-tips)
 
 ### mdnotes.nvim
 - [Repo](https://github.com/ymich9963/mdnotes.nvim)

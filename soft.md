@@ -36,9 +36,6 @@ Page for indexing and describing anything soft-dev related.
 **Maybe one day make everything POSIX compliant?** Use POSIX make mainly ([link](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html))
 [Guide on Portable Makefiles](https://nullprogram.com/blog/2017/08/20/)
 
-### aBOM
-- Publish aBOM/KiABOM.
-
 ### hebodec
 - Binary/Octal/Hex/Decimal converter, called dohb, or hedeboc
     - Allow optional prefix like 0b0101 or 0x1A.
@@ -138,6 +135,8 @@ Can make a UI for it and call it ACTion or ACTUI.
 
 ## To Read + Links
 - [Clay](https://github.com/nicbarker/clay) - GUI in C ?
+- [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+    - Good commit messages, e.g. fix(docs): Spelling mistake.
 - [PICList](http://www.piclist.com/techref/piclist/index.htm?url=www.)
     - PIC related stuff!
 - [Awesome TUIs](https://github.com/rothgar/awesome-tuis) - list of Terminal User Interfaces
