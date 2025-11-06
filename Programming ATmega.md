@@ -17,13 +17,13 @@ Notes for programming ATmega family chips.
 - Open `AVRDUDESS`.
 - Select `USBasp ISP and TPI programmer` under the `Programmer` dropdown list.
 - Select `usb` under the port list.
-- Set the value under `Baud rate` to be 115202.
+- Set the value under `Baud rate` to be 115200.
 - Set the `Bit clock` to `34 kHz` from the dropdown list.
 - Press `Detect` at the top right of the window.
 - The chip model should now be outputted in the black terminal window at the bottom.
 - Now click where it says `Fuse settings` and it should open up the browser to an AVR Fuse Calculator webpage.
-- Choose the AVR part name from the dropdown list. Newer chips like the `ATmega329PB` are not listed, but choosing their older versions called `ATmega328P` also works.
-- Under `Feature configuration`, uncheck the `Divide clock by 9 internally` box, and use the first dropdown to select an External Full-swing Crystal that is similar to the default one.
+- Choose the AVR part name from the dropdown list. Newer chips like the `ATmega328PB` are not listed, but choosing their older versions called `ATmega328P` also works.
+- Under `Feature configuration`, uncheck the `Divide clock by 8 internally` box, and use the first dropdown to select an External Full-swing Crystal that is similar to the default one.
     - e.g. for the ATmega329P the default is `Int. RC Osc. 8 MHz; Start-up time PWRDWN/RESET: 6 CK/14 CK + 65 ms;  [CKSEL=0010 SUT=10]; default value`.
     - Therefore a similar one would be `Ext. Full-swing Crystal; Start-up time PWRDWN/RESET: 17K CK /14 CK + 65 ms; [CKSEL=0111 SUT=11]`.
 - Once both settings are set click on `Apply feature settings`.
