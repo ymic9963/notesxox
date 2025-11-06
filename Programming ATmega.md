@@ -18,7 +18,7 @@ Notes for programming ATmega family chips.
 - Select `USBasp ISP and TPI programmer` under the `Programmer` dropdown list.
 - Select `usb` under the port list.
 - Set the value under `Baud rate` to be 115200.
-- Set the `Bit clock` to `34 kHz` from the dropdown list.
+- Set the `Bit clock` to `32 kHz` from the dropdown list.
 - Press `Detect` at the top right of the window.
 - The chip model should now be outputted in the black terminal window at the bottom.
 - Now click where it says `Fuse settings` and it should open up the browser to an AVR Fuse Calculator webpage.
