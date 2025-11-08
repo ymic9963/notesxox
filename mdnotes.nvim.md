@@ -30,6 +30,10 @@ Ideally an LSP should handle,
 
 Create a table that describes how everything works together.
 
+Recommend markdown and markdown inline and latex treesitter, Markview, test with markdown oxide and marksman.
+
+Specify that asset paths should be [text](assets/file)
+
 If more details are needed for how a feature works then please check out the docs of the corresponding application. The LSP used for this table is markdown-oxide but marksman also implements these features.
 
 |Feature          |mdnotes                  |LSP                              |Neovim                   |
