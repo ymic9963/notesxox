@@ -11,5 +11,5 @@ Uses a circuit to create a bias when driving the high-side FET (for switching re
 
 - Placing the boot resistor after the diode can be used to slow down high-side FET turn on which reduces [[Signal Ringing]].
 
-[(PDF) Bootstrap Circuitry Selection for Half-Bridge Configurations](.\assets\slua887a.pdf) - More equations here for boot resistor, diode, etc.
-[(PDF) Controlling switch-node ringing in synchronous buck converters](.\assets\slyt465.pdf)
+[(PDF) Bootstrap Circuitry Selection for Half-Bridge Configurations](assets/slua887a.pdf) - More equations here for boot resistor, diode, etc.
+[(PDF) Controlling switch-node ringing in synchronous buck converters](assets/slyt465.pdf)

@@ -1,12 +1,12 @@
 # Boost DCDC
 A step-up DC to DC converter. Typical schematic is shown below,
-![power-switchmode6.gif](./assets/power-switchmode6_1720601592631_0.gif)
+![power-switchmode6.gif](assets/power-switchmode6_1720601592631_0.gif)
 
 Standard Boost convertor diagram.
-![Boost_conventions.svg.png](./assets/Boost_conventions.svg_1720601461031_0.png)
+![Boost_conventions.svg.png](assets/Boost_conventions.svg_1720601461031_0.png)
 
 Boost converter timing diagram.
-![Boost_chronogram.svg.png](./assets/Boost_chronogram.svg_1720601488300_0.png)
+![Boost_chronogram.svg.png](assets/Boost_chronogram.svg_1720601488300_0.png)
 
 ### States
 - On state,

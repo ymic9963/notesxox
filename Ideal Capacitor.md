@@ -1,6 +1,6 @@
 # Ideal Capacitor
 An ideal capacitor has parasitic inductance ([[ESL]]) and parasitic resistance ([[ESR]]).
-![image.png](./assets/image_1726477296138_0.png)
+![image.png](assets/image_1726477296138_0.png)
 Generally, larger cap ⇒ larger [[ESL]] and [[ESR]]. ESL affects the total impedance of the capacitor. At high freq. the capacitive reactance is very low, and the inductive reactance is very high, thus making the total impedance very low. The typical parasitic impedance of a capacitor is $1 nH$.
 
 Leak R is the resistance of the dielectric because it's not a perfect inductor. It is sometimes ignored. It is a large R and a small G and has a greater effect at lower frequencies ([Source](https://resources.pcb.cadence.com/blog/2019-capacitor-self-resonant-frequency-and-signal-integrity)).

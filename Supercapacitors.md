@@ -14,8 +14,8 @@ When using a charging IC like the BQ25173, it usually limits the current therefo
 ### Charging Supercaps
 To charge it's common to use an IC for it like the [BQ25173](https://www.ti.com/lit/ds/symlink/bq25173.pdf).
 
-- [(PDF) Charge Control Methods for SuperCapacitors](.\assets\AVX-Charge-Control-Methods-SuperCapacitors.pdf)
-- [(PDF) How to Quickly and Safely Charge Supercapacitors](.\assets\sluaao7.pdf)
-- [(PDF) The Engineer’s Guide to Replacing Batteries with Supercaps](.\assets\The Engineer’s Guide to Replacing Batteries with Supercaps.pdf)
+- [(PDF) Charge Control Methods for SuperCapacitors](assets/AVX-Charge-Control-Methods-SuperCapacitors.pdf)
+- [(PDF) How to Quickly and Safely Charge Supercapacitors](assets/sluaao7.pdf)
+- [(PDF) The Engineer’s Guide to Replacing Batteries with Supercaps](assets/The Engineer’s Guide to Replacing Batteries with Supercaps.pdf)
 - [Supercapacitors](https://en.wikipedia.org/wiki/Supercapacitor)
-- [(XLSX) Supercap Discharge Time Helper Spreadsheet](.\assets\supercap-charge-discharge-time.xlsx)
+- [(XLSX) Supercap Discharge Time Helper Spreadsheet](assets/supercap-charge-discharge-time.xlsx)

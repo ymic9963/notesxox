@@ -1,6 +1,6 @@
 # Power Triangle
 Diagram,
-![acp305.gif](./assets/acp305_1727787284412_0.gif)
+![acp305.gif](assets/acp305_1727787284412_0.gif)
 
 - Real Power, $P = I^{2}R = VI \cos(\Phi)$ [W]
 	- Does all the work in the circuit.

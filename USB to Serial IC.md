@@ -1,3 +1,3 @@
 - Used to convert from [[USB]] to [[UART]]
 - Common to use the CH340 for low budget applications.
-	- [(PDF) CH340 Datasheet](.\assets\CH340DS1.PDF)
+	- [(PDF) CH340 Datasheet](assets/CH340DS1.PDF)

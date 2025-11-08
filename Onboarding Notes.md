@@ -3,34 +3,34 @@
 
 ## Actual Schematic
 The entire board can be simulated with this LTspice circuit.
-![image.png](./assets/image_1723020347897_0.png)
+![image.png](assets/image_1723020347897_0.png)
 
 Zoomed in Op-Amp circuit shown below; it is used to increase the gain for low currents,
-![image.png](./assets/image_1719924004438_0.png)
+![image.png](assets/image_1719924004438_0.png)
 
 Simulating this circuit with a current source from -5 A to 5 A gives the following graph,
-![image.png](./assets/image_1723033315041_0.png)
+![image.png](assets/image_1723033315041_0.png)
 Vo, VIout, and Vref are probed.
 
 ## Simplified Circuit
 To simplify simulations, the ACS723 will be substituted with a voltage source from $0.5 V$ to $4.5 V$ (shown in above simulation in blue). This also removes all components relating to the ACS723. Vref will be changed to a voltage source instead of a pot for the biased inverting configuration to make it easier to visualise. Gain will also be a single resistor to make it easier to understand. Pot will be skipped as only one side is added in series with $R1$. A universal Op-Amp will also be used instead of the OPA2334. No real reason to remove the capacitors but are ignored in calculations. Gain for the pictures below is set to 1 ($R2 / R1$).
 
 ## Biased Inverting Configuration
-![image.png](./assets/image_1723024877519_0.png)
+![image.png](assets/image_1723024877519_0.png)
 
 ### Analysis
 The Op-Amp can be considered a biased inverting configuration or a differential configuration. Setting $V_{ref} = 0$, it can be observed inverting the input below,
-![image.png](./assets/image_1723033410964_0.png)
+![image.png](assets/image_1723033410964_0.png)
 
 The output $V_{o}$ is the difference between $V_{IOUT}$ and $V_{ref}$ subtracted from the value of $V_{ref}$, or in an equation $V_{o} = V_{ref} - (V_{IOUT} - V_{ref})$. Another way to explain it is that Vref is the virtual ground and is used as the reference for both voltages ($V_{o}$ or $V_{IOUT}$). A way to check that could be to set $V_{ref} = 1V$ and that would give $V_{o} = 1.5 V$ at $V_{IOUT} = 0.5V$ which is what is observed below,
-![image.png](./assets/image_1723033948112_0.png)
+![image.png](assets/image_1723033948112_0.png)
 
 Setting the gain $G$ to be 2 by setting $R1 = 11 k\Omega$ adjusts the difference between the inputs $V_{IOUT}$ and $V_{ref}$ which means the equation above also changes to, $V_{o} = V_{ref} - G(V_{IOUT} - V_{ref})$.
-![image.png](./assets/image_1723033977322_0.png)
+![image.png](assets/image_1723033977322_0.png)
 Generalising the equation for the op-amp inputs,  $V_{o} = V_{+} - G(V_{-} - V_{+})$.
 
 ## Differential Configuration
-![image.png](./assets/image_1723024817919_0.png)
+![image.png](assets/image_1723024817919_0.png)
 
 ## Observations
 - Circuit is used to detect low currents, which is the reason for the op-amp stage.
@@ -50,7 +50,7 @@ Generalising the equation for the op-amp inputs,  $V_{o} = V_{+} - G(V_{-} - V_{
 	- Getting the new centre value by adding it, $I_{new centre} = 2 + 0.193 = 2.193 A$.
 	- Using this in the first equation, the new reference is $V_{ref} = 2.5 + 0.4 \times 2.193 = 3.3772V$, and the op-amp will start to desaturate at this new reference.
 	- Finding the ratio $V_{out}/V_{in} = 5/3.3772 = 0.67544$, and setting the pot to that value gives a current sensor that reads accurately starting from $2 A$.
-![image.png](./assets/image_1723161318855_0.png)
+![image.png](assets/image_1723161318855_0.png)
 
 ### Equations
 - Determine upper ($I_{UL}$) and lower ($I_{LL}$) limit of the desired current range.
@@ -61,4 +61,4 @@ Generalising the equation for the op-amp inputs,  $V_{o} = V_{+} - G(V_{-} - V_{
 ## Other Notes
 - Initially I thought of this circuit as an Op-Amp in the integrator and differential configuration.
 - The ACS723 Current sensor can be modelled like shown below,
-![image.png](./assets/image_1723126538588_0.png)
+![image.png](assets/image_1723126538588_0.png)

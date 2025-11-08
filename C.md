@@ -7,7 +7,7 @@ Notes for using the C language!
 - To Read,
 	- [Arean Allocators](https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/)
 
-[(PDF) C - A Modern Approach (2nd Edition)](.\assets\C - A Modern Approach (2nd Edition).pdf)
+[(PDF) C - A Modern Approach (2nd Edition)](assets/C - A Modern Approach (2nd Edition).pdf)
 
 ## The `int main(int argc, char** argv)`
 - `int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.

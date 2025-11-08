@@ -30,4 +30,4 @@
 - [TL431](https://www.ti.com/lit/ds/symlink/tl431.pdf)
     - Zener diode
 
-[(PDF) Linear and Switching Voltage Regulator Fundamental Part 1](.\assets\snva558.pdf)
+[(PDF) Linear and Switching Voltage Regulator Fundamental Part 1](assets/snva558.pdf)

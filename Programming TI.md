@@ -14,4 +14,4 @@ Examples are in `C:\ti\C2000Ware_VERSION\device_support` and are imported via `F
 
 ## ICSP
 For ISP, common to use [JTAG](https://en.wikipedia.org/wiki/JTAG), example JTAG connection is shown below,
-![jtag-example-ti.png](./assets/jtag-example-ti.png)
+![jtag-example-ti.png](assets/jtag-example-ti.png)

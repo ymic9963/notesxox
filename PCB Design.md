@@ -6,7 +6,7 @@
 - Multiple online options for component files
     - [Ultra Librarian](https://www.ultralibrarian.com/)
 - PCBs use the [FR-4](https://en.wikipedia.org/wiki/FR-4) material.
-- [(PDF) Pin Name Abbreviations by Altium](.\assets\ls0001_pinabbreviation.pdf)
+- [(PDF) Pin Name Abbreviations by Altium](assets/ls0001_pinabbreviation.pdf)
 
 ## Trace Width
 - [Calculator](https://www.advancedpcb.com/en-us/tools/trace-width-calculator/)

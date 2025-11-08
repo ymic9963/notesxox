@@ -1,6 +1,6 @@
 # RC Circuits
 - Time constant T or $\tau = RC$, is  the time delay which represents the time response of the circuit when an input step signal is applied at the input.
-![rc-rc1.webp](./assets/rc-rc1_1733158661934_0.webp "rc-rc1.webp")
+![rc-rc1.webp](assets/rc-rc1_1733158661934_0.webp "rc-rc1.webp")
 
 ## Charging
 - Capacitor voltage, $V_{C} = V_{S} (1 - e^{-t/RC})$.

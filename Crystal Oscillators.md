@@ -1,7 +1,7 @@
 # Crystal Oscillators
 Send clock signals. Place as close to pins as possible.
 
-[(PDF) Pierce Gate Introduction](./assets/pierce-gateintroduction.pdf) - Ignore C_{in} and C_{out} for simplicity.
+[(PDF) Pierce Gate Introduction](assets/pierce-gateintroduction.pdf) - Ignore C_{in} and C_{out} for simplicity.
 
 ## How to choose
 - Usually choose the most common on Mouser or other suppliers

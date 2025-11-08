@@ -2,6 +2,6 @@
 - Transformer creates isolation.
 - Can have multiple secondary coils to have multiple outputs.
 - Large voltage ratios possible.
-![Flyback_conventions.svg.png](./assets/Flyback_conventions.svg_1720608463215_0.png)
+![Flyback_conventions.svg.png](assets/Flyback_conventions.svg_1720608463215_0.png)
 
 - Equations, $\frac{V_{out}}{V_{in}} = \frac{T_{on}}{T_{off}} \cdot \frac{N_{2}}{N_{1}} =  \frac{D}{1 - D} \cdot \frac{N_{2}}{N_{1}}$.

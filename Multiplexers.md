@@ -4,4 +4,4 @@
 	- e.g. 2:1 is two inputs one output.
 - Channels is how many of the configuration you have in the chip.
 	- 4-channel 2:1, is 4 x 2:1.
-- [(PDF) Multiplexers and Signal Switches Glossary](.\assets\slla471b.pdf)
+- [(PDF) Multiplexers and Signal Switches Glossary](assets/slla471b.pdf)

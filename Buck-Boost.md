@@ -1,12 +1,12 @@
 # Buck-Boost DCDC
 Produces an inverted output voltage which can be greater or less than the input voltage, depending on the duty cycle. Typical schematic below,
-![power-switchmode8.gif](./assets/power-switchmode8_1720602301458_0.gif)
+![power-switchmode8.gif](assets/power-switchmode8_1720602301458_0.gif)
 
 Standard Buck-Boost converter symbol diagram,
-![Buckboost_conventions.svg.png](./assets/Buckboost_conventions.svg_1720605196049_0.png)
+![Buckboost_conventions.svg.png](assets/Buckboost_conventions.svg_1720605196049_0.png)
 
 Buck-Boost converter timing diagram
-![Buckboost_chronogram.svg.png](./assets/Buckboost_chronogram.svg_1720605232053_0.png)
+![Buckboost_chronogram.svg.png](assets/Buckboost_chronogram.svg_1720605232053_0.png)
  
 - On state,
     - Voltage from the source is the same across the inductor and it charges.

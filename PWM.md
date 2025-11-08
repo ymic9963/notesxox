@@ -5,5 +5,5 @@
 - Effective voltage?
 
 ## Sine Wave Generation with PWM
-![image.png](./assets/image_1729618781367_0.png)
-[(PDF) Sine Wave Generation Using PWM With Hercules™ N2HET and HTU](.\assets\spna217.pdf)
+![image.png](assets/image_1729618781367_0.png)
+[(PDF) Sine Wave Generation Using PWM With Hercules™ N2HET and HTU](assets/spna217.pdf)

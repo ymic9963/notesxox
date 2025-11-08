@@ -95,9 +95,9 @@ For MLCCs, the inductance can be brought down by having multiple vias in paralle
 |C_2| 250 pH | 8 mOhms | 1 uF |
 |C_3| 375 pH | 16 mOhms | 100 nF |
 - Using 3 different capacitor values,
-  ![image.png](./assets/image_1726485240791_0.png)
+  ![image.png](assets/image_1726485240791_0.png)
 - Using the same capacitor values,
-  ![image.png](./assets/image_1726485293341_0.png)
+  ![image.png](assets/image_1726485293341_0.png)
 - Inputted the values in the LRC shunts, pressed solve, then "Bode Chart" on the right.
 - 50 Ohms at $V_{S}$.
 

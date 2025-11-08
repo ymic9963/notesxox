@@ -1,15 +1,15 @@
 # Buck DCDC
 Step-down converter.
-![power-switchmode3.gif](./assets/power-switchmode3_1720530230693_0.gif)
+![power-switchmode3.gif](assets/power-switchmode3_1720530230693_0.gif)
 
 Standard Buck convertor diagram.
-![Buck_conventions.svg.png](./assets/Buck_conventions.svg_1720542707119_0.png)
+![Buck_conventions.svg.png](assets/Buck_conventions.svg_1720542707119_0.png)
 
 Buck convertor timing diagram.
-![Buck_chronogram.png](./assets/Buck_chronogram_1720542724765_0.png)
+![Buck_chronogram.png](assets/Buck_chronogram_1720542724765_0.png)
   
 Inductor V and I diagram to help visualise behaviour.
- ![ind5.gif](./assets/ind5_1720543244512_0.gif)
+ ![ind5.gif](assets/ind5_1720543244512_0.gif)
  
 - On state,
 	- Switch is on.

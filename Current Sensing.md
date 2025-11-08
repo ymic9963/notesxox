@@ -16,7 +16,7 @@
 - Higher V/A is better for small current detection.
 - CSR/As need more board space.
 - CSR/As are generally cheaper but that can depend on part choice.
-- [(XLSX) CSR and CSA Comparison Helper Spreadsheet](.\assets\CSR-CSA.xlsx)
+- [(XLSX) CSR and CSA Comparison Helper Spreadsheet](assets/CSR-CSA.xlsx)
 
 #### Sources
 - [TT Electronics](https://www.ttelectronics.com/blog/current-sense-resistors/)

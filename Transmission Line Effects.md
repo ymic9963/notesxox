@@ -31,5 +31,5 @@ Effects include, [[Signal Ringing]] and [[Crosstalk]].
 - Timing errors.
 - Signal overshoots and undershoots.
 
-[(PDF) Transmission-Line Effects Influence High-Speed CMOS](.\assets\AN-393-D.PDF)
+[(PDF) Transmission-Line Effects Influence High-Speed CMOS](assets/AN-393-D.PDF)
 [3 Simple Tips To Improve Signals on Your PCB - A Big Difference, by Robert Feranec](https://youtu.be/CDJn-35W8sg?si=C8BohEjCCA3Q2Kov)

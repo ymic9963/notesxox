@@ -106,4 +106,4 @@
 - [How Brushless DC Motor Works?](https://howtomechatronics.com/how-it-works/how-brushless-motor-and-esc-work/)
 - [Understanding ERM vibration motor characteristics](https://www.precisionmicrodrives.com/ab-004)
 - [What's the Difference Between DC, Servo & Stepper Motors?](https://thepihut.com/blogs/raspberry-pi-tutorials/whats-the-difference-between-dc-servo-amp-stepper-motors)
-- [(PDF) TI Precision Labs - Stepper Motor 1: Basics](.\assets\stepper_motor_1-basics.pdf)
+- [(PDF) TI Precision Labs - Stepper Motor 1: Basics](assets/stepper_motor_1-basics.pdf)

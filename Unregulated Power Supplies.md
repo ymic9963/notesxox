@@ -4,7 +4,7 @@
 ([Source](https://www.electronics-tutorials.ws/blog/unregulated-power-supply.html))
 
 ## Half Wave Unregulated Power Supply
-![image.png](./assets/image_1720519501588_0.png)
+![image.png](assets/image_1720519501588_0.png)
 - Mains supply is applied to the primary windings of **T1**, and it gets stepped down to a lower voltage.
 - Diode only lets the positive half of the wave through.
 - Smoothing capacitor (bulk capacitor?) **C1** charges up and smooths the output by discharging at every negative wave cycle, and charging at every positive wave cycle.
@@ -22,7 +22,7 @@
 - Can increase **C** size by having multiple **C**s in parallel --> improving the ripples.
 
 ## Full Wave Unregulated Power Supply
-![image.png](./assets/image_1720521226939_0.png)
+![image.png](assets/image_1720521226939_0.png)
 - **T1**'s secondary winding is wired in 180 degrees phase difference between the upper and lower part.
     - Also called a centre tapped transformer which generates two equal and opposite waveforms.
 - When the top half is positive V the bottom half is negative V, and vice versa.

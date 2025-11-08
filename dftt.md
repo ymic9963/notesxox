@@ -23,10 +23,10 @@
 
 ## FFT
 - An algorithm to make the DFT happen faster.
-- [(PDF) FFT Paper by Cooley and Tukey](.\assets\FFT-Cooley-Tukey.pdf)
+- [(PDF) FFT Paper by Cooley and Tukey](assets/FFT-Cooley-Tukey.pdf)
 - Sources,
     - [Fast Fourier Transform (FFT) and C Implementation Using the Octave GNU Tool](https://www.dsp-weimich.com/digital-signal-processing/fast-fourier-transform-fft-and-their-c-realizations-using-the-octave-gnu-tool/)
-    - In assets [here](.\assets\fft-website).
+    - In assets [here](assets/fft-website).
 - [FFTW](https://www.fftw.org/)
 - To find the FFT bin, $X(k) = \frac{kf_{s}}{N_{FFT}}$.
     
@@ -37,10 +37,11 @@
         - _[...] each sequence being made by multiplying the previous version by 2, and then repeating it with 1 added. Or looking at it another way: by repeating the previous sequence, interlaced with the values + n/2 (this more closely describes what happens in the algorithm)._
         - Did the first part of this answer, need to do the second one as well. But need to look into specific algorithms.
     - [GeeksForGeeks](https://www.geeksforgeeks.org/write-an-efficient-c-program-to-reverse-bits-of-a-number/)
-    - [(PDF) A new superfast bit reversal algorithm - 2002](.\assets\A new superfast bit reversal algorithm 2002.pdf)
-    - [(PDF) Fast bit-reversal algorithms - 1989](.\assets\Fast bit-reversal algorithms -1989.pdf)
-    - [(PDF) Bit Reversal On Uniprocessors - 2001](.\assets\Bit Reversal On Uniprocessors - 2001.pdf)
-    - [(PDF) DECIMATION IN TIME FOR VALUES OF N THAT ARE NOT A POWER OF 2](./assets\GeneralRadixFFT.pdf)
+    - [(PDF) A new superfast bit reversal algorithm - 2002](assets/A new superfast bit reversal algorithm 2002.pdf)
+    - [(PDF) Fast bit-reversal algorithms - 1989](assets/Fast bit-reversal algorithms -1989.pdf)
+    - [(PDF) Bit Reversal On Uniprocessors - 2001](assets/Bit Reversal On Uniprocessors - 2001.pdf)
+    - [(PDF) DECIMATION IN TIME FOR VALUES OF N THAT ARE NOT A POWER OF 2](assets/GeneralRadixFFT.pdf)
+
 
 ## Some sources
 - [The Fundamentals of FFT-Based Signal Analysis and Measurement](https://www.sjsu.edu/people/burford.furman/docs/me120/FFT_tutorial_NI.pdf)

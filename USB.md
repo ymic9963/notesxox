@@ -32,9 +32,9 @@ Maximum data rate for each specification,
 | USB 3.1  | SuperSpeed+  | 10 Gbps |
 
 ## Specifications
-- [USB 2.0 Specification Folder](./assets/usb_20_20240927)
-	- [(PDF) USB 2.0 Specification](.\assets\usb_20_20240927\usb_20.pdf)
-- [USB Type-C Specification](.\assets\USB Type-C Spec R2.0 - August 2019.pdf)
+- [USB 2.0 Specification Folder](assets/usb_20_20240927)
+	- [(PDF) USB 2.0 Specification](assets/usb_20_20240927\usb_20.pdf)
+- [USB Type-C Specification](assets/USB Type-C Spec R2.0 - August 2019.pdf)
  
 ## USB 3.0
 - **SBU**: Low-speed, used only for Alternate Mode and accessory mode, e.g. audio data.
@@ -53,11 +53,11 @@ Maximum data rate for each specification,
 - USB PD PHY and USB PD manager are required since Alternate Mode is negotiated the same way as USB PD.
 
 ## Application Notes
-[(PDF) High-Speed Layout Guidelines for Signal Conditioners and USB Hubs](.\assets\slla414.pdf)
-[(PDF) ESD and Surge Protection for USB Interfaces](.\assets\slvaf82b.pdf)
+[(PDF) High-Speed Layout Guidelines for Signal Conditioners and USB Hubs](assets/slla414.pdf)
+[(PDF) ESD and Surge Protection for USB Interfaces](assets/slvaf82b.pdf)
 
 ## Sources
 - [Wikipedia](https://en.wikipedia.org/wiki/USB-C)
 - [Microchip](https://developerhelp.microchip.com/xwiki/bin/view/applications/usb/typec-features/cc-vconn-signals/)
-- [(PDF) A Primer on USB Type-C® and USB Power Delivery Applications and Requirements](./assets/slyy109b.pdf)
+- [(PDF) A Primer on USB Type-C® and USB Power Delivery Applications and Requirements](assets/slyy109b.pdf)
 - [All About Circuits](https://www.allaboutcircuits.com/technical-articles/introduction-to-usb-type-c-which-pins-power-delivery-data-transfer/)

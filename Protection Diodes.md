@@ -1,5 +1,5 @@
 # Protection Diodes
-![iRzgj.gif](./assets/iRzgj_1749650517796_0.gif) 
+![iRzgj.gif](assets/iRzgj_1749650517796_0.gif) 
  Using diodes in this way on signal lines, clamps when the voltage on the Data Line is higher than $V_{cc}$ or when the Data Line is lower than $GND$.
 
  Clamping to $V_{cc}$ won't cause any issues because the capacitive loads will take care of the transients. They will provide a low impedance path for the spikes.

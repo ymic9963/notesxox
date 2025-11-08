@@ -1,7 +1,7 @@
 Notes to point out why you can't use voltage divisors with ICs or any processor.
 
 ## Circuit
-![image.png](./assets/image_1720791370772_0.png)
+![image.png](assets/image_1720791370772_0.png)
 
 - In this scenario $R_{3}$ is a processor with a very low input impedance that needs 3V3 to work (this won't happen in cases where $R_{3}$ is high $Z$).
 - $R_{1}$ and $R_{2}$ act as a voltage divisor to create 3V3 at $R_{2}$.

@@ -1,5 +1,5 @@
 # Transformers
-![Transformer3d_col3.svg.png](.\assets\\Transformer3d_col3.svg.png)
+![Transformer3d_col3.svg.png](assets/\Transformer3d_col3.svg.png)
 A passive component that by having a varying current in one of its coils, produces magnetic flux in its core, which induces a varying EMF on any other coil wounded on the core. The coils are typically called primary and secondary.
 
 ## Equations

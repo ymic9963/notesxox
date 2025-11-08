@@ -14,10 +14,10 @@ The **Safe Operating Area** (**SOA**) in a MOSFET's datasheet shows the currents
 
 To use these curves, it would be best if an oscilloscope is used to inspect the power signal (voltage and current using the appropriate probes) and then integrating to get the total energy of the curve (total energy is the area under a power curve).
 
-Then to find the equivalent time of the signal rather than the actual time you would divide this energy by the max power. At the max power point, note down the  $V_{DS}$ and $I_{D}$ and then all the data required to understand whether the MOSFET is in the SOA is gathered. See [(PDF) Using MOSFET Safe Operating Area Curves in Your Design](.\assets\sluaao2.pdf)
+Then to find the equivalent time of the signal rather than the actual time you would divide this energy by the max power. At the max power point, note down the  $V_{DS}$ and $I_{D}$ and then all the data required to understand whether the MOSFET is in the SOA is gathered. See [(PDF) Using MOSFET Safe Operating Area Curves in Your Design](assets/sluaao2.pdf)
 
 ## Capacitances
-![QA_0506_Byers_MOSFET_equiv.jpg](./assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)
+![QA_0506_Byers_MOSFET_equiv.jpg](assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)
 
 - Input capacitance is $C_{gs}$.
 - Output capacitance is $C_{ds}$.
@@ -28,7 +28,7 @@ Then to find the equivalent time of the signal rather than the actual time you w
 
 ## Common MOSFET Symbols
 
-![mosfet-symbols.png](.\assets\mosfet-symbols.png)
+![mosfet-symbols.png](assets/mosfet-symbols.png)
 Body and source are usually tied together in symbols.
 
 ### Enhancement Mode
@@ -57,14 +57,14 @@ When using pull up, the gate has very high impedance and therefore its voltage i
 
 ### Other Uses
 - Used for ORing a PWM signal. PWM pins go into n-MOSFETs then both outputs go into a pMOS to be inverted again. Example below, second pullup here is not needed and all MOSFETs are NO.
-![image.png](./assets/image_1732032192913_0.png)
+![image.png](assets/image_1732032192913_0.png)
 - Bidirectional Power Switch by using back-to-back MOSFETs.
 - Ideal Diodes.
 - Push-Pull or Totem-pole configurations (see below). 0V at gates makes $V_{out}$ high, 5V makes $V_{out}$ low. Open-drain is when the pMOS is not implemented and you only have the nMOS pulling the signal low.
-![image.png](./assets/image_1732901326402_0.png)
+![image.png](assets/image_1732901326402_0.png)
 
 ## Architecture
-![MOSFET.png](./assets/MOSFET_1743500273456_0.png)
+![MOSFET.png](assets/MOSFET_1743500273456_0.png)
 An nMOS has a p-type body and a pMOS has an n-type body, therefore the naming is decided based on the doping of the terminals. The body and the source are usually tied together, as shown in the symbols, which means that PN junction (body diode) forms between the terminals. Between source and drain there's an oxide layer that acts as an insulator. Metal plate on top of that is the gate, which makes it electrically isolated from the rest of the structure. Applying a voltage between the gate-source means that an electric field is created between them, which controls the flow of current. Unlike BJTs, it's unipolar, meaning it either controls the flow of electrons or holes. ([Source](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs))
 
 ## Body Diode 
@@ -75,6 +75,6 @@ When $V_{GS} = 0V$, a MOSFET can still conduct in reverse, because of the body d
 - [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
 - [Enhanced body diode behaviour improves Qrr and Vsd](https://efficiencywins.nexperia.com/efficient-products/enhanced-body-diode-behaviour-improves-qrr-and-vsd)
 - [What is the MOSFET body diode?](https://www.powerelectronictips.com/remember-mosfet-body-diode-faq/)
-- [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](.\assets\slva948.pdf)
-- [(PDF) Understanding Power MOSFET Parameters](.\assets\an-1001_a1611.pdf)
-- [(PDF) Power MOSFET Body Diode Continuous Current Carrying Capability](.\assets\snvaa86.pdf)
+- [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](assets/slva948.pdf)
+- [(PDF) Understanding Power MOSFET Parameters](assets/an-1001_a1611.pdf)
+- [(PDF) Power MOSFET Body Diode Continuous Current Carrying Capability](assets/snvaa86.pdf)

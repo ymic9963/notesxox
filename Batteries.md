@@ -19,4 +19,4 @@
 
 - [What is Depth of Discharge and why is it so important?](https://federalbatteries.com.au/news/what-depth-discharge-and-why-it-so-important)
 - [What Is A Battery C Rating](https://www.power-sonic.com/blog/what-is-a-battery-c-rating/)
-- [(PDF) A Guide to Understanding Battery Specifications](.\assets\summary_battery_specifications.pdf)
+- [(PDF) A Guide to Understanding Battery Specifications](assets/summary_battery_specifications.pdf)

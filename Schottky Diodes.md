@@ -9,7 +9,7 @@
 	- Also less noise because of narrow depletion zone.
 - High leakage current due to the narrow depletion zone.
 - Low reverse voltage compares to a PN diode.
-![Symbol_Schottky-Diode.svg.png](./assets/Symbol_Schottky-Diode.svg_1731500421091_0.png)
+![Symbol_Schottky-Diode.svg.png](assets/Symbol_Schottky-Diode.svg_1731500421091_0.png)
 
 ## Applications
 - Logic Gates
@@ -23,4 +23,4 @@
 ### Sources,
 - [Electronics Tutorials](https://www.electronics-tutorials.ws/diode/schottky-diode.html)
 - [Schottky vs Standard Diode](https://forum.digikey.com/t/schottky-vs-standard-diode/6953/1)
-- [(PDF) Introduction To SCHOTTKY Rectifier and Application Guidelines](./assets/312532_1731500960939_0.pdf)
+- [(PDF) Introduction To SCHOTTKY Rectifier and Application Guidelines](assets/312532_1731500960939_0.pdf)

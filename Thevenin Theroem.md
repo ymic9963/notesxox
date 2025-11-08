@@ -10,7 +10,7 @@ Used to simplify a linear circuit (no semiconductors) to its Thevenin equivalent
 	- 5 - Draw the Thevenin equivalent circuit with the load.
 
 Example image,
-![7yu46.png](./assets/7yu46_1745513694250_0.png)
+![7yu46.png](assets/7yu46_1745513694250_0.png)
 
 ### Sources,
 - [Electronics StackExchange](https://electronics.stackexchange.com/questions/707073/bjt-four-resistor-bias-circuit-analysis-parallel-resistors)

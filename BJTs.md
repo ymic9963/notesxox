@@ -1,6 +1,6 @@
 # BJTs
 Three pins, Emitter, Base, Collector. Symbol shown below where the arrow indicates the direction of current. Therefore PNPs are usually biased on the emitter side whereas NPNs are biased on the collector side.
-![what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112.webp](./assets/what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112_1743497776483_0.webp)
+![what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112.webp](assets/what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112_1743497776483_0.webp)
 
 Arrow points to direction of current flow. For instance in the PNP case, current will flow from the emitter, out of the base and out of the collector. For the NPN, current flows from the base to the emitter and from collector to emitter.
 
@@ -31,7 +31,7 @@ Operate in three different regions,
 
 ## Configurations
   Configurations are dependent on which pin is common in the circuit.
-  ![tran54.webp](./assets/tran54_1743434111087_0.webp)
+  ![tran54.webp](assets/tran54_1743434111087_0.webp)
 - Common base,
 	- Voltage gain.
 	- No current gain.
@@ -66,7 +66,7 @@ See [[Level Shifting]]
 
 ## Architecture
   Bipolar in the name is because of using both holes and electrons to make it function. Two P-N junctions, EBJ and CBJ shown below.
-  ![Bipolar-Junction-Transistor.jpg](./assets/Bipolar-Junction-Transistor_1743499585337_0.jpg)
+  ![Bipolar-Junction-Transistor.jpg](assets/Bipolar-Junction-Transistor_1743499585337_0.jpg)
 ## Sources,
 - [Circuit Digest](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs)
 - [Electronics Tutorials](https://www.electronics-tutorials.ws/transistor/tran_1.html)

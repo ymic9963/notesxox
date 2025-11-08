@@ -28,4 +28,4 @@ Also called shunt resistors.
     - True phase current readings.
     - Best feedback.
     - Can obstruct signals i.e. PWM.
-[(PDF) Introduction to Current Sense Amplifiers](./assets/sboa534.pdf)
+[(PDF) Introduction to Current Sense Amplifiers](assets/sboa534.pdf)

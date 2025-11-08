@@ -9,6 +9,6 @@
 
 - [Fundamentals of power system ORing](https://www.eetimes.com/fundamentals-of-power-system-oring/)
 - [Ideal diode/ORing Controllers](https://www.ti.com/power-management/power-switches/ideal-diodes-oring-controllers/overview.html)
-- [(PDF) Ideal Diodes and Prioritizers](.\assets\ideal-diodes.pdf)
-- [(PDF) ORing MOSFET Controller with Comparator Circuit](.\assets\sboa383.pdf)
-- [(PDF) Basics of Ideal Diodes](.\assets\slvae57b.pdf)
+- [(PDF) Ideal Diodes and Prioritizers](assets/ideal-diodes.pdf)
+- [(PDF) ORing MOSFET Controller with Comparator Circuit](assets/sboa383.pdf)
+- [(PDF) Basics of Ideal Diodes](assets/slvae57b.pdf)

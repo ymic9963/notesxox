@@ -33,7 +33,7 @@
 - Sources,
 	- [ElectronicsTutorials](https://www.electronics-tutorials.ws/systems/electronic-system.html)
 
-[(PDF) UCD3138 Digital Controller Control Theory](.\assets\1727.UCD3138 Control Theory.pdf)
+[(PDF) UCD3138 Digital Controller Control Theory](assets/1727.UCD3138 Control Theory.pdf)
 
 ## Bode Plots
 	- A pole decreases signal phase by $90 \degree$ and changes the gain slope by $-20 dB/Dec$.

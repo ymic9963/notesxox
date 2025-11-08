@@ -15,7 +15,7 @@ Can be less severe than what it measured on the oscilloscope. This is due to the
     - Add a gate resistance with or without a diode path for different turn on/off times.
     - [[RC Snubber]]
 
-- [(PDF) Controlling switch-node ringing in synchronous buck converters](.\assets\slyt465.pdf)
+- [(PDF) Controlling switch-node ringing in synchronous buck converters](assets/slyt465.pdf)
 - [What Causes Ringing On A PCB And How To Solve It](https://resources.altium.com/p/what-causes-ringing-on-a-pcb-and-how-to-solve-it)
 - [How To Reduce Ringing In PCB Designs](https://www.protoexpress.com/blog/how-to-reduce-ringing-in-pcb-designs/)
-- [(PDF) Parasitic Oscillation and Ringing of Power MOSFETs](.\assets\application_note_en_20180726_AKX00066.pdf)
+- [(PDF) Parasitic Oscillation and Ringing of Power MOSFETs](assets/application_note_en_20180726_AKX00066.pdf)

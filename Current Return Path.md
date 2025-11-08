@@ -9,7 +9,7 @@
 	- Separate planes doesn't mean completely separated.
 	- Best to have a star connection for both planes (connect in-between them).
 
-- [(PCB) Design Tip: Resistive vs. Inductive Return Current Paths](.\assets\design_tips.pdf)
+- [(PCB) Design Tip: Resistive vs. Inductive Return Current Paths](assets/design_tips.pdf)
 - [Understand the AC and DC Return Path on a High-Performance Mixed-Signal PCB](https://resources.altium.com/p/understand-ac-and-dc-return-path-high-performance-mixed-signal-pcb)
 - [How to Design Your PCB Return Current Path](https://www.nwengineeringllc.com/article/how-to-design-your-pcb-return-current-path.php)
 - [What is the Electrical Return Path in a PCB?](https://resources.altium.com/p/what-return-current-path-pcb)

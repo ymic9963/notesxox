@@ -76,7 +76,7 @@ The software for the keyboard is what will be on the microcontroller.
 - Used for wireless keyboards.
 
 ### Microcontroller
-  See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers). Using the **ATmega32U4**. See Section 10.3.1 for using PWM outputs. Use PB5-7 for the PWM outputs as shown in the [(PDF) Arduino Micro schematic](.\assets\arduino-micro-schematic.pdf).
+  See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers). Using the **ATmega32U4**. See Section 10.3.1 for using PWM outputs. Use PB5-7 for the PWM outputs as shown in the [(PDF) Arduino Micro schematic](assets/arduino-micro-schematic.pdf).
 
 #### Programming
 - See [[Programming ATmega]]

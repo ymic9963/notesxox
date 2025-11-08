@@ -10,4 +10,4 @@
 	- [Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet)
 - [Miller Effect](https://en.wikipedia.org/wiki/Miller_effect)
 - [Miller Capacitance](https://www.geeksforgeeks.org/miller-capacitance/)
-- [(PDF) Origins of the Miller Effect](.\assets\jmiller.pdf)
+- [(PDF) Origins of the Miller Effect](assets/jmiller.pdf)

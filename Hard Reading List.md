@@ -28,9 +28,9 @@ Notes on what to read about during downtime,
 - BMS
 - BJTs
 - Read,
-	- [PCB Design Techniques to Reduce EMI](./assets/PCB Design Techniques to Reduce EMI.pdf)
-	- [PDN Simulation and Analysis Guide](.\assets\PDN Simulation and Analysis Guide.pdf)
-	- [capacitors_basics_applications](.\assets\capacitors_basics_applications.pdf)
+	- [PCB Design Techniques to Reduce EMI](assets/PCB Design Techniques to Reduce EMI.pdf)
+	- [PDN Simulation and Analysis Guide](assets/PDN Simulation and Analysis Guide.pdf)
+	- [capacitors_basics_applications](assets/capacitors_basics_applications.pdf)
 - [Your PDN Design Guide](https://resources.pcb.cadence.com/blog/2020-your-pdn-design-guide)
 - [Reducing Ringing Through PCB Layout Techniques](https://www.ti.com/lit/an/slpa005/slpa005.pdf?ts=1680953221278)
 - Read this for ringing in [microstrips](https://www.bluetoad.com/publication/?i=32737&article_id=333593&view=articleBrowser). (?)

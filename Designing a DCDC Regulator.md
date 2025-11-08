@@ -1,7 +1,7 @@
 - For [[DCDC Regulators]].
 - Equations below are for current continuous mode (never $I = 0$).
 - May also need a [[Compensation Network]].
-- [(XLSX) Switching Regulator Helper Spreadsheet](.\assets\switching-reg-calc.xlsx)
+- [(XLSX) Switching Regulator Helper Spreadsheet](assets/switching-reg-calc.xlsx)
 
 ## Equations
 - Ripple current equation, $\Delta I_{L} = \frac{(V_{in} - V_{out})D}{fL}$.
@@ -35,8 +35,8 @@
     - Desired output voltage ripple $\Delta V_{out}$.
     - Also equation with overshoot in sources.
     - Make sure to check if output capacitor can handle the current ripple.
-- [(PDF) Input and Output Capacitor Selection](.\assets\slta055.pdf).
-- [(PDF) Basic Calculation of a Buck Converter's Power Stage](.\assets\slva477b.pdf).
+- [(PDF) Input and Output Capacitor Selection](assets/slta055.pdf).
+- [(PDF) Basic Calculation of a Buck Converter's Power Stage](assets/slva477b.pdf).
 
 ## Steps
 - Decide on $V_{in}$, $V_{out}$, $I_{out, max}$, $f_{sw}$ of the regulator.

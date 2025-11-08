@@ -73,8 +73,8 @@
 - idk the benefits...
 
 ### Sources
-- [(PDF) AN-903 A Comparison of Differential Termination Techniques](./assets/snla034b.pdf)
-- [(PDF) Bus-Interface Devices With Output-Damping Resistors or Reduced-Drive Outputs](.\assets\scba012a.pdf)
+- [(PDF) AN-903 A Comparison of Differential Termination Techniques](assets/snla034b.pdf)
+- [(PDF) Bus-Interface Devices With Output-Damping Resistors or Reduced-Drive Outputs](assets/scba012a.pdf)
 - [How Signals Interact With Series or Parallel Termination](https://resources.pcb.cadence.com/blog/how-signals-interact-with-series-or-parallel-termination)
 - [Online Transmission Line Simulation](http://helloworld922.blogspot.com/2013/04/online-transmission-line-simulation.html) (Series/Source Termination)
 - [Termination](https://practicalee.com/termination/)
