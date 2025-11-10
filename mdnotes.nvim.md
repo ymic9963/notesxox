@@ -34,6 +34,8 @@ Recommend markdown and markdown inline and latex treesitter, Markview, test with
 
 Say about migrating and how some note taking apps don't use the < > around paths with spaces.
 
+Check if this returns an empty table in a markdown buffer vim.lsp.get_clients({bufnr = 0}) and vim.bo.filetype
+
 Specify that asset paths should be [text](assets/file) and provide the commands to change it to a `./` if needed.
 
 If more details are needed for how a feature works then please check out the docs of the corresponding application. The LSP used for this table is markdown-oxide but marksman also implements these features.
@@ -45,4 +47,4 @@ If more details are needed for how a feature works then please check out the doc
 |MD Formatting    | Y (`:Mdn <format>_toggle`) | N | N             | 
 |Buffer History   | Y (Sequential `:Mdn go_back/forward`) | N | Y (Not Sequential `:h bp`/`:h bn` | 
 |Completion       | N                       | Y              | Y (`:h i_CTRL-X_CTRL-F`)|
-|Opening Wikilinks| Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()`) | ? (Implemented `:h gf`, requires settings for Windows, needs extension in link) | 
+|Opening Wikilinks| Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()`) | ? (Implemented `:h gf`, requires settings for Windows, needs .md extension in link) | 
