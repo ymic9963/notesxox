@@ -45,17 +45,17 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
     - Ideal C/L models.
     - Differential/Common mode signals.
     - EMI filter layout recommendations.
-- [(PDF) Signal and Power Integrity - Simplified by Eric Bogatin 2nd Edition](assets/Signal and Power Integrity - Simplified_2nd_Eric Bogatin_Prentice Hall PTR_2010.pdf)
-- [(PDF) High-Speed PCB Design Guide](assets/High-Speed PCB Design Guide.pdf)
-- [(PDF) Ferromagnetic-Core Design and Application Handbook](assets/Ferromagnetic-Core Design and Application Handbook.pdf)
+- [(PDF) Signal and Power Integrity - Simplified by Eric Bogatin 2nd Edition](<assets/Signal and Power Integrity - Simplified_2nd_Eric Bogatin_Prentice Hall PTR_2010.pdf>)
+- [(PDF) High-Speed PCB Design Guide](<assets/High-Speed PCB Design Guide.pdf>)
+- [(PDF) Ferromagnetic-Core Design and Application Handbook](<assets/Ferromagnetic-Core Design and Application Handbook.pdf>)
 - [(PDF) Wurth Cookbook for Transformer Design](assets/Wurth_CookbookforTransformerDesign.pdf)
 - [(PDF) Transformer and Inductor Design Handbook](assets/Transformer_and_Inductor_design_handbook.pdf)
-- [(PDF) ARRL Solid State Design for the Radio Amateur](assets/ARRL Solid State Design for the Radio Amateur.pd)
+- [(PDF) ARRL Solid State Design for the Radio Amateur](<assets/ARRL Solid State Design for the Radio Amateur.pdf>)
 - [(PDF) Synchro Resolver Conversion Handbook](assets/SYNCHRORESOLVER-DDC.pdf)
-- [(PDF) Analog Circuit Design Volume 3 - A tutorial guide to applications and solutions](assets/Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions.pdf)
+- [(PDF) Analog Circuit Design Volume 3 - A tutorial guide to applications and solutions](<assets/Analog Circuit Design Volume 1 - A tutorial guide to applications and solutions.pdf>)
     - Made by an electronics guru from Analog.
-- [The Scientist and Engineer's Guide to Digital Signal Processing](assets/The Scientist and Engineer's Guide to Digital Signal Processing)
-- [Synchro and Resolver Conversion - 1982](assets/Synchro-and-Resolver-Conversion-1980)
+- [The Scientist and Engineer's Guide to Digital Signal Processing](<assets/The Scientist and Engineer's Guide to Digital Signal Processing>)
+- [Synchro and Resolver Conversion - 1982](assets/Synchro-and-Resolver-Conversion-1980/)
 - [(PDF) Physics of Electronics for PCB Designers (Without the Formulas)](assets/physics.pdf)
 - [(PDF) High-Speed Digital Design: A Handbook of Black Magic](assets/vdoc.pub_high-speed-digital-design-a-handbook-of-black-magic-.pdf)
 - [(PDF) High-Speed Signal Propagation: Advanced Black Magic](assets/vdoc.pub_high-speed-signal-propagation-advanced-black-magic.pdf)

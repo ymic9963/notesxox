@@ -32,6 +32,8 @@ Create a table that describes how everything works together.
 
 Recommend markdown and markdown inline and latex treesitter, Markview, test with markdown oxide and marksman.
 
+Say about migrating and how some note taking apps don't use the < > around paths with spaces.
+
 Specify that asset paths should be [text](assets/file) and provide the commands to change it to a `./` if needed.
 
 If more details are needed for how a feature works then please check out the docs of the corresponding application. The LSP used for this table is markdown-oxide but marksman also implements these features.

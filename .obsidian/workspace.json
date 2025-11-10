@@ -1,0 +1,179 @@
+{
+  "main": {
+    "id": "4b177264f7185571",
+    "type": "split",
+    "children": [
+      {
+        "id": "c86af5a853816b43",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9857beee5b17a97",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "hard.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "hard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2aa9442238d77543",
+    "type": "split",
+    "children": [
+      {
+        "id": "d019a93f3b02a98c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2c533e0dcc69a3a8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "292a8c0a8894fb87",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "file:hard",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c5aa03c76c3b1261",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1f39b5404e8c3664",
+    "type": "split",
+    "children": [
+      {
+        "id": "5c8f7fb0948a79d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "461bb29261ea11db",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "hard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for hard"
+            }
+          },
+          {
+            "id": "a60d37c89865b41c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "hard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from hard"
+            }
+          },
+          {
+            "id": "c0994496b8bd3338",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e708f6b99693a785",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "hard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of hard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d9857beee5b17a97",
+  "lastOpenFiles": [
+    "assets/Signal and Power Integrity - Simplified_2nd_Eric Bogatin_Prentice Hall PTR_2010.pdf",
+    "hard.md",
+    "assets/Signal.md"
+  ]
+}
