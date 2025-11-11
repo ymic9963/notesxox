@@ -30,7 +30,9 @@ Ideally an LSP should handle,
 
 Create a table that describes how everything works together.
 
-Recommend markdown and markdown inline and latex treesitter, Markview, test with markdown oxide and marksman.
+Recommend markdown and markdown inline and latex treesitter, Markview, test with markdown oxide and marksman. Recommend markdown oxide because of the rename() ability.
+
+Write about role of LSPs
 
 Say about migrating and how some note taking apps don't use the < > around paths with spaces.
 
@@ -41,7 +43,8 @@ If more details are needed for how a feature works then please check out the doc
 |Feature           |mdnotes                  |LSP                              |Neovim                   |
 |------------------|-------------------------|---------------------------------|-------------------------|
 |Showing references| Y (`:Mdn show_references`) | Y (`:h vim.lsp.buf.references()`) | N                     | 
-|Rename links      | Y (`:Mdn rename_link_references`) | ? (`:h vim.lsp.buf.rename()`, markdown-oxide only, renames current buffer and references to it) | N             | 
+|Rename links to current buffer| Y (`:Mdn rename_references_cur_buf`) | Y (`:h vim.lsp.buf.rename()`, markdown-oxide only) | N             | 
+|Rename links      | Y (`:Mdn rename_link_references`) | ? (`:h vim.lsp.buf.rename()`, should work but it does not | N             | 
 |MD Formatting     | Y (`:Mdn <format>_toggle`) | N | N             | 
 |Buffer History    | Y (Sequential `:Mdn go_back/forward`) | N | Y (Not Sequential `:h bp`/`:h bn` | 
 |Path Completion   | N                       | Y              | Y (`:h i_CTRL-X_CTRL-F`)|
