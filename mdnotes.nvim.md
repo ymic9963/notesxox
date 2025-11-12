@@ -49,3 +49,35 @@ If more details are needed for how a feature works then please check out the doc
 |Buffer History    | Y (Sequential `:Mdn go_back/forward`) | N | Y (Not Sequential `:h bp`/`:h bn` | 
 |Path Completion   | N                       | Y              | Y (`:h i_CTRL-X_CTRL-F`)|
 |Opening Wikilinks | Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()` or `CTRL-]`) | ? (Implemented `:h gf`, requires settings for Windows, needs .md extension in link) | 
+
+## Supported Markdown Formatting
+### Links
+Opened with Mdn open.
+```
+    [link](www.neovim.io)
+    [link](path/to/file#section)
+    [link](path/to/file.md#section)
+    [link](<path/to/file with spaces.md#section>)
+    [link](#section)
+    [link](path/to/file.extension)
+    ![image](path/to/image.extension)
+```
+### Wikilinks
+Opened with Mdn open_wikilink. Can only be filenames.
+```
+    [[link]]
+    [[link#section]]
+```
+### Formatting
+Toggled with Mdn <format>_toggle
+```
+    **bold**
+    __bold__
+    *italic*
+    _italic_
+    ~~strikethrough~~
+    ~strikethrough~??????
+    `inline code`
+```
+
+
