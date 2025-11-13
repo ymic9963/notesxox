@@ -51,8 +51,9 @@ If more details are needed for how a feature works then please check out the doc
 |Opening Wikilinks | Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()` or `CTRL-]`) | ? (Implemented `:h gf`, requires settings for Windows, needs .md extension in link) | 
 
 ## Supported Markdown Formatting
+Here is the supported Markdown formatting for `mdnotes.nvim`. The plugin tries to adhere to the [GitHub Flavoured Markdown (GFM)](https://github.github.com/gfm/) spec as well as providing Wikilink support.
 ### Links
-Opened with Mdn open.
+Opened with `:Mdn open`. Inserted with the `:Mdn insert_file/image` and `:Mdn hyperlink_toggle` commands.
 ```
     [link](www.neovim.io)
     [link](path/to/file#section)
@@ -63,13 +64,13 @@ Opened with Mdn open.
     ![image](path/to/image.extension)
 ```
 ### Wikilinks
-Opened with Mdn open_wikilink. Can only be filenames.
+Opened with `:Mdn open_wikilink`. Can only be filenames, so `link` can also be `link.md`.
 ```
     [[link]]
     [[link#section]]
 ```
 ### Formatting
-Toggled with Mdn <format>_toggle
+Toggled with `:Mdn <format>_toggle`. Using `_` for the bold and italic formats needs to be specified in the `bold_format` and `italic_format` config options. 
 ```
     **bold**
     __bold__
