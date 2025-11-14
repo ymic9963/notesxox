@@ -86,3 +86,5 @@ If the connection is setup correctly you should see the CAN messages you send th
 
 ## Troubleshooting
 If there are any problems of course make sure that you connect everything correctly first. Also make sure that you are sending and receiving data at the correct Baud rate. If using CANBOB then the Baud rate for the CAN-Serial connection is 1Mb/s.
+
+([Source](https://forums.raspberrypi.com/viewtopic.php?t=141052))
