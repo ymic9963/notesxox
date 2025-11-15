@@ -30,25 +30,52 @@ Ideally an LSP should handle,
 
 Create a table that describes how everything works together.
 
-Recommend markdown and markdown inline and latex treesitter, Markview, test with markdown oxide and marksman.
+Recommend markdown and markdown inline and latex treesitter, Markview, test with markdown oxide and marksman. Recommend markdown oxide because of the rename() ability.
+
+Write about role of LSPs
 
 Say about migrating and how some note taking apps don't use the < > around paths with spaces.
-
-Check if this returns an empty table in a markdown buffer vim.lsp.get_clients({bufnr = 0}) and vim.bo.filetype
-
-CTRL-] works for [[#link]] definitions when using both LSPs
 
 Specify that asset paths should be [text](assets/file) and provide the commands to change it to a `./` if needed.
 
 If more details are needed for how a feature works then please check out the docs of the corresponding application. The LSP used for this table is markdown-oxide but marksman also implements these features.
 
-|Feature          |mdnotes                  |LSP                              |Neovim                   |
-|-----------------|-------------------------|---------------------------------|-------------------------|
-|Showing backlinks| Y (`:Mdn show_backlinks`) | Y (`:h vim.lsp.buf.references()`) | N                     | 
-|Rename links     | Y (`:Mdn rename_link_references`) | Y (`:h vim.lsp.buf.rename()`, creates a new file with new name, all links point to new file, old file is unchanged) | N             | 
-|MD Formatting    | Y (`:Mdn <format>_toggle`) | N | N             | 
-|Buffer History   | Y (Sequential `:Mdn go_back/forward`) | N | Y (Not Sequential `:h bp`/`:h bn` | 
-|Path Completion  | N                       | Y              | Y (`:h i_CTRL-X_CTRL-F`)|
-|Opening Wikilinks| Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()`) | ? (Implemented `:h gf`, requires settings for Windows, needs .md extension in link) | 
+|Feature           |mdnotes                  |LSP                              |Neovim                   |
+|------------------|-------------------------|---------------------------------|-------------------------|
+|Showing references| Y (`:Mdn show_references`) | Y (`:h vim.lsp.buf.references()`) | N                     | 
+|Rename links to current buffer| Y (`:Mdn rename_references_cur_buf`) | Y (`:h vim.lsp.buf.rename()`, markdown-oxide only) | N             | 
+|Rename links      | Y (`:Mdn rename_link_references`) | ? (`:h vim.lsp.buf.rename()`, should work but it does not | N             | 
+|MD Formatting     | Y (`:Mdn <format>_toggle`) | N | N             | 
+|Buffer History    | Y (Sequential `:Mdn go_back/forward`) | N | Y (Not Sequential `:h bp`/`:h bn` | 
+|Path Completion   | N                       | Y              | Y (`:h i_CTRL-X_CTRL-F`)|
+|Opening Wikilinks | Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()` or `CTRL-]`) | ? (Implemented `:h gf`, requires settings for Windows, needs .md extension in link) | 
 
-[link](mdnotes.nvim#LSPs)
+## Supported Markdown Formatting
+Here is the supported Markdown formatting for `mdnotes.nvim`. The plugin tries to adhere to the [GitHub Flavoured Markdown (GFM)](https://github.github.com/gfm/) spec as well as providing Wikilink support.
+### Links
+Opened with `:Mdn open`. Inserted with the `:Mdn insert_file/image` and `:Mdn hyperlink_toggle` commands.
+```
+    [link](www.neovim.io)
+    [link](path/to/file#section)
+    [link](path/to/file.md#section)
+    [link](<path/to/file with spaces.md#section>)
+    [link](#section)
+    [link](path/to/file.extension)
+    ![image](path/to/image.extension)
+```
+### Wikilinks
+Opened with `:Mdn open_wikilink`. Can only be filenames, so `link` can also be `link.md`.
+```
+    [[link]]
+    [[link#section]]
+```
+### Formatting
+Toggled with `:Mdn <format>_toggle`. Using `_` for the bold and italic formats needs to be specified in the `bold_format` and `italic_format` config options. 
+```
+    **bold**
+    __bold__
+    *italic*
+    _italic_
+    ~~strikethrough~~
+    ~strikethrough~??????
+    `inline code`

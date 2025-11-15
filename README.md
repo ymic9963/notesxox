@@ -1,4 +1,1 @@
-## Notes
-
-Personal notes using Zettlr.
-
+# notes
