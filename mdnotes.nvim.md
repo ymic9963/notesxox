@@ -50,3 +50,5 @@ If more details are needed for how a feature works then please check out the doc
 |Buffer History   | Y (Sequential `:Mdn go_back/forward`) | N | Y (Not Sequential `:h bp`/`:h bn` | 
 |Path Completion  | N                       | Y              | Y (`:h i_CTRL-X_CTRL-F`)|
 |Opening Wikilinks| Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()`) | ? (Implemented `:h gf`, requires settings for Windows, needs .md extension in link) | 
+
+[link](mdnotes.nvim#LSPs)
