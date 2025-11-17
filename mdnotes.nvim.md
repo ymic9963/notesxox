@@ -25,7 +25,7 @@ LSP is currently needed to handle,
 
 Ideally an LSP should handle,
 - Backlinks
-- Auto-completion
+- Auto-completon
 - Renaming references in all notes
 
 Create a table that describes how everything works together.
