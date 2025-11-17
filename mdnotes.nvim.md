@@ -20,25 +20,50 @@ Using LSPs is recommended with mdnotes. Recommended ones are,
     - [Default TOML](https://oxide.md/Configuration)
     - [Setup example?](https://www.markpitblado.me/blog/setting-up-markdown-oxide-to-better-integrate-neovim-with-obsidian/)
 
-LSP is currently needed to handle,
-- Finding [text](#link) definitions with vim.lsp.buf.definition()
-
 Ideally an LSP should handle,
 - Backlinks
 - Auto-completon
 - Renaming references in all notes
 
-Create a table that describes how everything works together.
+- [ ] Write about notes directory structure
 
-Recommend markdown and markdown inline and latex treesitter, Markview, test with markdown oxide and marksman. Recommend markdown oxide because of the rename() ability.
+# README drafts
 
-Write about role of LSPs
+## Motivation
+I wanted to make a more Neovim-centric Markdown notes plugin that tries to work the available Markdown LSPs, is command/subcommand focused, concise, adheres to the [CommonMark](https://spec.commonmark.org/) and [GFM](https://github.github.com/gfm/) specs, while also providing the more widespread [WikiLink](https://github.com/Python-Markdown/markdown/blob/master/docs/extensions/wikilinks.md) support other note-taking apps provide.
 
-Write about notes directory structure
+## Recommended Setup
+For the best Neovim Markdown note-taking experience, I've listed some other projects to install alongside `mdnotes`,
+- [markview.nvim](https://github.com/OXY2DEV/markview.nvim) - Excellent viewing of Markdown files without any external preview.
+- [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) - Tree-sitter for Neovim; with this also install the `markdown`, `markdown_inline`, and `latex` parsers.
+- LSP - Please see the [LSP Section](#LSP) for more information regarding LSPs but I recommend,
+    - [markdown-oxide](https://github.com/Feel-ix-343/markdown-oxide) or
+    - [marksman](https://github.com/artempyanykh/marksman)
 
-Say about migrating and how some note taking apps don't use the < > around paths with spaces.
 
-Specify that asset paths should be [text](assets/file) and provide the commands to change it to a `./` if needed.
+## Migrating
+If coming from other apps like Obsidian, Logseq, or Zettlr, then you may need to modify certain things so that they adhere to the spec `mdnotes` expects. For example, asset paths might need the `./` current directory specified or if coming from Windows you might notice how they use `\` instead of `/`. Logseq for example adds bullet points to every page at every paragraph, and does not care about spaces in asset links. This is also the same case for Zettlr. Obsidian follows the specification quite closely from what I've tested so only minor changes would have to be done when migrating from there.
+
+Therefore I've made a list below of what you may need to change when migrating to `mdnotes`.
+
+- Asset paths must have `/`.
+- Links to files or sections with spaces must be enclosed in `<`/`>` like this `[example](<path/to/file name with spaces.md>)`
+
+Change .\assets\ to ./assets/
+vimgrep /\.\\assets\\/ *
+cdo s/\.\\assets\\/\.\/assets\//g
+
+Change .\assets\ to assets/
+vimgrep /\.\\assets\\/ *
+cdo s/\.\\assets\\/assets\//g
+
+Change ./assets/ to assets/
+vimgrep /\.\/assets\// *
+cdo s/\.\/assets\//assets\//g
+
+Change all \) to /)
+vimgrep /\\)/ *
+cdo s/\\)/\/)/g
 
 If more details are needed for how a feature works then please check out the docs of the corresponding application. The LSP used for this table is markdown-oxide but marksman also implements these features.
 
@@ -55,11 +80,11 @@ If more details are needed for how a feature works then please check out the doc
 ## Supported Markdown Formatting
 Here is the supported Markdown formatting for `mdnotes.nvim`. The plugin tries to adhere to the [GitHub Flavoured Markdown (GFM)](https://github.github.com/gfm/) spec as well as providing Wikilink support.
 ### Links
-Opened with `:Mdn open`. Inserted with the `:Mdn insert_file/image` and `:Mdn hyperlink_toggle` commands.
+Opened with `:Mdn open`. Inserted with the `:Mdn insert_file/image` and `:Mdn hyperlink_toggle` commands. If no extension is given to `file` below, it is treated as `.md`.
 ```
     [link](www.neovim.io)
     [link](path/to/file#section)
-    [link](path/to/file.md#section)
+    [link](path/to/file#gfm-style-section-wth-spaces)
     [link](<path/to/file with spaces.md#section>)
     [link](#section)
     [link](path/to/file.extension)
@@ -80,6 +105,14 @@ Toggled with `:Mdn <format>_toggle`. Using `_` for the bold and italic formats n
     _italic_
     ~~strikethrough~~
     `inline code`
-    - [x] Task lists
+```
+### Lists
+```
+    - Item
+    + Item
+    * Item
+    1) Item
+    2. Item
+    - [x] Task lists with all ordered and unordered lists above
 ```
 
