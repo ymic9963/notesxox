@@ -34,6 +34,8 @@ Recommend markdown and markdown inline and latex treesitter, Markview, test with
 
 Write about role of LSPs
 
+Write about notes directory structure
+
 Say about migrating and how some note taking apps don't use the < > around paths with spaces.
 
 Specify that asset paths should be [text](assets/file) and provide the commands to change it to a `./` if needed.
@@ -45,7 +47,7 @@ If more details are needed for how a feature works then please check out the doc
 |Showing references| Y (`:Mdn show_references`) | Y (`:h vim.lsp.buf.references()`) | N                     | 
 |Rename links to current buffer| Y (`:Mdn rename_references_cur_buf`) | Y (`:h vim.lsp.buf.rename()`, markdown-oxide only) | N             | 
 |Rename links      | Y (`:Mdn rename_link_references`) | ? (`:h vim.lsp.buf.rename()`, should work but it does not | N             | 
-|MD Formatting     | Y (`:Mdn <format>_toggle`) | N | N             | 
+|Markdown Formatting| Y (`:Mdn <format>_toggle`) | N | N             | 
 |Buffer History    | Y (Sequential `:Mdn go_back/forward`) | N | Y (Not Sequential `:h bp`/`:h bn` | 
 |Path Completion   | N                       | Y              | Y (`:h i_CTRL-X_CTRL-F`)|
 |Opening Wikilinks | Y (`:Mdn open_wikilink`) | Y (`:h vim.lsp.buf.definition()` or `CTRL-]`) | ? (Implemented `:h gf`, requires settings for Windows, needs .md extension in link) | 
@@ -77,5 +79,7 @@ Toggled with `:Mdn <format>_toggle`. Using `_` for the bold and italic formats n
     *italic*
     _italic_
     ~~strikethrough~~
-    ~strikethrough~??????
     `inline code`
+    - [x] Task lists
+```
+
