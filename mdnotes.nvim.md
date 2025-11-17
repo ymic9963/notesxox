@@ -79,6 +79,3 @@ Toggled with `:Mdn <format>_toggle`. Using `_` for the bold and italic formats n
     ~~strikethrough~~
     ~strikethrough~??????
     `inline code`
-```
-
-
