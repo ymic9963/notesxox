@@ -25,5 +25,3 @@ Ideally an LSP should handle,
 - Auto-completon
 - Renaming references in all notes
 
-- [ ] Write about notes directory structure
-
