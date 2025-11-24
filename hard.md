@@ -66,6 +66,17 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [(PDF) IPC-2219A Generic Standard Printed Board Design](assets/ipc2221a.pdf)
 - [(PDF) IPC-2219B Generic Standard Printed Board Design](assets/ipc2221b.pdf)
 
+## Circuit Simulators
+- [Micro-Cap](https://gotroot.ca/spectrum/www.spectrum-soft.com/download/download.html) 
+- [Crumb](https://www.crumbsim.com/)
+- [[LTspice]]
+- [QSPICE](https://www.qorvo.com/design-hub/design-tools/interactive/qspice) 
+- [Falstad Circuit Simulator Applet](https://www.falstad.com/circuit/)
+- [Triac, SCR and ACS Simulator](https://eds.st.com/acswitch/#/)
+- KiCad Simulator 
+
+([Wikipedia List](https://en.wikipedia.org/wiki/List_of_free_electronics_circuit_simulators))
+
 ## Links
 - [TI Power Supply Design Seminars (PSDS)](https://www.ti.com/about-ti/events/power-supply-design-seminar/psds-library.html)
 - [Kitspace](https://kitspace.org/)
@@ -75,26 +86,24 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [Analog DC-DC Tool](https://analog.transim.com/Loader/New.aspx)
 - [ST eDesignSuite](https://www.st.com/content/st_com/en/support/resources/edesign.html)
 - [TI Webench Power Designer](https://webench.ti.com/power-designer/)
-- [Triac, SCR and ACS Simulator](https://eds.st.com/acswitch/#/)
 - [EverySpec](http://everyspec.com/specifications-standards-search.php)
 - [World Radio History](https://www.worldradiohistory.com/index.htm)
-- [Circuit Simulator Applet](https://www.falstad.com/circuit/)
 - [Art of PCBs](https://makezine.com/article/craft/fine-art/the-art-of-pcbs/)
 - [awesome-electronics](https://github.com/kitspace/awesome-electronics)
 - Arm,
 	- [Learning Paths](https://learn.arm.com/)
 	- [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%21and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
 	- [Tools and Software](https://developer.arm.com/Tools%21and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
+## ECAD
+- [[KiCAD]]
 
 ## Other Projects
 - [[Onboarding Notes]]
 - [[Server]]
 - [[ThinkPad]]
+- [[Keyboard]] 
 
 ## Software Tools
-- [[KiCAD]]
-- [[LTspice]]
-- [[abom]]
 - [[DFM Software]]
   
 [[music]]
