@@ -28,6 +28,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Equipment]]
 - [[Soldering]]
 - [[Wires]]
+- [[Pollution Degree]] 
 
 ## Current Projects
 - [[DIY Pedals]]

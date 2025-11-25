@@ -40,6 +40,8 @@
 - **Ohmic** = A conductor that follows Ohms Law of $R = \frac{V}{I}$. A conductor that doesn't follow that is non-ohmic.
 - **Full-bridge** = In terms of diodes and MOSFETs it implies using 4 components to handle the voltage polarity.
 - **Half-bridge** = In terms of diodes and MOSFETs it implies using two components. 
+- **Creepage** = Distance between conductors along insulated surface. 
+- **Clearance** = Shortest distance between the conductors. 
 
 ### Sources
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)
