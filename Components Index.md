@@ -23,7 +23,7 @@ Index for the different components I have notes for.
 - [[RCD]]
 - [[PLC]]
 - [[Digital Isolators]]
-- [[Fuse]] 
+- [[Fuses]] 
 
 ## Power
 - [[Linear Dropout Regulators]]
