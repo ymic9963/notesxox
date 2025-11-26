@@ -25,3 +25,13 @@ Ideally an LSP should handle,
 - Auto-completon
 - Renaming references in all notes
 
+Image support
+- [3rd/image.nvim](https://github.com/3rd/image.nvim)
+    - Does not seem to support Windows because of `ioctl` utility
+- [folke/snacks.image](https://github.com/folke/snacks.nvim/blob/main/docs/image.md)
+    - Need to figure out how it works or maybe even install it with ImageMagick
+    - Source code [here](https://github.com/folke/snacks.nvim/tree/main/lua/snacks/image)
+- PowerShell module to support images in Terminal (???)
+    - [trackd/Sixel](https://github.com/trackd/Sixel)
+
+Also do this https://github.com/lumen-oss/nvim-best-practices

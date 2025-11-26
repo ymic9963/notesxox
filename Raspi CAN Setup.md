@@ -2,7 +2,7 @@
 Method for setting up a Raspi for CAN with CANBOB (which uses the MCP2515). The steps should be similar for any type of SPI CAN Raspi setup.
 
 The guide was written in this OS verion,
-```bash
+```
 rupi@rupi:~ $ uname -a
 Linux rupi 6.1.21-v8+ #1642 SMP PREEMPT Mon Apr  3 17:24:16 BST 2023 aarch64 GNU/Linux
 ```
@@ -10,13 +10,15 @@ Linux rupi 6.1.21-v8+ #1642 SMP PREEMPT Mon Apr  3 17:24:16 BST 2023 aarch64 GNU
 ## Pins Used
 The table below uses the GPIO/BCM pin numbers and **NOT** the physical board numbers. It lists the Raspi pins, their function, and where they connect to on the CANBOB J8 input header.
 
-|Pin|Function|CANBOB J8 Pin|
-|:-:|:------:|:-----------:|
-|8  |CS0     | 4           |
-|9  |MISO    | 3           |
-|10  |MOSI   | 2           |
-|11  |CLK    | 1           |
-|12 |INT     | 4           |
+|GPIO Pin|Function|CANBOB J8 Pin|
+|--------|--------|-------------|
+|2       |5V      |6            |
+|6       |GND     |7/8          |
+|8       |CS0     |4            |
+|9       |MISO    |3            |
+|10      |MOSI    |2            |
+|11      |CLK     |1            |
+|12      |INT     |5            |
 
 
 ## Raspi Setup

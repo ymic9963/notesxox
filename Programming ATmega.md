@@ -2,10 +2,10 @@
 Notes for programming ATmega family chips using In-Serial Programming (ISP).
 
 ## Programmer
-Use a [USBasp](https://www.fischl.de/usbasp/) to use In-System Programming ([ISP](https://en.wikipedia.org/wiki/In-system_programming)), to program the ATmega chip. You can use either the 10-pin or 6-pin header, which just removes the GND/NC connections in the 10-pin. For any driver issues, install `zadig` and install the `libusb-win32` drivers. It is recommended to use `AVRDUDESS` (which is the GUI version of `avrdude`) to program with `USBasp`. The bootloader should be located in `C:\Users\USER\AppData\Local\Arduino18\packages\arduino\hardware\avr\1.8.6\bootloaders\atmega` and in the case of CANBOB you should choose the bootloader for the `ATmega328P`, which is the file named `ATmegaBOOT_168_atmega328_pro_8MHz.hex`.
+Use a [USBasp](https://www.fischl.de/usbasp/) to use In-System Programming ([ISP](https://en.wikipedia.org/wiki/In-system_programming)), to program the ATmega chip. You can use either the 10-pin or 6-pin header, which just removes the GND/NC connections in the 10-pin. For any driver issues, install `zadig` and install the `libusb-win32` drivers. It is recommended to use `AVRDUDESS` (which is the GUI version of `avrdude`) to program with `USBasp`. If you need the bootloader, it should be located in `C:\Users\USER\AppData\Local\Arduino18\packages\arduino\hardware\avr\1.8.6\bootloaders\atmega` and in the case of CANBOB you should choose the bootloader for the `ATmega328P`, which is the file named `ATmegaBOOT_168_atmega328_pro_8MHz.hex`.
 
 ## Programming Procedure
-1) First find the programming header, should either be a 8-pin or 10-pin SPI header. Connect `USBasp` to the PC and to the programming header.
+1) First find the programming header, should either be a 6-pin or 10-pin SPI header. Connect `USBasp` to the PC and to the programming header.
 2) Open `AVRDUDESS` and select `USBasp ISP and TPI programmer` under the `Programmer` dropdown list.
 3) For the rest of the settings,
     - Select `usb` under the port list.
