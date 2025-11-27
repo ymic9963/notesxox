@@ -2,6 +2,7 @@
 My markdown notes plugin
 [Repo](https://github.com/ymich9963/mdnotes.nvim)
 
+- [Structuring Neovim Lua plugins](https://zignar.net/2022/11/06/structuring-neovim-lua-plugins/) 
 - See my issue here for vim.ui.open https://github.com/neovim/neovim/issues/36293
 - Nice code [here](https://github.com/obsidian-nvim/obsidian.nvim/issues/386#issuecomment-3366111752) for opening images or paths
 - Plugin inspo,

@@ -124,11 +124,11 @@ Can make a UI for it and call it ACTion or ACTUI.
 - [ClusterfuzzLite](https://google.github.io/clusterfuzzlite/)
 
 ## Installers
-- [NSIS](https://nsis.sourceforge.io/Main_Page)
-- [Inno Setup](https://jrsoftware.org/isinfo.php)
 - [WiX](https://wixtoolset.org/)
     - Probably the best one?
-- [InstallBuilder](https://installbuilder.com/) (paid)
+    - Neovim uses it, see [here](https://github.com/neovim/neovim/actions/workflows/release.yml) 
+- [NSIS](https://nsis.sourceforge.io/Main_Page)
+- [Inno Setup](https://jrsoftware.org/isinfo.php)
 - Info
 	- [How to create windows installer?](https://stackoverflow.com/questions/49624070/sql-updates-migrations-how-to-create-windows-installer/49632260#49632260)
 	- [How do I avoid common design flaws in my WiX / MSI deployment solution?](https://stackoverflow.com/questions/45840086/how-do-i-avoid-common-design-flaws-in-my-wix-msi-deployment-solution/45840087#45840087)

@@ -2,6 +2,8 @@
 My config repo [here](https://github.com/ymich9963/nvim-config).
 [neovimcraft](https://neovimcraft.com/)
 
+[[mdnotes.nvim]]
+
 0.12 additions I will use,
 	vim.pack, can maybe load plugins on command, see[ here](https://github.com/justinmk/config/blob/master/.config/nvim/init.lua#L309)
     search fuzzy find (see my reddit post)
@@ -28,6 +30,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
     - [My issue to clangd here](https://github.com/clangd/clangd/issues/2088#issuecomment-2218754233)
 - [Netrw guide](https://vonheikemen.github.io/devlog/tools/using-netrw-vim-builtin-file-explorer/)
 - [why i got rid of all my neovim plugins](https://yobibyte.github.io/vim.html)
+- [Structuring Neovim Lua plugins](https://zignar.net/2022/11/06/structuring-neovim-lua-plugins/) 
 
 ## Plugins to Try
 - [picker.nvim](https://github.com/santhosh-tekuri/picker.nvim)
@@ -35,26 +38,6 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
 - [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 - [neovim-tips](https://github.com/saxon1964/neovim-tips)
-
-### mdnotes.nvim
-- [Repo](https://github.com/ymich9963/mdnotes.nvim)
-- See my issue here for vim.ui.open https://github.com/neovim/neovim/issues/36293
-- Nice code [here](https://github.com/obsidian-nvim/obsidian.nvim/issues/386#issuecomment-3366111752) for opening images or paths
-- Plugin inspo,
-    - [timantipov/md-table-tidy.nvim](//github.com/timantipov/md-table-tidy.nvim)
-    - [ekickx/clipboard-image.nvim](https://github.com/ekickx/clipboard-image.nvim)
-
-#### LSPs
-- [marksman](https://github.com/artempyanykh/marksman)
-    - [Default TOML](https://github.com/artempyanykh/marksman/blob/main/Tests/default.marksman.toml)
-    - [r/neovim post](https://www.reddit.com/r/neovim/comments/1n6pauz/marksman_lsp_replace_obsidian_with_neovim_for/)
-- [markdown-oxide](https://github.com/Feel-ix-343/markdown-oxide)
-    - [Default TOML](https://oxide.md/Configuration)
-    - [Setup example?](https://www.markpitblado.me/blog/setting-up-markdown-oxide-to-better-integrate-neovim-with-obsidian/)
-- Need an LSP to handle the LSP stuff which would be
-    - Backlinks
-    - Auto-completion
-    - Renaming references in all notes
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
