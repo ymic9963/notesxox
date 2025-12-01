@@ -71,6 +71,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [Micro-Cap](https://gotroot.ca/spectrum/www.spectrum-soft.com/download/download.html) 
 - [Crumb](https://www.crumbsim.com/)
 - [[LTspice]]
+- [NL5](https://sidelinesoft.com/nl5/index.php) 
 - [QSPICE](https://www.qorvo.com/design-hub/design-tools/interactive/qspice) 
 - [Falstad Circuit Simulator Applet](https://www.falstad.com/circuit/)
 - [Triac, SCR and ACS Simulator](https://eds.st.com/acswitch/#/)

@@ -164,3 +164,7 @@ Do `git diff <branch or commit or revision or HEAD~x>:path/to/file <branch or co
 
 ## Changing commit author name
 [link](https://stackoverflow.com/questions/3042437/how-can-i-change-the-commit-author-for-a-single-commit)
+
+## Rebasing instead of merging
+If you want to just get the newest remote without creating a merge commit, you can do `git pull --rebase`. This appends new commits ontop of your current local branch.
+[link](https://stackoverflow.com/questions/2472254/when-should-i-use-git-pull-rebase)
