@@ -12,6 +12,7 @@
 ([Source](https://en.wikipedia.org/wiki/Semiconductor_package))
 
 ## SMD [[Resistors]]/ [[Capacitors]]
+
 |SMD Package Type| Dimensions (mm) | Dimensions (inches) | Power Rating (Watts) |
 |--|--|--|--|
 | 2920 | 7.4 x 5.1 | 0.29 x 0.20 |?|
@@ -32,6 +33,7 @@
 ([Power Ratings](https://eepower.com/resistor-guide/resistor-standards-and-codes/resistor-sizes-and-packages/#))
 
 ## SMD Tantalum [[Capacitors]]
+
 |SMD Package Type| Dimensions (mm)|
 |--|--|
 |Size A| 3.2 x 1.6 x 1.6 |
@@ -42,6 +44,7 @@
   
 ([Source](https://www.electronics-notes.com/articles/electronic_components/surface-mount-technology-smd-smt/packages.php))
 ## SMD [[Transistors]]
+
 |SMD Package Type| Size (mm) |
 |--|--|
 |SOT-23 |2.9 x 2.4 x 1.1 |

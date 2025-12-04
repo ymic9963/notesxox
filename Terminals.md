@@ -11,3 +11,8 @@ Can also be called connectors but there already is a [[Connectors]] page.
 ## Ring Terminals
 ![F0531087-01.jpg](.assets/F0531087-01.jpg)
 - Solder lugs is like ring terminals but larger.
+
+## Bootlace Ferrule
+![bootlace_ferrule.jpg](assets/bootlace_ferrule.jpg)
+- Can also get them without the plastic casing.
+- Can use a generic crimping tool to crimp these.
