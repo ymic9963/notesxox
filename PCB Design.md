@@ -62,6 +62,7 @@
 - Don't use SI units and use only the prefix with no spaces, e.g. 1 uF -> 1u,
     - Also replace the decimal point with the prefix for readability, e.g. 4.7k -> 4k7.
 - [Rules and guidelines for drawing good schematics](https://electronics.stackexchange.com/questions/28251/rules-and-guidelines-for-drawing-good-schematics)
+    - [PDF of link above](assets/Schematic-style-EE-stackexchange.pdf)
 
 ## PCB Layout
 - Prioritise power traces over all other signals. Exception only for differential or high-speed signals.

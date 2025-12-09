@@ -38,6 +38,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - DOD 404 Expression Pedal Mod
 - Shitty Pic Device
 - USB to SPI node
+ 
 ## eBooks
 - [(PDF) Microelectronic Circuits](assets/Book-Sedra-Smith.pdf)
 - [(PDF) The Engineers’ Practical Guide to EMI Filters](assets/the_engineers_practical_guide_to_emi_filters_-_web.pdf)

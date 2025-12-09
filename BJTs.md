@@ -10,14 +10,13 @@ See [[BJT vs MOSFET]] for differences of the two FETs.
 
 A Darlington transistor (or pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
 
+Operate in three different regions,
+- Active Region, $I_{c} = \beta I_{b}$.
+- Saturation, fully-on switch,$I_{c} = I_{in}$.
+- Cut-off, fully-off switch, $I_{c} = 0$.
+
 ## Equations
 **Equations below are for NPN BJTs.**
-
-Operate in three different regions,
-	- Active Region, $I_{c} = \beta I_{b}$.
-	- Saturation, fully-on switch,$I_{c} = I_{in}$.
-	- Cut-off, fully-off switch, $I_{c} = 0$.
-
 - Currents, $I_{e} = I_{b} + I_{c}$.
 - Alpha, $\alpha = \frac{I_{c}}{I_{e}} = \frac{\beta}{\beta + 1}$.
 - Beta, $\beta = \frac{I_{c}}{I_{b}} =  \frac{\alpha}{\alpha - 1}$.
@@ -42,6 +41,7 @@ Operate in three different regions,
 	- Current gain.
 	  
 Configuration characteristics table,
+
 | Characteristic | Common Base | Common Emitter | Common Collector |
 |--|--|--|--|
 | Input Impedance | Low | Medium | High |
