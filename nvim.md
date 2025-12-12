@@ -38,6 +38,17 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [hex.nvim](https://github.com/RaafatTurki/hex.nvim)
 - [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 - [neovim-tips](https://github.com/saxon1964/neovim-tips)
+- [neoscroll.nvim](https://github.com/karb94/neoscroll.nvim) 
+- [nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects/tree/main) 
+- [smear-cursor.nvim](https://github.com/sphamba/smear-cursor.nvim) 
+- [aneo.nvim](https://github.com/AmanBabuHemant/aneo.nvim) 
+- [aerial.nvim](https://github.com/stevearc/aerial.nvim) 
+- [hardtime.nvim](https://github.com/m4xshen/hardtime.nvim) 
+- [docpair.nvim](https://github.com/IstiCusi/docpair.nvim) 
+- [checkmate.nvim](https://github.com/bngarren/checkmate.nvim) 
+- [neovim-tips](https://github.com/saxon1964/neovim-tips) 
+- [LuaSnip](https://github.com/L3MON4D3/LuaSnip) 
+- [nvim-dap](https://github.com/mfussenegger/nvim-dap) 
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
