@@ -12,6 +12,31 @@ My markdown notes plugin
         - Also implements [pasting the image](https://github.com/nvim-telekasten/telekasten.nvim/blob/main/lua/telekasten.lua#L406)
     - [yousefhadder/markdown-plus.nvim](https://github.com/yousefhadder/markdown-plus.nvim)
 
+## Todo for V1 !!!!!!!!!!
+- Opening notes in split windows
+- Mdn hyperlink_rename
+- Mdn hyperlink_relink
+- Heading navigation 
+- Improve outliner mode 
+    - Fix indentation of parent item 
+- Tables,
+    - Columns 
+        - alignment 
+        - moving left or right
+        - deleting
+    - Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
+- Rename hyperlink stuff to inline link?
+- Mdn search using vimgrep?
+- Allow visual column bold?
+- Research using zk with mdnotes 
+- Download website source?
+    - This would be per link so vimgrep can be used
+- Unformat selection
+- Normalise link and convert to gfm
+    - have two commands, one to normalise links so that they obey the spec and another to convert link to gfm
+    - normalise would be changing the \ to / , checking if file exists, and adding < > 
+    
+
 ## LSPs
 Using LSPs is recommended with mdnotes. Recommended ones are,
 - [marksman](https://github.com/artempyanykh/marksman)
