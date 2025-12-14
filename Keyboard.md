@@ -95,6 +95,8 @@ The software for the keyboard is what will be on the microcontroller.
 ## Examples
 - [sx60](https://github.com/qmk/qmk_firmware/tree/master/keyboards/sx60)
 - [clueboard/66](https://github.com/qmk/qmk_firmware/tree/master/keyboards/clueboard/66)
+- [ferris/0_1](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/0_1) 
+    - Code taken from here and markstory? 
 
 ## Environment Setup
 Setting the environment to develop QMK.
@@ -136,3 +138,6 @@ Also see,
     - Might not do this actually since someone might want the broken out GPIOs to be 3V3...
 - More ESD protection? See if it's a problem.
 - Add SP3T switch for 5V/3V3 and have the off point being the middle. This is to ensure proper switching from 5V to 3V3.
+- Power indicator lights... 
+- Fix size of PCBs 
+- Organise notes for posting 

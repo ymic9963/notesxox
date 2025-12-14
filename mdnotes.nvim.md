@@ -24,8 +24,8 @@ My markdown notes plugin
     - Fix indentation of parent item 
 - Tables,
     - Columns 
-        - Copy cur column and paste in table
-        - alignment 
+        - Duplicate column
+        - [x] alignment 
         - [x] moving left or right
         - [x] deleting
     - Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
