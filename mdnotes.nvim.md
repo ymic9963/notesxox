@@ -17,11 +17,13 @@ My markdown notes plugin
 - Are commands a bit too much?
     - Maybe categorise them based on their file or function?
     - e.g. either Mdn table.move_column or Mdn table move_column
+        - table, open, toc_generate, formatting, inline_link, history, assets, wikilink, journal, home 
 - Mdn hyperlink_rename
 - Mdn hyperlink_relink
 - Heading navigation 
 - Improve outliner mode 
     - Fix indentation of parent item 
+    - Maybe make this default behaviour when using lists? 
 - Tables,
     - Columns 
         - Duplicate column
