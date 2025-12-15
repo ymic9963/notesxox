@@ -1,86 +1,92 @@
 # Keyboard - 69SPLIT
+Here's the video that inspited me to start designing my own keyboard,
 
-- Video that inspired me,
-	- [I Built My Dream Keyboard from Absolute Scratch by Christian Selig](https://www.youtube.com/watch?v=7UXsD7nSfDY)
+[I Built My Dream Keyboard from Absolute Scratch by Christian Selig](https://www.youtube.com/watch?v=7UXsD7nSfDY)
 
 ## Features
+I wanted my keyboard to have these features,
+- Split QWERTY keyboard with 69 keys.
 - 3V3 and 5V operation.
 - GPIO and PWM Outputs.
-- Split QWERTY keyboard with 69 keys.
 - Any remaining pins have been broken out to pin headers. This means that UART, I2C, ADCs, 5V, and 3V3 are accessible.
 - Uses only USB-C cables for inter-keyboard and USB host connections.
 - Have some [Quantum Keycodes](https://docs.qmk.fm/quantum_keycodes).
 - Have a [Mouse Key](https://docs.qmk.fm/features/mouse_keys) for clicking.
-- [Documentation for using GPIOs](https://docs.qmk.fm/drivers/gpio).
 - [Key Lock](https://docs.qmk.fm/features/key_lock#key-lock)
 - [Caps Lock LED Indicator](https://docs.qmk.fm/features/led_indicators), and LED indicators for the PWM pins.
 
-## Links
-- [Keebfolio](https://keebfolio.netlify.app/en/staggered/)
-- [Keyboard University](https://www.keyboard.university/)
+## Initial Design
+Started with [Keyboard Layout Editor](https://www.keyboard-layout-editor.com/#/) (KLE) and designed the two keyboard layouts from there. I could use the arrow keys to move things around accurately, and I managed to split the Keycool 84 preset in the middle to get an idea of what keys I needed. Note the space on the side for the microcontroller (uC).
+
+![split-normal-69.jpg](assets/split-normal-69.jpg)
+
+## Generating the Layout
+The exported KiCad layout file can then be used with other tools such as [keyboard-tools.xyz](https://keyboard-tools.xyz/) to generate the layout file. I placed the layout file in the project directory and renamed it to the project name. I then manually changed the reference designators to match the schematic so that the generated layout stays as it is with no changes when importing from schematic.
+
+Other tools that use KLE exist, such as [swillkb](http://builder.swillkb.com/) to generate a case (untested),  [Keyboard Firmware Builder](https://kbfirmware.com/) to generate firmware (untested),
+
+### KiCad
+Some KiCad plugins that I found that help with keyboard design: Keyboard footprints placer, KLEPlacement, [jeroen94704/klepcbgen](https://github.com/jeroen94704/klepcbgen/) which generates schematic with uUSB and uC, [adamws/kicad-kbplacer](https://github.com/adamws/kicad-kbplacer) which is the same person that made the website I linked above (needs a schematic first?). 
+
+## Software
+[QMK](https://docs.qmk.fm/newbs) was chosen since it's the standard firmware for wired keyboards, and ZMK is used for wireless ones. It also has a configurator called [VIA](https://caniusevia.com/docs/specification) which can be used with QMK to configure the keyboard. The [Compatible Microcontrollers](https://docs.qmk.fm/compatible_microcontrollers) list, also influenced the uC choice. QMK also provides lighting options, Key Lock, Quantum Codes, and Mouse Keys.
+
+(INSERT GPIO CAPABILITIES HERE)
+
+(write about markstory and ferris 0.1 code)
+
+(write about figuring out QMK code)
+
+### Programming
+Programming the ATmega would ideally be done through a programming header with a [USBasp](https://www.fischl.de/usbasp/) which can be bought online.
+
+## Hardware
+After figuring out the split layout, the different features listed above were implemented in the schematic. I wanted to have USB-C for every connector on the PCB just because of how ubiquitous the cables will/have become. Pin headers were added for programming, and the required external I/O. Some indicator LEDs were also implemented for the Caps Lock and the external PWM/GPIO pins.
+
+(write about how initially no GPIO expander would be used)
+
+(write about hardware issues)
+
+### Microcontroller
+The uC chosen was the popular ATmega32U4. This is the one used in the Pro Micro and it's very popular within the mech keeb community.
+  See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers). Using the **ATmega32U4**. See Section 10.3.1 for using PWM outputs. Use PB5-7 for the PWM outputs as shown in the [(PDF) Arduino Micro schematic](assets/arduino-micro-schematic.pdf).
+
+### Parts Sourcing
+I wanted the cheapest parts possible of course, so most electronics parts were sourced from Mouser and everything else was from AliExpress. All parts are listed in the project BOM and some other great suppliers I found are listed below,
+
 - [Mechanical Keyboard Parts](https://www.alexotos.com/keyboard-vendor-list/)
-- [More Resources](https://rawatakhilesh.github.io/keebsallday/)
-- [Keyboard PCB Guide](https://github.com/ruiqimao/keyboard-pcb-guide)
+- [Keyboard Parts Wiki](https://www.reddit.com/r/MechanicalKeyboards/wiki/switch_suppliers/)
+ 
+(LIST)
+
+## Development
+It was quite difficult to figure out how to develop the keyboard since it's more encouraged to modify an existing one rather than to create one from scratch. Trying to understand how to do things was confusing at the start but it slowly made sense along the way. I've listed some examples and guides below that really helped me initially.
+
+## Examples
+- [HalFrgrd/SplitKeyboard](https://github.com/HalFrgrd/SplitKeyboard)
+- [sx60](https://github.com/qmk/qmk_firmware/tree/master/keyboards/sx60)
+- [clueboard/66](https://github.com/qmk/qmk_firmware/tree/master/keyboards/clueboard/66)
+- [ferris/0_1](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/0_1) 
+    - Code taken from here and markstory? 
+- [markstory's keeb](https://mark-story.com/posts/view/building-a-split-keyboard-part-2) also created a split keyboard using USB-C and I2C IO expander : [repo](https://github.com/markstory/qmk_firmware/blob/breadboard-split-prototype/keyboards/handwired/breadboard/matrix.c).
+
+
+## Links
+- [Keebfolio](https://keebfolio.netlify.app/en/staggered/) : List of keyboards
+- [Keyboard University](https://www.keyboard.university/) : Dead website?
+- [Keebsallday](https://rawatakhilesh.github.io/keebsallday/) : List enthusiast mechanical keyboard related websites
+- [Keyboard PCB Guide](https://github.com/ruiqimao/keyboard-pcb-guide) : Old GitHub guide for getting started on designing mech keebs
 - [r/MechanicalKeyboard Wiki](https://www.reddit.com/r/MechanicalKeyboards/wiki/index/)
-	- [Keyboard Parts Wiki](https://www.reddit.com/r/MechanicalKeyboards/wiki/switch_suppliers/)
 	- [Custom Keyboards](https://www.reddit.com/r/MechanicalKeyboards/wiki/customkeyboards/)
-		- [HalFrgrd/SplitKeyboard](https://github.com/HalFrgrd/SplitKeyboard)
-- [Keyboard Layout Editor](https://www.keyboard-layout-editor.com/#/)
-	- Can use arrow keys to move keys around.
-	- Keycool 84 seems cool.
-	- Use [swillkb](http://builder.swillkb.com/) to generate a case and a plate from KLE.
-		- Can use with [Keyboard Firmware Builder](https://kbfirmware.com/).
 - [Ergogen](https://ergogen.xyz/#)
 	- To generate ergonomic keyboard layouts.
 	- [GitHub](https://github.com/ergogen/ergogen)
 	- [Absolem Keyboard Example](https://zealot.hu/absolem/)
 	- [Ergogen Tutorial](https://flatfootfox.com/ergogen-introduction/)
-- [mb kits](https://mechboards.co.uk/collections/kits?sort_by=best-selling&filter.v.m.custom.kits-size=Split)
 - [QMK Configurator](https://config.qmk.fm/)
 - [A cool guide](https://www.masterzen.fr/2020/05/03/designing-a-keyboard-part-1/) (unfinished unfortunately)
-- This guy [here](https://mark-story.com/posts/view/building-a-split-keyboard-part-2) also created a split keyboard using USB-C and I2C IO expander.
-    - His repo is [here](https://github.com/markstory/qmk_firmware/blob/breadboard-split-prototype/keyboards/handwired/breadboard/matrix.c).
     - The Ferris keyboard he talks about is [here](https://github.com/qmk/qmk_firmware/blob/master/keyboards/ferris/0_1/matrix.c).
-
-## KiCAD
-- Plugins available that help design,
-    - Keyboard footprints placer
-    - KLEPlacement
-    - [jeroen94704/klepcbgen](https://github.com/jeroen94704/klepcbgen/)
-        - Generates schematic with uUSB and uC.
-    - [adamws/kicad-kbplacer](https://github.com/adamws/kicad-kbplacer)
-        - Needs a schematic first.
-        - Tool to generate schematic from layout is weird so don't use.
-        - Has a website ([link](https://keyboard-tools.xyz/)) to generate the layout file and skipping the schematic part which is weird.
-        - Website can generate layout with USB-C and uC.
-
-### Generating the Layout
-- Use [KLE](https://www.keyboard-layout-editor.com/#/) and download the json.
-- Use [keyboard-tools.xyz](https://keyboard-tools.xyz/) to generate the layout file.
-- Place layout file in project directory and rename file to the project name.
-- Manually change the reference designators to match the schematic.
-- This is done so that the generated layout stays as it is with no overwrites.
-
-## Software
-The software for the keyboard is what will be on the microcontroller.
-
-### QMK
-- [Compatible Microcontrollers](https://docs.qmk.fm/compatible_microcontrollers)
-	- Low power STM32 would be nice
-		- [STM32L422RBT6](https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STM32L422RBT6?qs=%252BEew9%252B0nqrA04K9eD8DXcg%3D%3D)
-		- [STM32L4x2](https://www.st.com/en/microcontrollers-microprocessors/stm32l4x2/products.html)
-- [Intro](https://docs.qmk.fm/newbs)
-- [VIA](https://caniusevia.com/docs/specification) can be used with QMK.
-
-### ZMK
-- Used for wireless keyboards.
-
-### Microcontroller
-  See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers). Using the **ATmega32U4**. See Section 10.3.1 for using PWM outputs. Use PB5-7 for the PWM outputs as shown in the [(PDF) Arduino Micro schematic](assets/arduino-micro-schematic.pdf).
-
-#### Programming
-- See [[Programming ATmega]]
-- Use [USBasp](https://www.fischl.de/usbasp/). Can buy online [here](https://www.amazon.co.uk/Hobby-Components-USBASP-Programmer-Adapter/dp/B06XYV162N?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A2RXZ7AVVSC60B&gQT=3) and [here](https://www.amazon.co.uk/DollaTek-Aluminum-USBISP-USBASP-Programmer/dp/B0BGPG1VZ6?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A3SCFTIO8CSK1X&gQT=3).
+- [Documentation for using GPIOs](https://docs.qmk.fm/drivers/gpio).
 
 ## Questions
 - How do you know what pins are assigned?
@@ -91,12 +97,6 @@ The software for the keyboard is what will be on the microcontroller.
 ## Keyboard Development
 - [QMK Keyboard Guidelines](https://docs.qmk.fm/hardware_keyboard_guidelines)
 - The line`#include QMK_KEYBOARD_H` at the top in `config.h` includes all keyboard files. ([Source](https://docs.qmk.fm/feature_layouts#tips-for-making-layouts-keyboard-agnostic))
-
-## Examples
-- [sx60](https://github.com/qmk/qmk_firmware/tree/master/keyboards/sx60)
-- [clueboard/66](https://github.com/qmk/qmk_firmware/tree/master/keyboards/clueboard/66)
-- [ferris/0_1](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/0_1) 
-    - Code taken from here and markstory? 
 
 ## Environment Setup
 Setting the environment to develop QMK.
