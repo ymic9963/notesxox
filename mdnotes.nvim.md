@@ -13,7 +13,7 @@ My markdown notes plugin
     - [yousefhadder/markdown-plus.nvim](https://github.com/yousefhadder/markdown-plus.nvim)
 
 ## Todo for V1 !!!!!!!!!!
-- Opening notes in split windows
+- [x] Opening notes in split windows
 - Are commands a bit too much?
     - Maybe categorise them based on their file or function?
     - e.g. either Mdn table.move_column or Mdn table move_column
