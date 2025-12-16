@@ -26,11 +26,11 @@ My markdown notes plugin
     - Maybe make this default behaviour when using lists? 
 - Tables,
     - Columns 
-        - Duplicate column
+        - [x] Duplicate column
         - [x] alignment 
         - [x] moving left or right
         - [x] deleting
-    - Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
+    - [x] Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
 - Rename hyperlink stuff to inline link?
 - Mdn search using vimgrep?
 - Allow visual column bold?
