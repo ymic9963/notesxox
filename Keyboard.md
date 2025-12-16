@@ -20,6 +20,8 @@ Started with [Keyboard Layout Editor](https://www.keyboard-layout-editor.com/#/)
 
 ![split-normal-69.jpg](assets/split-normal-69.jpg)
 
+My first source was [markstory's keeb](https://mark-story.com/posts/view/building-a-split-keyboard-part-2) ([repo](https://github.com/markstory/qmk_firmware/blob/breadboard-split-prototype/keyboards/handwired/breadboard/matrix.c)) which then led me to the [ferris/0_1](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/0_1), and [sx60](https://github.com/qmk/qmk_firmware/tree/master/keyboards/sx60). These are a split keyboard using USB-C and I2C I/O expander, but I wanted to create one with more advanced functionality but looked more like a typical QWERTY keeb.
+
 ## Generating the Layout
 The exported KiCad layout file can then be used with other tools such as [keyboard-tools.xyz](https://keyboard-tools.xyz/) to generate the layout file. I placed the layout file in the project directory and renamed it to the project name. I then manually changed the reference designators to match the schematic so that the generated layout stays as it is with no changes when importing from schematic.
 
@@ -29,36 +31,53 @@ Other tools that use KLE exist, such as [swillkb](http://builder.swillkb.com/) t
 Some KiCad plugins that I found that help with keyboard design: Keyboard footprints placer, KLEPlacement, [jeroen94704/klepcbgen](https://github.com/jeroen94704/klepcbgen/) which generates schematic with uUSB and uC, [adamws/kicad-kbplacer](https://github.com/adamws/kicad-kbplacer) which is the same person that made the website I linked above (needs a schematic first?). 
 
 ## Software
-[QMK](https://docs.qmk.fm/newbs) was chosen since it's the standard firmware for wired keyboards, and ZMK is used for wireless ones. It also has a configurator called [VIA](https://caniusevia.com/docs/specification) which can be used with QMK to configure the keyboard. The [Compatible Microcontrollers](https://docs.qmk.fm/compatible_microcontrollers) list, also influenced the uC choice. QMK also provides lighting options, Key Lock, Quantum Codes, and Mouse Keys.
+[QMK](https://docs.qmk.fm/newbs) was chosen since it's the most popular firmware for wired keyboards, and ZMK is used for wireless ones. It also has a configurator called [VIA](https://caniusevia.com/docs/specification) which can be used with QMK to configure the keyboard. The [Compatible Microcontrollers](https://docs.qmk.fm/compatible_microcontrollers) list, also influenced the uC choice. QMK also provides lighting options, Key Lock, Quantum Codes, and Mouse Keys.
+
+As mentioned before, studying the [ferris/0_1](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/0_1) and [markstory's keeb](https://mark-story.com/posts/view/building-a-split-keyboard-part-2) ([repo](https://github.com/markstory/qmk_firmware/blob/breadboard-split-prototype/keyboards/handwired/breadboard/matrix.c)) were very important in my understanding of how to create a split keyboard. Therefore, most of the code was inspired by these two projects.
 
 (INSERT GPIO CAPABILITIES HERE)
-
-(write about markstory and ferris 0.1 code)
 
 (write about figuring out QMK code)
 
 ### Programming
 Programming the ATmega would ideally be done through a programming header with a [USBasp](https://www.fischl.de/usbasp/) which can be bought online.
 
+### QMK Development
+For a custom keyboard, it means that you need to fork the [QMK Firmware repository](https://github.com/qmk/qmk_firmware) and create your own keyboard under the `keyboards/` directory. See [Setting Up Your QMK Environment](https://docs.qmk.fm/newbs_getting_started) for more instructions on how to use MSYS2 on Windows to set up the QMK environment, as well as using your fork as the source for building.
+
+[Building Your First Firmware](https://docs.qmk.fm/newbs_building_firmware)
+- Here you create a `keymap.c` file, which is the layout of the keyboard and the different layers. Example [here](https://github.com/qmk/qmk_firmware/blob/master/keyboards/clueboard/66/keymaps/default/keymap.c).
+- Then you compile.
+
+[Flashing Your Keyboard](https://docs.qmk.fm/newbs_flashing)
+- Flashing your keyboard.
+- Test it [here](https://config.qmk.fm/#/test/).
+
+**Documentation**,
+- Should be done with [Documentation Templates](https://docs.qmk.fm/documentation_templates).
+- Also see [Documentation Best Practices](https://docs.qmk.fm/documentation_best_practices).
+- [Make Documentation](https://docs.qmk.fm/getting_started_make_guide) (?)
+
+- [QMK Keyboard Guidelines](https://docs.qmk.fm/hardware_keyboard_guidelines)
+- The line`#include QMK_KEYBOARD_H` at the top in `config.h` includes all keyboard files. ([Source](https://docs.qmk.fm/feature_layouts#tips-for-making-layouts-keyboard-agnostic))
+
 ## Hardware
 After figuring out the split layout, the different features listed above were implemented in the schematic. I wanted to have USB-C for every connector on the PCB just because of how ubiquitous the cables will/have become. Pin headers were added for programming, and the required external I/O. Some indicator LEDs were also implemented for the Caps Lock and the external PWM/GPIO pins.
 
-(write about how initially no GPIO expander would be used)
+Initially no I/O Expander would have been used, and a 24-pin USB-C Connector would connect the rows and columns on the other side of the keyboard. This would work with a USB3.0 cable, but it would mean that the cable is not reversible. For that reason (and many other reasons), it was descided to use an I/O Expander. This is what led me to the Ferris keeb and Mark's project.
 
-(write about hardware issues)
+The biggest hardware issue was actually soldering the USB-C connectors. The connections had to be individually verified and sometimes I wasn't sure if they were actually soldered on because of the small amount of solder required to solder them without bridging. We got there in the end so all good.
 
 ### Microcontroller
 The uC chosen was the popular ATmega32U4. This is the one used in the Pro Micro and it's very popular within the mech keeb community.
   See the compatible microcontrollers [here](https://docs.qmk.fm/compatible_microcontrollers). Using the **ATmega32U4**. See Section 10.3.1 for using PWM outputs. Use PB5-7 for the PWM outputs as shown in the [(PDF) Arduino Micro schematic](assets/arduino-micro-schematic.pdf).
 
 ### Parts Sourcing
-I wanted the cheapest parts possible of course, so most electronics parts were sourced from Mouser and everything else was from AliExpress. All parts are listed in the project BOM and some other great suppliers I found are listed below,
+I wanted the cheapest parts possible of course, so most electronics parts were sourced from Mouser and everything else was from AliExpress. All parts are listed in the project BOM(s) and some other great suppliers I found are listed below,
 
 - [Mechanical Keyboard Parts](https://www.alexotos.com/keyboard-vendor-list/)
 - [Keyboard Parts Wiki](https://www.reddit.com/r/MechanicalKeyboards/wiki/switch_suppliers/)
  
-(LIST)
-
 ## Development
 It was quite difficult to figure out how to develop the keyboard since it's more encouraged to modify an existing one rather than to create one from scratch. Trying to understand how to do things was confusing at the start but it slowly made sense along the way. I've listed some examples and guides below that really helped me initially.
 
@@ -66,10 +85,6 @@ It was quite difficult to figure out how to develop the keyboard since it's more
 - [HalFrgrd/SplitKeyboard](https://github.com/HalFrgrd/SplitKeyboard)
 - [sx60](https://github.com/qmk/qmk_firmware/tree/master/keyboards/sx60)
 - [clueboard/66](https://github.com/qmk/qmk_firmware/tree/master/keyboards/clueboard/66)
-- [ferris/0_1](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/0_1) 
-    - Code taken from here and markstory? 
-- [markstory's keeb](https://mark-story.com/posts/view/building-a-split-keyboard-part-2) also created a split keyboard using USB-C and I2C IO expander : [repo](https://github.com/markstory/qmk_firmware/blob/breadboard-split-prototype/keyboards/handwired/breadboard/matrix.c).
-
 
 ## Links
 - [Keebfolio](https://keebfolio.netlify.app/en/staggered/) : List of keyboards
@@ -84,8 +99,8 @@ It was quite difficult to figure out how to develop the keyboard since it's more
 	- [Absolem Keyboard Example](https://zealot.hu/absolem/)
 	- [Ergogen Tutorial](https://flatfootfox.com/ergogen-introduction/)
 - [QMK Configurator](https://config.qmk.fm/)
+- [QMK Configurator: Step by Step](https://docs.qmk.fm/configurator_step_by_step)
 - [A cool guide](https://www.masterzen.fr/2020/05/03/designing-a-keyboard-part-1/) (unfinished unfortunately)
-    - The Ferris keyboard he talks about is [here](https://github.com/qmk/qmk_firmware/blob/master/keyboards/ferris/0_1/matrix.c).
 - [Documentation for using GPIOs](https://docs.qmk.fm/drivers/gpio).
 
 ## Questions
@@ -93,38 +108,6 @@ It was quite difficult to figure out how to develop the keyboard since it's more
     - Done in `config.h`.
 - How do you create a `keyboard.json`?
     - From the configurator thing but we will use config.h.
-
-## Keyboard Development
-- [QMK Keyboard Guidelines](https://docs.qmk.fm/hardware_keyboard_guidelines)
-- The line`#include QMK_KEYBOARD_H` at the top in `config.h` includes all keyboard files. ([Source](https://docs.qmk.fm/feature_layouts#tips-for-making-layouts-keyboard-agnostic))
-
-## Environment Setup
-Setting the environment to develop QMK.
-
-### [Setting Up Your QMK Environment](https://docs.qmk.fm/newbs_getting_started)
-- Make sure to install MSYS2 correctly as instructed.
-- Because this is a custom keyboard, make sure to make a fork as instructed.
-
-### [Building Your First Firmware](https://docs.qmk.fm/newbs_building_firmware)
-- Here you create a `keymap.c` file, which is the layout of the keyboard and the different layers. Example [here](https://github.com/qmk/qmk_firmware/blob/master/keyboards/clueboard/66/keymaps/default/keymap.c).
-- Then you compile.
-
-### [Flashing Your Keyboard](https://docs.qmk.fm/newbs_flashing)
-- Flashing your keyboard.
-- Test it [here](https://config.qmk.fm/#/test/).
-
-Also see,
-		- [Configuring QMK](https://docs.qmk.fm/config_options)
-			- Explains `ruke.mk` [here](https://docs.qmk.fm/config_options#the-rules-mk-file)
-			- Explains `config.h` [here](https://docs.qmk.fm/config_options#the-config-h-file).
-			- Add an `info.json` as shown [here](https://docs.qmk.fm/reference_info_json).
-				- This file is the same as `keyboard.json`!
-		- The [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) page also talks about the files needed by QMK.
-		- [QMK Configurator: Step by Step](https://docs.qmk.fm/configurator_step_by_step)
-		- **Documentation**,
-			- Should be done with [Documentation Templates](https://docs.qmk.fm/documentation_templates).
-			- Also see [Documentation Best Practices](https://docs.qmk.fm/documentation_best_practices).
-		- [Make Documentation](https://docs.qmk.fm/getting_started_make_guide) (?)
 
 ## Parts
 - Bought these [Gateron G Pro V3](https://www.aliexpress.com/item/1005006376024657.html?spm=a2g0o.productlist.main.1.605072adiAvOlK&algo_pvid=d61302fd-4a3e-4621-9b25-2586d2310526&algo_exp_id=d61302fd-4a3e-4621-9b25-2586d2310526-0&pdp_ext_f=%7B%22order%22%3A%221854%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%2121.38%2121.00%21%21%21202.63%21199.03%21%40210390c217497208645757005e8ffc%2112000036949493892%21sea%21UK%210%21ABX&curPageLogUid=XK9SpElfnDSy&utparam-url=scene%3Asearch%7Cquery_from%3A) for the switches.
@@ -141,3 +124,16 @@ Also see,
 - Power indicator lights... 
 - Fix size of PCBs 
 - Organise notes for posting 
+- Maybe use the MCP23018 since [QMK supports it](https://github.com/qmk/qmk_firmware/blob/master/drivers/gpio/mcp23018.c)? MCP23018 and MCP23017 [use the same code](https://github.com/qmk/qmk_firmware/pull/19824#discussion_r1543839681)? 
+- Put the two projects together like the Ferris does it...this should go well.
+- Add a mechanical/off-board/auxiliary parts schematic sheet where the extras would be put there for the fully system BOM.
+
+## Notes
+See [Configuring QMK](https://docs.qmk.fm/config_options) for the different files needed for QMK, see below:
+- [config.h](https://docs.qmk.fm/config_options#the-config-h-file) is used to configure most things on the keyboard
+- [rules.mk](https://docs.qmk.fm/config_options#the-rules-mk-file) is also used for certain things
+- [info.json](https://docs.qmk.fm/reference_info_json) uses both of these files to dynamically create the keyboard at compile time. DIfferent info.json files at different directories can be combined, instead of having duplicates of one. This file can also be called keyboard.json.
+
+They describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
+
+Other than these files, because of the I2C I/O expander configuration, a [Custom Matrix](https://docs.qmk.fm/custom_matrix) in a matrix.c file is needed. 
