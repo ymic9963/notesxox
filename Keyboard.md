@@ -134,6 +134,6 @@ See [Configuring QMK](https://docs.qmk.fm/config_options) for the different file
 - [rules.mk](https://docs.qmk.fm/config_options#the-rules-mk-file) is also used for certain things
 - [info.json](https://docs.qmk.fm/reference_info_json) uses both of these files to dynamically create the keyboard at compile time. DIfferent info.json files at different directories can be combined, instead of having duplicates of one. This file can also be called keyboard.json.
 
-They describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
+they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
 
 Other than these files, because of the I2C I/O expander configuration, a [Custom Matrix](https://docs.qmk.fm/custom_matrix) in a matrix.c file is needed. 
