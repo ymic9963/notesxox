@@ -14,10 +14,7 @@ My markdown notes plugin
 
 ## Todo for V1 !!!!!!!!!!
 - [x] Opening notes in split windows
-- Are commands a bit too much?
-    - Maybe categorise them based on their file or function?
-    - e.g. either Mdn table.move_column or Mdn table move_column
-        - table, open, toc_generate, formatting, inline_link, history, assets, wikilink, journal, home 
+- [x] Maybe categorise them based on their file or function?
 - Mdn hyperlink_rename
 - Mdn hyperlink_relink
 - Heading navigation 
@@ -31,9 +28,9 @@ My markdown notes plugin
         - [x] moving left or right
         - [x] deleting
     - [x] Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
-- Rename hyperlink stuff to inline link?
+- [x] Rename hyperlink stuff to inline link?
 - Mdn search using vimgrep?
-- Allow visual column bold?
+- [x] Allow visual column bold?
 - Research using zk with mdnotes 
 - Download website source?
     - This would be per link so vimgrep can be used
