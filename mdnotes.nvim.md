@@ -30,11 +30,17 @@ My markdown notes plugin
 - [x] Tables,
     - [x] Columns 
     - [x] Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
+<<<<<<< HEAD
 - [x] Mdn search using vimgrep?
 - [x] Allow visual column bold?
 - [x] Research using zk with mdnotes 
     - [ ] Ask for community input on this 
 - Download website source and place in assets?
+- [x] Rename hyperlink stuff to inline link?
+- Mdn search using vimgrep?
+- [x] Allow visual column bold?
+- Research using zk with mdnotes 
+- Download website source?
     - This would be per link so vimgrep can be used
     - Example for downloading the html 
     -  e https://en.wikipedia.org/wiki/Power_amplifier_classes

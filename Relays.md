@@ -25,4 +25,5 @@ Picure below for contacts in their off-state,
 ([Source](https://forum.digikey.com/t/relay-terminology/799))
 
 ## Design Considerations
-- A [[Flyback Diodes]] might be necessary when switching large loads.
+- A [[Flyback Diodes]] might is necessary on the coil side due to the very high di/dt when you power off the relay. 
+- Good practice is to also use a Zener in series with the Flyback to clamp that voltage and to allow the coil to discharge faster ([Electronics SE](https://electronics.stackexchange.com/a/763267/278524))
