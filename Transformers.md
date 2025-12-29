@@ -14,3 +14,6 @@ which when $a > 1$ it is for a step-down transformer and when it is $a < 1$ it i
 - Step-up or step-down transformers are used to change AC voltage levels.
 - Can be used for [[Digital Isolators]].
 ([Source](https://en.wikipedia.org/wiki/Transformer))
+
+## Transformers vs. Coupled Inductors
+[ESE Question](https://electronics.stackexchange.com/questions/96648/what-is-the-difference-between-a-transformer-and-a-coupled-inductor)

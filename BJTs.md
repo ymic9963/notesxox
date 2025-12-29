@@ -15,6 +15,8 @@ Operate in three different regions,
 - Saturation, fully-on switch,$I_{c} = I_{in}$.
 - Cut-off, fully-off switch, $I_{c} = 0$.
 
+For the BJT to fully open, $V_{BE} = 0.7V$ approx. 
+
 ## Equations
 **Equations below are for NPN BJTs.**
 - Currents, $I_{e} = I_{b} + I_{c}$.

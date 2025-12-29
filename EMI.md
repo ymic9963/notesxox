@@ -1,3 +1,4 @@
+# EMI 
 - Means **Electro-Magnetic Interference** and prevents products from passing **Electro-Magnetic Compliance (EMC)** tests.
 - Originates from electromagnetic radiation.
 - EMC (Electro-Magnetic Compatibility) describes how well electronic devices and equipment function when exposed to electromagnetic interference.
@@ -54,5 +55,5 @@
 - Put an MLCC after the electrolytics to reduce frequency response. Check the capacitor frequency response for this. If there are resonant peaks then change the value. Adding multiple MLCCs of different values don't improve it by much.
 - Add a common mode choke (CMC).
 	  
-[(PDF) PCB Design Techniques to Reduce EMI](assets/Altium - PCB Design Techniques to Reduce EMI.pdf)
+[(PDF) PCB Design Techniques to Reduce EMI](<assets/Altium - PCB Design Techniques to Reduce EMI.pdf>)
 [(PDF) The Engineers’ Practical Guide to EMI Filters](assets/the_engineers_practical_guide_to_emi_filters_-_web.pdf)

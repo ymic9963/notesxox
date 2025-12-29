@@ -70,6 +70,13 @@ An nMOS has a p-type body and a pMOS has an n-type body, therefore the naming is
 ## Body Diode 
 When $V_{GS} = 0V$, a MOSFET can still conduct in reverse, because of the body diode. This means there is a reverse current path with the gate off. In datasheets there is the Reverse Recovery Charge, $Q_{rr}$, which is the amount of charge that accumulates in the body diode. Body diode is due to the MOSFET structure and the PN junctions forming between the source/body and drain. It conducts current during its OFF state from **source to drain on nMOS** and, **drain to source on pMOS**. This also means that it provides a current path for the inductive current to bypass the MOSFET in its off state.
 
+## GaN MOSFETs
+([Video Source](https://youtu.be/vgmqUhvQlww?si=yptOMM44Z20EyxDD))
+Gallium Nitride MOSFETs are used in modern power electronics, for the benefits they have over standard Silicon MOSFETs. These include,
+- Low gate charge, which means easier switching.
+- No body diode, which means there's no reverse recovery.
+- Lower Miller capacitance.
+
 ### Sources,
 - [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
 - [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)

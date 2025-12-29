@@ -13,7 +13,9 @@ Voltage across the capacitor is at its max when the current going through it is 
 
 The $\tan(\delta)$ rating is used to calculate the ESR of a capacitor, because it's dependent on frequency.
 
-Generally, when selecting a capacitor, its voltage rating must be at least 2 or 3 times greater than the expected operating voltage. ([Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)). A good rule of thumb is to select the biggest value in the smallest size. ([Source](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html))
+Generally, when selecting a capacitor, its voltage rating must be at least two or three times greater than the expected operating voltage. ([Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)). This is to ensure it can handle voltage spikes, and that it will have a sufficient lifetime since it won't be used at its max voltage. 
+
+A good rule of thumb is to select the biggest value in the smallest size. ([Source](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html))
 
 Capacitors have a current ripple rating for how fast the current can leave and enter.
 
@@ -56,6 +58,9 @@ See [[Ideal Capacitor]] for a more complex capacitor model.
 		- Very expensive
 	- Aluminium electrolytic capacitors
 - [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
+- Polymer,
+    - Can be drop-in replacement for Electrolytic Polymer,
+        - Can be drop-in replacement for Electrolytic..
 
 ## Uses
 [[Decoupling Capacitors]]
@@ -67,6 +72,11 @@ See [[Ideal Capacitor]] for a more complex capacitor model.
 [[RLC Circuits]]
 [[EMI]] Filtering Capacitors
 [[X2Y Capacitors]]
+
+Some uses from [this video](https://youtu.be/zg_Ejf_LyjI?si=KNW9hegWQanJLLqk),
+- Protecting the supply voltage when switching an inductive load.
+- Removing DC noise on an inductive load by placing a cap in parallel which allows high frequencies to pass through.
+- Cap in parallel of switch for debouncing. 
 
 ## DC Bias Characteristics of MLCCs
 It is called **DC bias derating** and it only applies to Class 2 capacitors. As the applied DC voltage increases, the capacitor's effective capacitance decreases. At the same capacitance and voltage rating, the smaller the size the bigger the decrease. Higher rated voltages doesn't improve its DC bias characteristic. This is a problem in power systems, where there's HV and this will cause the capacitance to fall short of the required value. It is necessary to confirm the MLCC's effective capacitance based on the DC bias characteristic.
@@ -89,11 +99,13 @@ For MLCCs, the inductance can be brought down by having multiple vias in paralle
 - Used as many series LRC shunts as desired,
 - Capacitor values got from the provided [PSpice simulation files by Wurth for their MLCC caps](https://www.we-online.com/en/components/products/pbs/capacitors/multilayer_ceramic_chip_capacitors/mlcc_general_purpose/articles).
 - Rounded cap. specs used are below (0805),
+  
 | Cap. | ESL | ESR | C |
 |--|--|--|--|
 |C_1| 416 pH | 3 mOhms | 10 uF |
 |C_2| 250 pH | 8 mOhms | 1 uF |
 |C_3| 375 pH | 16 mOhms | 100 nF |
+
 - Using 3 different capacitor values,
   ![image.png](assets/image_1726485240791_0.png)
 - Using the same capacitor values,

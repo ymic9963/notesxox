@@ -24,6 +24,7 @@ Index for the different components I have notes for.
 - [[PLC]]
 - [[Digital Isolators]]
 - [[Fuses]] 
+- [[MOV]] 
 
 ## Power
 - [[Linear Dropout Regulators]]

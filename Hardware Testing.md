@@ -1,6 +1,7 @@
 Notes related to testing hardware.
 
 ## General
+- Take the necessary ESD precautions (i.e. antistatic mat, wrist strap, etc.) 
 - Check if all necessary components are soldered.
 - Check first if polarised components are correctly soldered.
 - Check resistances,
@@ -13,6 +14,7 @@ Notes related to testing hardware.
 - Important to note the current draw when nothing is running/connected so that when the next board is being switched on you know what to expect.
     - After this is done, then you connect an actual load and do functional tests.
 - Be as quantitative as possible and not qualitative when doing developmental testing.
+- If doing HV tests (i.e. mains voltage), the board should be on an insulator like a piece of cardboard to minimise the risk of the antistatic mat being connected to live or earth from the board. 
 
 ## PCB Design
 - Make sure to add test points to probe if necessary.
