@@ -37,9 +37,9 @@
         - _[...] each sequence being made by multiplying the previous version by 2, and then repeating it with 1 added. Or looking at it another way: by repeating the previous sequence, interlaced with the values + n/2 (this more closely describes what happens in the algorithm)._
         - Did the first part of this answer, need to do the second one as well. But need to look into specific algorithms.
     - [GeeksForGeeks](https://www.geeksforgeeks.org/write-an-efficient-c-program-to-reverse-bits-of-a-number/)
-    - [(PDF) A new superfast bit reversal algorithm - 2002](assets/A new superfast bit reversal algorithm 2002.pdf)
-    - [(PDF) Fast bit-reversal algorithms - 1989](assets/Fast bit-reversal algorithms -1989.pdf)
-    - [(PDF) Bit Reversal On Uniprocessors - 2001](assets/Bit Reversal On Uniprocessors - 2001.pdf)
+    - [(PDF) A new superfast bit reversal algorithm - 2002](<assets/A new superfast bit reversal algorithm 2002.pdf>)
+    - [(PDF) Fast bit-reversal algorithms - 1989](<assets/Fast bit-reversal algorithms -1989.pdf>)
+    - [(PDF) Bit Reversal On Uniprocessors - 2001](<assets/Bit Reversal On Uniprocessors - 2001.pdf>)
     - [(PDF) DECIMATION IN TIME FOR VALUES OF N THAT ARE NOT A POWER OF 2](assets/GeneralRadixFFT.pdf)
 
 

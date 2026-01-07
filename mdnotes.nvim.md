@@ -30,38 +30,35 @@ My markdown notes plugin
 - [x] Tables,
     - [x] Columns 
     - [x] Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
-<<<<<<< HEAD
 - [x] Mdn search using vimgrep?
 - [x] Allow visual column bold?
 - [x] Research using zk with mdnotes 
     - [ ] Ask for community input on this 
-- Download website source and place in assets?
 - [x] Rename hyperlink stuff to inline link?
-- Mdn search using vimgrep?
 - [x] Allow visual column bold?
-- Research using zk with mdnotes 
-- Download website source?
-    - This would be per link so vimgrep can be used
-    - Example for downloading the html 
-    -  e https://en.wikipedia.org/wiki/Power_amplifier_classes
-    - DeleteInactiveBuffers
-    - w https___en.wikipedia.org_wiki_Power_amplifier_classes.html
-    - lua vim.ui.open(vim.api.nvim_buf_get_name(0))
-- Unformat selection
+- [x] Download website html?
+- [x] Unformat lines
 - [x] Mdn wikilink delete - also deletes file
-- Mdn wikilink prune - delete pages with no references
-- Write data loss disclaimer 
-- ...Tests? 
+- Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
+- Mdn wikilink show_orphans - output orphans to the user
+- [x] Improve formatting.delete() functions 
+- [x] Write data loss disclaimer 
 - [x] Add more rendering plugins
 - [x] Should validate() be used for all inline link functions?
-- Rename sections to fragments? See GFM [here](https://github.github.com/gfm/#example-510) 
-- Rename dest to uri ? 
-- Valid checkhealth
-- Join move_unused and cleanup_unused 
-- wikilink normalize and/or normalize the link internally? 
+- [x] Rename sections to fragments? See GFM [here](https://github.github.com/gfm/#example-510) 
+- [x] Rename dest to uri ? 
+- [x] Valid checkhealth. Maybe leave all checks to that?
+- [x] Join move_unused and cleanup_unused 
+- [x] wikilink normalize and/or normalize the link internally? 
 - Figure out a way for notes with directories?
     - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
     - also check using netrw_keepdir 
+- home open_folder and journal open_folder 
+- Check out using nvim_buf_set_text()
+- How does inline link stuff work on image links?
+- Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
+- Rename any italics or bold references to emphasis or whatever the terms are 
+- ...Tests? 
 
 ## LSPs
 Using LSPs is recommended with mdnotes. Recommended ones are,

@@ -13,6 +13,7 @@
 - Cut a piece instead of using the whole thing due to heat mass.
 - Use flux.
 - Bend the braid to an easier to use shape.
+- Can also fold the braid so that it stays together and the soldering iron has better contact. 
 - For desoldering through-hole,
     - Add solder and flux to the hole
     - Use solder wick with max tip area possible and press down hard
@@ -21,3 +22,9 @@
 
 ## Small Pads/Legs
 When soldering parts like a USB-C connector, the pads are so small you can't even see them. Therefore it is best to not add solder to the pad, but to tin your tip lightly, adding flux to the legs, and then soldering. This is to minimise excess solder on these small legs.
+
+## Images
+
+![SolderingAdvice_1edit.png](assets/SolderingAdvice_1edit.png)
+
+![SolderingAdvice_2.png](assets/SolderingAdvice_2.png)

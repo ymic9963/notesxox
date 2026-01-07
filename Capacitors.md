@@ -15,18 +15,18 @@ The $\tan(\delta)$ rating is used to calculate the ESR of a capacitor, because i
 
 Generally, when selecting a capacitor, its voltage rating must be at least two or three times greater than the expected operating voltage. ([Source](https://resources.pcb.cadence.com/blog/2022-what-size-capacitor-should-i-use)). This is to ensure it can handle voltage spikes, and that it will have a sufficient lifetime since it won't be used at its max voltage. 
 
-A good rule of thumb is to select the biggest value in the smallest size. ([Source](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html))
-
 Capacitors have a current ripple rating for how fast the current can leave and enter.
 
 See [[Ideal Capacitor]] for a more complex capacitor model.
 
-###### Sources
+See [[Decoupling Capacitors]].
+
+Sources:
 - [Electrical reactance](https://en.wikipedia.org/wiki/Electrical_reactance)
 - [Capacitors 1](https://www.electronics-tutorials.ws/capacitor/cap_1.html)
 - [Capacitors 8](https://www.electronics-tutorials.ws/capacitor/cap_8.html)
 - [Coupling Capacitor](https://www.tycorun.com/blogs/news/coupling-capacitor)
-
+- [SchoolPhysics](https://www.schoolphysics.co.uk/age16-19/Electricity%20and%20magnetism/Electrostatics/text/Capacitor_charge_and_discharge_mathematics/index.html)
 ## Equations
 - Total capacitance in series is the sum of $\frac{1}{C_{T}} = \frac{1}{C_{1}} + \frac{1}{C_{2}} + ... + \frac{1}{C_{n}}$.
 - Total capacitance in parallel is the sum of $C_{T} = C_{1} + C_{2} + ... + C_{n}$.
@@ -85,33 +85,6 @@ It is called **DC bias derating** and it only applies to Class 2 capacitors. As 
 	- Effective capacitance of an 0603 decreases by 60%, which is 40% its original value.
 	- Effective capacitance of an 1206 decreases by 20%, which is 80% its original value.
 ([Source](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035))
-
-## Notes on The Myth of Three Capacitor Values
-Values of 10 uF, 1 uF, and 0.1 uF were historically used.
-
-When using THT (leaded caps), they have low Impedance at high frequency, choose a small cap value and small size. If we want the lowest impedance at low frequency as well as the lowest impedance at high frequency, a common practice has been to add two or three capacitors in parallel, where a large value capacitor provides the low impedance at low frequency and a small value capacitor provides the low impedance at high frequency. The parallel combination leverages the best of both configurations. This is **NOT** the case with MLCCs.
-
-For MLCCs, the inductance can be brought down by having multiple vias in parallel. When three different value capacitors with the same ESL are combined in parallel, two parallel resonance peaks are generated between their self-resonant frequencies (read about **parallel resonance circuit**). Designing a Power Distribution Network (PDN), means to keep the impedance profile at the IC flat and low. Reduce the resonance peaks by adding more capacitance and reduce loop inductance, by having capacitors close to power source and pins. Make sure to sculpt impedance profile by using the appropriate capacitor values. MLCC decoupling capacitors should always be the second components placed on the board.
-([Source](https://www.signalintegrityjournal.com/articles/1589-the-myth-of-three-capacitor-values))
-[Another greate article about this](https://codeinsecurity.wordpress.com/2025/01/25/proper-decoupling-practices-and-why-you-should-leave-100nf-behind/)
-
-###### Testing this using Signal Chain Explorer
-- Used as many series LRC shunts as desired,
-- Capacitor values got from the provided [PSpice simulation files by Wurth for their MLCC caps](https://www.we-online.com/en/components/products/pbs/capacitors/multilayer_ceramic_chip_capacitors/mlcc_general_purpose/articles).
-- Rounded cap. specs used are below (0805),
-  
-| Cap. | ESL | ESR | C |
-|--|--|--|--|
-|C_1| 416 pH | 3 mOhms | 10 uF |
-|C_2| 250 pH | 8 mOhms | 1 uF |
-|C_3| 375 pH | 16 mOhms | 100 nF |
-
-- Using 3 different capacitor values,
-  ![image.png](assets/image_1726485240791_0.png)
-- Using the same capacitor values,
-  ![image.png](assets/image_1726485293341_0.png)
-- Inputted the values in the LRC shunts, pressed solve, then "Bode Chart" on the right.
-- 50 Ohms at $V_{S}$.
 
 ## Q Factor
 - Quality factor **Q** which is the ratio of the capacitors reactance and resistance at a specific frequency.
