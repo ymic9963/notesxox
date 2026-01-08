@@ -50,6 +50,8 @@ My markdown notes plugin
 - [x] Valid checkhealth. Maybe leave all checks to that?
 - [x] Join move_unused and cleanup_unused 
 - [x] wikilink normalize and/or normalize the link internally? 
+- [ ] Implement autolinks https://github.github.com/gfm/#autolinks 
+- Fix link stuff not working 
 - Figure out a way for notes with directories?
     - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
     - also check using netrw_keepdir 

@@ -27,7 +27,6 @@ The exported KiCad layout file can then be used with other tools such as [keyboa
 
 Other tools that use KLE exist, such as [swillkb](http://builder.swillkb.com/) to generate a case (untested),  [Keyboard Firmware Builder](https://kbfirmware.com/) to generate firmware (untested),
 
-### KiCad
 Some KiCad plugins that I found that help with keyboard design: Keyboard footprints placer, KLEPlacement, [jeroen94704/klepcbgen](https://github.com/jeroen94704/klepcbgen/) which generates schematic with uUSB and uC, [adamws/kicad-kbplacer](https://github.com/adamws/kicad-kbplacer) which is the same person that made the website I linked above (needs a schematic first?). 
 
 ## Software
