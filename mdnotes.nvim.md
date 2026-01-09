@@ -23,10 +23,7 @@ My markdown notes plugin
 - [x] Mdn inline_link validate
 - [x] Heading navigation 
 - [x] Mdn inline_link convert_to_gfm
-- Improve outliner mode 
-    - Fix indentation of parent item 
-    - Maybe make this default behaviour when using lists? 
-    - Talk about i_CTRL+T  i_CTRL+D and << or >>
+- [x] Improve outliner mode 
 - [x] Tables,
     - [x] Columns 
     - [x] Make docs show how you should use tables and how the column and row commands blend with the Neovim motions
@@ -39,8 +36,6 @@ My markdown notes plugin
 - [x] Download website html?
 - [x] Unformat lines
 - [x] Mdn wikilink delete - also deletes file
-- Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
-- Mdn wikilink show_orphans - output orphans to the user
 - [x] Improve formatting.delete() functions 
 - [x] Write data loss disclaimer 
 - [x] Add more rendering plugins
@@ -50,9 +45,14 @@ My markdown notes plugin
 - [x] Valid checkhealth. Maybe leave all checks to that?
 - [x] Join move_unused and cleanup_unused 
 - [x] wikilink normalize and/or normalize the link internally? 
-- [ ] Implement autolinks https://github.github.com/gfm/#autolinks 
-- Fix link stuff not working 
 - [x] When relink/rename use the current text in the input 
+- [x] Rename any italics or bold references to emphasis or whatever the terms are 
+- [ ] Implement autolinks https://github.github.com/gfm/#autolinks 
+- Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
+- Mdn wikilink show_orphans - output orphans to the user
+- Fix link stuff not working in formatting.md
+- Talk about i_CTRL+T  i_CTRL+D and << or >> in tips
+- Talk about inline_link.validate()
 - Figure out a way for notes with directories?
     - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
     - also check using netrw_keepdir 
@@ -60,11 +60,12 @@ My markdown notes plugin
 - Check out using nvim_buf_set_text()
 - How does inline link stuff work on image links?
 - Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
-- Rename any italics or bold references to emphasis or whatever the terms are 
 - ...Tests? 
 
 ## Next version
 - Create a J mapping that removes ordered and unordered lists 
+- Support inline link titles
+
 ## LSPs
 Using LSPs is recommended with mdnotes. Recommended ones are,
 - [marksman](https://github.com/artempyanykh/marksman)
