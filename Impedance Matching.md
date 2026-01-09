@@ -1,14 +1,15 @@
-- [[Impedance]] matching ensures efficient and accurate signal transmission between different components.
-	- Max power transfer, minimal signal reflections (ringing), preserved signal integrity.
-- Refers to the technique of of adjusting the impedance of a transmission line to match the impedance of the source or load.
-- At high freq. traces act more as components, with different characteristics at different points.
-	- IPC defines a high-speed signal as one when the rise and fall time of a signal is fast enough that the signal can change from one logic state to the other in less time than it takes for it to travel the length of the conductor and back.
-- Use an electronics tool to find the correct trace properties for impedance matching.
-	- [JLCPCB tool](https://jlcpcb.com/pcb-impedance-calculator/)
-	- [Si9000](https://www.polarinstruments.com/products/si/Si9000.html)
-- Manufacturers have preset impedance values, e.g. USB: differential 90 Ohms.
-- Impedance-controlled lines must have a reference layer, typically using adjacent ground or power layers as reference,
-	- The purpose of the reference layer is to provide a return path for the signal and act as electromagnetic shielding. Thus, the reference layer must be poured with solid copper.
+# Impedance Matching 
+[[Impedance]] matching ensures efficient and accurate signal transmission between different components. This means, max power transfer, minimal signal reflections (ringing), preserved signal integrity. It refers to the technique of of adjusting the impedance of a transmission line to match the impedance of the source or load.
+
+At high freq. traces act more as components, with different characteristics at different points. IPC defines a high-speed signal as one when the rise and fall time of a signal is fast enough that the signal can change from one logic state to the other in less time than it takes for it to travel the length of the conductor and back.
+
+Can use an electronics tool to find the correct trace properties for impedance matching.
+- [JLCPCB tool](https://jlcpcb.com/pcb-impedance-calculator/)
+- [Si9000](https://www.polarinstruments.com/products/si/Si9000.html)
+ 
+Sometimes manufacturers have preset impedance values, e.g. USB: differential 90 Ohms.
+
+Impedance-controlled lines must have a reference layer, typically using adjacent ground or power layers as reference. The purpose of the reference layer is to provide a return path for the signal and act as electromagnetic shielding. Thus, the reference layer must be poured with solid copper.
 
 ## Design Considerations
 - Impedance of the traces depend on,

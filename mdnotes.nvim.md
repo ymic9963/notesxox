@@ -52,6 +52,7 @@ My markdown notes plugin
 - [x] wikilink normalize and/or normalize the link internally? 
 - [ ] Implement autolinks https://github.github.com/gfm/#autolinks 
 - Fix link stuff not working 
+- [x] When relink/rename use the current text in the input 
 - Figure out a way for notes with directories?
     - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
     - also check using netrw_keepdir 
@@ -62,6 +63,8 @@ My markdown notes plugin
 - Rename any italics or bold references to emphasis or whatever the terms are 
 - ...Tests? 
 
+## Next version
+- Create a J mapping that removes ordered and unordered lists 
 ## LSPs
 Using LSPs is recommended with mdnotes. Recommended ones are,
 - [marksman](https://github.com/artempyanykh/marksman)
