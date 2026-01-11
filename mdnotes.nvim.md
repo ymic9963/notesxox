@@ -55,6 +55,7 @@ My markdown notes plugin
 - [x] Mdn wikilink show_orphans - output orphans to the user
 - [x] How does inline link stuff work on image links?
 - [x] home open_folder
+- [ ] rename insert_file_behaviour to asset_insert_behaviour 
 - Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
 - ...Tests? 
 
