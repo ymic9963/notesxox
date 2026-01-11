@@ -52,18 +52,18 @@ My markdown notes plugin
 - [x] Write functions to reuse code 
 - [x] Fix link stuff not working in formatting.md
 - [x] Talk about i_CTRL+T  i_CTRL+D and << or >> in tips
-- How does inline link stuff work on image links?
-- Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
-- Mdn wikilink show_orphans - output orphans to the user
-- Figure out a way for notes with directories?
-    - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
-    - also check using netrw_keepdir 
-- home open_folder
+- [x] Mdn wikilink show_orphans - output orphans to the user
+- [x] How does inline link stuff work on image links?
+- [x] home open_folder
 - Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
 - ...Tests? 
 
 ## Next version
+- Figure out a way for notes with directories?
+    - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
+    - also check using netrw_keepdir 
 - Create a J mapping that removes ordered and unordered lists 
+- Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
 - Support inline link titles
 - Support reference links
 - Support footnotes
