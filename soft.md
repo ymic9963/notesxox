@@ -18,6 +18,10 @@ Page for indexing and describing anything soft-dev related.
 - [[regex]]
 - [[Live Coding]]
 - [[Professional Coding]]
+- [[audio-libs]] 
+- [[Raspi CAN Setup]] 
+- [[pkm-apps]] 
+- [[QEMU]] 
 
 ## OS
 - [[Windows]]

@@ -47,24 +47,26 @@ My markdown notes plugin
 - [x] wikilink normalize and/or normalize the link internally? 
 - [x] When relink/rename use the current text in the input 
 - [x] Rename any italics or bold references to emphasis or whatever the terms are 
-- [ ] Implement autolinks https://github.github.com/gfm/#autolinks 
+- [x] Implement autolinks https://github.github.com/gfm/#autolinks 
+- [x] Talk about inline_link.validate()
+- [x] Write functions to reuse code 
+- [x] Fix link stuff not working in formatting.md
+- [x] Talk about i_CTRL+T  i_CTRL+D and << or >> in tips
+- How does inline link stuff work on image links?
 - Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
 - Mdn wikilink show_orphans - output orphans to the user
-- Fix link stuff not working in formatting.md
-- Talk about i_CTRL+T  i_CTRL+D and << or >> in tips
-- Talk about inline_link.validate()
 - Figure out a way for notes with directories?
     - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
     - also check using netrw_keepdir 
-- home open_folder and journal open_folder 
-- Check out using nvim_buf_set_text()
-- How does inline link stuff work on image links?
+- home open_folder
 - Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
 - ...Tests? 
 
 ## Next version
 - Create a J mapping that removes ordered and unordered lists 
 - Support inline link titles
+- Support reference links
+- Support footnotes
 
 ## LSPs
 Using LSPs is recommended with mdnotes. Recommended ones are,

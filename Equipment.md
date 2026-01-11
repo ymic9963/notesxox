@@ -3,7 +3,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
 
 - Bench Power Supplies
 - Multimeters
-- DC eLoads
+- [[DC Electronic Loads]]
 - Oscilloscope
     - Passive probe
     - Differential probe

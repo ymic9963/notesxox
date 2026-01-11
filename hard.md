@@ -29,12 +29,14 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Soldering]]
 - [[Wires]]
 - [[Pollution Degree]] 
+- [[Terminals]] 
 
 ## Current Projects
 - [[DIY Pedals]]
 - [[Footswitch MIDI Scheduler]]
 - [[Proximity MIDI Controller]]
 - [[Keyboard]]
+- [[VIG-BOB-PROJ-NOTES]] 
 - DOD 404 Expression Pedal Mod
 - Shitty Pic Device
 - USB to SPI node

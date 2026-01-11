@@ -1,10 +1,11 @@
 # Audio Libraries
 Starting [resource](https://audiodev.blog/newbie-resources/)
 ## Libraries
-|||||
-|||||
+|title|title|title|title|
+|-|-|-|-|
 |[JUCE](https://github.com/juce-framework/JUCE)|[PortAudio](https://github.com/PortAudio/portaudio)|[libsoundio](https://github.com/andrewrk/libsoundio)|[libsndfile](https://github.com/libsndfile/libsndfile)|
 |[SDL](https://github.com/libsdl-org/SDL)|[OpenAL Soft](https://github.com/kcat/openal-soft)|[RtAudio](https://github.com/thestk/rtaudio)||
+
 ## JUCE
 - Open-source cross-platform C++ application framework.
 - From [website](https://juce.com/),
