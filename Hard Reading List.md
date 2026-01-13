@@ -51,3 +51,5 @@ Notes on what to read about during downtime,
 - Op-Amps
 - [PIC](https://www.microchip.com/en-us/product/pic18f452)
 - Paul's teacher's [website](http://gswce.net/)
+- [Basics of PWM Converters Controller Design. Part III. Peak Current Mode (PCM)](https://www.youtube.com/watch?v=fF-jFFOWSY4&pp=ygUZcGVhayBjdXJyZW50IG1vZGUgY29udHJvbA%3D%3D)
+- [Current Mode Control](https://www.youtube.com/watch?v=WJNPGXivqew&pp=ygUZcGVhayBjdXJyZW50IG1vZGUgY29udHJvbA%3D%3D) 

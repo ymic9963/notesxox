@@ -55,7 +55,7 @@ My markdown notes plugin
 - [x] Mdn wikilink show_orphans - output orphans to the user
 - [x] How does inline link stuff work on image links?
 - [x] home open_folder
-- Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
+- [x] Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
 - ...Tests? 
 
 ## Next version
