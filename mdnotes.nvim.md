@@ -57,6 +57,7 @@ My markdown notes plugin
 - [x] home open_folder
 - [x] Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
 - ...Tests? 
+- Add good issue template with minimal.lua 
 
 ## Next version
 - Figure out a way for notes with directories?

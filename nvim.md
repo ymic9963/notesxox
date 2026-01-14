@@ -49,6 +49,8 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [neovim-tips](https://github.com/saxon1964/neovim-tips) 
 - [LuaSnip](https://github.com/L3MON4D3/LuaSnip) 
 - [nvim-dap](https://github.com/mfussenegger/nvim-dap) 
+- [plainline](github.com/eduardo-antunes/plainline) 
+- [modal](https://github.com/neo451/modal): lua port of tidal
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
@@ -60,6 +62,10 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - Use `:make` to execute build scripts and to have the result populate the quickfix list
 - Use the `after/ftplugin` directory for filetype-specific configuration. Name a file `<type>.lua` where `<type>` is the value returned from `:set ft?` from the buffer of the desired filetype.
 - [`exrc`](https://neovim.io/doc/user/options.html#%27exrc%27) for project-specific configs 
+- Use `:h index.txt` for info on default keymappings
+- Use `:map` for custom keymaps
+- Use `CTRL-F` while in cmdline or `q:` in Normal mode to open the command-line window. Commands can be edited there and you can press Enter on one to execute. ([Source](https://vi.stackexchange.com/questions/31465/can-the-command-line-be-edited-navigated-using-vim-commands))
+- Using `g` to execute commands on different patterns, e.g. `:g/pattern/d` to delete all lines matching `pattern`. ([Source](https://vim.fandom.com/wiki/Power_of_g))
 
 ## Key Combos
 - `0` :: start of line
