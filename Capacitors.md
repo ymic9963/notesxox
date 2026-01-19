@@ -72,6 +72,7 @@ Sources:
 [[RLC Circuits]]
 [[EMI]] Filtering Capacitors
 [[X2Y Capacitors]]
+[[Capacitive Dropper]]
 
 Some uses from [this video](https://youtu.be/zg_Ejf_LyjI?si=KNW9hegWQanJLLqk),
 - Protecting the supply voltage when switching an inductive load.

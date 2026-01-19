@@ -1,20 +1,12 @@
 # Inductors
-- Voltage leads the current by 90 degrees.
-    - Think of +$j$ and -$j$ on a Re/Im diagram.
-    - This is because 0V implies max current across the inductor, whereas with a resistive load they would be in-phase.
-- Used to introduce inductance into a circuit which opposes the change of current flow.
-- Even a trace or a wire can have some amount of inductance due to the current flowing through it.
-- Also called a **choke**.
-- Can be a loop of wire tightly wrapped around a core,
-    - Can have air, iron, ferrite, or a variable core.
-- As soon as current flows through an inductor, the induced emf opposing (back emf) the applied voltage is maximum.
-    - Due to the rate of change being maximum.
-    - It also opposes the current flow.
-- Inductor current slowly increases until it is constant and maximum,
-    - At the same time the induced emf (or voltage across the inductor) slowly decreases and reaches zero when the current is constant.
-- When the emf is induced in the same circuit of the current flow, then the effect is called self-induction.
-### Mutual Induction
-- When the emf is induced in an adjacent coil, the effect is called mutual induction,
+Notes on inductors
+
+Used to introduce inductance into a circuit which opposes the change of current flow. Even a trace or a wire can have some amount of inductance due to the current flowing through it. In inductors the voltage leads the current by 90 degrees and they are sometimes called a choke.
+
+Usually a loop of wire tightly wrapped around a core, which can be air, iron, ferrite, or a variable core. As soon as current flows through an inductor, the induced emf opposing (back emf) the applied voltage is maximum, due to the rate of change being maximum. It also opposes the current flow and inductor current slowly increases until it is constant and maximum, which is also called saturated. At the same time the induced emf (or voltage across the inductor) slowly decreases and reaches zero when the current is constant. When the emf is induced in the same circuit of the current flow, then the effect is called self-induction.
+
+There is also the effect of Mutual Induction which is when the emf is induced in an adjacent coil.
+
 
 ## Equations
 - Equation, $V_{L} = -L \frac {di}{dt}$.
@@ -52,3 +44,4 @@
 ### Sources
 - [LibreTexts](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)/14%3A_Inductance/14.03%3A_Self-Inductance_and_Inductors)
 - [Electronics Tutorials](https://www.electronics-tutorials.ws/inductor/inductor.html)
+- [(Video) How INDUCTOR's work & How to make your own](https://youtu.be/d-E12DlzGGc?si=Eu02Cm_S2OFmZVes)
