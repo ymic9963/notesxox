@@ -7,4 +7,4 @@ Found it on reddit [here](https://www.reddit.com/r/AskElectronics/comments/1qfu1
 [Simulation](assets/toothbrush-charger.asc)
 ![replicating-braun-3757-toothbrush-charger-circuit.jpg](assets/replicating-braun-3757-toothbrush-charger-circuit.jpg)
 
-The toothbrush charger circuit also implements a capacitive dropper, to drop the mains AC to a lower level without the use of a transformer. Sources are [Wikipedia](https://en.wikipedia.org/wiki/Capacitive_power_supply) and [DigiKey](https://www.digikey.co.uk/en/maker/projects/capacitive-dropper/965d2328b35e43079e4eb99cf717137f).
+The toothbrush charger circuit also implements a [[Capacitive Dropper]], to drop the mains AC to a lower level without the use of a transformer. It also has a bleed resistor for the capacitor.
