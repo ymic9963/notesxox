@@ -30,6 +30,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Wires]]
 - [[Pollution Degree]] 
 - [[Terminals]] 
+- [[Example Circuits]] 
 
 ## Current Projects
 - [[DIY Pedals]]
@@ -42,6 +43,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - USB to SPI node
  
 ## eBooks
+- [(PDF) Analog Engineer's Pocket Reference Guide by TI](assets/slyw038d.pdf) 
 - [(PDF) Microelectronic Circuits](assets/Book-Sedra-Smith.pdf)
 - [(PDF) The Engineers’ Practical Guide to EMI Filters](assets/the_engineers_practical_guide_to_emi_filters_-_web.pdf)
     - Introduction to EMI and prevention.

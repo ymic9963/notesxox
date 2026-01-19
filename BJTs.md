@@ -10,10 +10,10 @@ See [[BJT vs MOSFET]] for differences of the two FETs.
 
 A Darlington transistor (or pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
 
-Operate in three different regions,
-- Active Region, $I_{c} = \beta I_{b}$.
-- Saturation, fully-on switch,$I_{c} = I_{in}$.
-- Cut-off, fully-off switch, $I_{c} = 0$.
+Operate in three different regions ([Source](https://www.tutorialspoint.com/basic_electronics/basic_electronics_transistor_regions_operation.htm)),
+- Active Region, usually means it acts as an amplifier, $I_{c} = \beta I_{b}$.
+- Saturation, usually fully-on switch,$I_{c} = I_{in}$.
+- Cut-off, usually fully-off switch, $I_{c} = 0$.
 
 For the BJT to fully open, $V_{BE} = 0.7V$ approx. 
 

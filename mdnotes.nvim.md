@@ -56,8 +56,10 @@ My markdown notes plugin
 - [x] How does inline link stuff work on image links?
 - [x] home open_folder
 - [x] Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
+- [ ] rename insert_file_behaviour to asset_insert_behaviour 
 - ...Tests? 
 - Add good issue template with minimal.lua 
+- Add assets delete 
 
 ## Next version
 - Figure out a way for notes with directories?
