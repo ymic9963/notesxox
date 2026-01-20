@@ -69,6 +69,7 @@ My markdown notes plugin
 - Check MD term usage is correct everywhere!!!!!! 
 - Remove fullstops from vim.notify 
 - Add assets delete which would either use rm or mv to a garbage folder 
+- Check strong emphasis format 
 
 ## Next version
 - Figure out a way for notes with directories?
