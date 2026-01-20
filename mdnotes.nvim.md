@@ -68,6 +68,7 @@ My markdown notes plugin
 - Journal insert entry can also be a function? 
 - Check MD term usage is correct everywhere!!!!!! 
 - Remove fullstops from vim.notify 
+- Add assets delete which would either use rm or mv to a garbage folder 
 
 ## Next version
 - Figure out a way for notes with directories?
@@ -82,11 +83,12 @@ My markdown notes plugin
 - Support strong emphasis ***strong emphasis***
 - Sorting tables by column
 - Updating ToC 
+- Figure out inline images 
 
 ## Post Description
-Hi everyone. Yes this is another markdown notes plugin. However, this one is made for the user that wants to use only Neovim as a note taking application, therefore it is much more Neovim-centric. It is designed to only work for Markdown files and to be as out of your way as possible. It is command-centric, meaning you call commands to execute functionality, and it has all the usual commands for tables, formatting, inline links, Table of Contents, heading navigation, auto-list continuation, etc. 
+Hi everyone. Yes this is another markdown notes plugin. However, this one is made for the user that wants to use only Neovim as a note taking application, therefore it is much more Neovim-centric. It is designed to only work for Markdown files and to be as out of your way as possible. It uses commands to execute functionality, and it has all the usual commands for tables, formatting, inline links, Table of Contents, heading navigation, auto-list continuation, etc. 
 
-Where it shines is that it also provides better WikiLink support and asset management, as well as an Outliner mode. You can insert files or images, which then go to your assets path, and it also helps you manage the unused assets. For WikiLinks you can show orphan pages, rename a page, show references, and follow them to their corresponding pages. It also treats each page as a point in your navigation history, so you can navigate forwards or backwards sequentially. For the Outliner mode, it has special indenting functions that get mapped and unamapped when you enter that mode.
+Where it shines is that it also provides better WikiLink support and asset management, as well as an Outliner mode. You can insert and delete files or images, which then go to your assets path, and it also helps you manage the unused assets. For WikiLinks you can show orphan pages, rename a page, show references, and follow them to their corresponding pages. It also treats each page as a point in your navigation history, so you can navigate forwards or backwards sequentially. For the Outliner mode, it has special indenting functions that get mapped and unamapped when you enter that mode.
 
 I aim to support both the CommonMark link and the GFM link Markdown specs. This means that WikiLinks and inline links are able to be used with GFM-style fragments (e.g. `[[WikiLink#fragment-with-spaces]]`) or as-is fragments (e.g. `[[Wikilink#Fragment With Spaces]]`.
 
@@ -94,7 +96,7 @@ Important to note that I aim to have this plugin be compatible with other Markdo
 
 Most functions are exposed, meaning you can use them in your own way and create your own custom commands. 
 
-Now here's a GIF showing some features because if some of you don't see a GIF in a plugin post you just don't care,
+Now here's a GIF showing some features because a plugin post without any colours will be a flop,
 
 ## LSPs
 Using LSPs is recommended with mdnotes. Recommended ones are,

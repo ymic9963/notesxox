@@ -26,5 +26,7 @@ Inductor V and I diagram to help visualise behaviour.
 	- Think of it like trying to heat something up by trying to use a higher temperature in shorter time intervals.
 	- Riding a bike by pedalling once and letting the inertia propel you forward before you pedal again.
 
-Nice video I saw [(Video) How Buck Converters Really Work (and Why Vout = D·Vin)](https://youtu.be/vQtKPedhi84?si=EKtn739VoQq52log) 
+More Resources,
+
+[(Video) How Buck Converters Really Work (and Why Vout = D·Vin)](https://youtu.be/vQtKPedhi84?si=EKtn739VoQq52log) 
 
