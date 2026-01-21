@@ -6,6 +6,8 @@
 - Cheap soldering irons are bad.
 - Cheap solder is bad.
 
+See here for info on [Solder Tips](https://www.ifixit.com/Wiki/Soldering_Iron_Tips).
+
 ## Using Solder Wick/Braid
 - Use a wide tip for heat transfer or have the tip as flat as possible.
 - Tin the iron a bit for better heat transfer.

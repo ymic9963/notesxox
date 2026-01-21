@@ -87,6 +87,14 @@ It is called **DC bias derating** and it only applies to Class 2 capacitors. As 
 	- Effective capacitance of an 1206 decreases by 20%, which is 80% its original value.
 ([Source](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035))
 
+[(Video) Hidden Capacitance Killers, The Ones That Ruin Projects](https://www.youtube.com/watch?v=D80iWC3FGeA)
+
+Video above shows an equation which is,
+
+$Derating = \frac{Capacitance \times Rated Voltage}{Volume}$
+
+The equation suggests to increase the packages size, which increases the dielectric volume, to limit derating.
+
 ## Q Factor
 - Quality factor **Q** which is the ratio of the capacitors reactance and resistance at a specific frequency.
 	- Equation, $Q = \frac{X_{c}}{ESR}$.

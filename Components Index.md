@@ -11,7 +11,7 @@ Index for the different components I have notes for.
 - [[Thermistors]]
 - [[RTD]]
 - [[Motors]]
-- [[Op-Amps]]
+- [[Operational Amplifiers]]
 - [[ADCs]]
 - [[PID]]
 - [[Comparators]]

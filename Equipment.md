@@ -25,7 +25,9 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
     - [IronOS](https://github.com/Ralim/IronOS)
     - Flash with [blisp](https://github.com/pine64/blisp) to update.
     - [Bob](https://pine64.com/product/pinecil-break-out-board/)
-- [Solder Tips](https://www.ifixit.com/Wiki/Soldering_Iron_Tips)
+- Pace Soldering Station
+- KSGER T12 STM32 907
+    - ([SDG Video](https://www.youtube.com/watch?v=AMvZfOWkApw))
 
 ## (De)solder braid/wick
 ![s-l500.jpg](assets/s-l500.jpg)

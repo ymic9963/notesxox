@@ -1,5 +1,5 @@
 # Compensation Networks
-A frequency compensation technique Used to ensure [[Op-Amps]] and [[DCDC Regulators]] have stability by creating an additional network of poles. This moves the gain curve to the left so that at unity gain the phase shift is less than $360 \degree$. 
+A frequency compensation technique Used to ensure [[Operational Amplifiers]] and [[DCDC Regulators]] have stability by creating an additional network of poles. This moves the gain curve to the left so that at unity gain the phase shift is less than $360 \degree$. 
 
 In op-amps the inverting input adds another $-180 \degree$ therefore the phase shift at unity gain must be less than $-180 \degree$. 
 

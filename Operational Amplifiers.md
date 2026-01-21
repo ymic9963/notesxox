@@ -1,4 +1,4 @@
-# Op-Amps
+# Operational Amplifiers (Op-Amps)
 - Operational amplifier output $V_{out} = A (V_{in+} - V_{in-})$.
 - Open loop gain $A_{ol} = \frac{V_{o}}{V_{E}}$ where $V_{E} = V_{in+} - V_{in-}$.
 	- It is obtained when no feedback is used in the circuit. Normally feedback is added to keep the gain of the circuit to a more useable amount.  ([Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/open-loop-gain/))

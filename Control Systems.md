@@ -22,7 +22,7 @@
 	- Open-loop system.
 		- No feedback, output does not influence input.
 		- Can have feed forward control (or predictive control) which help the system react before an error actually occurs.
-- Equations (used in [[Op-Amps]] ),
+- Equations (used in [[Operational Amplifiers]] ),
 	- Open loop voltage gain, $A_{ol} = \frac{V_{o}}{V_{i}}$.
 	- Loop gain $\beta A$.
 	- Closed loop voltage gain, $A_{fb} = \frac{A_{ol}}{1 + \beta A_{ol}}$.
