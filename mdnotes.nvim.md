@@ -70,6 +70,9 @@ My markdown notes plugin
 - Remove fullstops from vim.notify 
 - Add assets delete which would either use rm or mv to a garbage folder 
 - Check strong emphasis format 
+- Add column locations to certain functions
+- Add command for manual parsing of sections
+- Add disable all autocmds
 
 ## Next version
 - Figure out a way for notes with directories?
@@ -85,6 +88,7 @@ My markdown notes plugin
 - Sorting tables by column
 - Updating ToC 
 - Figure out inline images 
+- Make toggling formats over format indicators more robust 
 
 ## Post Description
 Hi everyone. Yes this is another markdown notes plugin. However, this one is made for the user that wants to use only Neovim as a note taking application, therefore it is much more Neovim-centric. It is designed to only work for Markdown files and to be as out of your way as possible. It uses commands to execute functionality, and it has all the usual commands for tables, formatting, inline links, Table of Contents, heading navigation, auto-list continuation, etc. 
