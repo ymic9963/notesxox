@@ -59,19 +59,19 @@ My markdown notes plugin
 - [x] Maybe use both * and _ in the strong and emphasis patterns so the user config is not used
 - [x] Add disable all autocmds
 - [x] Remove fullstops from vim.notify 
-- [ ] rename insert_file_behaviour to asset_insert_behaviour 
+- [x] Maybe update README desc? 
+- [x] rename insert_file_behaviour to asset_insert_behaviour 
 - [ ] Specify toc depth with command 
 - ...Tests? 
 - Add good issue template with minimal.lua 
 - Check all functions are documented 
-- Maybe update README desc? 
 - Figure out Osascript 
 - Expose useful functions
 - Journal insert entry can also be a function? 
 - Check MD term usage is correct everywhere!!!!!! 
 - Add assets delete which would either use rm or mv to a garbage folder 
 - Check strong emphasis format 
-- Add column locations to certain functions
+- Add column locations or setting cursor location to certain functions
 - Add command for manual parsing of sections
 
 ## Next version
