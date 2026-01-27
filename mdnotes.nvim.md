@@ -57,6 +57,8 @@ My markdown notes plugin
 - [x] home open_folder
 - [x] Follow :h lua-plugin guide, mainly using the annotations <https://luals.github.io/wiki/annotations/>
 - [x] Maybe use both * and _ in the strong and emphasis patterns so the user config is not used
+- [x] Add disable all autocmds
+- [x] Remove fullstops from vim.notify 
 - [ ] rename insert_file_behaviour to asset_insert_behaviour 
 - [ ] Specify toc depth with command 
 - ...Tests? 
@@ -67,12 +69,10 @@ My markdown notes plugin
 - Expose useful functions
 - Journal insert entry can also be a function? 
 - Check MD term usage is correct everywhere!!!!!! 
-- Remove fullstops from vim.notify 
 - Add assets delete which would either use rm or mv to a garbage folder 
 - Check strong emphasis format 
 - Add column locations to certain functions
 - Add command for manual parsing of sections
-- Add disable all autocmds
 
 ## Next version
 - Figure out a way for notes with directories?
