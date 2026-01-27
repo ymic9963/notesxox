@@ -61,6 +61,7 @@ My markdown notes plugin
 - [x] Remove fullstops from vim.notify 
 - [x] Maybe update README desc? 
 - [x] rename insert_file_behaviour to asset_insert_behaviour 
+- [x] Check MD term usage is correct everywhere!!!!!! 
 - [ ] Specify toc depth with command 
 - ...Tests? 
 - Add good issue template with minimal.lua 
@@ -68,7 +69,6 @@ My markdown notes plugin
 - Figure out Osascript 
 - Expose useful functions
 - Journal insert entry can also be a function? 
-- Check MD term usage is correct everywhere!!!!!! 
 - Add assets delete which would either use rm or mv to a garbage folder 
 - Check strong emphasis format 
 - Add column locations or setting cursor location to certain functions
