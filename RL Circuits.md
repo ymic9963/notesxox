@@ -1,3 +1,4 @@
+# RL Circuits
 - Equation, $I = I_{0}(1 - e^{-t/\tau})$,
 	- with $\tau = \frac{L}{R}$.
 - Both series [[RC Circuits]] and RL circuits form a single-pole filter.

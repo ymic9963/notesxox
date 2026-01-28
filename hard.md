@@ -9,7 +9,7 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Control Systems]]
 - [[Phase Shift]]
 - [[Compensation Network]]
-- [[Simple Filters]]
+- [[Filter Circuits]]
 - [[Communications Busses]]
 - [[Common and Differential Mode Signals]]
 - [[Hand Rules]]

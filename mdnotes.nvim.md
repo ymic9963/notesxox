@@ -73,6 +73,8 @@ My markdown notes plugin
 - Check strong emphasis format 
 - Add column locations or setting cursor location to certain functions
 - Add command for manual parsing of sections
+- WikiLinks references with sections also get renamed
+- WikiLinks, original buffer before renaming must be closed and then the new ones should be saved. This is a problem because the file gets renamed but the buffer is still loaded, so once a :wa is used then the old file is saved again.
 
 ## Next version
 - Figure out a way for notes with directories?

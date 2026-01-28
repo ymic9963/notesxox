@@ -33,7 +33,6 @@
 - **Phase Margin** = Difference between the phase angle at unity gain and $-180 \degree$ phase shift. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
 - **Biasing** = Applying a fixed DC voltage or current to a component where AC signals are also present to ensure proper operating conditions.
 - **PDN** = Power Delivery Network.
-- **3dB Bandwidth** = Amplitude drop by 0.707 ($1/\sqrt{2}$) or power drop to 0.5.
 - **Large Signal Analysis** = Analysing a model that is accurate over a large range of signals.
 - **Small Signal Analysis** = Analysing a model the is usually non-linear using small variations at the DC biasing (or quiescent) point.
 - **CT** = Current Transformer. See [[Current Sensing]].
@@ -42,6 +41,8 @@
 - **Half-bridge** = In terms of diodes and MOSFETs it implies using two components. 
 - **Creepage** = Distance between conductors along insulated surface. 
 - **Clearance** = Shortest distance between the conductors. 
+- **Cutoff Frequency** = Frequency where the signal's output power is halved - also known as the -3 dB point.
+- **3dB Bandwidth** = Voltage amplitude drop by 0.707 ($1/\sqrt{2}$) or power drop to 0.5.
 
 ### Sources
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)

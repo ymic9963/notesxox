@@ -28,19 +28,19 @@
 
 ## RC Integrator
 - Integrator is a type of Low Pass filter.
-- First R and then C.
-- Triangular output shape.
+- First $R$ and then $C$, where the output is across $C$.
+- Example input is square wave which gives you a triangular output.
 - Higher the frequency, the lower the output amplitude (due to Cap. Reactance).
 - The period T of the input sq. wave, has to be T << RC, because for a good triangle wave at the output, the capacitor shouldn't fully charge or discharge.
-- Equation, $V_{out} = \frac {1}{RC} \int_{0}^{t}V_{in}dt$.
+- Equation, $V_{out} = \frac {1}{RC} \times \int_{0}^{t}V_{in}dt$.
 - Can have two integrator circuits connected to each other to go from square -> triangle -> sine.
 ([Source](https://www.electronics-tutorials.ws/rc/rc-integrator.html))
 
 ## RC Differentiator
 - Differentiator is a type of High Pass filter.
-- First C and then R.
-- Converts a square wave into spikes at the output.
-- Output V is highest at discharged state, and slowly goes down.
+- First $C$ and then $R$, where the output is across $R$.
+- Example input is square wave into spikes at the output.
+- Output $V$ is highest at discharged state, and slowly goes down.
 - When capacitor is fully charged, output V is 0.
 - Shape of output waveform depends on ratio of pulse width to the RC time constant.
     - For the spike to discharge to 37%, the on-pulse period must be equal to RC.

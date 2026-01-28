@@ -1,3 +1,4 @@
+# RLC Circuits
 - Consist of [[Resistors]], [[Inductors]] and [[Capacitors]].
 - Depends on frequency $f$ of the supply.
 - RLC means the components are in that order, with voltages $V_{R}$, $V_{L}$, and $V_{C}$.

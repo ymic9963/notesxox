@@ -1,27 +1,27 @@
 # BJTs
 Three pins, Emitter, Base, Collector. Symbol shown below where the arrow indicates the direction of current. Therefore PNPs are usually biased on the emitter side whereas NPNs are biased on the collector side.
+
 ![what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112.webp](assets/what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112_1743497776483_0.webp)
 
 Arrow points to direction of current flow. For instance in the PNP case, current will flow from the emitter, out of the base and out of the collector. For the NPN, current flows from the base to the emitter and from collector to emitter.
 
 Pneumonic is PNP = **P**ointing I**N** and NPN = **N**ot **P**ointing I**N**.
 
-See [[BJT vs MOSFET]] for differences of the two FETs.
+See [[BJT vs MOSFET]] for differences of the two FET types.
 
-A Darlington transistor (or pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
+A Darlington transistor (or Darlington pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
 
 Operate in three different regions ([Source](https://www.tutorialspoint.com/basic_electronics/basic_electronics_transistor_regions_operation.htm)),
 - Active Region, usually means it acts as an amplifier, $I_{c} = \beta I_{b}$.
 - Saturation, usually fully-on switch,$I_{c} = I_{in}$.
 - Cut-off, usually fully-off switch, $I_{c} = 0$.
 
-For the BJT to fully open, $V_{BE} = 0.7V$ approx. 
+For the BJT to fully open, $V_{BE} = 0.7V$ approx. and $V_{CE}$ is given in the datasheet of the transistor, but is usually close to 0 when fully open.
 
 ## Equations
-**Equations below are for NPN BJTs.**
-- Currents, $I_{e} = I_{b} + I_{c}$.
-- Alpha, $\alpha = \frac{I_{c}}{I_{e}} = \frac{\beta}{\beta + 1}$.
-- Beta, $\beta = \frac{I_{c}}{I_{b}} =  \frac{\alpha}{\alpha - 1}$.
+- Currents, $I_{E} = I_{B} + I_{C}$.
+- Alpha, $\alpha = \frac{I_{C}}{I_{E}} = \frac{\beta}{\beta + 1}$.
+- Beta, $\beta = \frac{I_{C}}{I_{B}} =  \frac{\alpha}{\alpha - 1}$.
 	- Small signal AC beta $\beta_{AC}$, same as $\beta_{f}$, and same as $h_{fe}$.
 	- Large signal DC beta $\beta_{DC}$, same as $\beta_{F}$, and same as $h_{FE}$.
 	- Hybrid parameter $h$. Subscript 'f' subscript means forward gain and 'e' subscript means common emitter.
@@ -44,31 +44,24 @@ For the BJT to fully open, $V_{BE} = 0.7V$ approx.
 	  
 Configuration characteristics table,
 
-| Characteristic | Common Base | Common Emitter | Common Collector |
-|--|--|--|--|
-| Input Impedance | Low | Medium | High |
-| Output Impedance | Very High | High | Low |
-| Phase Shift | 0 | 180 | 0 |
-| Voltage Gain | High | Medium | Low |
-| Current Gain | Low | Medium | High |
-| Power Gain | Low | Very High | Medium |
+|Characteristic  |Common Base|Common Emitter|Common Collector|
+|----------------|-----------|--------------|----------------|
+|Input Impedance |Low        |Medium        |High            |
+|Output Impedance|Very High  |High          |Low             |
+|Phase Shift     |0          |180           |0               |
+|Voltage Gain    |High       |Medium        |Low             |
+|Current Gain    |Low        |Medium        |High            |
+|Power Gain      |Low        |Very High     |Medium          |
 	  
 Use NPN BJTs on the low-side, and PNP BJTs on the high-side (usually). See [[High or Low Side switching]].
 ## Uses
-
-### As a Switch ([Source](https://www.electronics-tutorials.ws/transistor/tran_4.html))
-Small current at the base causes a higher current to flow through the emitter. Can be used in the case where an n-channel MOSFET source can't be tied to ground, and due to a BJT being current controlled, it is much easily used in such cases. See LTC4359 nSHDN pin circuit, where there is a resistor between Vss and ground. To find the resistor value at the base where the BJT is fully open, $R_{B} = \frac{V_{in} - V_{BE}}{I_{B}}$.
-
-To use as a switch, in the PNP case current needs to be taken out of the base, and in the NPN case current needs to be given to the base. Common to have a pull-up/down so that the FET has a default state. Also common to add a resistor to the base to limit the current.
-
-Note that when using it with a load, you want the voltage drop across the BJT to be as low as possible, therefore the base current ($I_{b}$) needs to be high so that the voltage across the BJT ($V_{ce}$) is low for the desired load current or collector current ($I_{c}$) through the BJT. In other words it needs to be as fully open as possible.
-
-### Level Shifter
-See [[Level Shifting]]
+- [[BJT Switch]]
+- See [[Level Shifting]]
 
 ## Architecture
   Bipolar in the name is because of using both holes and electrons to make it function. Two P-N junctions, EBJ and CBJ shown below.
   ![Bipolar-Junction-Transistor.jpg](assets/Bipolar-Junction-Transistor_1743499585337_0.jpg)
+
 ## Sources,
 - [Circuit Digest](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs)
 - [Electronics Tutorials](https://www.electronics-tutorials.ws/transistor/tran_1.html)
