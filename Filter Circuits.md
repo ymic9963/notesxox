@@ -37,7 +37,7 @@ f = 1 / 2{\pi}RC = f_{c}
 $$
 
 ## See more
-[[RC Circuits]].
+[[RC Circuits]]
 [[RL Circuits]]
 [[RLC Circuits]]
 [[LC Circuits]]

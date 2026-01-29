@@ -62,6 +62,7 @@ My markdown notes plugin
 - [x] Maybe update README desc? 
 - [x] rename insert_file_behaviour to asset_insert_behaviour 
 - [x] Check MD term usage is correct everywhere!!!!!! 
+- [x] Figure out a way for notes with directories? Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! also check using netrw_keepdir 
 - [ ] Specify toc depth with command 
 - ...Tests? 
 - Add good issue template with minimal.lua 
@@ -75,12 +76,11 @@ My markdown notes plugin
 - Add command for manual parsing of sections
 - WikiLinks references with sections also get renamed
 - WikiLinks, original buffer before renaming must be closed and then the new ones should be saved. This is a problem because the file gets renamed but the buffer is still loaded, so once a :wa is used then the old file is saved again.
+- Fix cursor for task lists staying on same character
+- Test assets to see if both absolute and relative paths are possible
 
 ## Next version
-- Figure out a way for notes with directories?
-    - Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! 
-    - also check using netrw_keepdir 
-- Create a J mapping that removes ordered and unordered lists 
+- Create a J mapping that removes ordered and unordered lists (is it already implemented?)
 - Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
 - Support inline link titles
 - Support reference links
@@ -91,6 +91,12 @@ My markdown notes plugin
 - Updating ToC 
 - Figure out inline images 
 - Make toggling formats over format indicators more robust 
+
+## Rationale
+Using cwd:
+- No hardcoded location so you can create a notes directory anywhere on any machine
+- Allows having subdirectories within your notes that are isolated from the rest with their own assets.
+- WikiLinks or inline links are based from the current file's directory, meaning you can link anywhere
 
 ## Post Description
 Hi everyone. Yes this is another markdown notes plugin. However, this one is made for the user that wants to use only Neovim as a note taking application, therefore it is much more Neovim-centric. It is designed to only work for Markdown files and to be as out of your way as possible. It uses commands to execute functionality, and it has all the usual commands for tables, formatting, inline links, Table of Contents, heading navigation, auto-list continuation, etc. 
