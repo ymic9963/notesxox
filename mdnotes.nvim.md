@@ -63,6 +63,8 @@ My markdown notes plugin
 - [x] rename insert_file_behaviour to asset_insert_behaviour 
 - [x] Check MD term usage is correct everywhere!!!!!! 
 - [x] Figure out a way for notes with directories? Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! also check using netrw_keepdir 
+- [x] WikiLinks references with sections also get renamed
+- [x] WikiLinks, original buffer before renaming must be closed and then the new ones should be saved. This is a problem because the file gets renamed but the buffer is still loaded, so once a :wa is used then the old file is saved again.
 - [ ] Specify toc depth with command 
 - ...Tests? 
 - Add good issue template with minimal.lua 
@@ -74,8 +76,6 @@ My markdown notes plugin
 - Check strong emphasis format 
 - Add column locations or setting cursor location to certain functions
 - Add command for manual parsing of sections
-- WikiLinks references with sections also get renamed
-- WikiLinks, original buffer before renaming must be closed and then the new ones should be saved. This is a problem because the file gets renamed but the buffer is still loaded, so once a :wa is used then the old file is saved again.
 - Fix cursor for task lists staying on same character
 - Test assets to see if both absolute and relative paths are possible
 
