@@ -54,9 +54,13 @@ Configuration characteristics table,
 |Power Gain      |Low        |Very High     |Medium          |
 	  
 Use NPN BJTs on the low-side, and PNP BJTs on the high-side (usually). See [[High or Low Side switching]].
+
 ## Uses
 - [[BJT Switch]]
 - See [[Level Shifting]]
+
+## Biasing
+- [[Fixed Base Bias]]
 
 ## Architecture
   Bipolar in the name is because of using both holes and electrons to make it function. Two P-N junctions, EBJ and CBJ shown below.
