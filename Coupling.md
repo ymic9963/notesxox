@@ -1,5 +1,7 @@
+# Coupling
+
 ## AC Coupling
-- [[Capacitors]] in series with an AC signal create AC coupling which removes the DC components of the signal.
+- [[Coupling Capacitors]] in series with an AC signal create AC coupling which removes the [[DC Offset]] of the signal.
     - It creates a high-pass filter.
     - Often used in audio circuits to remove the DC bias of one stage to the next.
 ([Source](https://www.soundonsound.com/glossary/ac-coupling))

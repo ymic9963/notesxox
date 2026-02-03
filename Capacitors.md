@@ -5,7 +5,7 @@ Voltage across the capacitor is at its max when the current going through it is 
 
 **When driven by DC**, based on the reactance formula, at 0 Hz frequency the impedance of the capacitor is infinite, therefore no current flows through. In series, no DC passes through for this reason, therefore it is said that a capacitor removes the DC bias of a signal, and provides AC coupling. Can be thought how there's no exchange of +ve or -ve charge on either side of the plates. Acts like a temporary storage device.
 
-**When driven by AC**, it Will only accumulate a limited amount of charge before the voltage changes polarity and it discharges. The higher the frequency, the less charge will accumulate and the smaller the current opposition. Continuous charging/discharging creates a current path due to the electric field forming on the plates. Used for [[Coupling]].
+**When driven by AC**, it Will only accumulate a limited amount of charge before the voltage changes polarity and it discharges. The higher the frequency, the less charge will accumulate and the smaller the current opposition. Continuous charging/discharging creates a current path due to the electric field forming on the plates.
 
 **In parallel**, all have their capacitances added due to each one adding more plate area to the circuit.
 
@@ -65,8 +65,7 @@ Sources:
 ## Uses
 [[Decoupling Capacitors]]
 [[Bulk Capacitors]]
-[[Coupling]]
-    - This also removes the [[DC Offset]]
+[[Coupling Capacitors]]
 [[Capacitive Voltage Divider]]
 [[RC Circuits]]
 [[RLC Circuits]]
