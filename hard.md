@@ -31,6 +31,8 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - [[Pollution Degree]] 
 - [[Terminals]] 
 - [[Example Circuits]] 
+- [[Audio Electronics]]
+- [[Small Signal Analysis]]
 
 ## Current Projects
 - [[DIY Pedals]]

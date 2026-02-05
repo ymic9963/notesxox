@@ -1,5 +1,6 @@
 # C
 Notes for using the C language!
+
 [How to Write Portable C Without Complicating Your Build](https://nullprogram.com/blog/2017/03/30/).
 - C++ book on SO [here](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list/388282#388282)
 - C documentation,
@@ -8,6 +9,8 @@ Notes for using the C language!
 	- [Arean Allocators](https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/)
 
 [(PDF) C - A Modern Approach (2nd Edition)](assets/C - A Modern Approach (2nd Edition).pdf)
+
+[Every embedded Engineer should know this trick](https://www.reddit.com/r/embedded/comments/1q8xpxy/every_embedded_engineer_should_know_this_trick/) with [this comment](https://www.reddit.com/r/embedded/comments/1q8xpxy/comment/nyrbbid/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) showing the non-union way
 
 ## The `int main(int argc, char** argv)`
 - `int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.
@@ -163,11 +166,11 @@ Integrates the code of the inline function in the place of the call. Faster perf
  ```
 int arr[1]
 // is same as
-*(arr + 1*
+*(arr + 1)
 ```
 - The type of pointer tells the compiler how many bytes to move by in each iteration.
 
-## Type Agnostic Functions,
+## Type Agnostic Functions
 - This can be accomplished by passing the item count and data size to the function, and use void pointers or casting for the variables or data blocks.
 - See the [qsort()](https://en.cppreference.com/w/c/algorithm/qsort) function as an example.
     - Also this [SO question](https://stackoverflow.com/questions/72469867/how-to-make-c-functions-agnostic-to-data-type).
@@ -198,3 +201,14 @@ Use Address Sanitisation (ASan) and don't waste your time!!! ASan doesn't work w
 ```bash
 gcc -fsanitize=address -g TestDFTT.c ./dftt.c  -lsndfile -lm -o test.a
 ```
+
+## Unions
+
+[Reddit explanation](https://www.reddit.com/r/C_Programming/comments/8ryf53/can_someone_explain_unions/)
+
+They take up the same space and represent the value in that memory location for all the values in the union.
+
+## Generic Programming
+
+[Reddit post](https://www.reddit.com/r/C_Programming/comments/1bgn8is/generic_programming_in_c/)
+[_Generic keyword](https://www.geeksforgeeks.org/c/_generic-keyword-c/)

@@ -1,5 +1,5 @@
 # Decoupling Capacitors
-Notes on decoupling caps.
+Notes on decoupling caps. They are essentially an RC low-pass filter, see [[Filter Circuits]].
 
 ## Problem
 The high impedance of the PDN at high frequency currents can cause [[Crosstalk]] and [[EMI]] issues. Must ensure stability of power rails by using capacitors as a low impedance path for these high frequency currents. These capacitors **decouple** the high and low frequency currents so only the low frequency currents flow in the PDN.

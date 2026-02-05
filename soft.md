@@ -22,15 +22,19 @@ Page for indexing and describing anything soft-dev related.
 - [[Raspi CAN Setup]] 
 - [[pkm-apps]] 
 - [[QEMU]] 
+- [[PICs]]
 
 ## OS
 - [[Windows]]
 - [[Linux]]
+- [[macOS]]
 
 ## Projects
 - [[edect]] = [[twc]]
 - [[act]]
 - KiCAD Net Class Clearance Matrix
+- [KiABOM](https://github.com/Mage-Control-Systems-Ltd/KiABOM)
+- [NCCM](https://github.com/Mage-Control-Systems-Ltd/NCCM)
 
 ## Programming Processor Families
 - [[Programming TI]]

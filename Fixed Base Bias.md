@@ -21,6 +21,8 @@ V_{CC} = I_{B}R_{B} + V_{BE}
 R_{B} = \frac{V_{CC} - V_{BE}}{I_{B}}
 $$
 
+(this below may not be valid as I need to familiarise myself with small signal analysis of a BJT)
+
 At the input stage, the [[Coupling Capacitors]] should be chosen for a specific cutoff frequency. If choosing $f_{c} = 2 Hz$ then using the cutoff frequency formula with an input signal with $R_{in} = 47k\Omega$,
 $$
 C = 1/2{\pi}Rf_{c}

@@ -78,6 +78,7 @@ My markdown notes plugin
 - Add command for manual parsing of sections
 - Fix cursor for task lists staying on same character
 - Test assets to see if both absolute and relative paths are possible
+- Use scripts to get the asset file paths
 
 ## Next version
 - Create a J mapping that removes ordered and unordered lists (is it already implemented?)
