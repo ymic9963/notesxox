@@ -65,9 +65,9 @@ My markdown notes plugin
 - [x] Figure out a way for notes with directories? Make note that directory structure can be different but wikilinks need to be paths. Also make to use absolute assets path if using nested notes. Test this!!! also check using netrw_keepdir 
 - [x] WikiLinks references with sections also get renamed
 - [x] WikiLinks, original buffer before renaming must be closed and then the new ones should be saved. This is a problem because the file gets renamed but the buffer is still loaded, so once a :wa is used then the old file is saved again.
+- [x] Add good issue template with minimal.lua 
 - [ ] Specify toc depth with command 
 - ...Tests? 
-- Add good issue template with minimal.lua 
 - Check all functions are documented 
 - Figure out Osascript 
 - Expose useful functions

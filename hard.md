@@ -43,6 +43,8 @@ Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Read
 - DOD 404 Expression Pedal Mod
 - Shitty Pic Device
 - USB to SPI node
+- [Print DIY speakers](https://printyourspeakers.com/)
+- [IPC Certification Program](https://www.electronics.org/ipc-designer-certification-program)
  
 ## eBooks
 - [(PDF) Analog Engineer's Pocket Reference Guide by TI](assets/slyw038d.pdf) 

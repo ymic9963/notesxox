@@ -1,3 +1,6 @@
+# TWC
+[EEVBlog Forum Post](https://www.eevblog.com/forum/eda/foss-trace-width-calculator-in-c-using-both-ipc2221-and-ipc2152/)
+
 - **Add**,
     - KiCAD plugin? Use AVRDUDESS style
         - Use wxFormBuilder. Can use a wxTextCtrl with black bg and white fg to mimick the terminal.

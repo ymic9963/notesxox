@@ -141,6 +141,14 @@ Can make a UI for it and call it ACTion or ACTUI.
 	- [How to create windows installer?](https://stackoverflow.com/questions/49624070/sql-updates-migrations-how-to-create-windows-installer/49632260#49632260)
 	- [How do I avoid common design flaws in my WiX / MSI deployment solution?](https://stackoverflow.com/questions/45840086/how-do-i-avoid-common-design-flaws-in-my-wix-msi-deployment-solution/45840087#45840087)
 
+## Requirements Software,
+- [Jama](https://www.jamasoftware.com/)
+- [DOORS](https://www.ibm.com/docs/en/engineering-lifecycle-management-suite/doors/9.7.0?topic=overview-doors)
+
+## Graphical Programming
+- Matlab Simulink
+- [Scilab](https://www.scilab.org/)
+
 ## To Read + Links
 - [Clay](https://github.com/nicbarker/clay) - GUI in C ?
 - [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
