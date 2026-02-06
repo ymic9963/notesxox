@@ -54,9 +54,9 @@ $$
     K_{t} = 60 / (65 - 60) = 12
 $$
 
-### 
-
 for an $I$ approximation, using the Standard Form above and by approximating $T_{i} = \tau$ which is the 63% point of the curve, you can approximate $K_{i} = \frac{K_{p}}{\tau} \times t_{sample}$. Sample time is multiplied by the result because $K_{i}$ is per sample.
+
+### Lambda or Internal Model Control (IMC) Tuning
 
 ## Integral Windup
 ([Source](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller#Integral_windup))
