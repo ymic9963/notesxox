@@ -69,8 +69,9 @@ My markdown notes plugin
 - [x] ...Tests? 
 - [x] Figure out Osascript 
 - [x] Create a J mapping that removes ordered and unordered lists (is it already implemented?)
+- [x] Use scripts to get the asset file paths
 - [ ] Specify toc depth with command or function 
-- [ ] Sorting tables by column
+- [ ] Sorting tables by column using table.sort(). Also allow using a custom function
 - [ ] Add assets delete which would either use rm or mv to a garbage folder 
 - [ ] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
 - [ ] Check strong emphasis format 
@@ -79,9 +80,9 @@ My markdown notes plugin
 - [ ] Fix cursor for task lists staying on same character
 - [ ] Test assets to see if both absolute and relative paths are possible
 - [ ] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
-- [ ] Use scripts to get the asset file paths
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
+- [ ] Function get_md_files_current_dir()
 
 ## Next version
 - Support inline link titles
