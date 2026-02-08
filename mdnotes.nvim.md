@@ -83,6 +83,8 @@ My markdown notes plugin
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
 - [ ] Function get_md_files_current_dir()
+- [ ] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
+- [ ] Mention index and journal files can be absolute or relative
 
 ## Next version
 - Support inline link titles
