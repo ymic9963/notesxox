@@ -66,38 +66,34 @@ My markdown notes plugin
 - [x] WikiLinks references with sections also get renamed
 - [x] WikiLinks, original buffer before renaming must be closed and then the new ones should be saved. This is a problem because the file gets renamed but the buffer is still loaded, so once a :wa is used then the old file is saved again.
 - [x] Add good issue template with minimal.lua 
-- [ ] Specify toc depth with command 
-- ...Tests? 
-- Check all functions are documented 
-- Figure out Osascript 
-- Expose useful functions
-- Journal insert entry can also be a function? 
-- Add assets delete which would either use rm or mv to a garbage folder 
-- Check strong emphasis format 
-- Add column locations or setting cursor location to certain functions
-- Add command for manual parsing of sections
-- Fix cursor for task lists staying on same character
-- Test assets to see if both absolute and relative paths are possible
-- Use scripts to get the asset file paths
+- [x] ...Tests? 
+- [x] Figure out Osascript 
+- [x] Create a J mapping that removes ordered and unordered lists (is it already implemented?)
+- [ ] Specify toc depth with command or function 
+- [ ] Sorting tables by column
+- [ ] Add assets delete which would either use rm or mv to a garbage folder 
+- [ ] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
+- [ ] Check strong emphasis format 
+- [ ] Add column locations or setting cursor location to certain functions
+- [ ] Add command for manual parsing of sections
+- [ ] Fix cursor for task lists staying on same character
+- [ ] Test assets to see if both absolute and relative paths are possible
+- [ ] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
+- [ ] Use scripts to get the asset file paths
+- [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
+- [ ] Check all functions are documented 
 
 ## Next version
-- Create a J mapping that removes ordered and unordered lists (is it already implemented?)
-- Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere
 - Support inline link titles
 - Support reference links
 - Support footnotes
-- Support nested formatting
+- Better nested formatting
 - Support strong emphasis ***strong emphasis***
-- Sorting tables by column
 - Updating ToC 
-- Figure out inline images 
+- Figure out inline images showing in terminal
 - Make toggling formats over format indicators more robust 
-
-## Rationale
-Using cwd:
-- No hardcoded location so you can create a notes directory anywhere on any machine
-- Allows having subdirectories within your notes that are isolated from the rest with their own assets.
-- WikiLinks or inline links are based from the current file's directory, meaning you can link anywhere
+- Screenshot support
+- Get all WikiLink connections for using in graphs
 
 ## Post Description
 Hi everyone. Yes this is another markdown notes plugin. However, this one is made for the user that wants to use only Neovim as a note taking application, therefore it is much more Neovim-centric. It is designed to only work for Markdown files and to be as out of your way as possible. It uses commands to execute functionality, and it has all the usual commands for tables, formatting, inline links, Table of Contents, heading navigation, auto-list continuation, etc. 
