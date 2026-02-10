@@ -72,21 +72,23 @@ My markdown notes plugin
 - [x] Use scripts to get the asset file paths
 - [x] Specify toc depth with command or function 
 - [x] Sorting tables by column using table.sort(). Also allow using a custom function
+- [x] Fix cursor for task lists staying on same character
 - [ ] Add assets delete which would either use rm or mv to a garbage folder 
 - [ ] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
 - [ ] Check strong emphasis format 
 - [ ] Add column locations or setting cursor location to certain functions
-- [ ] Add command for manual parsing of sections
-- [ ] Fix cursor for task lists staying on same character
 - [ ] Test assets to see if both absolute and relative paths are possible
 - [ ] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
+- [ ] Function get_md_files_current_dir()
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
-- [ ] Function get_md_files_current_dir()
 - [ ] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
 - [ ] Mention index and journal files can be absolute or relative
 - [ ] Create an open_containing_folder() for opening the current folder of the current file. Remove the same function from the index file.
+- [ ] Add command for manual parsing of sections
 - [ ] Create Mdn command function e.g. mdn_create_user_command()
+
+[asset](C:\DumpStack.log)
 
 ## Next version
 - Support inline link titles

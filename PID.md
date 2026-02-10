@@ -54,9 +54,25 @@ $$
     K_{t} = 60 / (65 - 60) = 12
 $$
 
-for an $I$ approximation, using the Standard Form above and by approximating $T_{i} = \tau$ which is the 63% point of the curve, you can approximate $K_{i} = \frac{K_{p}}{\tau} \times t_{sample}$. Sample time is multiplied by the result because $K_{i}$ is per sample.
+for an $I$ approximation, using the Standard Form above and by approximating $T_{i} = \tau$ which is the 63% point of the curve, you can approximate $K_{i} = \frac{K_{p}}{ \tau } \times t_{sample}$ where sample time is the time between samples. Sample time is needed because you want to integrate over the area between the different sample points.
 
 ### Lambda or Internal Model Control (IMC) Tuning
+To use this tuning method, first do a test that replicates the real life scenario. Find the dead time $t_{d}$ which is the time where no change happens after a change in the controller's output. Then you need to find the process gain $g_{p}$ which is the change of $PV$ divided by the change in controller output ($\Delta PV / \Delta CO$). To find $\tau$, find the point where the $PV$ value is at 63% and it is the time from the end of the dead time to that 63% value. The closed loop time constant is called $\lambda$ or $t_{cl}$, and should be set between one and three times the value of $\tau$. Three times for a very stable and slower control loop or a smaller value for a faster control loop.
+
+Once all these values have been acquired, the process gain or $K_{p}$ is calculated by,
+$$
+K_{p} = \frac{ \tau }{g_{p} \times (\lambda + t_{d}}
+$$
+and the integral time ($T_{i}$) is equal to $\tau$, and the derivative time ($T_{d}$) is equal to 0. 
+
+[(PDF) Lambda Tuning — the Universal Method for PID Controllers in Process Control](assets/lambda-tuning-universal-method-for-pid-controllers-in-process-control-en-42704.pdf)
+[(PDF) Tuning Control Loops with the IMC Tuning Method](assets/an124_Tuning_Control_Loops_with_the_IMC_Tuning_Method.pdf)
+
+### Ziegler-Nichols Tuning Method 
+Start by finding the ultimate gain $K_{u}$ which is defined at the point where the system has stable and consistent oscillations. From this you then find the oscillation period $T_{u}$ which is the oscillation period. You then use the table below to find the appropriate terms.
+
+([Wikipedia](https://en.wikipedia.org/wiki/Ziegler%E2%80%93Nichols_method))
+([ControlGuru](https://controlguru.com/ziegler-nichols-tuning-poor-choice-for-production-processes/))
 
 ## Integral Windup
 ([Source](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller#Integral_windup))
