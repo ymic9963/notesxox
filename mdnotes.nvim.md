@@ -88,8 +88,6 @@ My markdown notes plugin
 - [ ] Add command for manual parsing of sections
 - [ ] Create Mdn command function e.g. mdn_create_user_command()
 
-[asset](C:\DumpStack.log)
-
 ## Next version
 - Support inline link titles
 - Support reference links
