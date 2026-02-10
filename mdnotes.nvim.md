@@ -87,6 +87,7 @@ My markdown notes plugin
 - [ ] Create an open_containing_folder() for opening the current folder of the current file. Remove the same function from the index file.
 - [ ] Add command for manual parsing of sections
 - [ ] Create Mdn command function e.g. mdn_create_user_command()
+- [ ] Remove checks in autocmds so that you don't enter the autocmd
 
 ## Next version
 - Support inline link titles
