@@ -1,5 +1,5 @@
-## Batteries
-- Battery chargers or BMSs are needed so that batteries are used safely and predictably, i.e. to prevent overcharging. A typical chip to charge a Li-Ion via USB is the [TP4056](https://datasheet.lcsc.com/lcsc/1809261820_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf).
+# Batteries
+Battery chargers or BMSs are needed so that batteries are used safely and predictably, i.e. to prevent overcharging. A typical chip to charge a Li-Ion via USB is the [TP4056](https://datasheet.lcsc.com/lcsc/1809261820_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf).
 
 ## Terminology
 - 1 cell of a battery is 1S and is 4V, e.g. 3S is 12V.
@@ -20,3 +20,6 @@
 - [What is Depth of Discharge and why is it so important?](https://federalbatteries.com.au/news/what-depth-discharge-and-why-it-so-important)
 - [What Is A Battery C Rating](https://www.power-sonic.com/blog/what-is-a-battery-c-rating/)
 - [(PDF) A Guide to Understanding Battery Specifications](assets/summary_battery_specifications.pdf)
+
+## DIY
+You can buy the 18650 batteries on their own in bulk and then buy either Power Bank containers or Storage Boxes that come with the nickel for connecting them, as well as a BMS. You can also buy the BMS separately. If welding you should use a battery spot welder which instantly welds the nickler onto the battery, preventing high temperature from making the battery explode. You can even combine them with [[Solar Panels]] to charge them.
