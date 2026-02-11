@@ -77,10 +77,10 @@ My markdown notes plugin
 - [x] Create an open_containing_folder() for opening the current folder of the current file. Remove the same function from the index file.
 - [x] Check autocmd related settings outside of autocmds
 - [x] Add command for manual parsing of sections
+- [x] Mention index and journal files can be absolute or relative
 - [ ] Add assets delete which would either use rm or mv to a garbage folder 
 - [ ] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
 - [ ] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
-- [ ] Mention index and journal files can be absolute or relative
 - [ ] Create Mdn command function e.g. mdn_create_user_command()
 - [ ] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
 - [ ] Check strong emphasis format 
