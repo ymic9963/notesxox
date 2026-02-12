@@ -88,7 +88,7 @@ My markdown notes plugin
 - [ ] Function get_md_files_current_dir()
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
-
+ 
 ## Next version
 - Support inline link titles
 - Support reference links
