@@ -78,7 +78,7 @@ My markdown notes plugin
 - [x] Check autocmd related settings outside of autocmds
 - [x] Add command for manual parsing of sections
 - [x] Mention index and journal files can be absolute or relative
-- [ ] Add assets delete which would either use rm or mv to a garbage folder 
+- [x] Add assets delete which would either use rm or mv to a garbage folder 
 - [ ] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
 - [ ] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
 - [ ] Create Mdn command function e.g. mdn_create_user_command()
