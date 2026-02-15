@@ -79,13 +79,14 @@ My markdown notes plugin
 - [x] Add command for manual parsing of sections
 - [x] Mention index and journal files can be absolute or relative
 - [x] Add assets delete which would either use rm or mv to a garbage folder 
+- [x] Create Mdn command function e.g. mdn_create_user_command()
+- [x] Function get_md_files_current_dir()
+- [x] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
 - [ ] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
+- [ ] Auto-create assets folder?
 - [ ] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
-- [ ] Create Mdn command function e.g. mdn_create_user_command()
-- [ ] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
 - [ ] Check strong emphasis format 
 - [ ] Add column locations or setting cursor location to certain functions
-- [ ] Function get_md_files_current_dir()
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
  
@@ -100,6 +101,7 @@ My markdown notes plugin
 - Make toggling formats over format indicators more robust 
 - Screenshot support
 - Get all WikiLink connections for using in graphs
+- Better journal templates
 
 ## Post Description
 Hi everyone. Yes this is another markdown notes plugin. However, this one is made for the user that wants to use only Neovim as a note taking application, therefore it is much more Neovim-centric. It is designed to only work for Markdown files and to be as out of your way as possible. It uses commands to execute functionality, and it has all the usual commands for tables, formatting, inline links, Table of Contents, heading navigation, auto-list continuation, etc. 
