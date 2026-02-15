@@ -1,3 +1,8 @@
+## Sun 15 Feb 2026
+
+
+
+---
 # Hardware Development
 Page for indexing anything hardware related. Glossary is [[hard-glossary]]. Reading list is also [[Hard Reading List]].
 

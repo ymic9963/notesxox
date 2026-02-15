@@ -1,3 +1,8 @@
+## Sun 15 Feb 2026
+
+
+
+---
 # mdnotes.nvim
 My markdown notes plugin
 [Repo](https://github.com/ymich9963/mdnotes.nvim)
@@ -82,13 +87,14 @@ My markdown notes plugin
 - [x] Create Mdn command function e.g. mdn_create_user_command()
 - [x] Function get_md_files_current_dir()
 - [x] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
+- [x] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
 - [ ] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
 - [ ] Auto-create assets folder?
-- [ ] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
 - [ ] Check strong emphasis format 
 - [ ] Add column locations or setting cursor location to certain functions
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
+- [ ] Create issues for all new version stuff. Also delete that one that is not a bug but an enhancement
  
 ## Next version
 - Support inline link titles
