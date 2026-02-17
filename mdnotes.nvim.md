@@ -89,7 +89,7 @@ My markdown notes plugin
 - [x] Mdn wikilink annihilate_orphans - delete pages that are not referenced anywhere. Or maybe have a get_orphans() and then let the user use that for themselves
 - [x] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
 - [x] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
-- [ ] Check strong emphasis format 
+- [x] Check strong emphasis format 
 - [ ] Add column locations or setting cursor location to certain functions
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
@@ -100,7 +100,6 @@ My markdown notes plugin
 - Support reference links
 - Support footnotes
 - Better nested formatting
-- Support strong emphasis ***strong emphasis***
 - Updating ToC 
 - Figure out inline images showing in terminal
 - Make toggling formats over format indicators more robust 
