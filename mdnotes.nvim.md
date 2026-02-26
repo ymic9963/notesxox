@@ -108,6 +108,8 @@ My markdown notes plugin
 - Screenshot support
 - Get all WikiLink connections for using in graphs
 - Better journal templates
+- Undo history for renaming
+- Treesitter parsing
 
 ## Post Description
 Hi everyone. Yes this is another markdown notes plugin. However, this one is made for the user that wants to use only Neovim as a note taking application, therefore it is much more Neovim-centric. It is designed to only work for Markdown files and to be as out of your way as possible. It uses commands to execute functionality, and it has all the usual commands for tables, formatting, inline links, Table of Contents, heading navigation, auto-list continuation, etc. 
