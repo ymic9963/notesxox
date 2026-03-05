@@ -17,3 +17,5 @@ which when $a > 1$ it is for a step-down transformer and when it is $a < 1$ it i
 
 ## Transformers vs. Coupled Inductors
 [ESE Question](https://electronics.stackexchange.com/questions/96648/what-is-the-difference-between-a-transformer-and-a-coupled-inductor)
+
+[(Video) How Power Transformers work ? | Epic 3D Animation](https://youtu.be/96Vekm8Ws4U)

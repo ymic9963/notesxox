@@ -85,3 +85,5 @@ Gallium Nitride MOSFETs are used in modern power electronics, for the benefits t
 - [(PDF) Achieve Bidirectional Control and Protection Through Back-to-Back Connected eFuse Devices](assets/slva948.pdf)
 - [(PDF) Understanding Power MOSFET Parameters](assets/an-1001_a1611.pdf)
 - [(PDF) Power MOSFET Body Diode Continuous Current Carrying Capability](assets/snvaa86.pdf)
+- [(Video) This CHIP Changed the WORLD! MOSFET (ElectroBOOM101 - 012)](https://youtu.be/lyfx8CL7AkI)
+- [(Video) Everything You Need to Know about MOSFETs](https://youtu.be/ElTTOsj3y-Q)
