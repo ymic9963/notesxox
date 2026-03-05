@@ -1,4 +1,4 @@
-# Harware Glossary
+# Glossary
 
 - **Open-drain** = Open-collector = pin driven by a single transistor which pulls the pin up or down. Signal usually needs a pullup and it gets pulled low by the transistor. If the output device is off, the pin is left floating.
 - **Hi-z** = open = floating = a pin state.
@@ -48,3 +48,4 @@
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)
 - [Microstrip & Stripline Info](https://www.protoexpress.com/blog/difference-between-microstrip-stripline-pcb/)
 - [μP & μC Info](https://www.geeksforgeeks.org/whats-difference-between-microcontoller-%C2%B5c-and-microprocessor-%C2%B5p/)
+

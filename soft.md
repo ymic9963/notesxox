@@ -23,6 +23,7 @@ Page for indexing and describing anything soft-dev related.
 - [[pkm-apps]] 
 - [[QEMU]] 
 - [[PICs]]
+- [[AI]]
 
 ## OS
 - [[Windows]]

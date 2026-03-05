@@ -95,6 +95,8 @@ My markdown notes plugin
 - [ ] Add column locations or setting cursor location to certain functions
 - [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [ ] Check all functions are documented 
+- [ ] Add ci/cd
+- [ ] Create an example for getting the wordcount of all files in the cwd, creating a table for them, and sorting by descending.
 - [ ] Create issues for all new version stuff. Also delete that one that is not a bug but an enhancement
  
 ## Next version
