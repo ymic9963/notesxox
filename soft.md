@@ -24,6 +24,7 @@ Page for indexing and describing anything soft-dev related.
 - [[QEMU]] 
 - [[PICs]]
 - [[AI]]
+- [[Simulink]]
 
 ## OS
 - [[Windows]]
