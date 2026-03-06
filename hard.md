@@ -1,5 +1,5 @@
 # Hardware Development
-Page for indexing anything hardware related. Glossary is [[Glossary]]. Reading list is also [[Hard Reading List]].
+Page for indexing anything hardware related. Also see [[Glossary]]. Reading list is also [[Hard Reading List]].
 
 ## Notes Index
 - [[Components Index]]
