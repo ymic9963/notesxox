@@ -11,3 +11,4 @@ Notes on Simulink
 - Use Embedded Coder to see the code for the blocks. Can also open the generated project in CCS.
 - If bugs in blocks exist then you need to create modified .tlc files from the ones in the toolbox directory, and add these to the Matlab path, and the model custom templates.
 - Set the sample time in the solver in model settings.
+
