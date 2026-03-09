@@ -90,11 +90,11 @@ My markdown notes plugin
 - [x] Improve journal insert_entrry(). Make it open the journal file when executed and check if the first line is the output of strftime() so that an entry is made automatically when executing the command.
 - [x] Journal insert entry can also be a function?  Same with assets path? Mention dynamic asset paths
 - [x] Check strong emphasis format 
-- [ ] The under cursor functions should allow the cursor to be moved, maybe have a opts specifically for location
-- [ ] Rename class names to mdn.whatever
-- [ ] Add column locations or setting cursor location to certain functions
-- [ ] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
-- [ ] Check all functions are documented 
+- [x] The under cursor functions should allow the cursor to be moved, maybe have a opts specifically for location
+- [x] Rename class names to mdn.whatever
+- [x] Add column locations or setting cursor location to certain functions
+- [x] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
+- [x] Check all functions are documented 
 - [ ] Add ci/cd
 - [ ] Create an example for getting the wordcount of all files in the cwd, creating a table for them, and sorting by descending.
 - [ ] Create issues for all new version stuff. Also delete that one that is not a bug but an enhancement
