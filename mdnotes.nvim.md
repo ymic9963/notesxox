@@ -95,8 +95,8 @@ My markdown notes plugin
 - [x] Add column locations or setting cursor location to certain functions
 - [x] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [x] Check all functions are documented 
-- [ ] insert_row() for inserting rows at different positions in the table. Defaults to appending a row at the end of the table. Need to adapt insert_row_above/below around this function. Do same concept but for columns
-- [ ] Have an edit_cell() function
+- [x] Have an edit_cell() function
+- [ ] insert_row() for inserting rows at different positions in the table. Defaults to appending a row at the end of the table. Need to adapt insert_row_above/below around this function. Do same concept but for columns. These insert functions will allow using a table to insert data as well as an empty row/column.
 - [ ] Make table functions able to pass a tdata object around and optionally not write to buffer
 - [ ] Add ci/cd
 - [ ] Create an example for getting the wordcount of all files in the cwd, creating a table for them, and sorting by descending.
