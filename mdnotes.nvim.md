@@ -1,8 +1,3 @@
-## Sun 15 Feb 2026
-
-
-
----
 # mdnotes.nvim
 My markdown notes plugin
 [Repo](https://github.com/ymich9963/mdnotes.nvim)
@@ -96,12 +91,16 @@ My markdown notes plugin
 - [x] Expose useful functions. Use an opts table and validate input. If it is a string input that modifies function behaviour, it should be in opts.
 - [x] Check all functions are documented 
 - [x] Have an edit_cell() function
-- [ ] insert_row() for inserting rows at different positions in the table. Defaults to appending a row at the end of the table. Need to adapt insert_row_above/below around this function. Do same concept but for columns. These insert functions will allow using a table to insert data as well as an empty row/column.
-- [ ] Make table functions able to pass a tdata object around and optionally not write to buffer
+- [x] insert_row() for inserting rows at different positions in the table. Defaults to appending a row at the end of the table. Need to adapt insert_row_above/below around this function. Do same concept but for columns. These insert functions will allow using a table to insert data as well as an empty row/column.
+- [x] Make table functions able to pass a tdata object around and optionally not write to buffer
+- [x] Create an example for getting the wordcount of all files in the cwd, creating a table for them, and sorting by descending.
 - [ ] Add ci/cd
-- [ ] Create an example for getting the wordcount of all files in the cwd, creating a table for them, and sorting by descending.
 - [ ] Create issues for all new version stuff. Also delete that one that is not a bug but an enhancement
  
+The table functions that write, need to have tdata as a parameter, change tdata specifically withing the function, and also return tdata. If they don't write then use contents.
+
+Only have parse and convert from the MdnTableContents type
+
 ## Next version
 - Support inline link titles
 - Support reference links
