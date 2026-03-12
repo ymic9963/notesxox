@@ -26,6 +26,8 @@ The table functions that write, need to have tdata as a parameter, change tdata 
 
 Only have parse and convert from the MdnTableContents type
 
+Would indexing the files be of any benefit for any function?
+
 ## Next version
 - Support inline link titles
 - Support reference links
