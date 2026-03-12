@@ -94,7 +94,7 @@ My markdown notes plugin
 - [x] insert_row() for inserting rows at different positions in the table. Defaults to appending a row at the end of the table. Need to adapt insert_row_above/below around this function. Do same concept but for columns. These insert functions will allow using a table to insert data as well as an empty row/column.
 - [x] Make table functions able to pass a tdata object around and optionally not write to buffer
 - [x] Create an example for getting the wordcount of all files in the cwd, creating a table for them, and sorting by descending.
-- [ ] Add ci/cd
+- [x] Add ci/cd
 - [ ] Create issues for all new version stuff. Also delete that one that is not a bug but an enhancement
  
 The table functions that write, need to have tdata as a parameter, change tdata specifically withing the function, and also return tdata. If they don't write then use contents.
@@ -106,7 +106,7 @@ Only have parse and convert from the MdnTableContents type
 - Support reference links
 - Support footnotes
 - Better nested formatting
-- Updating ToC 
+- Updating ToC in-place
 - Figure out inline images showing in terminal
 - Make toggling formats over format indicators more robust 
 - Screenshot support

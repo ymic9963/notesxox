@@ -175,5 +175,6 @@ Can make a UI for it and call it ACTion or ACTUI.
 - [CadQuery](https://github.com/CadQuery/cadquery)
 - [Conan C/C++ package manager](https://conan.io/)
 - [Code Browser](https://codebrowser.dev/)
+- [Triple Buffer](https://medium.com/@sgn00/triple-buffer-lock-free-concurrency-primitive-611848627a1e)
   
 [[music]]
