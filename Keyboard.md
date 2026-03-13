@@ -136,3 +136,11 @@ See [Configuring QMK](https://docs.qmk.fm/config_options) for the different file
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
 
 Other than these files, because of the I2C I/O expander configuration, a [Custom Matrix](https://docs.qmk.fm/custom_matrix) in a matrix.c file is needed. 
+
+Use the [Backlight](https://docs.qmk.fm/features/backlight) feature for external LEDs?
+
+The [Split Keyboard](https://docs.qmk.fm/features/split_keyboard) feature is ONLY for using a uC on each side!
+
+Column 6 is on both sides...I  believe this is wong!
+
+New version should have rounded traces and be more artistic!
