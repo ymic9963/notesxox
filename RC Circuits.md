@@ -1,5 +1,7 @@
 # RC Circuits
 - Time constant T or $\tau = RC$, is  the time delay which represents the time response of the circuit when an input step signal is applied at the input.
+- Cutoff freq. equation, $f_{c} = \frac{1}{2 \pi RC}$.
+
 ![rc-rc1.webp](assets/rc-rc1_1733158661934_0.webp "rc-rc1.webp")
 
 ## Charging
@@ -9,6 +11,7 @@
 - 4T point is called the Transient Period.
 - 5T the capacitor is said to be fully charged.
     - Also called the Steady State Period.
+
 ([Source](https://www.electronics-tutorials.ws/rc/rc_1.html))
 
 ## Discharging
@@ -24,6 +27,7 @@
 - 4T Square Wave
     - Does not charge fully,
     - Looks more like a triangle.
+
 ([Source](https://www.electronics-tutorials.ws/rc/rc_3.html))
 
 ## RC Integrator

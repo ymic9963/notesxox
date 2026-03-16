@@ -144,3 +144,16 @@ Generate things from info.json at lib/python/qmk/cli/generate/config_h.py ????
 To create a custom matrix use [this page](https://docs.qmk.fm/custom_matrix).
 
 Need to also create a layout file...
+
+Features it can have (these must be specified in the keymap file),
+[Audio](https://docs.qmk.fm/features/audio)
+[Mouse Keys](https://docs.qmk.fm/features/mouse_keys)
+[Layers](https://docs.qmk.fm/feature_layers)
+[Combos](https://docs.qmk.fm/features/combo)
+
+Maybe:
+[Leader Key](https://docs.qmk.fm/features/leader_key)
+[Key Lock](https://docs.qmk.fm/features/key_lock)
+Custom functions like the F(0) [here](https://docs.qmk.fm/keymap#base-layer)
+
+Using the [ISO Keycodes](https://docs.qmk.fm/faq_keymap#what-are-the-default-keycodes)

@@ -174,7 +174,9 @@ Can make a UI for it and call it ACTion or ACTUI.
 - [OpenSCAD](https://github.com/openscad/openscad/)
 - [CadQuery](https://github.com/CadQuery/cadquery)
 - [Conan C/C++ package manager](https://conan.io/)
+- [CMake FetchContent as a package manager](https://cmake.org/cmake/help/latest/module/FetchContent.html)
 - [Code Browser](https://codebrowser.dev/)
 - [Triple Buffer](https://medium.com/@sgn00/triple-buffer-lock-free-concurrency-primitive-611848627a1e)
+- [Bazel](https://github.com/bazelbuild/bazel) build system
   
 [[music]]
