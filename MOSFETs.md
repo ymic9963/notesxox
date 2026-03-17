@@ -1,7 +1,7 @@
 # MOSFETs
 **Metal Oxide Semiconductor Field Effect Transistor**. Usually has 3 pins which is Gate, Drain and Source. Comes in p-channel (pMOS) and n-channel (nMOS) variants. 
 
-General pneumonic for functionality, **n**MOS needs **n**egative $V_{GS}$ to turn off, whereas **p**MOS needs **p**ositive $V_{GS}$ to turn off. (Compared to $V_{TH}$), or **n**MOS needs **p**ositive $V_{GS}$ to turn on, whereas **p**MOS needs **n**egative $V_{GS}$ to turn on.
+General pneumonic for functionality, **n**MOS needs **n**egative $V_{GS}$ to turn off, whereas **p**MOS needs **p**ositive $V_{GS}$ to turn off. (Compared to $V_{TH}$), or **n**MOS needs **p**ositive $V_{GS}$ to turn on, whereas **p**MOS needs **n**egative $V_{GS}$ to turn on. This means that the gate voltage needs to be either higher or lower than the voltage at the source.
 
 The Gate is basically a capacitor, and therefore due to the dielectric, the current flowing through it is very small. There is an inrush of current to the gate for this reason as well.
 
@@ -55,12 +55,18 @@ Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate 
 
 When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO). Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 
+### Ideal Diodes
+Using a MOSFET as a diode can be better because of the very small voltage drop and therefore less power dissipation (unlike a diode). See [[Power System ORing]]. This means they can also be used for **Reverse Polarity Protection** where the body diode is used to turn the MOSFET on initially, and then it fully turns on. See the [(PDF) Basics of Ideal Diodes](assets/slvae57b.pdf).
+
+For the p-channel case, the body diode turns on the MOSFET initially and which then causes a positive voltage at the source, and a smaller voltage at the gate - a negative $V_{GS}$ since gate is connected to the low side. If the supply is connected backwards, then the gate will have a high voltage, and the source will have the lower voltage - a positive $V_{GS}$ - thus the MOSFET stays off. Similar concept can be applied to an nMOS.
+
 ### Other Uses
 - Used for ORing a PWM signal. PWM pins go into n-MOSFETs then both outputs go into a pMOS to be inverted again. Example below, second pullup here is not needed and all MOSFETs are NO.
+
 ![image.png](assets/image_1732032192913_0.png)
-- Bidirectional Power Switch by using back-to-back MOSFETs.
-- Ideal Diodes.
+
 - Push-Pull or Totem-pole configurations (see below). 0V at gates makes $V_{out}$ high, 5V makes $V_{out}$ low. Open-drain is when the pMOS is not implemented and you only have the nMOS pulling the signal low.
+
 ![image.png](assets/image_1732901326402_0.png)
 
 ## Architecture
@@ -87,3 +93,4 @@ Gallium Nitride MOSFETs are used in modern power electronics, for the benefits t
 - [(PDF) Power MOSFET Body Diode Continuous Current Carrying Capability](assets/snvaa86.pdf)
 - [(Video) This CHIP Changed the WORLD! MOSFET (ElectroBOOM101 - 012)](https://youtu.be/lyfx8CL7AkI)
 - [(Video) Everything You Need to Know about MOSFETs](https://youtu.be/ElTTOsj3y-Q)
+- [(PDF) Basics of Ideal Diodes](assets/slvae57b.pdf)

@@ -125,6 +125,7 @@ A custom matrix would be required for this keyboard, which is what the examples 
 - Maybe use the MCP23018 since [QMK supports it](https://github.com/qmk/qmk_firmware/blob/master/drivers/gpio/mcp23018.c)? MCP23018 and MCP23017 [use the same code](https://github.com/qmk/qmk_firmware/pull/19824#discussion_r1543839681)? 
 - Put the two projects together like the Ferris does it...this should go well.
 - Add a mechanical/off-board/auxiliary parts schematic sheet where the extras would be put there for the fully system BOM.
+- Remove the Vcc from the prog header.
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
