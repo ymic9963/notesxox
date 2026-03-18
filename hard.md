@@ -33,6 +33,7 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [[Example Circuits]] 
 - [[Audio Electronics]]
 - [[Small Signal Analysis]]
+- [[Hardware Debugging]]
 
 ## Current Projects
 - [[DIY Pedals]]

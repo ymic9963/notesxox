@@ -158,3 +158,7 @@ Maybe:
 Custom functions like the F(0) [here](https://docs.qmk.fm/keymap#base-layer)
 
 Using the [ISO Keycodes](https://docs.qmk.fm/faq_keymap#what-are-the-default-keycodes)
+Can adapt the `matrix.c` used by [QMK](https://github.com/qmk/qmk_firmware/blob/master/quantum/matrix.c) 
+See my [issue here](https://github.com/qmk/qmk_firmware/issues/26082) for properly setting up the matrix pins
+
+Must add a [Debounce](https://docs.qmk.fm/feature_debounce_type) type
