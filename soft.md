@@ -25,6 +25,7 @@ Page for indexing and describing anything soft-dev related.
 - [[PICs]]
 - [[AI]]
 - [[Simulink]]
+- [[GPIOs]]
 
 ## OS
 - [[Windows]]

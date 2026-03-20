@@ -58,9 +58,11 @@ Some more QMK-related links,
 - [QMK GPIO Drivers](https://docs.qmk.fm/drivers/gpio)
 - [QMK Toolbox](https://github.com/qmk/qmk_toolbox)
 - [Configuring QMK](https://docs.qmk.fm/config_options)
+- [How to Customize Your Keyboard's Behavior](https://docs.qmk.fm/custom_quantum_functions) 
 - [config.h](https://docs.qmk.fm/config_options)
 - [rules.mk](https://docs.qmk.fm/config_options#the-rules-mk-file)
 - [info.json](https://docs.qmk.fm/reference_info_json)
+- [Custom Matrix](https://docs.qmk.fm/custom_matrix)
 
 ## Hardware
 After figuring out the split layout, the different features listed above were implemented in the schematic. I wanted to have USB-C for every connector on the PCB just because of how ubiquitous the cables will/have become. Pin headers were added for programming, and the required external I/O. Some indicator LEDs were also implemented for the Caps Lock and the external PWM/GPIO pins.
@@ -162,3 +164,13 @@ Can adapt the `matrix.c` used by [QMK](https://github.com/qmk/qmk_firmware/blob/
 See my [issue here](https://github.com/qmk/qmk_firmware/issues/26082) for properly setting up the matrix pins
 
 Must add a [Debounce](https://docs.qmk.fm/feature_debounce_type) type
+
+COL2ROW is how the current flows
+
+Rows are inputs with pull-up resistors therefore appearing constantly high. Columns are outputs with also a default high state. The matrix scan drives each column low, which means that the row will go low on that key press. Then you read the rows.
+
+Examples using mcp23018.h found using vimgrep
+[ktec/ergodone](https://github.com/qmk/qmk_firmware/blob/master/keyboards/ktec/ergodone/matrix.c)
+[mechwild/sugarglider](https://github.com/qmk/qmk_firmware/blob/master/keyboards/mechwild/sugarglider/matrix.c)
+[viktus/sp111](https://github.com/qmk/qmk_firmware/blob/master/keyboards/viktus/sp111/matrix.c)
+[zsa/moonlander](https://github.com/qmk/qmk_firmware/blob/master/keyboards/zsa/moonlander/matrix.c)
