@@ -212,3 +212,8 @@ They take up the same space and represent the value in that memory location for 
 
 [Reddit post](https://www.reddit.com/r/C_Programming/comments/1bgn8is/generic_programming_in_c/)
 [_Generic keyword](https://www.geeksforgeeks.org/c/_generic-keyword-c/)
+
+## Function Attributes
+[GCC Docs for this](https://gcc.gnu.org/onlinedocs/gcc-4.7.2/gcc/Function-Attributes.html)
+
+An example is `__attribute__ ((weak)) void function();` where it allows the re-definition of this function, thus allowing function overrides.
