@@ -61,6 +61,7 @@ Use NPN BJTs on the low-side, and PNP BJTs on the high-side (usually). See [[Hig
 
 ## Biasing
 - [[Fixed Base Bias]]
+- [[Collector Feedback Bias]]
 
 ## Architecture
   Bipolar in the name is because of using both holes and electrons to make it function. Two P-N junctions, EBJ and CBJ shown below.

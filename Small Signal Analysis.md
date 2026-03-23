@@ -13,7 +13,7 @@ For example, in a circuit you would have your quiescent point (Q-point or bias p
 ## BJT
 To use small signal analysis on a BJT, you would use either the Hybrid-Pi model, the T-Model, or the h-parameter model, to model the corresponding voltages and currents.
 
+[[Hybrid-pi model]]
+
 [(PDF) BJT Small Signal Analysis](assets/ece255Lecture_12_Feb22_BJT_Small_Signals.pdf)
-[(PDF) The Hybrid Pi and T Models lecture](<assets/The Hybrid Pi and T Models lecture.pdf>)
-[(Wikipedia) Hybrid-Pi model](https://en.wikipedia.org/wiki/Hybrid-pi_model)
 [(Wikipedia) h-parameter model](https://en.wikipedia.org/wiki/Bipolar_junction_transistor#h-parameter_model)

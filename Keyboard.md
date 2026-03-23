@@ -184,3 +184,5 @@ I had to add some source files to `rules.mk` so that they could be linked.
 Install [QMK Toolbox](https://qmk.fm/toolbox) for easier flashing and debugging of keyboard...but I'm not sure if it works since it didn't set the fuses
 
 Used AVRDUDESS with fuses set to 0xEE L, 0xFF H, 0xFF E
+
+ATmega chip has only up to 400 kHz data transfer speed
