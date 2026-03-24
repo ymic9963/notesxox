@@ -1,10 +1,10 @@
 # EMI 
-- Means **Electro-Magnetic Interference** and prevents products from passing **Electro-Magnetic Compliance (EMC)** tests.
-- Originates from electromagnetic radiation.
-- EMC (Electro-Magnetic Compatibility) describes how well electronic devices and equipment function when exposed to electromagnetic interference.
-	- CE for Europe
+Means **Electro-Magnetic Interference** which originates from electromagnetic radiation.
+
+Prevents products from passing **Electro-Magnetic Compliance (EMC)** tests which describe how well electronic devices and equipment function when exposed to electromagnetic interference. This test is included in the CE mark for Europe.
  
 [(PDF) Wurth Electronics - EMC Debugging on Flyback Converters](assets/WE_EMC_Debugging_on_Flyback_Converters.pdf)
+[(PDF) Wurth Electronics - EMI Shielding & Grounding Solutions](<assets/EMI Shielding & Grounding Solutions.pdf>)
 
 ## Causes
 - Generation of high-freq. digital signals like those from MCUs.

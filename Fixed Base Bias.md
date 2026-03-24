@@ -1,7 +1,7 @@
 # Fixed Base Bias
 In this biasing circuit the transistor has both resistors connected to $V_{CC}$, which means that the base current is constant for any values of $V_{CC}$ and therefore this biasing type is $\beta$ dependent. The input AC signal for this biasing circuit will be at the base of the transistor and the output will be at the collector pin.
 
-(insert picture)
+This configuration is usually used when the transistor is setup to be a switch, due to its low stability and no feedback.
 
 ## Component Values
 
@@ -12,7 +12,7 @@ V_{CC} = I_{C}R_{C} + V_{CE}
 R_{C} = \frac{V_{CC} - V_{CE}}{I_{C}}
 $$
 
-The voltage dropped across $R_{C}$ determines the bias of the output voltage $V_{CE}$ which is the **quiescent point** or **Q-point**. As in the voltage and current when no input signal is present.
+Value of the collector resistor defines the quiescent or Q-point voltage - as in the voltage when no input signal is present.
 
 Finding $I_{C}$ will allow you to figure out what $\beta$ value you need from the transistor datasheet graphs. From these two values you then find the required base current $I_{B} = I_{C} / \beta$.
 
@@ -23,7 +23,10 @@ V_{CC} = I_{B}R_{B} + V_{BE}
 R_{B} = \frac{V_{CC} - V_{BE}}{I_{B}}
 $$
 
-at this stage, when using an AC source, [[Small Signal Analysis]] needs to take place to understand what [[Coupling Capacitors]] value must be used at the input stage.
+Value of the base resistor defines the quiescent or Q-point current - as in the current when no input signal is present.
+
+### Small Signal
+At this stage, when using an AC source, [[Small Signal Analysis]] needs to take place to understand what [[Coupling Capacitors]] value must be used at the input stage.
 
 We first need to use the [[Hybrid-pi model]] to find the $r_{pi}$ value, then using that we can find the total resistance that the capacitor experiences or "looks into", $R_{T} = R_{in} + (R_{b}||r_{pi})$. This value is then used with the cut-off frequency formula to find the capacitor value.
 
