@@ -58,11 +58,7 @@ Use NPN BJTs on the low-side, and PNP BJTs on the high-side (usually). See [[Hig
 ## Uses
 - [[BJT Switch]]
 - See [[Level Shifting]]
-
-## Biasing
-- [[Fixed Base Bias]]
-- [[Collector Feedback Bias]]
-- [[Dual Feedback Bias]]
+- [[Transistor Biasing]]
 
 ## Architecture
   Bipolar in the name is because of using both holes and electrons to make it function. Two P-N junctions, EBJ and CBJ shown below.

@@ -1,6 +1,8 @@
 # Audio Electronics
 
 [[Speakers]]
+[[Amplifiers]]
+[[Transistor Biasing]]
 
 - [Experimentalists Anonymous DIY Archives](https://www.experimentalistsanonymous.com/diy/index.php?dir=Schematics/)
 - [How To Measure The Output Impedance Of Your Guitar](https://www.songbirdfx.com/how-to-measure-the-output-impedance-of-your-guitar/)

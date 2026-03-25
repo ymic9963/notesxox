@@ -46,6 +46,7 @@ $$
 Simulating both fixed base and collector feedback configurations, you can see how the collector feedback remains stable for longer. This was simulated using a value of $Rload = R = 1k / time / 100$.
 
 Another simulation that would simulate the stability more correctly would be to vary the beta value. That can be done with these two lines to create a new transistor model and to step the beta value,
+
 ```
 .model m2N2222 AKO: 2N2222 (Bf = {beta} )
 .step param beta list 200 150 100
@@ -53,3 +54,4 @@ Another simulation that would simulate the stability more correctly would be to 
 
 [dual-feedback-bias.asc](assets/dual-feedback-bias.asc)
 
+([Source](https://www.electronics-tutorials.ws/amplifier/transistor-biasing.html))
