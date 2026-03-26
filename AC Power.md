@@ -12,4 +12,3 @@
 - In mains, 230 VAC is RMS, Vpp is 325 VAC
 
 ([Source](https://www.electronics-tutorials.ws/accircuits/rms-voltage.html))
-
