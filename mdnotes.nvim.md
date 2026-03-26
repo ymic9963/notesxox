@@ -42,3 +42,4 @@ Would indexing the files be of any benefit for any function?
 - Undo history for renaming
 - Treesitter parsing
 
+
