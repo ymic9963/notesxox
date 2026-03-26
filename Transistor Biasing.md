@@ -8,5 +8,4 @@ Looking at different [[Amplifiers]] Classes the Q-Point for these would be diffe
 - [[Collector Feedback Bias]]
 - [[Dual Feedback Bias]]
 - [[Emitter Feedback Bias]]
-
-
+- [[Voltage Divider Bias]]
