@@ -72,6 +72,7 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [(PDF) Motorola MECL System Design Handbook](assets/1983_HB205r1_Motorola_MECL_System_Design_Handbook_4ed.pdf)
 - [(PDF) Noise Reduction Techniques In Electronic Systems](assets/otto_1988_noisereduction.pdf)
 - [(PDF) Small Signal Audio Design 3rd Edition Douglas Self](assets/Small-Signal-Audio-Design-3rd-Edition-Douglas-Self.pdf) 
+- [(PDF) Fundamentals of Microelectronics - Behzad Razavi](assets/fundamentals-of-microelectronics-behzad-razavi.pdf)
 
 ## Standards
 - [(PDF) IPC-2219 Generic Standard Printed Board Design](assets/ipc2221.pdf)
@@ -107,6 +108,7 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 	- [Learning Paths](https://learn.arm.com/)
 	- [Arm Compiler for Embedded FuSa (Functional Safety)](https://developer.arm.com/Tools%21and%20Software/Arm%20Compiler%20for%20Embedded%20FuSa)
 	- [Tools and Software](https://developer.arm.com/Tools%21and%20Software#numberOfResults=48&aq=%40navigationhierarchiescategories%3D%3D%22Tools%20and%20Software%20products%22%20AND%20%40navigationhierarchiescontenttype%3D%3D%22Product%20Information%22)
+- [Kansas University EECS412 Handouts](https://www.ittc.ku.edu/~jstiles/412/handouts/) 
 ## ECAD
 - [[KiCAD]]
 

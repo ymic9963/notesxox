@@ -28,7 +28,7 @@ $$
 Value of the base resistors defines the quiescent or Q-point current - as in the current when no input signal is present.
 
 ### Small Signal
-Similar approach is used to the other bias circuits for figuring out what capacitor to use in the input stage.
+Similar approach is used to the other bias circuits for figuring out what capacitor to use in the input stage. The emitter resistor affects the input impedance such that $R_{T} = R_{in} + (R_{B1 + C}||R_{B2}||(r_{pi} + \beta(r_{e} + R_{E})))$. See the [[Hybrid-pi model]] and [[Transport model]] for more info on this equation.
 
 ## Simulation
 Similar approach to the other bias circuits (I got tired of repeating the same things).

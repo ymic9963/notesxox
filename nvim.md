@@ -5,15 +5,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 [[mdnotes.nvim]]
 
 0.12 additions I will use,
-	vim.pack, can maybe load plugins on command, see[ here](https://github.com/justinmk/config/blob/master/.config/nvim/init.lua#L309)
-    search fuzzy find (see my reddit post)
-	[netrw imporovements](https://github.com/neovim/neovim/pull/35736)
-    [fillchar](https://www.reddit.com/r/neovim/comments/1nxzz9i/new_foldinner_fillchar/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
     [native fuzzy finder](https://cherryramatis.xyz/posts/native-fuzzy-finder-in-neovim-with-lua-and-cool-bindings/)
-    built-in undo tree
-    [pumborder](https://github.com/neovim/neovim/pull/25541)
-    [highlight colours](https://www.reddit.com/r/neovim/comments/1moxwv9/hexadecimal_colors_in_v012_ootb/)
-    [nvim DiffTool](https://github.com/neovim/neovim/commit/fec02ae8e411658a5f97291ac9d7cf7426f1fcbf)
     
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
@@ -31,6 +23,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [Netrw guide](https://vonheikemen.github.io/devlog/tools/using-netrw-vim-builtin-file-explorer/)
 - [why i got rid of all my neovim plugins](https://yobibyte.github.io/vim.html)
 - [Structuring Neovim Lua plugins](https://zignar.net/2022/11/06/structuring-neovim-lua-plugins/) 
+- [fillchar](https://www.reddit.com/r/neovim/comments/1nxzz9i/new_foldinner_fillchar/)
 
 ## Plugins to Try
 - [picker.nvim](https://github.com/santhosh-tekuri/picker.nvim)

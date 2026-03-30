@@ -1,5 +1,5 @@
 # Hybrid-pi model
-Used for analysing small signal behaviour of transistors.
+Also called the $\pi$-model Used for analysing small signal behaviour of transistors.
 
 ![H_pi_model.svg.png](assets/H_pi_model.svg.png)
 Image above is a simplified low-frequency model. The resistor $r_{o}$ is sometimes ommited from the model.
