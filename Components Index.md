@@ -25,6 +25,8 @@ Index for the different components I have notes for.
 - [[Digital Isolators]]
 - [[Fuses]] 
 - [[MOV]] 
+- [[Rheostats]]
+- [[TRIAC]]
 
 ## Power
 - [[Linear Dropout Regulators]]

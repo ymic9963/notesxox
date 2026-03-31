@@ -46,3 +46,4 @@ Linux notes index. See here for [[Linux Glossary]].
     - Note that the option order effects how the command is processed,
     - `find <dir> -type d -name "foo"` finds in `<dir>` all of the directories with the name `foo`.
     - `find <dir> -type f -name “*.dtsi”` find in `<dir>` all files with the extension `.dtsi`.
+- [pv](https://man7.org/linux/man-pages/man1/pv.1.html) -> monitor progress of data through a pipe

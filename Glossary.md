@@ -44,6 +44,7 @@
 - **Cutoff Frequency** = Frequency where the signal's output power is halved - also known as the -3 dB point.
 - **3dB Bandwidth** = Voltage amplitude drop by 0.707 ($1/\sqrt{2}$) or power drop to 0.5.
 - **TRL** = Technological Readiness Level. See [[TRL]].
+- **Assert** = To sset to active state.
 
 ### Sources
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)

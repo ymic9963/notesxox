@@ -1,15 +1,6 @@
 LTspice 24.1.9 for Windows
 Circuit: C:\Users\YiannisMichael\Documents\notesxox\assets\Draft1.net
-Start Time: Tue Mar 24 17:45:21 2026
-solver = Normal
-Maximum thread count: 16
-tnom = 27
-temp = 27
-method = trap
-Direct Newton iteration for .op point succeeded.
-Total elapsed time: 0.052 seconds.
-
-Files loaded:
-C:\Users\YiannisMichael\Documents\notesxox\assets\Draft1.net
-C:\Users\YiannisMichael\AppData\Local\LTspice\lib\cmp\standard.bjt
-
+Start Time: Tue Mar 31 14:53:42 2026
+C:\Users\YiannisMichael\Documents\notesxox\assets\Draft1.net(3): This sub-circuit name is not defined.
+X§U1 N004 N006 N007 TRIAC
+                   ^^^^^^
