@@ -24,7 +24,7 @@ $$
 ### RC Circuit
 The RC circuit is a common analogue low pass filter. Its cutoff frequency of $-3 dB$ point is when $R = X_{C}$. It can be treated as a voltage devider where,
 $$
-V_{out} = V_{in} \times \frac{X_C}{\sqrt{R^2 + X_C^2}}
+V_{out} = V_{in} \times \frac{X_{C}}{\sqrt{R^{2} + X_{C}^{2}}}
 $$
 when $V_{o} / V_{i} = 1 / \sqrt{2}$, it is when $R = X_{C}$.
 
@@ -37,6 +37,7 @@ f = 1 / 2{\pi}RC = f_{c}
 $$
 
 ## See more
+[[Mains Filter]]
 [[RC Circuits]]
 [[RL Circuits]]
 [[RLC Circuits]]

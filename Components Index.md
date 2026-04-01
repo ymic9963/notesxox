@@ -27,6 +27,9 @@ Index for the different components I have notes for.
 - [[MOV]] 
 - [[Rheostats]]
 - [[TRIAC]]
+- [[Thyristor]]
+- [[DIAC]]
+- [[IGBT]]
 
 ## Power
 - [[Linear Dropout Regulators]]
