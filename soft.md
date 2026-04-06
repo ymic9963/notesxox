@@ -26,6 +26,8 @@ Page for indexing and describing anything soft-dev related.
 - [[AI]]
 - [[Simulink]]
 - [[GPIOs]]
+- [[TI]]
+- [[AVR]]
 
 ## OS
 - [[Windows]]
@@ -38,10 +40,6 @@ Page for indexing and describing anything soft-dev related.
 - KiCAD Net Class Clearance Matrix
 - [KiABOM](https://github.com/Mage-Control-Systems-Ltd/KiABOM)
 - [NCCM](https://github.com/Mage-Control-Systems-Ltd/NCCM)
-
-## Programming Processor Families
-- [[Programming TI]]
-- [[Programming ATmega]]
 
 ## WIPs
 **Maybe one day make everything POSIX compliant?** Use POSIX make mainly ([link](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html))
