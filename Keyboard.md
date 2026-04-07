@@ -91,9 +91,13 @@ A custom matrix would be required for this keyboard, which is what the examples 
 ## Examples
 - [HalFrgrd/SplitKeyboard](https://github.com/HalFrgrd/SplitKeyboard)
 - [sx60](https://github.com/qmk/qmk_firmware/tree/master/keyboards/sx60)
+- [mechwild/sugarglider](https://github.com/qmk/qmk_firmware/blob/master/keyboards/mechwild/sugarglider/matrix.c)
 - [clueboard/66](https://github.com/qmk/qmk_firmware/tree/master/keyboards/clueboard/66)
 - [markstory's keeb](https://mark-story.com/posts/view/building-a-split-keyboard-part-2) ([repo](https://github.com/markstory/qmk_firmware/blob/breadboard-split-prototype/keyboards/handwired/breadboard/matrix.c))
 - [ferris/0_1](https://github.com/qmk/qmk_firmware/tree/master/keyboards/ferris/0_1)
+- [ktec/ergodone](https://github.com/qmk/qmk_firmware/blob/master/keyboards/ktec/ergodone/matrix.c)
+- [viktus/sp111](https://github.com/qmk/qmk_firmware/blob/master/keyboards/viktus/sp111/matrix.c)
+- [zsa/moonlander](https://github.com/qmk/qmk_firmware/blob/master/keyboards/zsa/moonlander/matrix.c)
 
 ## Parts
 - Bought these [Gateron G Pro V3](https://www.aliexpress.com/item/1005006376024657.html?spm=a2g0o.productlist.main.1.605072adiAvOlK&algo_pvid=d61302fd-4a3e-4621-9b25-2586d2310526&algo_exp_id=d61302fd-4a3e-4621-9b25-2586d2310526-0&pdp_ext_f=%7B%22order%22%3A%221854%22%2C%22eval%22%3A%221%22%7D&pdp_npi=4%40dis%21GBP%2121.38%2121.00%21%21%21202.63%21199.03%21%40210390c217497208645757005e8ffc%2112000036949493892%21sea%21UK%210%21ABX&curPageLogUid=XK9SpElfnDSy&utparam-url=scene%3Asearch%7Cquery_from%3A) for the switches.
@@ -115,19 +119,31 @@ A custom matrix would be required for this keyboard, which is what the examples 
 - [A cool guide](https://www.masterzen.fr/2020/05/03/designing-a-keyboard-part-1/) (unfinished unfortunately)
 
 ## Future work
+Maybe,
 - Implement the [PCAL6416A](https://www.nxp.com/docs/en/data-sheet/PCAL6416A.pdf) so that the output level of the GPIOs can be changed on the right keyboard only.
     - This would therefore remove the need for a 3V3 LDO on the left side which can just be DNP.
     - Right side would implement the LDO.
     - Might not do this actually since someone might want the broken out GPIOs to be 3V3...
 - More ESD protection? See if it's a problem.
-- Add SP3T switch for 5V/3V3 and have the off point being the middle. This is to ensure proper switching from 5V to 3V3.
 - Power indicator lights... 
-- Fix size of PCBs 
+- Add SP3T switch for 5V/3V3 and have the off point being the middle. This is to ensure proper switching from 5V to 3V3.
 - Organise notes for posting 
 - Maybe use the MCP23018 since [QMK supports it](https://github.com/qmk/qmk_firmware/blob/master/drivers/gpio/mcp23018.c)? MCP23018 and MCP23017 [use the same code](https://github.com/qmk/qmk_firmware/pull/19824#discussion_r1543839681)? 
 - Put the two projects together like the Ferris does it...this should go well.
+- uC might be an issue so maybe best to move it closer to USB connector
+- QMK LUFA Bootloader?
+
+Highest priority for next version:
 - Add a mechanical/off-board/auxiliary parts schematic sheet where the extras would be put there for the fully system BOM.
-- Remove the Vcc from the prog header.
+- Rounded traces
+- Fix size of PCBs 
+- uC 45 degree angle
+- Artsy silkscreen
+- Hardware fuse
+- Fix 3V3 operation based on Figure 21-4
+- uC should not need USBASP header so breakout to regular header
+- Remove the Vcc from the prog header? Or add a jumper to disconnect or add a Vcc to the breakout header
+- Use Pro Micro schematic for 5V and 3V3 operation using a solder jumper
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
@@ -186,3 +202,8 @@ Install [QMK Toolbox](https://qmk.fm/toolbox) for easier flashing and debugging 
 Used AVRDUDESS with fuses set to 0xEE L, 0xFF H, 0xFF E
 
 ATmega chip has only up to 400 kHz data transfer speed
+
+[(PDF) Arduino Pro Micro Schematic v13b.pdf](assets/Pro_Micro_v13b.pdf)
+
+16 MHz not viable at 3V3 so clock division by 8 fuse must be set
+

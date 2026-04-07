@@ -45,6 +45,7 @@
 - **3dB Bandwidth** = Voltage amplitude drop by 0.707 ($1/\sqrt{2}$) or power drop to 0.5.
 - **TRL** = Technological Readiness Level. See [[TRL]].
 - **Assert** = To sset to active state.
+- **PCBA** = PCB Assembly.
 
 ### Sources
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)

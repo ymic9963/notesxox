@@ -7,7 +7,7 @@ Important parameters are,
 - $I_{GT}$ :: Gate trigger current
 - $V_{GT}$ :: Gate trigger voltage
 - $I_{H}$ :: Holding current. The minimum value of anode current required to maintain the Thyristor in the on-state
-- $I_{L}$ :: Latching current. The minimum value of anode current required to maintain the Thyristor in the on-state immediately after switching from the off-state to the on-state has occurred and the triggering signal has been removed. If not specified then it can be assumed to be three times the holding current.
+- $I_{L}$ :: Latching current. If the current through the device doesn not reach the latching current while it is in the on-state, it will not stay on once the gate trigger is removed.
 
 A thyristor turns on at positive voltage between A and K with $I_{L}$, and off when there is no gate signal and there is no current flowing through it. Usually this means at the zero-cross of the AC wave. Using this feature means the thyristor allows for **AC phase control**. 
 
@@ -19,3 +19,4 @@ In a typical lamp circuit with an RC filter connected to a diode on the gate of 
 [Thyristor Tutorial](https://www.electronics-tutorials.ws/power/thyristor.html)
 [Thyristor Circuit](https://www.electronics-tutorials.ws/power/thyristor-circuit.html)
 [Understanding Thyristor SCR Specifications & Parameters](https://www.electronics-notes.com/articles/electronic_components/scr/understanding-scr-thyristor-datasheet-specifications-parameters.php)
+[(PDF) AN2703 Parameter list for SCRs, Triacs, AC Switches, and Diacs](assets/an2703-parameter-list-for-scrs-triacs-ac-switches-and-diacs-stmicroelectronics.pdf)
