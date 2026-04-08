@@ -6,6 +6,40 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 
 0.12 additions I will use,
     [native fuzzy finder](https://cherryramatis.xyz/posts/native-fuzzy-finder-in-neovim-with-lua-and-cool-bindings/)
+
+Improved (?) fuzzy finder from above using my friend GPT
+```
+if vim.fn.executable("rg") == 1 then
+    function _G.RgFindFiles(cmdarg, _)
+        cmdarg = cmdarg or ""
+
+        -- Split into directory + query
+        local dir = vim.fn.fnamemodify(cmdarg, ":h")
+        local query = vim.fn.fnamemodify(cmdarg, ":t")
+
+        if dir == "." then
+            dir = vim.fn.getcwd()
+        else
+            dir = vim.fn.fnamemodify(dir, ":p")
+        end
+
+        -- Get files from directory
+        local files = vim.fn.systemlist(
+            'rg --files --hidden --glob="!**/.git/*" ' .. vim.fn.shellescape(dir)
+        )
+
+        -- If no query, return all files
+        if query == "" or query == cmdarg then
+            return files
+        end
+
+        -- Fuzzy match only the filename part
+        return vim.fn.matchfuzzy(files, query)
+    end
+
+    vim.o.findfunc = 'v:lua.RgFindFiles'
+end
+```
     
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
@@ -103,3 +137,4 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - `:InspectTree` to inspect the highlight groups.
 - `:help highlight-args` to see the different arguments for highlight groups
 - `:help highlight-groups` and `:help treesitter-highlight-groups`
+
