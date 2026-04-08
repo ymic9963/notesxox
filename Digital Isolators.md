@@ -2,7 +2,7 @@
 Devices using **galvanic isolation** to isolate the electrical circuit to prevent current flow, but information can still be transmitted. 
 
 ## Uses
-- Wen two or more electric circuits must communicate, but their grounds may be at different potentials. This breaks ground loops by preventing unwanted current from flowing between two devices.
+- When two or more electric circuits must communicate, but their grounds may be at different potentials. This breaks ground loops by preventing unwanted current from flowing between two devices.
 - For safety, preventing accidental electric shocks.
 
 ## Types
@@ -12,7 +12,8 @@ Devices using **galvanic isolation** to isolate the electrical circuit to preven
 - Used in Ethernet cables.
 - Couple via magnetic flux.
 
-### Opto-isolator (or Opto-coupler)
+### Optoisolator
+- Also called [[Optocoupler]].
 - Transmit information via modulating light.
 - Limited in power capacity.
 - Used to transfer high speed data signals.
