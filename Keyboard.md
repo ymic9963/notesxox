@@ -144,6 +144,7 @@ Highest priority for next version:
 - uC should not need USBASP header so breakout to regular header
 - Remove the Vcc from the prog header? Or add a jumper to disconnect or add a Vcc to the breakout header
 - Use Pro Micro schematic for 5V and 3V3 operation using a solder jumper
+- Add Vcc Gnd and I2C headers for second half of board.
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
@@ -206,4 +207,6 @@ ATmega chip has only up to 400 kHz data transfer speed
 [(PDF) Arduino Pro Micro Schematic v13b.pdf](assets/Pro_Micro_v13b.pdf)
 
 16 MHz not viable at 3V3 so clock division by 8 fuse must be set
+
+Make note for this setting [I2C Master Driver](https://docs.qmk.fm/drivers/i2c)
 

@@ -1,6 +1,12 @@
 # AVR
 Notes on AVR microcontrollers. Used on Arduino boards.
 
+To find the compiled binaries go to `Tools > Preferences > Show verbose output during` and ensure on compile is selected.
+
+When using GPIOs the pin number is an integer except if it's an analogue pin when e.g. `A1` can be used. Usually a pin labelled `D7` is pin 7 and `IO13` is pin 13.
+
+A board reference file can be created when making a custom board.
+
 ## Burning the bootloader
 This term is mentioned a lot when using AVR microncontrollers. It essentially means to burn/write a bootloader onto the chip. This is usually done when using bare metal AVRs that won't have a bootloader on them. Through the Arduino IDE you would have a programmer board with a programmer sketch which you will then used to burn the bootloader. Tutorial for this linked [here](https://www.instructables.com/Burning-Bootloaders-Into-AVRs-Using-Arduino/).
 
