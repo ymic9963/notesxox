@@ -132,6 +132,8 @@ Maybe,
 - Put the two projects together like the Ferris does it...this should go well.
 - uC might be an issue so maybe best to move it closer to USB connector
 - QMK LUFA Bootloader?
+- Use the Split Keyboard feature with 2 uCs? That could be beneficial for better performance and more advanced usage.
+- USB-C could be to the side to signify it's the keyboard connector
 
 Highest priority for next version:
 - Add a mechanical/off-board/auxiliary parts schematic sheet where the extras would be put there for the fully system BOM.
@@ -210,3 +212,10 @@ ATmega chip has only up to 400 kHz data transfer speed
 
 Make note for this setting [I2C Master Driver](https://docs.qmk.fm/drivers/i2c)
 
+The [zsa](https://www.zsa.io) keyboards use the MCP23018 and the dev on the QMK discord (drashna) said that there were reports of missed keystrokes. They also recommended the STM32G0B1 ([Mouser](https://eu.mouser.com/c/semiconductors/embedded-processors-controllers/microcontrollers-mcu/arm-microcontrollers-mcu/?q=STM32G0B1&instock=y&sort=pricing))
+
+ICSP apparently also removes the bootloader every time????? Need to download the bootloader from [here](https://docs.qmk.fm/isp_flashing_guide#atmel-dfu) and then either flash through USB or create production firmware as said [here](https://docs.qmk.fm/isp_flashing_guide#creating-a-production-firmware).
+
+[tzarc/djinn](https://github.com/qmk/qmk_firmware/tree/master/keyboards/tzarc/djinn)
+
+[uC for QMK keyboards comparison](https://gist.github.com/drashna/9acf0368f9a2789fa12bdf749206969c)
