@@ -13,6 +13,8 @@ This term is mentioned a lot when using AVR microncontrollers. It essentially me
 ## Programming
 Some models can be programmed with using In-Circuit Serial Programming (ICSP) using a programmer like [USBasp](https://www.fischl.de/usbasp/). Other models don't have to be programmed in this way and can just use a USB connection for example.
 
+**NOTE**: When using ICSP the bootloader also gets removed!
+
 ### ATmega32U4
 Does not need a ICSP method for programming. The model might come with the required bootloader for programming through USB, and also with the appropriate fuses for an external 8-16 MHz crystal oscillator.
 
