@@ -28,6 +28,8 @@ Page for indexing and describing anything soft-dev related.
 - [[GPIOs]]
 - [[TI]]
 - [[AVR]]
+- [[JSON]]
+- [[YAML]]
 
 ## OS
 - [[Windows]]
