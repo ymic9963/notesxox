@@ -35,6 +35,7 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [[Small Signal Analysis]]
 - [[Hardware Debugging]]
 - [[PDR]]
+- [[Development]]
 
 ## Current Projects
 - [[DIY Pedals]]
