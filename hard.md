@@ -76,6 +76,7 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [(PDF) Small Signal Audio Design - Douglas Self](<assets/Small Signal Audio Design.pdf>)
 - [(PDF) Fundamentals of Microelectronics - Behzad Razavi](assets/fundamentals-of-microelectronics-behzad-razavi.pdf)
 - [(PDF) Wurth - The LTspice XVII Simulator eBook](assets/the-ltspice-xvii-simulator-ebook.pdf)
+- [(PDF) Wurth/ADI Global Power Design Seminar Tour](<assets/Wurth Electronics Slides.pdf>) <- DCDC filtering, DCDC EMC simulation, Compensator design, DCDC Capacitor and inductor selection
 
 ## Standards
 - [(PDF) IPC-2219 Generic Standard Printed Board Design](assets/ipc2221.pdf)

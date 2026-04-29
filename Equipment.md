@@ -13,6 +13,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
 - (De)solder braid/wick
 - Tweezers
 - Kapton tape
+- Logic analyzers
 
 ## Multimeter
 - [EEVblog BM235 Multimeter](https://eevblog.store/products/eevblog-bm235-multimeter)

@@ -1,9 +1,9 @@
 # Power Sources
 Index to list different notes on power sources,
 
-### [[Voltage Regulators]]
-### [[Supercapacitors]]
-### [[Batteries]]
+[[Voltage Regulators]]
+[[Supercapacitors]]
+[[Batteries]]
 
 ## Related Concepts
 [[AC Power]]

@@ -33,3 +33,4 @@ Adding Third-party models [link](https://www.analog.com/en/resources/media-cente
 [Bordodynov's Electronics web page](http://bordodynov.ltwiki.org/)
 [(PDF) Wurth - The LTspice XVII Simulator eBook](assets/the-ltspice-xvii-simulator-ebook.pdf)
 
+[(PDF) ADI LTspice and Other Tools](<assets/ADI Power Supply Seminar Section 2.pdf>)
