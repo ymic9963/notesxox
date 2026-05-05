@@ -30,6 +30,7 @@ Page for indexing and describing anything soft-dev related.
 - [[AVR]]
 - [[JSON]]
 - [[YAML]]
+- [[CICD]]
 
 ## OS
 - [[Windows]]
@@ -39,7 +40,6 @@ Page for indexing and describing anything soft-dev related.
 ## Projects
 - [[edect]] = [[twc]]
 - [[act]]
-- KiCAD Net Class Clearance Matrix
 - [KiABOM](https://github.com/Mage-Control-Systems-Ltd/KiABOM)
 - [NCCM](https://github.com/Mage-Control-Systems-Ltd/NCCM)
 

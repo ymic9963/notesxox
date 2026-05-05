@@ -7,11 +7,15 @@ When using GPIOs the pin number is an integer except if it's an analogue pin whe
 
 A board reference file can be created when making a custom board.
 
+[(PDF) AVR Microcontroller Hardware Design Considerations](assets/AN2519-AVR-Microcontroller-Hardware-Design-Considerations-00002519B.pdf)
+
 ## Burning the bootloader
 This term is mentioned a lot when using AVR microncontrollers. It essentially means to burn/write a bootloader onto the chip. This is usually done when using bare metal AVRs that won't have a bootloader on them. Through the Arduino IDE you would have a programmer board with a programmer sketch which you will then used to burn the bootloader. Tutorial for this linked [here](https://www.instructables.com/Burning-Bootloaders-Into-AVRs-Using-Arduino/).
 
 ## Programming
 Some models can be programmed with using In-Circuit Serial Programming (ICSP) using a programmer like [USBasp](https://www.fischl.de/usbasp/). Other models don't have to be programmed in this way and can just use a USB connection for example.
+
+[avrdude docs](https://avrdudes.github.io/avrdude/8.1/avrdude.html#Top)
 
 **NOTE**: When using ICSP the bootloader also gets removed!
 
