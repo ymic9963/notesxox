@@ -28,7 +28,9 @@ Similar to Class B, but it is biased a little bit higher than what a Class B wou
 ![Electronic_Amplifier_Class_AB_Bipolar.svg.png](assets/Electronic_Amplifier_Class_AB_Bipolar.svg.png)
 
 ### Class D
-Work completely differently to the other three. They use PWM and other things.
+Work completely differently to the other three. They use PWM and other things. Kind looks like a SMPS.
+
+All modern small speakers and audio interfaces are Class D.
 
 [(Video) Audio amp classes as fast as possible!](https://www.youtube.com/watch?v=d8ug0NbaIds)
 ([Wikipedia](https://en.wikipedia.org/wiki/Power_amplifier_classes))

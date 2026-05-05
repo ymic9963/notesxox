@@ -1,4 +1,4 @@
-# Keyboard - 69SPLIT
+# Keyboard - 69SPLI
 Here's the video that inspited me to start designing my own keyboard,
 
 [I Built My Dream Keyboard from Absolute Scratch by Christian Selig](https://www.youtube.com/watch?v=7UXsD7nSfDY)
@@ -147,6 +147,10 @@ Highest priority for next version:
 - Remove the Vcc from the prog header? Or add a jumper to disconnect or add a Vcc to the breakout header
 - Use Pro Micro schematic for 5V and 3V3 operation using a solder jumper
 - Add Vcc Gnd and I2C headers for second half of board.
+- Use recommended layout for TVS on D+/- and maybe have it before the series resistors?
+- Change MCP23017 to MCP23018 to match drivers (even though it should be the same code)
+- Change ALL USB-C to [GCT USB4085](https://www.mouser.co.uk/ProductDetail/GCT/USB4085-GF-A?qs=KUoIvG%2F9Ilba1bQOahfWjw%3D%3D) because it is THT. 
+- Maybe try to have LEDs on the actual GPIOs instead of indicators
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
@@ -219,3 +223,18 @@ ICSP apparently also removes the bootloader every time????? Need to download the
 [tzarc/djinn](https://github.com/qmk/qmk_firmware/tree/master/keyboards/tzarc/djinn)
 
 [uC for QMK keyboards comparison](https://gist.github.com/drashna/9acf0368f9a2789fa12bdf749206969c)
+
+HWBE must be set to 0 so that the HWB pin can force bootloader execution
+BOOTRST must also be set so that bootloader starts after a reset
+Each of these settings allows entering the bootloader. Can just have HWBE. See USB DFU datasheet.
+
+Ensure chip is soldered correctly
+Remove TVS diode
+Remove 22 Ohm resistors and short them to see what happens
+Maybe try to cut traces and solder the 22 Ohm
+
+So the USB signal itself was fine...issue was with connector and the soldering of the IC. I flashed the regular QMK firmware and it worked after some bugfixing. Now I need to get a custom one to work. The HWBE thing puts the device in the bootloader mode on reset but needs to be reset via dfu-bootloader in order to enter the application. I guess this is fine? I don't want to have the Caterina on because it has a 8s window for the bootloader.
+
+[Post on AVRfreaks](https://www.avrfreaks.net/s/topic/a5CV4000000wg0TMAQ/t405606) 
+
+400 kHz max I2C/TWI speed on ATmega32u4

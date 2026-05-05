@@ -93,6 +93,7 @@ end
 - Use `:map` for custom keymaps
 - Use `CTRL-F` while in cmdline or `q:` in Normal mode to open the command-line window. Commands can be edited there and you can press Enter on one to execute. ([Source](https://vi.stackexchange.com/questions/31465/can-the-command-line-be-edited-navigated-using-vim-commands))
 - Using `g` to execute commands on different patterns, e.g. `:g/pattern/d` to delete all lines matching `pattern`. ([Source](https://vim.fandom.com/wiki/Power_of_g))
+- Use `vnew` or `enew` to use scratch buffers.
 
 ## Key Combos
 - `0` :: start of line
