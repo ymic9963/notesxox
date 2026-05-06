@@ -77,6 +77,9 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [(PDF) Fundamentals of Microelectronics - Behzad Razavi](assets/fundamentals-of-microelectronics-behzad-razavi.pdf)
 - [(PDF) Wurth - The LTspice XVII Simulator eBook](assets/the-ltspice-xvii-simulator-ebook.pdf)
 - [(PDF) Wurth/ADI Global Power Design Seminar Tour](<assets/Wurth Electronics Slides.pdf>) <- DCDC filtering, DCDC EMC simulation, Compensator design, DCDC Capacitor and inductor selection
+- [(PDF) The Art of Electronics (3rd Edition) - Paul Horowitz - Winfield Hill](<assets\_The Art of Electronics 3rd ed [2015].pdf>)
+- [(PDF) Analog Integrated Circuits Design (Johns,Martin-1997)](<assets/analog integrated circuits design johns,martin-1997.pdf>) 
+- [(PDF) Analysis and Design of Analog Integrated Circuits - 5th Edition - Grey - Mayer](assets/Analysis-and-Design-of-Analog-Integrated-Circuits.pdf)
 
 ## Standards
 - [(PDF) IPC-2219 Generic Standard Printed Board Design](assets/ipc2221.pdf)
