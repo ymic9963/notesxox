@@ -134,6 +134,7 @@ Maybe,
 - QMK LUFA Bootloader?
 - Use the Split Keyboard feature with 2 uCs? That could be beneficial for better performance and more advanced usage.
 - USB-C could be to the side to signify it's the keyboard connector
+- Use as much SMT as possible?
 
 Highest priority for next version:
 - Add a mechanical/off-board/auxiliary parts schematic sheet where the extras would be put there for the fully system BOM.
@@ -143,7 +144,7 @@ Highest priority for next version:
 - Artsy silkscreen
 - Hardware fuse
 - Fix 3V3 operation based on Figure 21-4
-- uC should not need USBASP header so breakout to regular header
+- uC should not need USBASP header so breakout to regular header or keep it as a 6 pin but just close to that
 - Remove the Vcc from the prog header? Or add a jumper to disconnect or add a Vcc to the breakout header
 - Use Pro Micro schematic for 5V and 3V3 operation using a solder jumper
 - Add Vcc Gnd and I2C headers for second half of board.
@@ -151,6 +152,11 @@ Highest priority for next version:
 - Change MCP23017 to MCP23018 to match drivers (even though it should be the same code)
 - Change ALL USB-C to [GCT USB4085](https://www.mouser.co.uk/ProductDetail/GCT/USB4085-GF-A?qs=KUoIvG%2F9Ilba1bQOahfWjw%3D%3D) because it is THT. 
 - Maybe try to have LEDs on the actual GPIOs instead of indicators
+- Place diodes on front layer
+- Move D33 and D7
+- Think aabout size of space keys and if a full set of a normal keyboard will work for it
+- Add checks in sofrtware to check if right side has been removed
+- Add more GND connections to right board
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
