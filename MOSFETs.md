@@ -17,14 +17,16 @@ To use these curves, it would be best if an oscilloscope is used to inspect the 
 Then to find the equivalent time of the signal rather than the actual time you would divide this energy by the max power. At the max power point, note down the  $V_{DS}$ and $I_{D}$ and then all the data required to understand whether the MOSFET is in the SOA is gathered. See [(PDF) Using MOSFET Safe Operating Area Curves in Your Design](assets/sluaao2.pdf)
 
 ## Capacitances
-![QA_0506_Byers_MOSFET_equiv.jpg](assets/QA_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)
+![QA_0506_Byers_MOSFET_equiv.jpg](assets/A_0506_Byers_MOSFET_equiv_1743609348227_0.jpg)
 
-- Input capacitance is $C_{gs}$.
-- Output capacitance is $C_{ds}$.
-- Reverse transfer capacitance is $C_{dg}$.
+- Input capacitance is $C_{gs}$ or $C_{iss}$.
+- Output capacitance is $C_{ds}$ or $C_{oss}$.
+- Reverse transfer capacitance is $C_{dg}$ or $C_{rss}$.
 - Also the Miller capacitance, see [[Miller Effect]].
 - All of these capacitances depend on $V_{ds}$.
+
 ([Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet))
+[(PDF) Understanding Power MOSFET Parameters](assets/an-1001_a1611.pdf)
 
 ## Common MOSFET Symbols
 
@@ -54,6 +56,14 @@ An n-channel can typically carry more current than p-channel, so they are prefer
 Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate which can then be driven by another IC/MCU pin. In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limiting resistor. 
 
 When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO). Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
+
+Switching current: $I = \frac{Q_{g}}{t_{sw}}$
+
+Gate-drive power: $P_{g} = I_{g} \times V_{gs} =  Q_{g} \times V_{gs} \times f$
+
+Can use the capacitor charge/discharge equation for an approximation of how long it'll take to charge up the gate.
+
+Important to also check the $R_{dson}$ compared to drain current, drain-source current, and gate voltage. This is to ensure it doesn't heat up.
 
 ### Ideal Diodes
 Using a MOSFET as a diode can be better because of the very small voltage drop and therefore less power dissipation (unlike a diode). See [[Power System ORing]]. This means they can also be used for **Reverse Polarity Protection** where the body diode is used to turn the MOSFET on initially, and then it fully turns on. See the [(PDF) Basics of Ideal Diodes](assets/slvae57b.pdf).

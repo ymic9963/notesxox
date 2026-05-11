@@ -31,11 +31,11 @@ Sources:
 - Total capacitance in series is the sum of $\frac{1}{C_{T}} = \frac{1}{C_{1}} + \frac{1}{C_{2}} + ... + \frac{1}{C_{n}}$.
 - Total capacitance in parallel is the sum of $C_{T} = C_{1} + C_{2} + ... + C_{n}$.
 - Charge, $Q = C \times V$.
-- Capacitance, $C = \epsilon \frac{A}{d}$, with $\epsilon_{0} = 8.854 \times 10^{-12}$$ and $\epsilon = \epsilon_{0} \times \epsilon_{r}$.
+- Capacitance, $C = \epsilon \frac{A}{d}$, with $\epsilon_{0} = 8.854 \times 10^{-12}$ and $\epsilon = \epsilon_{0} \times \epsilon_{r}$.
 	- Multi-layer Capacitors,$C = \frac{\epsilon_{0} \epsilon_{r} (n - 1) A}{d}$.
 - Current in a capacitor,$i = C \frac{dV}{dt}$.
 - Capacitor charging formula, $V_{c} = V_{s} ( 1 - e^{-t/RC})$.
-	- In terms of time, $t = -RC \ln{1 + \frac{V_{c}}{V_{s}}}$.
+	- In terms of time, $t = -RC \ln{1 - \frac{V_{c}}{V_{s}}}$.
 - Capacitor discharge formula, $V_{c} = V_{s} e^{-t/RC}$.
 	- Can be rearranged to $I = \frac{V_{s}}{R}e^{-t/RC}$.
 	- In terms of time, $t = RC \ln{\frac{V_{s}}{V_{c}}}$.
