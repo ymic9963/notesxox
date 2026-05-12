@@ -46,6 +46,8 @@
 - **TRL** = Technological Readiness Level. See [[TRL]].
 - **Assert** = To sset to active state.
 - **PCBA** = PCB Assembly.
+- **dBV** = decibel volts, uses references of  0 dBV = 1 V, therefore +6 dBV = $20 \log_{10}{2/1}$ or 2 V.
+- **dBu** = decibels unloaded, uses reference of 0 dBu = 0.775 Vrms, therefore +6 dBu = $20 \log_{10}{1.55/0.775}$ or 1.55 V. Always indicates RMS voltage and because of the smaller reference, it will always be 2.2 dB higher than when referenced to dBV.
 
 ### Sources
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)

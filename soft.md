@@ -87,6 +87,10 @@ Can make a UI for it and call it ACTion or ACTUI.
 - [[DSP Processors]]
 - Root TV
 
+## Books 
+- [(PDF) C Programming Language - 2nd Edition](<assets/C Programming Language - 2nd Edition.pdf>)
+- [(PDF) C Programming A Modern Approach - Second Edition](assets/c-programming-a-modern-approach-second-edition.pdf)
+
 ## Code Editors
 - [[nvim]]
 

@@ -74,6 +74,9 @@ Note that when using it with a load, you want the voltage drop across the BJT to
   Bipolar in the name is because of using both holes and electrons to make it function. Two P-N junctions, EBJ and CBJ shown below.
   ![Bipolar-Junction-Transistor.jpg](assets/Bipolar-Junction-Transistor_1743499585337_0.jpg)
 
+## Early effect
+Variation in the width of the base of the BJT due to a variation in the applied base collector voltage. ([Source](https://en.wikipedia.org/wiki/Early_effect))
+
 ## Sources,
 - [Circuit Digest](https://circuitdigest.com/article/understanding-the-difference-between-bjt-and-mosfet-and-how-to-select-the-right-one-for-your-designs)
 - [Electronics Tutorials](https://www.electronics-tutorials.ws/transistor/tran_1.html)

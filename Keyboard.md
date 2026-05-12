@@ -171,12 +171,6 @@ Column 6 is on both sides...I  believe this is wong!
 
 New version should have rounded traces and be more artistic!
 
-Generate things from info.json at lib/python/qmk/cli/generate/config_h.py ????
-
-To create a custom matrix use [this page](https://docs.qmk.fm/custom_matrix).
-
-Need to also create a layout file...
-
 Features it can have (these must be specified in the keymap file),
 [Audio](https://docs.qmk.fm/features/audio)
 [Mouse Keys](https://docs.qmk.fm/features/mouse_keys)
@@ -212,19 +206,11 @@ I had to add some source files to `rules.mk` so that they could be linked.
 
 Install [QMK Toolbox](https://qmk.fm/toolbox) for easier flashing and debugging of keyboard...but I'm not sure if it works since it didn't set the fuses
 
-Used AVRDUDESS with fuses set to 0xEE L, 0xFF H, 0xFF E
-
-ATmega chip has only up to 400 kHz data transfer speed
-
 [(PDF) Arduino Pro Micro Schematic v13b.pdf](assets/Pro_Micro_v13b.pdf)
-
-16 MHz not viable at 3V3 so clock division by 8 fuse must be set
 
 Make note for this setting [I2C Master Driver](https://docs.qmk.fm/drivers/i2c)
 
 The [zsa](https://www.zsa.io) keyboards use the MCP23018 and the dev on the QMK discord (drashna) said that there were reports of missed keystrokes. They also recommended the STM32G0B1 ([Mouser](https://eu.mouser.com/c/semiconductors/embedded-processors-controllers/microcontrollers-mcu/arm-microcontrollers-mcu/?q=STM32G0B1&instock=y&sort=pricing))
-
-ICSP apparently also removes the bootloader every time????? Need to download the bootloader from [here](https://docs.qmk.fm/isp_flashing_guide#atmel-dfu) and then either flash through USB or create production firmware as said [here](https://docs.qmk.fm/isp_flashing_guide#creating-a-production-firmware).
 
 [tzarc/djinn](https://github.com/qmk/qmk_firmware/tree/master/keyboards/tzarc/djinn)
 
@@ -234,13 +220,11 @@ HWBE must be set to 0 so that the HWB pin can force bootloader execution
 BOOTRST must also be set so that bootloader starts after a reset
 Each of these settings allows entering the bootloader. Can just have HWBE. See USB DFU datasheet.
 
-Ensure chip is soldered correctly
-Remove TVS diode
-Remove 22 Ohm resistors and short them to see what happens
-Maybe try to cut traces and solder the 22 Ohm
-
 So the USB signal itself was fine...issue was with connector and the soldering of the IC. I flashed the regular QMK firmware and it worked after some bugfixing. Now I need to get a custom one to work. The HWBE thing puts the device in the bootloader mode on reset but needs to be reset via dfu-bootloader in order to enter the application. I guess this is fine? I don't want to have the Caterina on because it has a 8s window for the bootloader.
 
 [Post on AVRfreaks](https://www.avrfreaks.net/s/topic/a5CV4000000wg0TMAQ/t405606) 
 
 400 kHz max I2C/TWI speed on ATmega32u4
+
+To use custom functions with the keys you need to first define a [Custom keycode](https://docs.qmk.fm/custom_quantum_functions#custom-keycodes) then use the process_record_user() function as shown in the example to check for that keycode. I think you can define the keycode in the keymap file and then use process_record_kb() in the keyboard source file and not the keymap if that's desired.
+
