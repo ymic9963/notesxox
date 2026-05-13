@@ -157,6 +157,10 @@ Highest priority for next version:
 - Think aabout size of space keys and if a full set of a normal keyboard will work for it
 - Add checks in sofrtware to check if right side has been removed
 - Add more GND connections to right board
+- Create a GPIO layer for controlling the GPIOs such as PWM or on off input output.
+- Make one output be port C and one output be port B for the two timer things
+- Is it really necessary to have GPIO outputs from MCU on right side...?
+- Speaker thing is NOT tested so must be figured out before next version...
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
