@@ -14,6 +14,7 @@ Notes for the different types of equipment to use when doing [[Hardware Testing]
 - Tweezers
 - Kapton tape
 - Logic analyzers
+- Miniature Circuit Breakers (MCB)
 
 ## Multimeter
 - [EEVblog BM235 Multimeter](https://eevblog.store/products/eevblog-bm235-multimeter)
