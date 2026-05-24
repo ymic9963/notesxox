@@ -161,7 +161,8 @@ Highest priority for next version:
 - Make one output be port C and one output be port B for the two timer things
 - Is it really necessary to have GPIO outputs from MCU on right side...?
 - Speaker thing is NOT tested so must be figured out before next version...
-- Use a SSD1306 OLED on I2C line? See QMK OLED feature
+- Use a SSD1306 OLED on I2C line? See QMK OLED feature. This would be on the right side probably.
+- Maybe make it...6split7? 67 keys. No need for it to be 18+ like this!!!
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
