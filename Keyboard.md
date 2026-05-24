@@ -233,3 +233,8 @@ So the USB signal itself was fine...issue was with connector and the soldering o
 
 To use custom functions with the keys you need to first define a [Custom keycode](https://docs.qmk.fm/custom_quantum_functions#custom-keycodes) then use the process_record_user() function as shown in the example to check for that keycode. I think you can define the keycode in the keymap file and then use process_record_kb() in the keyboard source file and not the keymap if that's desired.
 
+Next steps,
+Flash left side with the new code to test the GPIO stuff. It would need to have the HWBE fuse set again in order to flash it...
+Figure out how to do PWM stuff. Could also try out the audio feature or backlight feature but that might be a hacky way
+Test audio feature
+When all of these things are tested, the high priority future work should be done.
