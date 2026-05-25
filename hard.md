@@ -81,6 +81,9 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [(PDF) Analog Integrated Circuits Design (Johns,Martin-1997)](<assets/analog integrated circuits design johns,martin-1997.pdf>) 
 - [(PDF) Analysis and Design of Analog Integrated Circuits - 5th Edition - Grey - Mayer](assets/Analysis-and-Design-of-Analog-Integrated-Circuits.pdf)
 - [(PDF) Printed Circuit Board Design Techniques for EMC Compliance - 2nd Edition - Mark Montrose](assets/ourdev_457787.pdf)
+- [(PDF) Audio/Radio Handbook - National Semiconductor](assets/1980_National_Audio_Radio_Handbook.pdf)
+- [(PDF) Audio Power Amplifier Design Handbook - 5th edition - Douglas Self](assets/ourdev_554203.pdf)
+- [(PDF) The Design of Active Crossovers - Douglas Self](<assets/The Design of Active Crossovers - D. Self (Focal, 2011) BBS.pdf>)
 
 ## Standards
 - [(PDF) IPC-2219 Generic Standard Printed Board Design](assets/ipc2221.pdf)

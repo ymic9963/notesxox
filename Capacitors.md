@@ -76,7 +76,7 @@ Sources:
 Some uses from [this video](https://youtu.be/zg_Ejf_LyjI?si=KNW9hegWQanJLLqk),
 - Protecting the supply voltage when switching an inductive load.
 - Removing DC noise on an inductive load by placing a cap in parallel which allows high frequencies to pass through.
-- Cap in parallel of switch for debouncing. 
+- In parallel of switch for debouncing. 
 
 ## DC Bias Characteristics of MLCCs
 It is called **DC bias derating** and it only applies to Class 2 capacitors. As the applied DC voltage increases, the capacitor's effective capacitance decreases. At the same capacitance and voltage rating, the smaller the size the bigger the decrease. Higher rated voltages doesn't improve its DC bias characteristic. This is a problem in power systems, where there's HV and this will cause the capacitance to fall short of the required value. It is necessary to confirm the MLCC's effective capacitance based on the DC bias characteristic.

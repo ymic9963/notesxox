@@ -135,6 +135,7 @@ Maybe,
 - Use the Split Keyboard feature with 2 uCs? That could be beneficial for better performance and more advanced usage.
 - USB-C could be to the side to signify it's the keyboard connector
 - Use as much SMT as possible?
+- Could the PWM be low-passed into a voltage to have a variable voltage output capable of driving very small loads? Simulate...
 
 Highest priority for next version:
 - Add a mechanical/off-board/auxiliary parts schematic sheet where the extras would be put there for the fully system BOM.
@@ -162,7 +163,8 @@ Highest priority for next version:
 - Is it really necessary to have GPIO outputs from MCU on right side...?
 - Speaker thing is NOT tested so must be figured out before next version...
 - Use a SSD1306 OLED on I2C line? See QMK OLED feature. This would be on the right side probably.
-- Maybe make it...6split7? 67 keys. No need for it to be 18+ like this!!!
+- Maybe make it...6split7? 67split? 67 keys. No need for it to be 18+ like this!!! 67 keyboards are also common so I could see what they use. Can also have a GIF with the keyboard halves going up and down like the motion.
+- Use as many of the PWM features as possible
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.
@@ -239,3 +241,16 @@ Flash left side with the new code to test the GPIO stuff. It would need to have 
 Figure out how to do PWM stuff. Could also try out the audio feature or backlight feature but that might be a hacky way
 Test audio feature
 When all of these things are tested, the high priority future work should be done.
+
+## PWM
+Example for using PWM pins on AVRs here https://www.electronicwings.com/avr-atmega/atmega1632-pwm
+Also a PDF on it here https://ww1.microchip.com/downloads/en/AppNotes/Atmel-2542-Using-the-AVR-High-speed-PWM_ApplicationNote_AVR131.pdf
+Arduino docs https://docs.arduino.cc/tutorials/generic/secrets-of-arduino-pwm/#using-the-atmega-pwm-registers-directly
+See sections 13.6.3/4 of the ATmega32U4 datasheet for more information on Fast PWM and phase correct PWM.
+There are 8-bit, 10-bit, and 16-bit timers on the chip
+B5/6/7 are on Timer 1
+C6 is on Timer 3
+C6/7 are on Timer 4
+
+
+
