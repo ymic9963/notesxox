@@ -1,5 +1,5 @@
 # Mains Filter
-A mains filter is required to filter out the noise coming from the mains but also to limit the noise being sent to the mains. The filter is a passive stage and therefore has no input or output side technically. The inductors are also what determine the acceptable currents for the device.
+A mains filter is required to filter out the noise coming from the mains power (see [[AC Power]]) but also to limit the noise being sent to the mains. The filter is a passive stage and therefore has no input or output side technically. The inductors are also what determine the acceptable currents for the device.
 
 [Wurth Mains Filter Diagram](https://www.we-online.com/en/components/productnavigator/mains-filter)
 
