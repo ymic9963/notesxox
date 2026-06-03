@@ -18,6 +18,8 @@ Wiring,
 - Neutral :: Blue or Black
 - Protective Earth :: Yellow-green or Green
 
+NO GROUND/EARTH PLANE TO BE USED!!!
+
 ## RMS
 RMS Voltage is the Peak Voltage divided by √2 or at the -3 dB point. In VAC, Vrms shows the DC equivalent of producing the same power. In mains, 230 VAC is RMS, Vpp is 325 VAC.
 
