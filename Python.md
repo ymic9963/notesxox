@@ -4,21 +4,37 @@ Notes about Python.
 [The Zen of Python](https://peps.python.org/pep-0020/)
 
 ## General
-- Good to be Pythonic.
-	- Use list comprehensions, generator expressions, etc.
-- Variables in Python are essentially objects, same with functions.
-	- Can assign variables to dictionary values as shown [here](https://stackoverflow.com/questions/9205081/is-there-a-way-to-store-a-function-in-a-list-or-dictionary-so-that-when-the-inde).
-- Way to specify the variable and return type in a function is,
+Good to be Pythonic. Use list comprehensions, generator expressions, etc.
+
+Variables in Python are essentially objects, same with functions. Can assign variables to dictionary values as shown [here](https://stackoverflow.com/questions/9205081/is-there-a-way-to-store-a-function-in-a-list-or-dictionary-so-that-when-the-inde).
+
+Way to specify the variable and return type in a function is,
 ```
   def func(var1 : str|int, var2: MyClass) -> None
 ```
 and this is a type hint which is not enforced at runtime.
 
-- Specify the return with the `return` keyword.
-- Use a `requirements.txt` file to install project dependencies using,`pip install -r requirements.txt`.
-	- To uninstall, use `pip uninstall -r requirements.txt`.
-- If outputing symbols, sometimes the output file needs to be encoded with `utf-8-sig` ([Source](https://stackoverflow.com/questions/57061645/why-is-%C3%82-printed-in-front-of-%C2%B1-when-code-is-run)).
-- The [`yeild`](https://www.w3schools.com/python/ref_keyword_yield.asp) keyword returns a value from a function but does not `return` from the function. It gives a list of values. 
+Use a `requirements.txt` file to install project dependencies using,`pip install -r requirements.txt`. To uninstall, use `pip uninstall -r requirements.txt`.
+
+If outputing symbols, sometimes the output file needs to be encoded with `utf-8-sig` ([Source](https://stackoverflow.com/questions/57061645/why-is-%C3%82-printed-in-front-of-%C2%B1-when-code-is-run)).
+
+The [`yeild`](https://www.w3schools.com/python/ref_keyword_yield.asp) keyword returns a value from a function but does not `return` from the function. It gives a list of values. 
+
+Use `pathlib` for paths e.g. `Path(__file__).resolve().parent / "file"` where file is in the current file's directory
+
+Quick way to use `pickle`,
+
+```
+# To load,
+with open(dir, 'rb') as f:
+    obj = pickle.load(f)
+
+# To save,
+with open(dir, 'wb') as f:
+    pickle.dump(obj, f, protocol=pickle.HIGHEST_PROTOCOL)
+```
+
+
 
 ## Classes
 - If having multiple classes with duplicate code, then the code they share can be in another base class, and then they can inherit from that class.
@@ -120,5 +136,7 @@ and after finishing, deactivated using,
 ```
 deactivate
 ```
+
 ([Source](https://docs.python.org/3/library/venv.html#))
+
 [Python Packaging User Guide](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
