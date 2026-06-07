@@ -1,8 +1,8 @@
 # Linux
 Linux notes index. See here for [[Linux Glossary]].
 
-- Can use Wine or Bottles for using Windows software on Linux.
-    - See [FL Studio Linux Setup Guide](https://github.com/Torbuntu/fl-studio-linux-setup).
+## General
+Can use Wine or Bottles for using Windows software on Linux. See [FL Studio Linux Setup Guide](https://github.com/Torbuntu/fl-studio-linux-setup).
 
 ## Software
 - [Bottles](https://usebottles.com/) ([flatpak](https://flathub.org/apps/com.usebottles.bottles))
@@ -34,7 +34,7 @@ Linux notes index. See here for [[Linux Glossary]].
 - [i3](https://i3wm.org/)
 - [sway](https://swaywm.org/) - i3 but with Wayland.
 
-# Utilities
+## Utilities
 - Use `sudo lsusb` to list USB devices, and do `sudo mount <device partition> <location>` to mount a USB flash drive to access it.
     - Usually you would make a new directory under `/mnt`, e.g. `/mnt/usb` and mount the device partition there. 
 - To use the Serial ports,
@@ -47,3 +47,9 @@ Linux notes index. See here for [[Linux Glossary]].
     - `find <dir> -type d -name "foo"` finds in `<dir>` all of the directories with the name `foo`.
     - `find <dir> -type f -name “*.dtsi”` find in `<dir>` all files with the extension `.dtsi`.
 - [pv](https://man7.org/linux/man-pages/man1/pv.1.html) -> monitor progress of data through a pipe
+
+## Forensics
+[Linux LEO](https://linuxleo.com/)
+
+[A Comprehensive Practitioner’s Guide to Linux as a Digital Forensics Platform](https://linuxleo.com/Docs/LinuxLEO_4.98.pdf)
+
