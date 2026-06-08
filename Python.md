@@ -34,6 +34,7 @@ with open(dir, 'wb') as f:
     pickle.dump(obj, f, protocol=pickle.HIGHEST_PROTOCOL)
 ```
 
+For regular scripts use `print()` but for more complex stuff consider using the `logging` module. See [docs](https://docs.python.org/3/howto/logging.html).
 
 
 ## Classes
