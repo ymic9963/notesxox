@@ -1,9 +1,27 @@
-# Analogue to Digital Converters.
-- Five main architectures are listed below. ([Source](https://dewesoft.com/blog/types-of-adc-converters))
-- Sampling rate of an analogue signal must be at least double the original signal frequency, so as to avoid aliasing.
-	- Aliasing can also be avoided with filtering.
-- Bit resolution
-- See [[Sensor Bandwidth]]
+# ADCs
+Analogue to Digital Converter notes.
+
+Five main architectures are listed below.
+
+Sampling rate of an analogue signal must be at least double the original signal frequency, so as to avoid aliasing (Nyquist). Aliasing can also be avoided with filtering.
+
+Bit resolution of an ADC is important.
+
+Also see [[Sensor Bandwidth]].
+
+ ([Source](https://dewesoft.com/blog/types-of-adc-converters))
+
+## Value
+The value of an ADC is the ratio of the input voltae to the reference, multiplied by the max ADC value (bit resolution - 1).
+$$
+ADC value = (2^{B} - 1) \times V_{in} / V_{ref}
+$$
+If using a voltage divisor at the ADC (very common) the equation becomes,
+$$
+ADC value = R2 / (R1 + R2) \times V_{cc} \times (2^{B} - 1) / V_{ref}
+          = R2 / (R1 + R2) \times (2^{B} - 1)
+$$
+Process taken from [Adafruit](https://learn.adafruit.com/thermistor/using-a-thermistor)
 
 ## Architectures
 - Successive Approximation (SAR)
@@ -55,11 +73,11 @@
 - Max Hz: 1 GHz
 
 ## Current Resolution
-- When using a [[Current Sense Resistors]] with an ADC, the max current through the resistor will give a specific max voltage across it.
-    - Therefore the resolution of the current measurement depends on the voltage across the resistor.
-- Resolution is $Res = I_{max} / D_{max}$ [A].
-    - 150A mapped to the full range of a 16bit ADC, $Res = 150 / 2^{16}$.
-- If using lower resistor values the whole ADC input range is not used.
-    - Considering $V_{sense, max} = I_{max} R_{sense}$, a ratio of the max ADC voltage with the max sensing voltage is then used to find the actual used resolution.
-    - Therefore, $D_{max} = 2^{16} \times V_{sense, max} / V_{ADC, max}$.
-- Finally, using $Res = I_{max} / D_{max}$, and substituting the previous equation, $Res = I_{max} / (2^{16} \times V_{sense, max} / V_{ADC, max})$ [A].
+When using a [[Current Sense Resistors]] with an ADC, the max current through the resistor will give a specific max voltage across it. Therefore the resolution of the current measurement depends on the voltage across the resistor. 
+
+Resolution is $Res = I_{max} / D_{max}$ in Amps. 150A mapped to the full range of a 16bit ADC, $Res = 150 / 2^{16}$. If using lower resistor values the whole ADC input range is not used. Considering $V_{sense, max} = I_{max} R_{sense}$, a ratio of the max ADC voltage with the max sensing voltage is then used to find the actual used resolution.
+
+Therefore, $D_{max} = 2^{16} \times V_{sense, max} / V_{ADC, max}$.
+
+Finally, using $Res = I_{max} / D_{max}$, and substituting the previous equation, $Res = I_{max} / (2^{16} \times V_{sense, max} / V_{ADC, max})$ [A].
+
