@@ -17,7 +17,7 @@ Index for the different components I have notes for.
 - [[Comparators]]
 - [[Multiplexers]]
 - [[Analogue Switches]]
-- [[BMS IC]]
+- [[BMS]]
 - [[Level Shifters]]
 - [[Transformers]]
 - [[RCD]]

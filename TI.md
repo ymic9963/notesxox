@@ -16,6 +16,11 @@ For C2000 processors the C2000ware SDK must be downloaded ([link](https://www.ti
 Examples are in `C:\ti\C2000Ware_VERSION\device_support` and are imported via `File -> Import`.
 
 ### ICSP
-For ISP, common to use [JTAG](https://en.wikipedia.org/wiki/JTAG), example JTAG connection is shown below,
+For ICSP, common to use [JTAG](https://en.wikipedia.org/wiki/JTAG), example JTAG connection is shown below,
+
 ![jtag-example-ti.png](assets/jtag-example-ti.png)
+
+![jtag-prog-example.png](assets/jtag-prog-example.png)
+
+This depends on the processor so check the datasheets.
 

@@ -1,4 +1,4 @@
-# BJTs vs. MOSFETs
+# BJTs vs. MOSFET
 
 [[BJTs]],
 - High voltage.
