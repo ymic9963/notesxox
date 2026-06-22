@@ -22,6 +22,7 @@ Common to use STEP/DIR or CW/CCW for operating stepper (and sometimes servo) mot
 - Servo Motor
 - Vibrating Motor
 - Stepper Motor
+- Universal Motor
 
 ### (Brushed) DC Motor
 Stator supplies a rotating magnetic field that drives the armature. There is a set of magnets in the stator, and a coil of wire in the centre with current going through it. Windings are connected to the commutator, which is a metal surface that the brushes can come to contact with. The brushes touch the commutator and complete the circuit. The commutator and the brushes replace the wire connection to the metal coil in the centre. The centre coils are turned off/on in sequence which causes torque. This motor only has two wires.
@@ -71,6 +72,11 @@ Bipolar,
 - Steps are achieved by changing the direction of current within those coils.
 
 To connect to a stepper usually you have the 4 pins (A1/A2 or AOUT1/AOUT2, and B1/B2 or BOUT1/BOUT2) from the driver, and then you have the 6-pin servo connector. Check the datasheet of the driver but usually the servo inputs are grouped by the letter, so A1/A2 would be one phase the B1/B2 would be the other. On a 6-pin servo, pins 2 and 5 are not connected.
+
+### Universal Motor
+Runs on both AC and DC. With AC there can be issues with noise.
+
+([Wikipedia](https://en.wikipedia.org/wiki/Universal_motor))
 
 ## Sources
 - [How To Motors](https://www.instructables.com/How-To-Motors/)

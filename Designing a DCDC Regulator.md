@@ -1,7 +1,11 @@
-- For [[DCDC Regulators]].
-- Equations below are for current continuous mode (never $I = 0$).
-- May also need a [[Compensation Network]].
-- [(XLSX) Switching Regulator Helper Spreadsheet](assets/switching-reg-calc.xlsx)
+# Designing a DCDC Regulator
+This is for [[DCDC Regulators]]. Equations below are for current continuous mode (never $I = 0$).
+
+May also need a [[Compensation Network]].
+
+[(XLSX) Switching Regulator Helper Spreadsheet](assets/switching-reg-calc.xlsx)
+
+[(PDF) Step-Down DC/DC Converter Examination of Losses](assets/TWHB-01e.pdf) 
 
 ## Equations
 - Ripple current equation, $\Delta I_{L} = \frac{(V_{in} - V_{out})D}{fL}$.

@@ -17,15 +17,15 @@ Consider an [[RC Snubber]] at the switching node.
   
 [[Designing a DCDC Regulator]]
   
- [[Buck]]
+[[Buck]]
 
- [[Boost]]
+[[Boost]]
 
- [[Buck-Boost]]
+[[Buck-Boost]]
 
- [[Flyback]]
+[[Flyback]]
 
- [[Ćuk]]
+[[Ćuk]]
 
 ## Resources
 [(PDF) Switching regulator fundamentals](assets/snva559c.pdf)

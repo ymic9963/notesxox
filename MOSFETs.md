@@ -57,7 +57,7 @@ Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate 
 
 When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO). Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 
-Switching current: $I = \frac{Q_{g}}{t_{sw}}$
+Switching current: $I = \frac{Q_{g}}{t_{sw}}$ where $t_{sw}$ is the rise time or fall time required from the FET.
 
 Gate-drive power: $P_{g} = I_{g} \times V_{gs} =  Q_{g} \times V_{gs} \times f$
 
