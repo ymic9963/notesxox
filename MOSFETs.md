@@ -26,7 +26,9 @@ Then to find the equivalent time of the signal rather than the actual time you w
 - All of these capacitances depend on $V_{ds}$.
 
 ([Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet))
+
 [(PDF) Understanding Power MOSFET Parameters](assets/an-1001_a1611.pdf)
+[(PDF) Power MOSFET gate driver fundamentals](assets/AN90059.pdf)
 
 ## Common MOSFET Symbols
 
@@ -59,7 +61,7 @@ When using pull up, the gate has very high impedance and therefore its voltage i
 
 Switching current: $I = \frac{Q_{g}}{t_{sw}}$ where $t_{sw}$ is the rise time or fall time required from the FET.
 
-Gate-drive power: $P_{g} = I_{g} \times V_{gs} =  Q_{g} \times V_{gs} \times f$
+Gate-drive power: $P_{g} = I_{g} \times V_{gs} =  Q_{g} \times f \times V_{gs}$
 
 Can use the capacitor charge/discharge equation for an approximation of how long it'll take to charge up the gate.
 
