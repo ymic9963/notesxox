@@ -7,7 +7,7 @@ The Gate is basically a capacitor, and therefore due to the dielectric, the curr
 
 A MOSFET has a **Linear Region** where the device is ohmic ($I_{DS}$ and $V_{DS}$ increase proportionally at the same rate, see glossary), and a **Saturation Region** where $I_{DS}$ only increases slightly with increased $V_{DS}$.
 
-See [[Transistors#Comparison]] for a comparison with [[BJT]].
+See [[Transistors#Comparison]] for comparisons with other transistors.
 
 ## SOA
 The **Safe Operating Area** (**SOA**) in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents. 
@@ -28,7 +28,6 @@ Then to find the equivalent time of the signal rather than the actual time you w
 ([Source](https://electronics.stackexchange.com/questions/83712/gate-capacitance-and-miller-capacitance-on-the-mosfet))
 
 [(PDF) Understanding Power MOSFET Parameters](assets/an-1001_a1611.pdf)
-[(PDF) Power MOSFET gate driver fundamentals](assets/AN90059.pdf)
 
 ## Common MOSFET Symbols
 
@@ -61,9 +60,13 @@ Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate 
 
 When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO). Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 
-Switching current: $I = \frac{Q_{g}}{t_{sw}}$ where $t_{sw}$ is the rise time or fall time required from the FET.
+Switching current: $I = \frac{Q_{g}}{t_{sw}}$ where $t_{sw}$ is the rise time or fall time required from the FET. $Q_{g}$ is usually the total charge but only $Q_{gd}$ and $Q_{gs}$ are required to turn the MOSFET on or off. See source and below.
+
+[(PDF) Power MOSFET gate driver fundamentals](assets/AN90059.pdf)
 
 Gate-drive power: $P_{g} = I_{g} \times V_{gs} =  Q_{g} \times f \times V_{gs}$
+
+Simulation here for using a gate driver with a MOSFET: [mosfet-gate-with-gate-driver.asc](assets/mosfet-gate-with-gate-driver.asc) 
 
 Can use the capacitor charge/discharge equation for an approximation of how long it'll take to charge up the gate.
 

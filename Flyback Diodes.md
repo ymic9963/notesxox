@@ -1,5 +1,4 @@
 # Flyback Diodes
-
 A **flyback diode** (or a **freewheel diode**) is a diode connected across an [[Inductors]] or a [[MOSFET]] switch (in [[DCDC Regulators]]) or [[Relays]] to eliminate the sudden voltage spikes across an inductive load when its supply is suddenly interrupted.
 
   ![Flyback_Diode.svg.png](assets/Flyback_Diode.svg_1742579859587_0.png)
@@ -17,3 +16,8 @@ Off state,
 Can be considered a snubber like an [[RC Snubber]] is.
 
 [Flyback diode](https://en.wikipedia.org/wiki/Flyback_diode)
+
+## Choosing A Flyback Diode
+To choose a diode as a flyback diode, it needs to be able to handle the current through the coil, as that will be the initial current through it once the voltage is reversed. Also, because the cathode is connected to the high side, its reverse voltage must be many times higher than the voltage at the coil.
+
+[ESE Question](https://electronics.stackexchange.com/questions/110574/how-to-choose-a-flyback-diode-for-a-relay)
