@@ -2,7 +2,18 @@
 Notes on LTspice
 
 [AKO](https://ltwiki.org/?title=Undocumented_LTspice#AKO_Aliases_.28A_Kind_Of.29)
+
+To create parameters use the following, and use the value with `{NAME}` in the component value field,
+```
+.param NAME=VALUE
+```
+
+Use the following to do multiple simulations on with different values where X is used in the component value field as `{X}`.
+```
+.STEP PARAM X LIST 0.1u 0.2u 0.3u
+```
 [Repeated analysis using .STEP](https://www.analog.com/en/resources/technical-articles/ltspice-using-the-step-command-to-perform-repeated-analysis.html)
+
 ## Components
 ### MOSFETs
 [SPICE MODEL PARAMETERS OF MOSFETS](https://www.seas.upenn.edu/~jan/spice/spice.MOSparamlist.html)

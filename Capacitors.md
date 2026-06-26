@@ -45,33 +45,31 @@ Sources:
 - Multi-Layer Ceramic Capacitors
 	- Used to replace low capacitance tantalum and aluminium electrolytic capacitors.
 	- Dielectric (K) Classes 1, 2, and 3,
-		- Class 1: C0G (NP0)
-			- Do not exhibit a piezoelectric effect.
-			- [Source](https://product.tdk.com/system/files/contents/faq/capacitors-0031/singing_capacitors_piezoelectric_effect.pdf)
-		- Class 2: X5R, X7R
-		- Class 3 is only available as leaded components
-		- [Electronics Notes](https://www.electronics-notes.com/articles/electronic_components/capacitors/ceramic-dielectric-types-c0g-x7r-z5u-y5v.php)
-		- [All About Circuits](https://www.allaboutcircuits.com/technical-articles/x7r-x5r-c0g...-a-concise-guide-to-ceramic-capacitor-types/)
+        - Class 1: C0G (NP0). Capacitors of this class do not exhibit a piezoelectric effect. [(Source)](https://product.tdk.com/system/files/contents/faq/capacitors-0031/singing_capacitors_piezoelectric_effect.pdf)
+        - Class 2: X5R, X7R
+        - Class 3 is only available as leaded components
+        - [Electronics Notes](https://www.electronics-notes.com/articles/electronic_components/capacitors/ceramic-dielectric-types-c0g-x7r-z5u-y5v.php)
+        - [All About Circuits](https://www.allaboutcircuits.com/technical-articles/x7r-x5r-c0g...-a-concise-guide-to-ceramic-capacitor-types/)
+    - Very low ESR therefore ripple current for them is usually not an issue.
 - Electrolytic Capacitors
-	- Tantalum electrolytic capacitor
-		- High capacitance per volume
-		- Very expensive
+	- Tantalum electrolytic capacitor. High capacitance per volume but very expensive
 	- Aluminium electrolytic capacitors
-- [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
-- Polymer,
-    - Can be drop-in replacement for Electrolytic Polymer,
-        - Can be drop-in replacement for Electrolytic..
+	- Not negligible ESR so ripple current may sometimes need to be considered.
+- Polymer Capacitors,
+    - Can be drop-in replacement for Electrolytic.
+
+[Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
 
 ## Uses
-[[Decoupling Capacitors]]
-[[Bulk Capacitors]]
-[[Coupling Capacitors]]
-[[Capacitive Voltage Divider]]
-[[RC Circuits]]
-[[RLC Circuits]]
-[[EMI]] Filtering Capacitors
-[[X2Y Capacitors]]
-[[Capacitive Dropper]]
+- [[Decoupling Capacitors]]
+- [[Bulk Capacitors]]
+- [[Coupling Capacitors]]
+- [[Capacitive Voltage Divider]]
+- [[RC Circuits]]
+- [[RLC Circuits]]
+- [[EMI]] Filtering Capacitors
+- [[X2Y Capacitors]]
+- [[Capacitive Dropper]]
 
 Some uses from [this video](https://youtu.be/zg_Ejf_LyjI?si=KNW9hegWQanJLLqk),
 - Protecting the supply voltage when switching an inductive load.
@@ -81,9 +79,9 @@ Some uses from [this video](https://youtu.be/zg_Ejf_LyjI?si=KNW9hegWQanJLLqk),
 ## DC Bias Characteristics of MLCCs
 It is called **DC bias derating** and it only applies to Class 2 capacitors. As the applied DC voltage increases, the capacitor's effective capacitance decreases. At the same capacitance and voltage rating, the smaller the size the bigger the decrease. Higher rated voltages doesn't improve its DC bias characteristic. This is a problem in power systems, where there's HV and this will cause the capacitance to fall short of the required value. It is necessary to confirm the MLCC's effective capacitance based on the DC bias characteristic.
 
-- As applied voltage increases to 3V,
-	- Effective capacitance of an 0603 decreases by 60%, which is 40% its original value.
-	- Effective capacitance of an 1206 decreases by 20%, which is 80% its original value.
+As applied voltage increases to 3V,
+- Effective capacitance of an 0603 decreases by 60%, which is 40% its original value.
+- Effective capacitance of an 1206 decreases by 20%, which is 80% its original value.
 ([Source](https://community.infineon.com/t5/Knowledge-Base-Articles/DC-Bias-characteristics-of-Multilayer-Ceramic-Capacitor-MLCC/ta-p/250035))
 
 [(Video) Hidden Capacitance Killers, The Ones That Ruin Projects](https://www.youtube.com/watch?v=D80iWC3FGeA)
@@ -95,11 +93,12 @@ $Derating = \frac{Capacitance \times Rated Voltage}{Volume}$
 The equation suggests to increase the packages size, which increases the dielectric volume, to limit derating.
 
 ## Q Factor
-- Quality factor **Q** which is the ratio of the capacitors reactance and resistance at a specific frequency.
-	- Equation, $Q = \frac{X_{c}}{ESR}$.
-- Measure of the capacitor's efficiency,
-	- The higher the Q factor, the closer it approaches the behaviour of an ideal capacitor.
-- Dissipation factor is its reciprocal.
+Quality factor **Q** which is the ratio of the capacitors reactance and resistance at a specific frequency.
+
+Equation, $Q = \frac{X_{c}}{ESR}$.
+
+Can be used to measure of the capacitor's efficiency. The higher the Q factor, the closer it approaches the behaviour of an ideal capacitor. Dissipation factor is its reciprocal.
+
 ([Source](https://en.wikipedia.org/wiki/Capacitor#Q_factor))
 
   

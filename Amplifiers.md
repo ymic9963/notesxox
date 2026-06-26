@@ -1,5 +1,5 @@
 # Amplifiers
-Notes on amplifiers. They can be done by biasing [[BJTs]] or [[MOSFETs]] (or other).
+Notes on amplifiers. They can be done by biasing [[BJT]] or [[MOSFET]] (or other).
 
 ## Classes
 The operation class of an amplifier is an indication of its efficiency, as well as other characteristics.

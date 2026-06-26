@@ -2,7 +2,7 @@
 - aka the **LDO**.
 - Always step-down converters.
 - Used to regulate voltage.
-- Usually use [[BJTs]] internally.
+- Usually use [[BJT]] internally.
 	- There is a variety called Transistor Series Voltage Regulator but I'm unsure how it works.
 - [[Zener Diodes]] can be used to create a shunt voltage regulator, where they are in parallel with the load.
 	- Common to use the [TL431](https://en.wikipedia.org/wiki/TL431) which replaces the Zener diode in a discrete scenario.

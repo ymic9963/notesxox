@@ -17,7 +17,7 @@
 - Power scenarios with low voltages where the voltage drop saves are necessary.
 
 ## Uses
-- Schottky-clamped [[BJTs]] transistors.
+- Schottky-clamped [[BJT]] transistors.
 - https://electronics.stackexchange.com/questions/55073/schottky-transistor-not-sure-i-understand-it
 
 ### Sources,

@@ -6,7 +6,7 @@ Can be less severe than what it measured on the oscilloscope. This is due to the
 ## Potential Sources
 - See [[Transmission Line Effects]] to when a trace will display ringing, however it can happen in non-transmission line scenarios such as switching.
 - For example, [[Ground Loops]] can also cause ringing due to the different potential between the grounds. 
-- Ringing can be seen from the energy remaining in parasitic inductances/capacitances forming [[LC Circuits]], which is seen mostly in [[DCDC Regulators]] or when [[MOSFETs]] are switching a load on/off.
+- Ringing can be seen from the energy remaining in parasitic inductances/capacitances forming [[LC Circuits]], which is seen mostly in [[DCDC Regulators]] or when [[MOSFET]] are switching a load on/off.
 
 ## Fixes
 - See the fixes in [[Transmission Line Effects]]

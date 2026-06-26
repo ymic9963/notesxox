@@ -1,4 +1,4 @@
-# MOSFETs
+# MOSFET
 **Metal Oxide Semiconductor Field Effect Transistor**. Usually has 3 pins which is Gate, Drain and Source. Comes in p-channel (pMOS) and n-channel (nMOS) variants. 
 
 General pneumonic for functionality, **n**MOS needs **n**egative $V_{GS}$ to turn off, whereas **p**MOS needs **p**ositive $V_{GS}$ to turn off. (Compared to $V_{TH}$), or **n**MOS needs **p**ositive $V_{GS}$ to turn on, whereas **p**MOS needs **n**egative $V_{GS}$ to turn on. This means that the gate voltage needs to be either higher or lower than the voltage at the source.
@@ -7,7 +7,7 @@ The Gate is basically a capacitor, and therefore due to the dielectric, the curr
 
 A MOSFET has a **Linear Region** where the device is ohmic ($I_{DS}$ and $V_{DS}$ increase proportionally at the same rate, see glossary), and a **Saturation Region** where $I_{DS}$ only increases slightly with increased $V_{DS}$.
 
-See [[BJT vs MOSFET]] for a comparison with [[BJTs]].
+See [[Transistors#Comparison]] for a comparison with [[BJT]].
 
 ## SOA
 The **Safe Operating Area** (**SOA**) in a MOSFET's datasheet shows the currents it can support depending on the  $V_{DS}$ and $I_{D}$ and different turn on times. It shows that turning a MOSFET on faster with the same drain-source voltage can make it withstand higher currents. 
@@ -55,7 +55,9 @@ nMOS and pMOS are used together in a complimentary fashion to get [[CMOS]].
 ### Switching
 An n-channel can typically carry more current than p-channel, so they are preferred when switching heavy loads. Therefore they are used in [[High or Low Side switching]] with nMOS being more common for low-side switching and pMOS more common for high-side switching.
 
-Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate which can then be driven by another IC/MCU pin. In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limiting resistor. 
+Common to have a pull up/down ([[Pull-up and Pull-down Resistors]]) at the gate which can then be driven by another IC/MCU pin. In the case of using a GPIO, to make the interaction with the gate safer, add a series resistor. In the old days it would fry the GPIO if it didn't have a current limiting resistor. This gate resistor also prevents oscillations happening at the gate.
+
+[(PDF) Parasitic Oscillation and Ringing of Power MOSFETs](assets/MOSFET_ringing_Toshiba_app_note.pdf) 
 
 When using pull up, the gate has very high impedance and therefore its voltage is essentially the source voltage (Similar to an MCU, which also has a MOSFET at its GPIO). Another way of thinking about this is that the gate is a resistor in series with a capacitor. The capacitor charges up and therefore the voltage at the gate is the source voltage, and voltage across the resistor is zero.
 
@@ -95,7 +97,7 @@ Gallium Nitride MOSFETs are used in modern power electronics, for the benefits t
 - No body diode, which means there's no reverse recovery.
 - Lower Miller capacitance.
 
-### Sources,
+### Sources
 - [MOSFETs](https://www.electronics-tutorials.ws/transistor/tran_6.html)
 - [MOSFET as a Switch](https://www.electronics-tutorials.ws/transistor/tran_7.html)
 - [Enhanced body diode behaviour improves Qrr and Vsd](https://efficiencywins.nexperia.com/efficient-products/enhanced-body-diode-behaviour-improves-qrr-and-vsd)

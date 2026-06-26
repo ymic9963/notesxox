@@ -1,5 +1,5 @@
 # Transistor Biasing
-Currently only based on [[BJTs]].
+Currently only based on [[BJT]].
 
 Looking at different [[Amplifiers]] Classes the Q-Point for these would be different.
 

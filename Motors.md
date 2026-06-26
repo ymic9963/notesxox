@@ -32,7 +32,7 @@ This motor is NOT a DC component!
 
 The rotor is the permanent magnet and the coils do not rotate. Due to no rotation, no commutator or brushes are required. Torque is achieved by sequentially changing which coil on the stator is on. Coils are spaced in degrees of separation, e.g. 3 coil motor has the coils spaced by 120 degrees. Coils can be configures in a variety of [windings](https://www.bavaria-direct.co.za/scheme/common/) but usually are wired in a delta configuration or a DLRK winding
 
-BLDCs are usually controlled by an [[ESC]] which are 6 [[MOSFETs]](2 for each phase) and [[PWM]]. [[ESC]] can detect the back emf which is generated from the permanent magnets moving over non-energised coils. This can be used to detect the position and some BLDCs have a hall effect sensor which detects the position of the magnets and can therefore determine the position.
+BLDCs are usually controlled by an [[ESC]] which are 6 [[MOSFET]](2 for each phase) and [[PWM]]. [[ESC]] can detect the back emf which is generated from the permanent magnets moving over non-energised coils. This can be used to detect the position and some BLDCs have a hall effect sensor which detects the position of the magnets and can therefore determine the position.
 
 Field Oriented Control (FOC) is also a thing.
 

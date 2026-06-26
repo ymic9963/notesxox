@@ -1,2 +1,2 @@
 - See [[Power System ORing]].
-- Ideal diodes are usually [[MOSFETs]] used as diodes with ideal diode controller ICs for their very low voltage drop.
+- Ideal diodes are usually [[MOSFET]] used as diodes with ideal diode controller ICs for their very low voltage drop.

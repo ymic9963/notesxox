@@ -7,7 +7,7 @@
 
 ## Low-side
 - Switch is inserted between the ground and the load.
-- n-channel [[MOSFETs]] are commonly used.
+- n-channel [[MOSFET]] are commonly used.
 
 ### Sources
 - [Elektormag](https://www.elektormagazine.com/articles/high-side-low-side-switching)

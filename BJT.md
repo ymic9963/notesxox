@@ -1,4 +1,4 @@
-# BJTs
+# BJT
 Three pins, Emitter, Base, Collector. Symbol shown below where the arrow indicates the direction of current. Therefore PNPs are usually biased on the emitter side whereas NPNs are biased on the collector side.
 
 ![what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112.webp](assets/what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112_1743497776483_0.webp)
@@ -7,7 +7,7 @@ Arrow points to direction of current flow. For instance in the PNP case, current
 
 Pneumonic is PNP = **P**ointing I**N** and NPN = **N**ot **P**ointing I**N**.
 
-See [[BJT vs MOSFET]] for differences of the two FET types.
+See [[Transistors]] for differences of the two FET types.
 
 A Darlington transistor (or Darlington pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
 
