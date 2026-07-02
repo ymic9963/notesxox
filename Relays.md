@@ -25,9 +25,13 @@ Picure below for contacts in their off-state,
 ([Source](https://forum.digikey.com/t/relay-terminology/799))
 
 ## Design Considerations
+Coil can be AC or DC. Usually switched on from a MCU using a transistor.
+
 A [[Flyback Diodes]] might is necessary on the coil side due to the very high di/dt when you power off the relay. 
 
-Good practice is to also use a [[Zener Diodes]] in series with the Flyback to clamp that voltage and to allow the coil to discharge faster. This is because $V = L di/dt$, therefore a higher voltage means a higher current rate of change for the same inductor. Can also be thought as higher voltage means more energy dissipated. The switch to turn on the relay in this case needs to be rated for the Zener voltage + Diode + Safety margin.
+Good practice is to also use a [[Zener Diode]] in series with the Flyback to clamp that voltage and to allow the coil to discharge faster. This is because $V = L di/dt$, therefore a higher voltage means a higher current rate of change for the same inductor. Can also be thought as higher voltage means more energy dissipated. The switch to turn on the relay in this case needs to be rated for the Zener voltage + Diode + Safety margin.
+
+The breaking voltage might be of concert if switching OFF high voltages. The arcing can cause the contacts to fuse. Use an [[RC Snubber]] to remove the spikes.
 
 ([Electronics SE](https://electronics.stackexchange.com/a/763267/278524))
 ([Electronics SE](https://electronics.stackexchange.com/questions/171974/can-a-zener-diode-that-protects-a-switch-against-inductance-when-the-switch-open))

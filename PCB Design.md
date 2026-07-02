@@ -1,5 +1,5 @@
 # PCB Design Notes
-- Using [[KiCAD]].
+- Using [[KiCad]].
 - Use the [GitHub repository](https://github.com/labtroll/KiCad-DesignRules) to set the JLCPCB design rules.
     - Based on [JLCPCB Design Capabilities](https://jlcpcb.com/capabilities/Capabilities).
 - Make sure to add both symbol and footprint libraries.
@@ -72,7 +72,7 @@
 - Be careful with [[Ground Loops]]
 - Try to understand the path the current would take in every scenario.
     - See [[Current Loops]].
-- Place [[Decoupling Capacitors]] and [[Bulk Capacitors]] as close to the chip as possible.
+- Place [[Decoupling Capacitor]] and [[Bulk Capacitor]] as close to the chip as possible.
     - Also, route capacitors to pin directly and not through another pin.
 - Try to have inputs and outputs on either side.
 - Make sure track width and via amount is correct.

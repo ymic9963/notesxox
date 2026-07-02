@@ -1,5 +1,6 @@
-# KiCAD
-- [KiCAD](https://www.kicad.org/)
+# KiCad
+Notes on [KiCad](https://www.kicad.org/).
+
 - [KiCAD Library Convention (KLC)](https://klc.kicad.org/)
 - [KiCAD Libraries Wiki](https://gitlab.com/groups/kicad/libraries/-/wikis/home)
 - [Symbol pin types](https://gitlab.com/groups/kicad/libraries/-/wikis/Symbol-pin-types)
@@ -9,15 +10,12 @@
 
 [[Multi-board and Collaborative Projects]]
 [[KiCAD Plugins]]
-[[abom]]
 [[KiRI]]
 
 ## General Info
-- Can use custom design rules to override board constraints.
-    - Useful when routing high-speed signals.
+Can use custom design rules to override board constraints. Useful when routing high-speed signals.
 
 ## Setting Up KiCAD Environment
-
 ### Paths and Variables
 - From KiCad project screen select `Preferences->Configure Paths`
 - Change the path of `KICAD_USER_TEMPLATE_DIR` to point to `\ki-cad-libraries\template`

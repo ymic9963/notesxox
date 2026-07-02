@@ -8,3 +8,9 @@ Found it on reddit [here](https://www.reddit.com/r/AskElectronics/comments/1qfu1
 ![replicating-braun-3757-toothbrush-charger-circuit.jpg](assets/replicating-braun-3757-toothbrush-charger-circuit.jpg)
 
 The toothbrush charger circuit also implements a [[Capacitive Dropper]], to drop the mains AC to a lower level without the use of a transformer. It also has a bleed resistor for the capacitor.
+
+## Voltage Doubler
+
+[voltage-doubler.asc](assets/voltage-doubler.asc)
+
+([Wikipedia](https://en.wikipedia.org/wiki/Voltage_doubler))

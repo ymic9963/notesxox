@@ -1,7 +1,7 @@
 # DCDC Regulators
 **DC-to-DC Regulators**, also called **Switch Mode Power Supplies** (**SMPS**), have replaced in most cases the traditional linear power supplies as a way to cut power consumption, reduce heat dissipation, size, and weight.
 
-Used for high efficiency situations and uses semiconductor switching to provide the required voltage. Consists of a power switching stage and a control circuit. Theycan be a **Buck** (step-down), **Boost** (step-up), or **Buck-Boost** (inverted). This is unlike [[Linear Dropout Regulators]] which are only step down.
+Used for high efficiency situations and uses semiconductor switching to provide the required voltage. Consists of a power switching stage and a control circuit. Theycan be a **Buck** (step-down), **Boost** (step-up), or **Buck-Boost** (inverted). This is unlike [[LDO]] which are only step down.
 
 Can run on **Current Continuous** ($I$ never 0) or **Discontinuous Mode** (equations below change in this mode). 
 

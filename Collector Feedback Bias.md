@@ -26,7 +26,7 @@ $$
 Value of the base resistor defines the quiescent or Q-point current - as in the current when no input signal is present.
 
 ### Small Signal
-At this stage, when using an AC source, [[Small Signal Analysis]] needs to take place to understand what [[Coupling Capacitors]] value must be used at the input stage.
+At this stage, when using an AC source, [[Small Signal Analysis]] needs to take place to understand what [[Coupling Capacitor]] value must be used at the input stage.
 
 We first need to use the [[Hybrid-pi model]] to find the $r_{pi}$ value, then using that we can find the total resistance that the capacitor experiences or "looks into", $R_{T} = R_{in} + (R_{b}||r_{pi})$. This value is then used with the cut-off frequency formula to find the capacitor value.
 

@@ -38,7 +38,7 @@ $$
 
 ## See more
 [[Mains Filter]]
-[[RC Circuits]]
+[[RC Circuit]]
 [[RL Circuits]]
-[[RLC Circuits]]
+[[RLC Circuit]]
 [[LC Circuits]]

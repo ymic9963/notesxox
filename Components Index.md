@@ -1,3 +1,4 @@
+# Components Index
 Index for the different components I have notes for.
 
 ## General
@@ -32,7 +33,7 @@ Index for the different components I have notes for.
 - [[IGBT]]
 
 ## Power
-- [[Linear Dropout Regulators]]
+- [[LDO]]
 - [[DCDC Regulators]]
 - [[Supercapacitors]]
 - [[Unregulated Power Supplies]]

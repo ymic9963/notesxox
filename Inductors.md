@@ -38,10 +38,12 @@ There is also the effect of Mutual Induction which is when the emf is induced in
 
 ## Uses
 - [[RL Circuits]]
-- [[RLC Circuits]]
+- [[RLC Circuit]]
 - [[DCDC Regulators]]
 
-### Sources
-- [LibreTexts](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)/14%3A_Inductance/14.03%3A_Self-Inductance_and_Inductors)
-- [Electronics Tutorials](https://www.electronics-tutorials.ws/inductor/inductor.html)
-- [(Video) How INDUCTOR's work & How to make your own](https://youtu.be/d-E12DlzGGc?si=Eu02Cm_S2OFmZVes)
+[LibreTexts](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)/14%3A_Inductance/14.03%3A_Self-Inductance_and_Inductors)
+[Electronics Tutorials](https://www.electronics-tutorials.ws/inductor/inductor.html)
+[(Video) How INDUCTOR's work & How to make your own](https://youtu.be/d-E12DlzGGc?si=Eu02Cm_S2OFmZVes)
+
+https://coil32.net/
+https://toroids.info/

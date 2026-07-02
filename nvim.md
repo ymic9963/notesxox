@@ -4,43 +4,6 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 
 [[mdnotes.nvim]]
 
-0.12 additions I will use,
-    [native fuzzy finder](https://cherryramatis.xyz/posts/native-fuzzy-finder-in-neovim-with-lua-and-cool-bindings/)
-
-Improved (?) fuzzy finder from above using my friend GPT
-```
-if vim.fn.executable("rg") == 1 then
-    function _G.RgFindFiles(cmdarg, _)
-        cmdarg = cmdarg or ""
-
-        -- Split into directory + query
-        local dir = vim.fn.fnamemodify(cmdarg, ":h")
-        local query = vim.fn.fnamemodify(cmdarg, ":t")
-
-        if dir == "." then
-            dir = vim.fn.getcwd()
-        else
-            dir = vim.fn.fnamemodify(dir, ":p")
-        end
-
-        -- Get files from directory
-        local files = vim.fn.systemlist(
-            'rg --files --hidden --glob="!**/.git/*" ' .. vim.fn.shellescape(dir)
-        )
-
-        -- If no query, return all files
-        if query == "" or query == cmdarg then
-            return files
-        end
-
-        -- Fuzzy match only the filename part
-        return vim.fn.matchfuzzy(files, query)
-    end
-
-    vim.o.findfunc = 'v:lua.RgFindFiles'
-end
-```
-    
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)
     - [ThePrimegen's init.lua](https://github.com/ThePrimeagen/init.lua)
@@ -58,6 +21,7 @@ end
 - [why i got rid of all my neovim plugins](https://yobibyte.github.io/vim.html)
 - [Structuring Neovim Lua plugins](https://zignar.net/2022/11/06/structuring-neovim-lua-plugins/) 
 - [fillchar](https://www.reddit.com/r/neovim/comments/1nxzz9i/new_foldinner_fillchar/)
+- [Vim regex uses](https://www.reddit.com/r/neovim/comments/1ua4d42/vim_regex_is_just_awesomeness_10_examples/)
 
 ## Plugins to Try
 - [picker.nvim](https://github.com/santhosh-tekuri/picker.nvim)
@@ -78,6 +42,7 @@ end
 - [nvim-dap](https://github.com/mfussenegger/nvim-dap) 
 - [plainline](github.com/eduardo-antunes/plainline) 
 - [modal](https://github.com/neo451/modal): lua port of tidal
+- [penview.nvim](https://github.com/vihu/penview.nvim)
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
@@ -123,6 +88,8 @@ end
     - `:s/\<foo\>/bar/` :: Substitute words with the pattern foo.
     - `:.,$s/foo/bar/` :: Substitute foo from current line until end of line.
     - `:3,10s/foo/bar/g` :: Substitute foo from line 3 to line 10.
+- `van` treesitter parent node incremental selection, there are more
+- `]p` to paste to current indent, can also just paste, select line, and press `=`
 - [Vim Cheat Sheet](https://vim.rtorr.com/)
 
 ### LSP

@@ -6,6 +6,7 @@ Notes for using the C language!
 - [C++ book on SO](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list/388282#388282)
 - [C documentation Devdocks.io](https://devdocs.io/c/)
 - [Area Allocators](https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/)
+- [Asterisk in pointers](https://www.reddit.com/r/C_Programming/comments/3tbfd8/question_regarding_asterisk_in_pointer/)
 
 [(PDF) C - A Modern Approach (2nd Edition)](<assets/C - A Modern Approach (2nd Edition).pdf>)
 
@@ -20,7 +21,7 @@ Examples,
 ```c
 #include <stdio.h>
 
-int main(int argc, char * argv[]) {
+int main(int argc, char *argv[]) {
   printf("%d, %s \n", argc, argv[0]);
   return 0;
 }
@@ -34,7 +35,7 @@ PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a
 ```c
 #include <stdio.h>
 
-int main(int argc, char * argv[]) {
+int main(int argc, char *argv[]) {
   printf("%d, %s \n", argc, argv[1]);
   return 0;
 }
@@ -124,7 +125,7 @@ Act as code inline substitutions for the specified code. Faster but no type chec
 C is little endian. Apparent when writing the entire value as a binary in a file (`wb`) and the LSB is written first.
 
 ## Flexibility of `void*`
-Pointers of type `void` can be casted and have memory allocated to them for any data type. For example a `void* x` variable can be passed in the function and casted internally to a data type depending on the function. This is good for using function pointers which demand the same definition for each function set to them. Can be used to pass an array to the function. The array type changes depending on the function. Passing the address of a `void*` using a `void**` parameter. Memory and datatype gets allocated depending on the function like so,
+Pointers of type `void` can be casted and have memory allocated to them for any data type. For example a `void *x` variable can be passed in the function and casted internally to a data type depending on the function. This is good for using function pointers which demand the same definition for each function set to them. Can be used to pass an array to the function. The array type changes depending on the function. Passing the address of a `void*` using a `void**` parameter. Memory and datatype gets allocated depending on the function like so,
 
 ```c
 *samples = (double*) malloc(total_number_of_samples * sizeof(double));

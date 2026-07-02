@@ -36,6 +36,7 @@ with open(dir, 'wb') as f:
 
 For regular scripts use `print()` but for more complex stuff consider using the `logging` module. See [docs](https://docs.python.org/3/howto/logging.html).
 
+If `pip` is not recognised on Windows but it's installed, do `py -m pip [opts]`.
 
 ## Classes
 - If having multiple classes with duplicate code, then the code they share can be in another base class, and then they can inherit from that class.

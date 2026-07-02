@@ -3,7 +3,7 @@ Consists of a resistor and capacitor that are connected in series from the switc
 
 [[Flyback Diodes]] are also technically snubbers.
 
-Can also be thought of how [[Decoupling Capacitors]] are used that provide a low impedance path for high frequency currents to GND, but in this case the resistor is also there to dissipate the power.
+Can also be thought of how [[Decoupling Capacitor]] are used that provide a low impedance path for high frequency currents to GND, but in this case the resistor is also there to dissipate the power.
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Snubber)
 - [(PDF) Controlling switch-node ringing in synchronous buck converters](assets/slyt465.pdf)

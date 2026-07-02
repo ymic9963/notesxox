@@ -19,3 +19,6 @@ Line level for consumer products is -10 dBV or $\frac{10^{-10/20}}{0.707} = 0.31
 - [Guitar & Bass Pickup Output Voltages](https://sound-au.com/articles/guitar-voltage.htm)
 - [Ovation Guitars Schematics & Diagrams](https://www.ovationtribute.com/Schematics.html)
 - [Pro Audio Reference by Dennis Bohn](https://aes.org/publications/par/)
+
+[(PDF) Audio Specifications](assets/Audio_Specifications.pdf)
+

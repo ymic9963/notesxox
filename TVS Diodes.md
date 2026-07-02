@@ -1,5 +1,5 @@
 # Transient Voltage Suppressor (TVS) Diodes.
-Used to protect sensitive components and designed to react to Voltage spikes (e.g. ESD) and clamp the Voltage at a set amount before going into the circuit. Should be forward biased in parallel with the circuit. [[Zener Diodes]] are a type of TVS diode but do not operate the same or are used the same way.
+Used to protect sensitive components and designed to react to Voltage spikes (e.g. ESD) and clamp the Voltage at a set amount before going into the circuit. Should be forward biased in parallel with the circuit. [[Zener Diode]] are a type of TVS diode but do not operate the same or are used the same way.
 
 ![The clamping voltage - TVS - mcc semi - micro commercial components 800x800.webp](<assets/The clamping voltage - TVS - mcc semi - micro commercial components 800x800.webp>)
 

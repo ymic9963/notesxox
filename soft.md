@@ -183,5 +183,8 @@ Can make a UI for it and call it ACTion or ACTUI.
 - [Code Browser](https://codebrowser.dev/)
 - [Triple Buffer](https://medium.com/@sgn00/triple-buffer-lock-free-concurrency-primitive-611848627a1e)
 - [Bazel](https://github.com/bazelbuild/bazel) build system
+- [Dependency Inversion in C: A Technique for Extensible Embedded Software](https://www.volatileint.dev/posts/dependency-inversion-c/)
+- [Dependency inversion principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
+- [Size Coding a Cinematic Experience Fitting Into 256 bytes](https://blog.mathieuacher.com/SizeCodingArtBuild/)
   
 [[music]]

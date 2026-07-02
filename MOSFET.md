@@ -63,6 +63,8 @@ When using pull up, the gate has very high impedance and therefore its voltage i
 Switching current: $I = \frac{Q_{g}}{t_{sw}}$ where $t_{sw}$ is the rise time or fall time required from the FET. $Q_{g}$ is usually the total charge but only $Q_{gd}$ and $Q_{gs}$ are required to turn the MOSFET on or off. See source and below.
 
 [(PDF) Power MOSFET gate driver fundamentals](assets/AN90059.pdf)
+[(PDF) PRACTICAL CONSIDERATIONS IN HIGH PERFORMANCE MOSFET, IGBT and MCT GATE DRIVE CIRCUITS](assets/slua105.pdf)
+[(PDF) MOSFET Gate Drive Circuit](assets/application_note_en_20180726_AKX00068.pdf)
 
 Gate-drive power: $P_{g} = I_{g} \times V_{gs} =  Q_{g} \times f \times V_{gs}$
 

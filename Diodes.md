@@ -10,7 +10,7 @@ Regular diodes are silicon diodes.
 ## Types
 ### [[Signal Diodes]]
 ### [[Power Diodes]]
-### [[Zener Diodes]]
+### [[Zener Diode]]
 ### [[TVS Diodes]]
 ### [[Schottky Diodes]]
 ### [[Ideal Diodes]]

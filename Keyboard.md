@@ -165,6 +165,8 @@ Highest priority for next version:
 - Use a SSD1306 OLED on I2C line? See QMK OLED feature. This would be on the right side probably.
 - Maybe make it...6split7? 67split? 67 keys. No need for it to be 18+ like this!!! 67 keyboards are also common so I could see what they use. Can also have a GIF with the keyboard halves going up and down like the motion. PgUp/PgDn keys would be removed and moved to the arrow keys Fn layer. Hopefully this works with Shift for Home/Insert.
 - Use as many of the PWM features as possible
+- Sinewave generation from PWM?
+- Use an op amp for amplifying sine waves to drive a speaker?
 
 ## Notes
 they describe their [Data Driven Configuration](https://docs.qmk.fm/data_driven_config) uses these files, and that it aims to use info.json as the single source of truth.

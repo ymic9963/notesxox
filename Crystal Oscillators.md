@@ -21,6 +21,6 @@ Therefore, $$C =  2(C_{L} - [2 \sim 3 pF])$$, and usually the same value for bot
 ## Rs
 Series resistance can be important to limit the current to the oscillator/crystal. Usually it is not needed for **external crystals** but may be needed for **external oscillators**. Important to check the IC datasheet for what might be needed.
 
-To calculate this value, it should be treated as an [[RC Circuits]].
+To calculate this value, it should be treated as an [[RC Circuit]].
 
 

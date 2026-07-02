@@ -1,3 +1,6 @@
+# Engineering Record
+Notes on what I have done in my engineering career.
+
 ## Hardware
 - BMS using a BQ76940 battery monitor IC.
     - 2 x 12S batteries.
@@ -25,6 +28,8 @@
     - Choose between external 5V uC input or USB input.
     - Send or receive CAN messages.
     - Broken out pins provided extra features.
+- Triac (T835T-6L) circuits using opto-triacs (MOC3020M)
+- Optocoupler circuits (DPC817D-C-TU)
 
 ## Software
 - Implemented an Explainable AI with hardware on a RasPi.

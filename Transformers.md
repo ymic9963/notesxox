@@ -8,7 +8,14 @@ are then equated to get the turns ratio ($a$) equations, $$a = \frac{V_{P}}{V_{S
 which when $a > 1$ it is for a step-down transformer and when it is $a < 1$ it is for a step-up transoformer. There's some more equations on the wikipedia article which I don't really understand yet.
 
 ## Three-Phase Transformers
-- Can be either in Delta or Wye (Y) configuration. Delta has no Neutral line, therefore it is only for 3-phase loads. Y configuration has a neutral line (4 wires total) and it what gets used in plugs when the transformer is used for stepping down voltages for household use. Usually for household use the primary would be a Delta configuration, and the secondary would be a Y configuration. 
+Can be either in Delta or Wye (Y) configuration. Delta has no Neutral line, therefore it is only for 3-phase loads. Y configuration has a neutral line (4 wires total) and it what gets used in plugs when the transformer is used for stepping down voltages for household use. Usually for household use the primary would be a Delta configuration, and the secondary would be a Y configuration. 
+
+## Current Transformer
+Current Transformer (CT) is a type of instrument transformer used to convert a primary current into a secondary current through a magnetic medium. Its secondary winding then provides a much reduced current which can be used for detecting overcurrent, undercurrent, peak current, or average current conditions.
+
+They are used in current clamps.
+
+([Electronics Tutorials](https://www.electronics-tutorials.ws/transformer/current-transformer.html))
 
 ## Uses
 - Step-up or step-down transformers are used to change AC voltage levels.

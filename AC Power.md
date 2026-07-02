@@ -7,7 +7,7 @@ AC can be modulated signals, audio etc. but only one overall signal can actually
 [Wikipedia](https://en.wikipedia.org/wiki/Alternating_current)
 
 ## Mains Power
-Mains AC is changing polarity at e.g. 60 Hz = 60 times per second at 230 VRMS (see [[RMS]]). In residential homes (in the UK) it is common to have single-phase AC, whereas in more industrial high power applications three-phase is utilised.
+Mains AC is changing polarity at e.g. 60 Hz = 60 times per second at 230 VRMS (tolerance between 216.2V and 253.0V, or -6% to +10%) (see [[RMS]]). In residential homes (in the UK) it is common to have single-phase AC, whereas in more industrial high power applications three-phase is utilised.
 
 It is said that neutral is at 0V but that's not entirely true, however it is considered that for desinging. Often the two AC lines are connected both to a rectifier with the Earth being used as the 0V reference point for the Y-caps.
 

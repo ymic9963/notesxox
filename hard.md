@@ -118,9 +118,11 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [Kansas University EECS412 Handouts](https://www.ittc.ku.edu/~jstiles/412/handouts/) 
 - [Design review](https://en.wikipedia.org/wiki/Design_review_(U.S._government))
 - [Engineering design process](https://en.wikipedia.org/wiki/Engineering_design_process)
+- [Control theory book](https://engineeringmedia.com/books)
+- [MIT Systems And Controls course](https://ocw.mit.edu/courses/2-04a-systems-and-controls-spring-2013/)
 
 ## ECAD
-- [[KiCAD]]
+- [[KiCad]]
 
 ## Other Projects
 - [[Onboarding Notes]]

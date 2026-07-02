@@ -2,3 +2,5 @@ bak
 .recycle
 .tmp.driveupload/
 work-*.md
+*.raw
+*.log

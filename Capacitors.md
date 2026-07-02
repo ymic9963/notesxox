@@ -19,7 +19,7 @@ Capacitors have a current ripple rating for how fast the current can leave and e
 
 See [[Ideal Capacitor]] for a more complex capacitor model.
 
-See [[Decoupling Capacitors]].
+When using high voltage capacitors, it is good to adhere to some standards for how fast they should discharge. Ensure you add a bleeder resistor. ([Source](https://specap.com/resources/blog/high-voltage-capacitor-safety-design-guide)) - equation given here
 
 Sources:
 - [Electrical reactance](https://en.wikipedia.org/wiki/Electrical_reactance)
@@ -57,19 +57,23 @@ Sources:
 	- Not negligible ESR so ripple current may sometimes need to be considered.
 - Polymer Capacitors,
     - Can be drop-in replacement for Electrolytic.
+- Film Capacitors
+    - Good for when needing small values but want to avoid DC derating
+        
 
 [Comparison](https://en.wikipedia.org/wiki/Capacitor_types#Comparison_of_types)
 
 ## Uses
-- [[Decoupling Capacitors]]
-- [[Bulk Capacitors]]
-- [[Coupling Capacitors]]
+- [[Decoupling Capacitor]]
+- [[Bulk Capacitor]]
+- [[Coupling Capacitor]]
 - [[Capacitive Voltage Divider]]
-- [[RC Circuits]]
-- [[RLC Circuits]]
+- [[RC Circuit]]
+- [[RLC Circuit]]
 - [[EMI]] Filtering Capacitors
-- [[X2Y Capacitors]]
+- [[X2Y Capacitor]]
 - [[Capacitive Dropper]]
+- [[Feedforward Capacitor]]
 
 Some uses from [this video](https://youtu.be/zg_Ejf_LyjI?si=KNW9hegWQanJLLqk),
 - Protecting the supply voltage when switching an inductive load.
@@ -101,4 +105,3 @@ Can be used to measure of the capacitor's efficiency. The higher the Q factor, t
 
 ([Source](https://en.wikipedia.org/wiki/Capacitor#Q_factor))
 
-  

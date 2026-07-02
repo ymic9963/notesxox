@@ -19,3 +19,6 @@ Boost converter timing diagram.
 	- Now the output voltage is $V_{in} + V_{L}$.
 	- Capacitor supplies all of the load current while the switch is closed.
 - Equation: $V_{out} = \frac{1}{1 - D} \cdot V_{in}$.
+
+[(PDF) Understanding Boost Power Stages in Switchmode Power Supplies](assets/slva061.pdf)
+[(PDF) Working with Boost Converters](assets/snva731.pdf)

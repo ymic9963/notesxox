@@ -21,8 +21,23 @@ Technologies of Emergency: Cyprus at the Intersection of Decolonisation and the 
 
 [EYP Xounta Declassified](https://www.nis.gr/el/historical-archive/6792)
 
+[(PDF) THE 1960 CONSTITUTION OF THE REPUBLIC OF CYPRUS AND THE DOCTRINE OF NECESSITY](assets/1775720965062-0.The_1960_Constitution_of_the_Republic_of_Cyprus_and_the_Doctrine_of_Necessity.pdf)
+[(PDF) The Cypriot Doctrine of Necessity and the Amendment of the Cypriot Constitution](assets/10.1515_icl-2023-0035.pdf)
+
+[(PDF) The Doctrine of Necessity in Constitutional Law](assets/mtsimpoukli,+Papanikolaou+Final.pdf)
+
 ## Istoria
 19th January 1957
+
+https://www.nostos.com/leonidas/index.htm
+https://dn721202.ca.archive.org/0/items/grivas_imerologio_1957_1st_edition/grivas_imerologio_1957_1st_edition_text.pdf
+https://www.amazon.co.uk/Memoirs-General-Grivas-Charles-Editor/dp/B0006DASLW
+https://eokaheroes.com/en/books
+https://discovery.nationalarchives.gov.uk/details/r/C14047191
+https://amzn.eu/d/046sGrlu
+https://amzn.eu/d/0gbtk9n3
+
+[FightingEOKA-TheBritishCounter-InsurgencyCampaignonCyprus1955-1959.pdf](assets/FightingEOKA-TheBritishCounter-InsurgencyCampaignonCyprus1955-1959.pdf)
 
 ## Sintages
 [Psoumi me prozimi](https://www.cyprusfoodmuseum.com/sylloges/paradosiakes-syntages/psomi-me-prozymi)
