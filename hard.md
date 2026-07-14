@@ -86,9 +86,8 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [(PDF) The Design of Active Crossovers - Douglas Self](<assets/The Design of Active Crossovers - D. Self (Focal, 2011) BBS.pdf>)
 
 ## Standards
-- [(PDF) IPC-2219 Generic Standard Printed Board Design](assets/ipc2221.pdf)
-- [(PDF) IPC-2219A Generic Standard Printed Board Design](assets/ipc2221a.pdf)
-- [(PDF) IPC-2219B Generic Standard Printed Board Design](assets/ipc2221b.pdf)
+- [(PDF) IPC-2221 Generic Standard Printed Board Design](assets/ipc2221.pdf)
+- [(PDF) IPC-2221A Generic Standard Printed Board Design](assets/ipc2221a.pdf)
 
 ## Circuit Simulators
 - [Micro-Cap](https://gotroot.ca/spectrum/www.spectrum-soft.com/download/download.html) 

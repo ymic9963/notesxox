@@ -1,5 +1,5 @@
 # Flyback Diodes
-A **flyback diode** (or a **freewheel diode**) is a diode connected across an [[Inductors]] or a [[MOSFET]] switch (in [[DCDC Regulators]]) or [[Relays]] to eliminate the sudden voltage spikes across an inductive load when its supply is suddenly interrupted.
+A **flyback diode** (or a **freewheel diode**) is a diode connected across an [[Inductors]] or a [[MOSFET]] switch (in [[DCDC Regulators]]) or [[Relay]] to eliminate the sudden voltage spikes across an inductive load when its supply is suddenly interrupted.
 
   ![Flyback_Diode.svg.png](assets/Flyback_Diode.svg_1742579859587_0.png)
 

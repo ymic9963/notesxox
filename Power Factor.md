@@ -27,7 +27,7 @@ $I_{RMS} = \frac{240W}{240V \times 0.5} = 2A$
 ## Power Factor Correction
 An issue arises when the output current from mains is only happening at the peak of the AC wave. This is because of the capacitor discharging a certain amount, allowing current to flow back to it. This is a problem because it means that the power factor of the device is not good since we don't have a sinusoidal current wave. Therefore the device is drawing much more current than it needs to, thus stressing the power source.
 
-PFC is implemented to improve the power factor in a circuit. A common way this is done is to implement a [[Boost]] Regulator after the rectifying stage (See Video below). This is a method of Active Power Factor Correction.
+PFC is implemented to improve the power factor in a circuit. A common way this is done is to implement a [[Boost Converter]] Regulator after the rectifying stage (See Video below). This is a method of Active Power Factor Correction.
 
 An inductive load causes a lagging power factor which increases the power losses. In this case we must execute a Power Factor Correction by adding a capacitive reactive component in parallel with the inductive load. This would reduce the phase difference between the voltage and current which in turn reduces the the power factor (the ratio of active to apparent power). The result from this process is that the power delivery of the circuit improves. ([Source](https://www.electronics-tutorials.ws/accircuits/power-factor-correction.html))
 

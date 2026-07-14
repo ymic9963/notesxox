@@ -10,7 +10,7 @@ A power rating for a Zener is only under specific conditions. Its actual power r
 [Electronics-Tutorials](https://www.electronics-tutorials.ws/diode/diode_7.html)
 
 ## Uses
-- [[Relays]]
+- [[Relay]]
 - Voltage Regulation
 - Clipping signals
 

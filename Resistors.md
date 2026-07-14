@@ -22,11 +22,11 @@ y = rx / (1 - r) = q / (1 - r) = R_{b}
 $$
 
 ## Usage
-[[Current Limiting Resistors]]
-[[Shunt Resistors]]
-[[Current Sense Resistors]]
-[[Terminating Resistors]]
-[[RTD]]
-[[Thermistors]]
-[[Damping Resistors]]
+- [[Current Limiting Resistors]]
+- [[Shunt Resistors]]
+- [[Current Sense Resistors]]
+- [[Terminating Resistors]]
+- [[RTD]]
+- [[Thermistor]]
+- [[Damping Resistors]]
 

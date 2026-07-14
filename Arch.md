@@ -16,11 +16,11 @@ fdisk /dev/the_disk_to_be_partitioned
 ```
 and use the following table to use a UEFI with GPT layout,
 
-|Mount point on the installed system 	|Partition 	|Partition type 	|Suggested size|
-|--|--|--|--|
-|/boot1 |	/dev/efi_system_partition 	|EFI system partition |	1 GiB|
-|[SWAP] |	/dev/swap_partition 	|Linux swap |	At least 4 GiB
-|/ 	|/dev/root_partition 	|Linux x86-64 root (/) |	Remainder of the device. At least 23–32 GiB. |
+|Mount point on the installed system|Partition                |Partition type       |Suggested size                                |
+|-----------------------------------|-------------------------|---------------------|----------------------------------------------|
+|/boot1                             |/dev/efi_system_partition|EFI system partition |1 GiB                                         |
+|[SWAP]                             |/dev/swap_partition      |Linux swap           |At least 4 GiB                                |
+|/                                  |/dev/root_partition      |Linux x86-64 root (/)|Remainder of the device. At least 23–32 GiB.|
 
 In my case I partition the drives sequentially so it ends up being something like this,
 

@@ -1,4 +1,4 @@
-# Buck-Boost DCDC
+# Buck-Boost Converter
 Produces an inverted output voltage which can be greater or less than the input voltage, depending on the duty cycle. Typical schematic below,
 ![power-switchmode8.gif](assets/power-switchmode8_1720602301458_0.gif)
 

@@ -16,7 +16,7 @@ Then you also need a fuse able to withstand the current rating of the system.
 A [[MOV]] is then also used across the input terminals to protect against surges/voltage spikes.
 
 ### X Capacitors
-[[Safety Capacitors#Class-X Capacitors]] are used between live and neutral for differential mode noise filtering. One is usually enough but two are also oftern used. X1 is before the common mode choke and X2 is after.
+[[Safety Capacitor#Class-X Capacitors]] are used between live and neutral for differential mode noise filtering. One is usually enough but two are also oftern used. X1 is before the common mode choke and X2 is after.
 
 Typical values are 0.1 to 1 uF.
 
@@ -26,7 +26,7 @@ An [[Inductors]] is used as a common mode choke to filter out common mode noise.
 Typicall between 1 and 10 mH.
 
 ### Y Capacitors
-[[Safety Capacitors#Class-Y Capacitors]] are used between live/neutral and earth for common mode noise filtering. Two are commonly used after the common mode chokes.
+[[Safety Capacitor#Class-Y Capacitors]] are used between live/neutral and earth for common mode noise filtering. Two are commonly used after the common mode chokes.
 
 Y Capacitors would have their value chosen based on the required leakage current $I_{lkg}$ of the device. Therefore $Z = V_{ACrms} / I_{lkg}$,
 $$

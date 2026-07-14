@@ -1,4 +1,4 @@
-## [[Thermistors]]
+## [[Thermistor]]
 - Generally cheaper than RTDs.
 - Range only in the few hundreds compared to RTDs.
 - More sensitive.

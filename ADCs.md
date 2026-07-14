@@ -9,7 +9,7 @@ Bit resolution of an ADC is important.
 
 Also see [[Sensor Bandwidth]].
 
- ([Source](https://dewesoft.com/blog/types-of-adc-converters))
+([Source](https://dewesoft.com/blog/types-of-adc-converters))
 
 ## Value
 The value of an ADC is the ratio of the input voltae to the reference, multiplied by the max ADC value (bit resolution - 1).

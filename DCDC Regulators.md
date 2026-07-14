@@ -19,9 +19,9 @@ Consider an [[RC Snubber]] at the switching node.
   
 [[Buck]]
 
-[[Boost]]
+[[Boost Converter]]
 
-[[Buck-Boost]]
+[[Buck-Boost Converte]]
 
 [[Flyback]]
 

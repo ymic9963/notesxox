@@ -2,6 +2,6 @@
 Page indexing all notes on voltage regulators.
 
 [[DCDC Regulators]]
-[[ACDC Regulators]]
+[[ACDC Regulator]]
 [[Zener Diode Voltage Regulation]]
 [[LDO]]

@@ -20,11 +20,11 @@ Any switches
 ![what-are-poles-and-throws.jpg](assets/what-are-poles-and-throws.jpg)
 
 ## Types
-- [[Relays]]
+- [[Relay]]
 - Limit switches. Usually microswitches, but they can be any switch that detects when something has reached the limit. Hall effect switches are a good example.
 - Mercury switches, used for tilt.
 - [[Reed Switches]],
 
 ## Design Considerations
-- For [[Relays]], a [[Flyback Diodes]] might be necessary.
+- For [[Relay]], a [[Flyback Diodes]] might be necessary.
 - For buttons when used for a uC reset, a capacitor across the button can be connected for a debounce effect.

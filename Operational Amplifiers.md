@@ -1,5 +1,4 @@
-# Operational Amplifiers (Op-Amps)
-
+# Operational Amplifiers
 Operational amplifier output is $V_{out} = A (V_{in+} - V_{in-})$. The open loop gain is $A_{ol} = \frac{V_{out}}{V_{in+} - V_{in-}}$ and it is obtained when no feedback is used in the circuit. ([Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/open-loop-gain/)).
 
 The input impedance to the Op-Amp is infinite, therefore in theory no current will through its input. The power rails for powering the Op-Amp also limit the minimum and maximum output to those two voltage values. If an Op-Amp reaches these rail values very closely, it is called a Rail to Rail Op-Amp.
