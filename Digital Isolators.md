@@ -8,7 +8,7 @@ Devices using **galvanic isolation** to isolate the electrical circuit to preven
 ## Types
 
 ### Transformers
-- [[Transformers]] are the most common means of galvanic isolation.
+- [[Transformer]] are the most common means of galvanic isolation.
 - Used in Ethernet cables.
 - Couple via magnetic flux.
 

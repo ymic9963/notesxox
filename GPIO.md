@@ -1,5 +1,5 @@
-# GPIOs
-Notes on General Purpose Input Output (GPIOs).
+# GPIO
+Notes on General Purpose Input Output (GPIO) ports.
 
 Can be [[Open Drain]] or [[Push-pull]].
 

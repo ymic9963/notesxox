@@ -1,3 +1,5 @@
+# Common and Differential Mode Signals
+
 ## Differential Mode
 - Wires carry voltage signals which are equal in magnitude but opposite in polarity.
 - Output corresponds to the difference between the two signals, therefore it would be an output twice as large.

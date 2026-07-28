@@ -2,7 +2,7 @@
 **Universal Serial Bus**
 
 - Most basic setup with a [[USB to Serial IC]] (e.g. CH40) would be with only D+/- (both sides), $V_{BUS}$ and $GND$.
-- Good to use bi-directional [[TVS Diodes]] for ESD protection on the USB lines (Vbus and D+/-).
+- Good to use bi-directional [[TVS Diode]] for ESD protection on the USB lines (Vbus and D+/-).
     - e.g. the TPD2E2U06 for D+/- and either DESD5V0S1BA or CDSOT23-T05LC-Q on $V_{BUS}$.
 - Series [[Terminating Resistors]] to reduce [[Signal Ringing]].
 - [[USB Hub IC]] are used to make USB Hubs.

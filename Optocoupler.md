@@ -9,6 +9,8 @@ Four types,
 
 For high speed communications you would usually have a [[Digital Isolators]].
 
+Used for [[Zero Cross Detection]].
+
 ## Design Considerations
 CTR equation $CTR = \frac{I_{c}}{I_{f}} \times 100%$.
 

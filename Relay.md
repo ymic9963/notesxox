@@ -30,7 +30,7 @@ Coil can be AC or DC. Usually switched on from a MCU using a transistor.
 
 Suppression of the voltage spikes is needed for when the coil is switched. [(PDF) The application of relay coil suppression with DC relays][], Table at the end shows different types of suppression
 
-A [[Flyback Diodes]] might is necessary on the coil side due to the very high di/dt when you power off the relay. 
+A [[Flyback Diode]] might is necessary on the coil side due to the very high di/dt when you power off the relay. 
 
 Good practice is to also use a [[Zener Diode]] in series with the Flyback to clamp that voltage and to allow the coil to discharge faster. This is because $V = L di/dt$, therefore a higher voltage means a higher current rate of change for the same inductor. Can also be thought as higher voltage means more energy dissipated. The switch to turn on the relay in this case needs to be rated for the Zener voltage + Diode + Safety margin. [ESE Question on using a Zener][]
 

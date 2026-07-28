@@ -26,5 +26,5 @@ Any switches
 - [[Reed Switches]],
 
 ## Design Considerations
-- For [[Relay]], a [[Flyback Diodes]] might be necessary.
+- For [[Relay]], a [[Flyback Diode]] might be necessary.
 - For buttons when used for a uC reset, a capacitor across the button can be connected for a debounce effect.

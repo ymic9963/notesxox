@@ -36,17 +36,18 @@ Common to use opto-triacs for triggering since the triacs can then be isolated f
 Used to know when to trigger a triac. See [[Zero Cross Detection]].
 
 ## Reading
-[Triac Tutorial](https://www.electronics-tutorials.ws/power/triac.html)
-[How Triacs Work](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/how-triacs-work)
-[(PDF) AN2703 Parameter list for SCRs, Triacs, AC Switches, and Diacs](assets/an2703-parameter-list-for-scrs-triacs-ac-switches-and-diacs-stmicroelectronics.pdf)
-[(PDF) Thyristor Applications Information](assets/THYAPPS.pdf)
-[(PDF) AN303 Thyristors and TRIACs: latching current](assets/an303-thyristors-and-triacs-latching-current-stmicroelectronics.pdf)
-[(PDF) Three-quadrant triacs bring major benefits to OEMs](assets/DSANXP0100024.pdf)
+- [Triac Tutorial](https://www.electronics-tutorials.ws/power/triac.html)
+- [How Triacs Work](https://uk.rs-online.com/web/content/discovery/ideas-and-advice/how-triacs-work)
+- [Triac vs. Relay](https://electronics.stackexchange.com/questions/3352/triac-versus-relay/3647#3647)
+- [(PDF) AN2703 Parameter list for SCRs, Triacs, AC Switches, and Diacs](assets/an2703-parameter-list-for-scrs-triacs-ac-switches-and-diacs-stmicroelectronics.pdf)
+- [(PDF) Thyristor Applications Information](assets/THYAPPS.pdf)
+- [(PDF) AN303 Thyristors and TRIACs: latching current](assets/an303-thyristors-and-triacs-latching-current-stmicroelectronics.pdf)
+- [(PDF) Three-quadrant triacs bring major benefits to OEMs](assets/DSANXP0100024.pdf)
 
-[(PDF) CONTROL BY A TRIAC FOR AN INDUCTIVE LOAD](assets/AN_Triac_InductiveSwitching_SGS.pdf)
-[(PDF) AN307 USE OF TRIACS ON INDUCTIVE LOADS](assets/AN307.pdf)
-[(PDF) AN308 TRIAC analog control circuits for inductive loads](assets/an308-triac-analog-control-circuits-for-inductive-loads-stmicroelectronics.pdf)
-[(PDF) AN-3003 Applications of Random Phase Crossing Triac Drivers](<assets/AN-3003 Applications of Random Phase Crossing Triac Drivers.pdf>)
-[(PDF) Universal motor speed control and light dimmer with TRIAC and ST7LITE microcontroller](<assets/Universal motor speed control with TRIAC.pdf>)
-[(PDF) AN4363 How to select the triac, ACS, or ACST that fits your application](assets/an4363-how-to-select-the-triac-acs-or-acst-that-fits-your-application-stmicroelectronics.pdf)
+- [(PDF) CONTROL BY A TRIAC FOR AN INDUCTIVE LOAD](assets/AN_Triac_InductiveSwitching_SGS.pdf)
+- [(PDF) AN307 USE OF TRIACS ON INDUCTIVE LOADS](assets/AN307.pdf)
+- [(PDF) AN308 TRIAC analog control circuits for inductive loads](assets/an308-triac-analog-control-circuits-for-inductive-loads-stmicroelectronics.pdf)
+- [(PDF) AN-3003 Applications of Random Phase Crossing Triac Drivers](<assets/AN-3003 Applications of Random Phase Crossing Triac Drivers.pdf>)
+- [(PDF) Universal motor speed control and light dimmer with TRIAC and ST7LITE microcontroller](<assets/Universal motor speed control with TRIAC.pdf>)
+- [(PDF) AN4363 How to select the triac, ACS, or ACST that fits your application](assets/an4363-how-to-select-the-triac-acs-or-acst-that-fits-your-application-stmicroelectronics.pdf)
 

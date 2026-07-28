@@ -1,4 +1,4 @@
-# Diodes
+# Diode
 Regular diodes are silicon diodes.
 
 ## Specs
@@ -8,17 +8,18 @@ Regular diodes are silicon diodes.
 - Reverse current $I_{r}$ is the reverse leakage current.
 
 ## Types
-### [[Signal Diodes]]
-### [[Power Diodes]]
-### [[Zener Diode]]
-### [[TVS Diodes]]
-### [[Schottky Diodes]]
-### [[Ideal Diodes]]
-### [[LEDs]]
+- [[Signal Diode]]
+- [[Power Diode]]
+- [[Zener Diode]]
+- [[TVS Diode]]
+- [[Schottky Diode]]
+- [[Ideal Diode]]
+- [[LED]]
 
 ## Specific Uses
-[[Flyback Diodes]]
-[[Protection Diodes]]
+- [[Diode Bridge]]
+- [[Flyback Diode]]
+- [[Protection Diode]]
 
 ## Effect of Heat
   Semiconductor devices are sensitive to temperature. As temperature increases, $V_{f}$ decreases, and $I_{r}$ increases. This is because of the heat adding energy to the electrons allowing them to cross the PN-juntion, therefore requiring less voltage. 

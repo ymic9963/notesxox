@@ -5,23 +5,18 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [[Components Index]]
 - [[PCB Design]]
 - [[Power Sources]]
+- [[Power Converters]]
 - [[Mechanical Index]]
 - [[Control Systems]]
 - [[Phase Shift]]
-- [[Compensation Network]]
 - [[Filter Circuits]]
 - [[Communications Busses]]
 - [[Common and Differential Mode Signals]]
 - [[Hand Rules]]
 - [[Transmission Line Effects]]
 - [[Thermal Management]]
-- [[Voltage Ripple]]
 - [[Current Sensing]]
-- [[Programming ATmega]]
-- [[Ground Loops]]
-- [[Current Return Path]]
-- [[Skin Effect]]
-- [[Thevenin Theroem]]
+- [[Thevenin Theorem]]
 - [[Hardware Testing]]
 - [[Development Boards]]
 - [[Open Source Licences]]
@@ -34,10 +29,10 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - [[Audio Electronics]]
 - [[Small Signal Analysis]]
 - [[Hardware Debugging]]
-- [[PDR]]
 - [[Development]]
+- [[Engineering Record]]
 
-## Current Projects
+## Projects
 - [[DIY Pedals]]
 - [[Footswitch MIDI Scheduler]]
 - [[Proximity MIDI Controller]]
@@ -48,6 +43,9 @@ Page for indexing anything hardware related. Also see [[Glossary]]. Reading list
 - USB to SPI node
 - [Print DIY speakers](https://printyourspeakers.com/)
 - [IPC Certification Program](https://www.electronics.org/ipc-designer-certification-program)
+- PS3 modding!!!!!!!!!!
+- Mod Pinecil with a [Hall effect sensor](https://wiki.pine64.org/wiki/Pinecil_Hall_Effect_Sensor), [RGB mod](https://ralim.github.io/IronOS/WS2812BModding/), [Bluetooth](https://ralim.github.io/IronOS/Bluetooth/), inspiration from [this video](https://youtu.be/1Rf2nlYTC-0?si=fuWPKvS34t3ZehpN)
+- [Power Supply Current Limiter Circuits](https://www.electronics-notes.com/articles/analogue_circuits/power-supply-electronics/current-limiter-circuit.php) - Some nice circuits to eventually do!
  
 ## eBooks
 - [(PDF) Analog Engineer's Pocket Reference Guide by TI](assets/slyw038d.pdf) 

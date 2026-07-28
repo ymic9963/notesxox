@@ -10,7 +10,7 @@ Some think of thermal management like a circuit, with the internals of the devic
 ## Generic Calculation Steps
 - Use $V_{IN}$ & $V_{OUT}$.
 - Find $I_{OUT}$ by adding however many components are on the output rail.
-- If using a [[DCDC Regulators]] find the supply current, $I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$, with $\eta_{SW}$ being the switching efficiency.
+- If using a [[DC to DC Converter]] find the supply current, $I_{S} = \frac{V_{O} \cdot I_{O}}{V_{I} \cdot \eta_{SW}}$, with $\eta_{SW}$ being the switching efficiency.
 - For [[LDO]] , supply current is the output current, $I_{S} = I_{O}$.
 - Find $I_{Q}$, quiescent current.
 - Find the power supplied to the regulator, $P_{REG} = V_{I}(I_{S}  +  I_{Q})$.

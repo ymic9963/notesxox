@@ -29,6 +29,7 @@ Can use Wine or Bottles for using Windows software on Linux. See [FL Studio Linu
 - [KDE Plasma](https://wiki.archlinux.org/title/KDE#Plasma) - Wayland default but X11 support (for now).
 - GNOME
 - [Hyprland](https://github.com/hyprwm/Hyprland) - uses Wayland and says it's 'a set of tools to allow you to create your own Desktop Environment'.
+- Common Desktop Environment (CDE) very classic looking
 
 ## Window Managers
 - [i3](https://i3wm.org/)

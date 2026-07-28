@@ -1,3 +1,5 @@
+# Component Packages
+
 ## ICs
 - **QFN** : quad-flat no-leads
 - **DFN** : dual-flat no-leads
@@ -9,6 +11,7 @@
 - **TSOP** : thin small-outline package
 - **TSSOP** : think-shrink small-outline package
 - **BGA** : ball grid array
+
 ([Source](https://en.wikipedia.org/wiki/Semiconductor_package))
 
 ## SMD [[Resistors]]/ [[Capacitors]]
@@ -45,10 +48,10 @@
 ([Source](https://www.electronics-notes.com/articles/electronic_components/surface-mount-technology-smd-smt/packages.php))
 ## SMD [[Transistors]]
 
-|SMD Package Type| Size (mm) |
-|--|--|
-|SOT-23 |2.9 x 2.4 x 1.1 |
-|SOT-323| 2.1 x 2.1 x 0.9 |
-|SOT-523| 1.6 x 1.6 x 0.7 |
+|SMD Package Type|Size (mm)      |
+|----------------|---------------|
+|SOT-23          |2.9 x 2.4 x 1.1|
+|SOT-323         |2.1 x 2.1 x 0.9|
+|SOT-523         |1.6 x 1.6 x 0.7|
  
 ([Source](https://www.zaxis.net/smd-package-types-sizes/))

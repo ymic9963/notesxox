@@ -39,7 +39,7 @@ There is also the effect of Mutual Induction which is when the emf is induced in
 ## Uses
 - [[RL Circuits]]
 - [[RLC Circuit]]
-- [[DCDC Regulators]]
+- [[DC to DC Converter]]
 
 [LibreTexts](https://phys.libretexts.org/Bookshelves/University_Physics/University_Physics_(OpenStax)/University_Physics_II_-_Thermodynamics_Electricity_and_Magnetism_(OpenStax)/14%3A_Inductance/14.03%3A_Self-Inductance_and_Inductors)
 [Electronics Tutorials](https://www.electronics-tutorials.ws/inductor/inductor.html)

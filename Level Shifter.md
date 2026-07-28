@@ -1,5 +1,5 @@
-# Level Shifters
-aka **Level Translators**
+# Level Shifter
+aka **Level Translators**. Execute level shifting.
 
 Some don't support certain comms interfaces, e.g. [[I2C]] because of [[Open Drain]].
 

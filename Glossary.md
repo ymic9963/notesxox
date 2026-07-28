@@ -28,7 +28,7 @@
 - **Inrush current** = the large amount of current drawn by an electrical device when it's first turned on. It's also known as the input surge current, switch-on surge, or start-up current.
 - **Nominal level** = The level the device is designed to operate.
 - **RMS** = Used in AC power since the average value of the wave is zero. It is essentially the equivalent value of an AC source to DC. E.g. a 5V RMS source and a 5VDC source will heat up the element the same way. See [[RMS]].
-- **EA** = Error Amplifier. Seen in [[DCDC Regulators]].
+- **EA** = Error Amplifier. Seen in [[DC to DC Converter]].
 - **Gain Margin** = Difference between unity loop gain, and the loop gain at $-180 \degree$ phase shift, expressed in dB. ([Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/))
 - **Phase Margin** = Difference between the phase angle at unity gain and $-180 \degree$ phase shift. [Source](https://developerhelp.microchip.com/xwiki/bin/view/products/amplifiers-linear/operational-amplifier-ics/introduction/phase-gain-margin/).
 - **Biasing** = Applying a fixed DC voltage or current to a component where AC signals are also present to ensure proper operating conditions.
@@ -48,6 +48,7 @@
 - **PCBA** = PCB Assembly.
 - **dBV** = decibel volts, uses references of  0 dBV = 1 V, therefore +6 dBV = $20 \log_{10}{2/1}$ or 2 V.
 - **dBu** = decibels unloaded, uses reference of 0 dBu = 0.775 Vrms, therefore +6 dBu = $20 \log_{10}{1.55/0.775}$ or 1.55 V. Always indicates RMS voltage and because of the smaller reference, it will always be 2.2 dB higher than when referenced to dBV.
+- **Voltage Ripple** = Fluctuation of output voltage ($\Delta V$). Can be considered the AC component of a DC output. It causes a corresponding current ripple. Can cause power losses. For batteries, voltage ripple can decrease their lifetime.
 
 ### Sources
 - [Analog Devices](https://www.analog.com/en/resources/glossary.html)

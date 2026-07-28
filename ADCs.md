@@ -79,5 +79,5 @@ Resolution is $Res = I_{max} / D_{max}$ in Amps. 150A mapped to the full range o
 
 Therefore, $D_{max} = 2^{16} \times V_{sense, max} / V_{ADC, max}$.
 
-Finally, using $Res = I_{max} / D_{max}$, and substituting the previous equation, $Res = I_{max} / (2^{16} \times V_{sense, max} / V_{ADC, max})$ [A].
+Finally, using $Res = I_{max} / D_{max}$, and substituting the previous equation, $Res = I_{max} / (2^{16} \times V_{sense, max} / V_{ADC, max})$ in Amps.
 

@@ -1,3 +1,4 @@
+# Control Systems
 - **System** means it has inputs which get processed and are given as outputs.
 	- If there is a direct relationship between the inputs and outputs then the system is **causal**.
 	- The processing of the inputs is done by a **transfer function (H)**, which also describes the relationship of the inputs to the outputs.
@@ -36,7 +37,7 @@
 [(PDF) UCD3138 Digital Controller Control Theory](assets/1727.UCD3138 Control Theory.pdf)
 
 ## Bode Plots
-	- A pole decreases signal phase by $90 \degree$ and changes the gain slope by $-20 dB/Dec$.
-	- A zero increases signal phase by $90 \degree$ and changes the gain slope by $+20 dB/Dec$.
-	- If the phase of the signal is decreased by $-180 \degree$, a negative feedback loop can turn into a positive feedback loop and oscillate.
-	- For a stable design, aim for a phase margin of more than $45 \degree$.
+- A pole decreases signal phase by $90 \degree$ and changes the gain slope by $-20 dB/Dec$.
+- A zero increases signal phase by $90 \degree$ and changes the gain slope by $+20 dB/Dec$.
+- If the phase of the signal is decreased by $-180 \degree$, a negative feedback loop can turn into a positive feedback loop and oscillate.
+- For a stable design, aim for a phase margin of more than $45 \degree$.

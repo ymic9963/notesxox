@@ -1,3 +1,4 @@
+# High or Low Side Switching
 - Can be thought like disconnecting from power source vs. disconnecting from ground.
 
 ## High-side

@@ -18,6 +18,13 @@ Use the following to do multiple simulations on with different values where X is
 
 [LTspice How to: Importing Third-Party Models](https://www.analog.com/en/resources/technical-articles/ltspice-how-to-import-third-party-models.html)
 
+To measure a max voltage value for a wave use,
+```
+.meas TRAN Vmax MAX V(Vout)
+```
+and read the output logs in View->Output Log
+
+To view frequency of a wave, use cursors.
 ## Components
 ### MOSFETs
 [SPICE MODEL PARAMETERS OF MOSFETS](https://www.seas.upenn.edu/~jan/spice/spice.MOSparamlist.html)

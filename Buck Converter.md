@@ -1,4 +1,4 @@
-# Buck
+# Buck Converter
 Step-down converter.
 
 ![power-switchmode3.gif](assets/power-switchmode3_1720530230693_0.gif)

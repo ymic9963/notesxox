@@ -1,3 +1,4 @@
+# Creating CLI Tools
 - Started creating the [[edect]] project and decided to make some notes as to how to create such tools.
 - Tools like Git ([here](https://github.com/git/git/blob/master/git.c) and [here](https://github.com/git/git/blob/master/common-main.c)) and CMake ([here](https://github.com/Kitware/CMake/blob/master/Source/cmakemain.cxx)) use `strcmp()`...
 - Informative write ups about CLI tools,

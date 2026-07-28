@@ -7,9 +7,9 @@ Notes for using the C language!
 - [C documentation Devdocks.io](https://devdocs.io/c/)
 - [Area Allocators](https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/)
 - [Asterisk in pointers](https://www.reddit.com/r/C_Programming/comments/3tbfd8/question_regarding_asterisk_in_pointer/)
+- [(Video) How to Actually Learn C (2027 Edition)](https://youtu.be/GqEeOrDk5DI?si=OJtwbW-MLvxav34p)
 
 [(PDF) C - A Modern Approach (2nd Edition)](<assets/C - A Modern Approach (2nd Edition).pdf>)
-
 
 ## The `int main(int argc, char** argv)`
 `int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.

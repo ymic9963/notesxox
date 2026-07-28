@@ -1,8 +1,7 @@
 # BJT
-Three pins, Emitter, Base, Collector. Symbol shown below where the arrow indicates the direction of current. Therefore PNPs are usually biased on the emitter side whereas NPNs are biased on the collector side.
+Three pins, Emitter, Base, Collector. Symbol shown below where the arrow indicates the direction of current. Due to the current direction, NPN have the positive connected on the collector and for PNP they have it connected to the emitter.
 
 ![what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112.webp](assets/what_is_bjt_eb8a61f2d0fb49ec24977011fddd7166d91ab112_1743497776483_0.webp)
-Arrow points to direction of current flow. For instance in the PNP case, current will flow from the emitter, out of the base and out of the collector. For the NPN, current flows from the base to the emitter and from collector to emitter.
 
 Pneumonic is PNP = **P**ointing I**N** and NPN = **N**ot **P**ointing I**N**.
 
@@ -11,13 +10,11 @@ See [[Transistors]] for comparsions.
 A Darlington transistor (or Darlington pair) is two BJTs with the emitter of one being fed into the base of the other, thus providing much higher current gain.
 
 Operate in three different regions,
-- Active Region, usually means it acts as an amplifier, $I_{c} = \beta I_{b}$.
-- Saturation, usually fully-on switch,$I_{c} = I_{in}$.
-- Cut-off, usually fully-off switch, $I_{c} = 0$.
+- Active Region, means it acts as an amplifier, $I_{c} = \beta I_{b}$.
+- Saturation, fully-on switch,$I_{c} = I_{in}$.
+- Cut-off, fully-off switch, $I_{c} = 0$.
 
 ([Tutorialspoint](https://www.tutorialspoint.com/basic_electronics/basic_electronics_transistor_regions_operation.htm))
-
-For the BJT to fully open, $V_{BE} = 0.7V$ approx. and $V_{CE}$ is given in the datasheet of the transistor, but is usually close to 0 when fully open.
 
 ## Equations
 For NPN,
@@ -29,10 +26,11 @@ For NPN,
 	- Hybrid parameter $h$. Subscript 'f' subscript means forward gain and 'e' subscript means common emitter.
 - Voltage gain $A_{v} = \frac{V_{out}}{V_{in}} = \frac{I_{C}R_{L}}{I_{E}R_{in}} = \alpha \frac{R_{L}}{R_in}$.
 	- Only used in common base configuration.
-- Base-Emitter voltage $V_{BE} > 0.7V$, like a forward biased diode.
+- Base-Emitter voltage $V_{BE} = 0.7V$, like a forward biased diode.
 - Voltage across transistor $V_{CE} = 0V$ when fully open.
 
 [Formulas and Equations](https://www.electricaltechnology.org/2020/11/bipolar-junction-transistor-bjt-formulas-and-equations.html)
+
 ## Configurations
   Configurations are dependent on which pin is common in the circuit.
 
@@ -56,7 +54,7 @@ Configuration characteristics table,
 Use NPN BJTs on the low-side, and PNP BJTs on the high-side (usually). See [[High or Low Side switching]].
 
 ## Uses
-- [[Level Shifting]]
+- Level Shifting
 - [[Transistor Biasing]]
 
 ### As A Switch

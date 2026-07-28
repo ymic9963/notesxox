@@ -1,5 +1,5 @@
 # Designing a DCDC Regulator
-This is for [[DCDC Regulators]]. Equations below are for current continuous mode (never $I = 0$).
+This is for [[DC to DC Converter]]. Equations below are for current continuous mode (never $I = 0$).
 
 May also need a [[Compensation Network]].
 

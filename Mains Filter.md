@@ -1,5 +1,7 @@
 # Mains Filter
-A mains filter is required to filter out the noise coming from the mains power (see [[AC Power]]) but also to limit the noise being sent to the mains. The filter is a passive stage and therefore has no input or output side technically. The inductors are also what determine the acceptable currents for the device.
+Also called a power line filter, or a line filter.
+
+A mains filter is required to filter out the noise coming from the [[Mains Power]] but also to limit the noise being sent to the mains. The filter is a passive stage and therefore has no input or output side technically. The inductors are also what determine the acceptable currents for the device.
 
 [Wurth Mains Filter Diagram](https://www.we-online.com/en/components/productnavigator/mains-filter)
 
@@ -42,3 +44,5 @@ Inductors are also placed as differential noise filters individually on live and
 (Source: EMC for Systems and Installations - Tim Williams and Keith Armstrong)
 [IET Earth Leakage](https://electrical.theiet.org/wiring-matters/years/2021/85-may-2021/back-to-the-forum-earth-leakage/)
 
+## Links
+- [Homemade circuits.com](https://www.homemade-circuits.com/mains-220-v-ac-filter-circuit/)

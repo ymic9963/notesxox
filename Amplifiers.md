@@ -5,7 +5,8 @@ Notes on amplifiers. They can be done by biasing [[BJT]] or [[MOSFET]] (or other
 The operation class of an amplifier is an indication of its efficiency, as well as other characteristics.
 
 - [(Video) Audio amp classes as fast as possible!](https://www.youtube.com/watch?v=d8ug0NbaIds)
-- [Wikipedia](https://en.wikipedia.org/wiki/Power_amplifier_classes
+- [Wikipedia](https://en.wikipedia.org/wiki/Power_amplifier_classes)
+
 ### Class A
 Uses one transistor biased so that it can output correctly the full input signal to the base. The output is the inverted input.
 

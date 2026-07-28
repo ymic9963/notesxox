@@ -74,6 +74,7 @@ Sources:
 - [[X2Y Capacitor]]
 - [[Capacitive Dropper]]
 - [[Feedforward Capacitor]]
+- [[Smoothing Capacitor]]
 
 Some uses from [this video](https://youtu.be/zg_Ejf_LyjI?si=KNW9hegWQanJLLqk),
 - Protecting the supply voltage when switching an inductive load.

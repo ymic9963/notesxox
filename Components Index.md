@@ -6,7 +6,7 @@ Index for the different components I have notes for.
 - [[Inductors]]
 - [[Transistors]]
 - [[Resistors]]
-- [[Diodes]]
+- [[Diode]]
 - [[Crystal Oscillators]]
 - [[Ferrite Beads]]
 - [[Thermistor]]
@@ -19,8 +19,8 @@ Index for the different components I have notes for.
 - [[Multiplexers]]
 - [[Analogue Switches]]
 - [[BMS]]
-- [[Level Shifters]]
-- [[Transformers]]
+- [[Level Shifter]]
+- [[Transformer]]
 - [[RCD]]
 - [[PLC]]
 - [[Digital Isolators]]
@@ -31,12 +31,6 @@ Index for the different components I have notes for.
 - [[Thyristor]]
 - [[DIAC]]
 - [[IGBT]]
-
-## Power
-- [[LDO]]
-- [[DCDC Regulators]]
-- [[Supercapacitors]]
-- [[Unregulated Power Supplies]]
 
 ## Comms ICs
 - [[USB]]
@@ -49,4 +43,3 @@ Index for the different components I have notes for.
 
 ## Related
 - [[Component Packages]]
-- [Triac vs. Relay](https://electronics.stackexchange.com/questions/3352/triac-versus-relay/3647#3647)

@@ -12,7 +12,6 @@ Buck-Boost converter timing diagram
     - Voltage from the source is the same across the inductor and it charges.
 - Off state,
     - Inductor becomes the supply outputting towards the bottom.
-
 - Voltage is across the load is equal to the inductor voltage
 	- Equation: $V_{out} = \frac{D}{1 - D} \cdot V_{in}$
 	- **Note:** for a 5/12 V conversion $D_{5/12V} \approx 0.4167$ and for $D_{12/5V} \approx 0.7058$ which is also $D_{12/5V} = 1 - D_{5/12V}$.

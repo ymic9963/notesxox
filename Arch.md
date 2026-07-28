@@ -1,5 +1,4 @@
 # Arch
-
 ## AUR Helpers
 - [ArchWiki Article](https://wiki.archlinux.org/title/AUR_helpers)
 
