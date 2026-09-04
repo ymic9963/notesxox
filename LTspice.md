@@ -31,9 +31,9 @@ To view frequency of a wave, use cursors.
 [MOSFET Simulation Guide](https://www.seas.upenn.edu/~jan/LTspice/ESE216LTSpiceMOSGuide.pdf)
 
 ### Switches
-Use voltage control switches to emulate switching behaviour it LTspice. Use this SPICE directive to define the switch,
+Use voltage control switches (`sw` component) to emulate switching behaviour it LTspice. Use this SPICE directive to define the switch,
 ```
-.model MYSW SW(Ron=1 Roff=1Meg Vt=.5 Vh=-.4)
+.model MySW SW(Ron=1 Roff=1Meg Vt=.5 Vh=-.4)
 ```
 and then use `MYSW` as the reference for the switch.
 ([Source](https://www.analog.com/en/resources/technical-articles/ltspiceiv-voltage-controlled-switches.html))

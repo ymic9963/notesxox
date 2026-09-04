@@ -22,6 +22,14 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [Structuring Neovim Lua plugins](https://zignar.net/2022/11/06/structuring-neovim-lua-plugins/) 
 - [fillchar](https://www.reddit.com/r/neovim/comments/1nxzz9i/new_foldinner_fillchar/)
 - [Vim regex uses](https://www.reddit.com/r/neovim/comments/1ua4d42/vim_regex_is_just_awesomeness_10_examples/)
+- [Tips for C/C++ Developers](https://gasparvardanyan.github.io/blog/tips-for-cpp-developers/)
+- [Interactive terminal theme generator](https://colorterm.fly.dev)
+- [Structuring Neovim Lua Plugins](https://zignar.net/2022/11/06/structuring-neovim-lua-plugins/)
+
+### Fonts
+- [BDF Font Catalogue](https://ha1tch.github.io/bdf-fonts/font_catalogue.html)
+- [Comic Sans Mono Font](https://dtinth.github.io/comic-mono-font/)
+- [Monaspace](https://monaspace.githubnext.com/)
 
 ## Plugins to Try
 - [picker.nvim](https://github.com/santhosh-tekuri/picker.nvim)
@@ -43,6 +51,10 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - [plainline](github.com/eduardo-antunes/plainline) 
 - [modal](https://github.com/neo451/modal): lua port of tidal
 - [penview.nvim](https://github.com/vihu/penview.nvim)
+- [live-server.nvim](https://github.com/selimacerbas/live-server.nvim)
+- [milli.nvim](https://github.com/Amansingh-afk/milli.nvim) ASCII art splash screen
+- [select-undo.nvim](https://github.com/SunnyTamang/select-undo.nvim)
+- [neaterm.nvim](https://github.com/Dan7h3x/neaterm.nvim)
 
 ## Interesting Stuff
 - Select text and do `g?` to encode using `rot13`.
@@ -59,6 +71,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 - Use `CTRL-F` while in cmdline or `q:` in Normal mode to open the command-line window. Commands can be edited there and you can press Enter on one to execute. ([Source](https://vi.stackexchange.com/questions/31465/can-the-command-line-be-edited-navigated-using-vim-commands))
 - Using `g` to execute commands on different patterns, e.g. `:g/pattern/d` to delete all lines matching `pattern`. ([Source](https://vim.fandom.com/wiki/Power_of_g))
 - Use `vnew` or `enew` to use scratch buffers.
+- Use [marks](https://neovim.io/doc/user/usr_03/#_using-marks) by doing `mLETTER` and then jumping to that mark with `LETTER
 
 ## Key Combos
 - `0` :: start of line

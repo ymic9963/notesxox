@@ -1,3 +1,104 @@
+## Fri 04 Sep 2026
+
+
+
+---
+## Wed 26 Aug 2026
+
+
+
+---
+## Tue 25 Aug 2026
+
+
+
+---
+## Mon 24 Aug 2026
+
+
+
+---
+## Sat 22 Aug 2026
+
+
+
+---
+## Fri 21 Aug 2026
+
+
+
+---
+## Wed 19 Aug 2026
+
+
+
+---
+## Tue 18 Aug 2026
+
+- lll: soft lighting stous tixous
+- lll: kame dj j dj deck me TERASTIA speaker se kathe gonia. Stin fasi tis kitharas kame kithara
+- lll: proto move na kamei extend i kkelle isha pano
+- lll: perivallon na eshi skoupidkia
+
+---
+## Sun 16 Aug 2026
+
+
+
+---
+## Sat 15 Aug 2026
+
+
+
+---
+## Fri 14 Aug 2026
+
+- lll: ksekina me lious xaraktires j arkepse me animations na deis ti enna s fkei
+- lll: ksekina i camera na pienei mprosta mazi me ton xaraktira
+
+---
+## Thu 13 Aug 2026
+
+- lll: i fasi pou paei pros to gate prepei na perpata pio arga
+
+---
+## Wed 12 Aug 2026
+
+
+
+---
+## Mon 03 Aug 2026
+
+
+
+---
+## Sun 02 Aug 2026
+
+- [ ] krata to palio prod tag....
+
+---
+## Sat 01 Aug 2026
+
+
+
+---
+## Fri 31 Jul 2026
+
+- [x] lll: allakse xroma stolis
+- [x] lll: mpori to rouxo p piso na fenete...check
+- [x] lll: na kamo toixous p piso? isos na to kamo mavro jiame stin arki oksa na to afiko unrendered?
+
+---
+## Thu 30 Jul 2026
+
+
+
+---
+## Wed 29 Jul 2026
+
+
+
+---
 ## Tue 28 Jul 2026
 
 - [ ] Update the Buck Converter notes with actual design steps.

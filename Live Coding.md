@@ -5,12 +5,20 @@ Using coding to play music live. Usually done using Urzulangs.
 [Link](https://uzu.lurk.org/)
 
 ## Tidal
+or Tidal Cycles
+
 [Link](https://tidalcycles.org/)
+[Docs](https://tidalcycles.org/docs/)
 
 Tidal is an Urzulang in Haskell. 
 
+[Neovim plugin](https://codeberg.org/MrReason/tidal.nvim)
+[No plugin method?](https://reillyspitzfaden.com/posts/2026/03/tidal-cycles-neovim-no-plugins-24-lines-of-lua/)
+[Tidal docs for Vim](https://tidalcycles.org/docs/getting-started/editor/Vim)
+
 ## Strudel
 [Link](https://strudel.cc/)
+[Docs](https://strudel.cc/workshop/getting-started/)
 
 Strudel is an Urzulang in Javascript.
 

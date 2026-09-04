@@ -32,6 +32,8 @@ Todo,
 - [ ] Check all TODOs and note down any notes.
 - [ ] Make sure -lm is used in the makefile for linux if math.h is used
 - [ ] Make sure 24-bit signed PCM is supported in all programs
+- [ ] Mention in ACT README that this project exists so I could teach myself how these things work. Mention how it tries to use the Unix philosophy for a minimalist and modular set of software tools
+- [ ] Re-write to use getopt....see [(Video) How to Actually Learn C (2027 Edition)](https://youtu.be/GqEeOrDk5DI?si=OJtwbW-MLvxav34p)
 
 ## v0.0.2
 - [ ] Create distortion effect

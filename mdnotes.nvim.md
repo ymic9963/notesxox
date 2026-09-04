@@ -33,26 +33,35 @@ Reference links will be good for having shorter lines lengths when linking stuff
 ## General todo
 **Make sure to add issues before doing these!!!!!**
 
-- vim.fs.mkdir will be in 0.13 so use that when it comes
-- Support reference link titles
-- Set mark for reference_link go_to_definition so that you can jump back. Tried this but couldn't figure it out...
-- Create jobs so that the user can still use Neovim while a command is executed
-- [Block quotes](https://github.github.com/gfm/#block-quotes)
-- LaTeX math or any other type of math
-- Asset commands should support both reference and inline links....
-- wikilink.delete() should delete current buffer's file?
-- If link is the same it should not appear in wildmenu twice
-- Unsilent all mdn_grep calls so that progress is kind of shown in the cmdline?
+Markdown related notes,
+- [ ] Supprt multi-line footnotes
+- [ ] Support reference link titles
+- [ ] [Block quotes](https://github.github.com/gfm/#block-quotes)
+- [ ] LaTeX math or any other type of math
 
- 1.2 footnotes, reference link, code blocks update. Implementing progress messages,
-- [ ] Footnotes...
-- [ ] Use progress messages for show_references, rename_references, undo_rename, unused delete, unused move. This might not be possible, but at least the status message should be better.
+Refactoring,
+- [ ] vim.fs.mkdir will be in 0.13 so use that when it comes
+- [ ] Change vim.fn.cursor() to nvim_win_set_cursor()
+- [ ] Change vim.fn.getpos() to XXX see :h getpos()
+- [ ] Change vim.fn.col() to XXX see :h col()
+- [ ] See :h pos() for info for how to use let region = getregionpos(getpos('v'), getpos('.'))
+- [ ] fcounter should be valid for multiple buffers because it gets reset at insert or renumber. If its not valid then add it to buf_footnotes to make it per buffer
+
+Do issues for if won't fix
+- [ ] Asset commands should support both reference and inline links....
+- [ ] Would it be possible to implement autocomplete of wikilink files and fragments?
+
+Random features,
+- [ ] Have a parse_inline_element() function to parse any Markdown element. Maybe a check_inline_element() as well?
+- [ ] Should parse() for definition-based elements (footnoes, ref links) contain the definition in the parsed data?
+- [ ] Move RATIONAL and TIPS into mdnotes.txt?
+ 
+0.4 picker update,
+- [ ] **Make GIFs or .MOVs. Upload videos in an issue and then use the resulting link in the README. To make the video, I could have a demo() function that creates a new scratch buffer and showcases Mdnotes by running the commands. This function/command would then be tested for**
+- [ ] Try mdnotes without markdown oxide. 
+- [ ] Math doesn't render nicely on GitHub? Figure out why
 - [ ] See issues
 
-1.3 picker update,
-- Validate inputs
-- API example to organise all reference links in order of appearance at the bottom of the file
-- Pickers
-- Document the picker functions
-- Spelling
-- [ ] See issues
+0.5, treesitter update
+- get_text_in_pattern() would be replaced by a get_text_treesitter() function. Then this will be used inside new parse() functions to return the same object. Maybe rename the old ones to parse_re() and parse_ts(). Maybe rename get_text_in_pattern() to get_text_re() and get_text_ts()? There will be one func() that will be a wrapper for func_ts() and func_re().
+- add config option to enable either legacy regex or treesitter parsing. Default should be detected automatically.

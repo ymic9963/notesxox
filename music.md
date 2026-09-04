@@ -18,3 +18,20 @@ Use Engagement in Meta ads
 Use pixel with domain and Toneden
 Ensure audience is correct with interests like Spotify, Apple Music, YouTube, and musicians, genres, clothing brands etc. that reflect the music
 Placements should be in cool places
+
+## Blue boy
+
+## Megan
+
+## WIP
+bombabom
+surrounded by love
+doctor visit
+
+## Loksa
+weak days
+idololatris
+he mah
+blue
+wrinkle
+our house

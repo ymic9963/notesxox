@@ -2,6 +2,8 @@
 [poushtokalamaras](https://el.wiktionary.org/wiki/%CF%80%CE%BF%CF%85%CF%83%CF%84%CE%BF%CE%BA%CE%B1%CE%BB%CE%B1%CE%BC%CE%B1%CF%81%CE%AC%CF%82)
 [How Mackenzie beach got its name](https://www.cyprus-forum.com/cyprus40919.html)
 
+[(PDF) O EThNIKISMOS TON ELLENOKUPRION - Thrasuboulou Marios](<assets/O EThNIKISMOS TON ELLENOKUPRION - Thrasuboulou Marios.pdf>)
+
 ## Dkiavasma
 The National Movement of the Greek Cypriots During the Last Period of the British Occupation 1950-1960
 - [(PDF)](assets/2.17+The+National+Movement+of+the+Greek+Cypriots+During+the+Last+Period+of+the+British+Occupation+1950-1960.pdf)
