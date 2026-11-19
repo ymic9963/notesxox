@@ -3,6 +3,7 @@ My config repo [here](https://github.com/ymich9963/nvim-config).
 [neovimcraft](https://neovimcraft.com/)
 
 [[mdnotes.nvim]]
+[nanos.nvim](https://github.com/ymic9963/nanos.nvim) :: Note that Vim does not have treesitter support nor built-in LSP support!
 
 ## Resources
 - [ThePrimegen: 0 to LSP](https://youtu.be/w7i4amO_zaE?si=kRl4YnHnWtiU8wNM)

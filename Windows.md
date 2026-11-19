@@ -3,9 +3,15 @@ Windows notes.
 
 - Use Chris Titus Utils to setup.
 - Might be worth to do [Unanttended Windows Install](https://github.com/memstechtips/UnattendedWinstall).
-- [[Registry]]
 - [[pwsh-notes]]
 - Seeing what folder is being used by what process using Resource Monitor, SO answer [here](https://superuser.com/a/643312).
+- Use [MAS](https://massgrave.dev/) to activate Windows. Yes it is illegal.
+
+## Registry
+### System Environment Variables
+Stored in, `HKEY_CURRENT_USER\Environment` for User and `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Environment` for System.
+
+[How to Recover PATH Variable After Deleting it Accidentally](https://www.winhelponline.com/blog/restore-path-environment-variable-deleted/)
 
 ## Task Scheduler
 Can schedule tasks to happen on boot, example below for scheduling a PowerShell script.

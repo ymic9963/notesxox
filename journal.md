@@ -1,3 +1,122 @@
+## Thu 19 Nov 2026
+
+
+
+---
+## Tue 17 Nov 2026
+
+
+
+---
+## Sun 08 Nov 2026
+
+
+
+---
+## Wed 04 Nov 2026
+
+
+
+---
+## Mon 02 Nov 2026
+
+
+
+---
+## Sun 01 Nov 2026
+
+
+
+---
+## Sat 31 Oct 2026
+
+
+
+---
+## Wed 28 Oct 2026
+
+
+
+---
+## Mon 26 Oct 2026
+
+- Idololatris art + cont
+- Playground wedding cont
+- Weak days apla enan paint prm me blue boy j megan j na allasoun ta xromata sto background i allo background i ta pramata pou foroun. Kame to fasi visualiser
+
+
+---
+## Fri 23 Oct 2026
+
+
+
+---
+## Thu 22 Oct 2026
+
+
+
+---
+## Wed 21 Oct 2026
+
+
+
+---
+## Tue 20 Oct 2026
+
+
+
+---
+## Mon 19 Oct 2026
+
+
+
+---
+## Sat 17 Oct 2026
+
+
+
+---
+## Fri 16 Oct 2026
+
+
+
+---
+## Wed 14 Oct 2026
+
+- test
+
+---
+## Tue 13 Oct 2026
+
+
+
+---
+## Mon 12 Oct 2026
+
+
+
+---
+## Fri 09 Oct 2026
+
+
+
+---
+## Thu 08 Oct 2026
+
+- weak days: kame to thickness t pano meros tis kkelles t lio pio polli j svise to tattoo
+---
+## Thu 01 Oct 2026
+
+- KiABOM PR for test data updates
+- Soup A La Smurf orxistra
+- Dreamy’s Nightmare akoloutha ton Dreamy. Fasi me ton Karkamel na girizei to afti t
+
+---
+## Tue 08 Sep 2026
+
+- lll: fie ta models pou to render j afike mono to scattering
+
+---
 ## Fri 04 Sep 2026
 
 

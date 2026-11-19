@@ -15,6 +15,10 @@
 			- This would set the start, end, and total number of samples struct members
 			- The total number of samples would be end - start.
 		- Maybe would have to use memmove() ?
+
+**NEXT VERSION,**
+- Convert options to short options and use getopt()
+- have a convert subcommand for the value conversions
 ---
 - Simple wave.WAV file generator.
 - Tool to generate different wave types in .wav files with no dependencies.

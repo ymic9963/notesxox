@@ -7,10 +7,10 @@ Notes on [KiCad](https://www.kicad.org/).
 - [awesome-kicad](https://github.com/joanbono/awesome-kicad)
 - [PcbDraw](https://github.com/yaqwsx/PcbDraw)
 - [Stretch](https://github.com/JarrettR/Stretch)
-
-[[Multi-board and Collaborative Projects]]
-[[KiCAD Plugins]]
-[[KiRI]]
+- [pcb-timelapse](https://github.com/MrJamington/pcb-timelapse)
+- [[Multi-board and Collaborative Projects]]
+- [[KiCAD Plugins]]
+- [[KiRI]]
 
 ## General Info
 Can use custom design rules to override board constraints. Useful when routing high-speed signals.

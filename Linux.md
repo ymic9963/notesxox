@@ -1,16 +1,37 @@
 # Linux
 Linux notes index. See here for [[Linux Glossary]].
 
-## General
-Can use Wine or Bottles for using Windows software on Linux. See [FL Studio Linux Setup Guide](https://github.com/Torbuntu/fl-studio-linux-setup).
-
 ## Software
 - [Bottles](https://usebottles.com/) ([flatpak](https://flathub.org/apps/com.usebottles.bottles))
 - [Lutris](https://lutris.net/)
     - Can use for games, use FitGirl?
 - [Wine](https://www.winehq.org/)
 
-## FL Studio
+## Audio
+Linux for audio
+
+- [LinuxMusicians](https://linuxmusicians.com/index.php)
+- [LinuxAudio.org](https://wiki.linuxaudio.org/wiki/start)
+    - [System configuration](https://wiki.linuxaudio.org/wiki/system_configuration)
+    - [Music-making distros](https://wiki.linuxaudio.org/wiki/distributions)
+- [ArchProAudio](https://github.com/chmaha/ArchProAudio) repo (download the README)
+### DAW
+Options for Linux
+
+[Linux as a Pro Audio Workstation in 2025](https://gearspace.com/threads/linux-as-a-pro-audio-workstation-in-2025-the-complete-no-nonsense-guide.1458002/)
+
+#### Ardour
+- Open source
+- Requires X11
+- One time payment or subscription
+
+#### Reaper
+- Free trial that always works but can buy
+- [ReaScript](https://www.reaper.fm/sdk/reascript/reascript.php) in Lua
+
+#### FL Studio
+Can use Wine or Bottles for using Windows software on Linux. See [FL Studio Linux Setup Guide](https://github.com/Torbuntu/fl-studio-linux-setup).
+
 - [On Lutris](https://lutris.net/games/fl-studio/)
 - [On Bottles](https://flathub.org/apps/com.usebottles.bottles)
 - [On Wine](https://appdb.winehq.org/objectManager.php?sClass=application&iId=178)

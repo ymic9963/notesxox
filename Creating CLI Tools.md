@@ -1,9 +1,10 @@
 # Creating CLI Tools
-- Started creating the [[edect]] project and decided to make some notes as to how to create such tools.
-- Tools like Git ([here](https://github.com/git/git/blob/master/git.c) and [here](https://github.com/git/git/blob/master/common-main.c)) and CMake ([here](https://github.com/Kitware/CMake/blob/master/Source/cmakemain.cxx)) use `strcmp()`...
-- Informative write ups about CLI tools,
-	- [Conventions for Command Line Options](https://nullprogram.com/blog/2020/08/01/)
-	- [Command Line Interface Guidelines](https://clig.dev/)
+Started creating the [[edect]] project and decided to make some notes as to how to create such tools. Tools like Git ([here](https://github.com/git/git/blob/master/git.c) and [here](https://github.com/git/git/blob/master/common-main.c)) and CMake ([here](https://github.com/Kitware/CMake/blob/master/Source/cmakemain.cxx)) use `strcmp()`...
+
+Informative write ups about CLI tools,
+- [Conventions for Command Line Options](https://nullprogram.com/blog/2020/08/01/)
+- [Command Line Interface Guidelines](https://clig.dev/)
+- [The Open Group Base Specifications Issue 8 Chapter 12. Utility Conventions](https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap12.html)
 
 ## Using `strcmp()`
 - Use `strcmp()` for simple CLI tools.

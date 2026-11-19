@@ -1,6 +1,8 @@
 # A Guide to using `git`
 `git` is a version control system created by Linus Torvalds, the founder of the Linux operating system. To find if you have `git`, open a terminal (Command Prompt or PowerShell if on Windows), and type `git --version`. The `git` version should then be outputed, but if not then proceed with the installation below. Please see the `git` [Glossary](https://git-scm.com/docs/gitglossary) for any unknown terms used in this guide. `git` version used was 2.46.
 
+<https://learngitbranching.js.org/>
+
 ## Installation
 To install `git` simply go to the git website by following [this link](https://git-scm.com/download/win), and donwloading the installer for your operating system and installing. Leave all settings to the default and install. Now by opening a terminal and typing `git --version` should output no error and you should see the `git` version.
 

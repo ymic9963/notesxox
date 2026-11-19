@@ -1,6 +1,10 @@
 # Audio CLI Tools (ACT)
 With a TUI/GUI called ACTion! Repos have been created.
 
+Aims,
+- Unix Philosophy ([link1](https://en.wikipedia.org/wiki/Unix_philosophy#Origin), [link2](https://www.linfo.org/unix_philosophy.html))
+- POSIX compatible ([SO Question](https://stackoverflow.com/questions/48460942/how-and-when-should-i-use-posix-c-source-in-c-programs#48462901), [spec in Chapter 12](https://pubs.opengroup.org/onlinepubs/9799919799/), [Wikipedia](https://en.wikipedia.org/wiki/C_POSIX_library))
+
 Todo,
 - [ ] Clay will be the final GUI implementation
 - [ ] Create IDFT tool
@@ -14,6 +18,9 @@ Todo,
 - [ ] Create compressor
 - [ ] Create limiter
 - [ ] audet where you can do audet audio.wav --get-duration. This would help with using if statements when scripting or something. Doing audet audio.wav would just output all possible information about the file.
+
+Maybe,
+- [ ] [miniaudio](https://github.com/mackron/miniaudio) compatibility?
 
 ## v0.0.1
 - [x] Create wave generation [[swavgen]]

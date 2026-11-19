@@ -47,6 +47,10 @@ Page for indexing and describing anything soft-dev related.
 **Maybe one day make everything POSIX compliant?** Use POSIX make mainly ([link](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/make.html))
 [Guide on Portable Makefiles](https://nullprogram.com/blog/2017/08/20/)
 
+- dftt for stft?
+- dct tools
+- touchdesigner
+
 ### hebodec
 - Binary/Octal/Hex/Decimal converter, called dohb, or hedeboc
     - Allow optional prefix like 0b0101 or 0x1A.
@@ -59,10 +63,6 @@ Page for indexing and describing anything soft-dev related.
         - Use left to right reading of the options.
 
 ### Other
-- Logseq plugin that downloads webpages and saves them to PDF or just downloads them.
-	- Remove everything in its data folder except the CSS files.
-	- Use [wkhtmltopdf](https://wkhtmltopdf.org/) to convert from html to pdf?
-	- [Typescript plugin exists!](https://github.com/GuiFerrari/html-pdf-node-ts) [or this one](https://github.com/vitorric/html2pdf)
 - Demoscene, cracktos, warez scene
 - Research Slow Scan TV.
 - x32 debug and crackmes.
@@ -186,5 +186,8 @@ Can make a UI for it and call it ACTion or ACTUI.
 - [Dependency Inversion in C: A Technique for Extensible Embedded Software](https://www.volatileint.dev/posts/dependency-inversion-c/)
 - [Dependency inversion principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
 - [Size Coding a Cinematic Experience Fitting Into 256 bytes](https://blog.mathieuacher.com/SizeCodingArtBuild/)
+- [suckless.org](https://suckless.org/)
+- [Faust](https://faust.grame.fr/) - programming language for audio
+- [iPlug2](https://iplug2.github.io/) - C++ audio plugin framework
   
 [[music]]
