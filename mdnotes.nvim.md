@@ -45,6 +45,12 @@ Features,
 - [ ] rl opts.keep_pointy_brackets does nothing lol
 - [ ] global function for checking and removing pointy brackets
 - [ ] have a command that can be used on CICD or regular, to convert all WikiLinks to inline links so that your notes can be browsed on a repository
+- [ ] Would it be possible to implement autocomplete of wikilink files and fragments?
+- [ ] combine inline location and multiline location into just MdnLocation type like how treesitter does the locations
+
+Fix,
+- [ ] Asset commands should support both reference and inline links....
+- [ ] Duplicate code for asset/wikilink.delete(), parse() functions and more!
 
 Refactoring,
 - [ ] vim.fs.mkdir will be in 0.13 so use that when it comes
@@ -55,27 +61,18 @@ Refactoring,
 - [ ] Use vim.pesc() in patterns?
 - [ ] Check out vim.uri() and if it is useful
 
-Fix,
-- [ ] Asset commands should support both reference and inline links....
-- [ ] Duplicate code for asset/wikilink.delete(), parse() functions and more!
-
 Random,
-- [ ] combine inline location and multiline location into just MdnLocation type like how treesitter does the locations
-- [ ] Would it be possible to implement autocomplete of wikilink files and fragments?
 - [ ] view inline image links in a floatwin (kind of like lsp.hover maybe?) or could view in vsplit or hor split
-- [ ] Do the check_X_valid() functions even make sense to be used?
 - [ ] Have a parse_inline_element() function to parse any Markdown element. Maybe a check_inline_element() as well?
 - [ ] Should parse() for definition-based elements (footnoes, ref links) contain the definition in the parsed data?
 - [ ] Public/internal API boundary
 - [ ] table.populate could have options for current row or current column
 - [ ] statistics() is not using treesitter
-- [ ] make docs api have the same sequence as the lua dir file order
 - [ ] Add tests for failed parsing
-- [ ] mention that LSPs are optional and would only contribute autocompletion unless prefer_lsp = true
 - [ ] check out vim.regex
 
 Attempted,
+- [ ] Do the check_X_valid() functions even make sense to be used?
+    - yes?
 - [ ] mdn_grep does the temp list thing and also returns its qf list. Change how it is used everywhere
     - this did not make sense
-- [ ] have globals per file to make it easier to read, see [here](https://github.com/neovim/neovim/blob/master/runtime/lua/vim/lsp/handlers.lua).
-    - Attempted this but I think it's best to require each time we need a different module so that the values are as current as possible. For example having a global cwd had issues.

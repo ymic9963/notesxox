@@ -3,6 +3,7 @@ Notes on Arch
 
 ## Links
 - [Professional audio](https://wiki.archlinux.org/title/Professional_audio)
+
 ## AUR Helpers
 - [ArchWiki Article](https://wiki.archlinux.org/title/AUR_helpers)
 
@@ -46,7 +47,7 @@ station name scan
 ```
 You can then list all available networks:
 ```bash
-[iwd]# station name get-networks
+iwd station name get-networks
 ```
 Finally, to connect to a network:
 ```bash
@@ -107,3 +108,18 @@ Recommended if using KDE to install this to set the SDDM configuration from the 
 ```bash
 pacman -S --needed sddm-kcm
 ```
+
+## Troubleshooting
+### Username not in sudoers file
+```bash
+su root
+visudo /etc/sudoers
+```
+add `username ALL=(ALL:ALL) ALL` under the `root` user. If you don't have `vi` installed then user the `EDITOR` variable with your editor of choice. See the [visudo documentation](https://wiki.archlinux.org/title/Sudo#Using_visudo).
+
+### Kitty
+To install kitty run the install script and then create a simlink for kitty and kitten to /usr/bin. Copy the app's kitty.desktop in ~/.local/share/applications/ and edit the file to add the icon. Commands are for all of this are [here](https://sw.kovidgoyal.net/kitty/binary/). 
+
+TODO:
+- keymaps for fuzzel?
+- make note of what programs i installed: firefox, kitty, vim, neovim, fastfetch
