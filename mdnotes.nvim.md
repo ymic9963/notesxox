@@ -51,6 +51,7 @@ Features,
 Fix,
 - [ ] Asset commands should support both reference and inline links....
 - [ ] Duplicate code for asset/wikilink.delete(), parse() functions and more!
+- [ ] Pressing enter after an empty list item puts the list indicator in the copy register
 
 Refactoring,
 - [ ] vim.fs.mkdir will be in 0.13 so use that when it comes
