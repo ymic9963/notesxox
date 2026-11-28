@@ -3,8 +3,34 @@ Collection of a variety of Linux things that helped me in certain situations.
 
 ## General
 - CTRL+ALT+F1-F6 changes the Linux tty session, listed with `loginctl list-sessions`
+
+## Terminal/Bash
+- CTRL+A moves to start of line
+- CTRL+E moves to end of line
+- CTRL+U clears line
+- CTRL+L clears screen
+- `!!` runs sudo with previous command
+- `!^` first argument of previous command
+- `!$` last argument of previous command
+- `!*` all arguments of previous command
+- See [Word Designators](https://www.gnu.org/software/bash/manual/html_node/Word-Designators.html)
+- any command then `> file.txt` outputs command to file
+- any command then `>> file.txt` appends command output to file
+
+## Commands
+- Shutdown `sudo shutdown now`
+- Restart `sudo reboot` or `sudo shutdown -r now`
+- Logout `loginctl terminate-session`
+- Pipe a command to grep to search the command's output `ls | grep "file"`
 - `find <dir> -type d -name "foo"` finds in `<dir>` all of the directories with the name `foo`.
 - `find <dir> -type f -name “*.dtsi”` find in `<dir>` all files with the extension `.dtsi`.
+- `sort` sorts content of files
+- `cat -n <file>` shows line numbers
+- Use `less`
+- `head` and `tail` show first and last 10 lines of a file
+- `ln -s` is for symlinks
+- `history` to show command history
+- `wc` for wordcount and `wc -l` for line count
 
 ## USB Ports
 - Use `sudo lsusb` to list USB devices, and do `sudo mount <device partition> <location>` to mount a USB flash drive to access it.
@@ -29,12 +55,6 @@ Collection of a variety of Linux things that helped me in certain situations.
 - `pacman -Q` lists installed paackages
 - `pacman -Qdtq` list unrequired dependencies
 - `pacman -Rns $(pacman -Qdtq)` remove unrequired dependencies 
-
-## Commands
-- Shutdown `sudo shutdown now`
-- Restart `sudo reboot` or `sudo shutdown -r now`
-- Logout `loginctl terminate-session`
-- Pipe a command to grep to search the command's output `ls | grep "file"`
 
 ## Troubleshooting
 ### Username not in sudoers file

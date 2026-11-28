@@ -52,6 +52,8 @@ Fix,
 - [ ] Asset commands should support both reference and inline links....
 - [ ] Duplicate code for asset/wikilink.delete(), parse() functions and more!
 - [ ] Pressing enter after an empty list item puts the list indicator in the copy register
+- [ ] Pressing ESC for rl update_definition gives nil for label and therefore an error
+- [ ] Fail gracefully when using "insert" to insert reference links and it contains new lines. Do this for other commands as well.
 
 Refactoring,
 - [ ] vim.fs.mkdir will be in 0.13 so use that when it comes
