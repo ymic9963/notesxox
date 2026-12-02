@@ -30,6 +30,7 @@ yazi
 dolphin
 stow
 pipewire (remove jack and pulseaudio stuff)
+tree
 
 with yay:
 
@@ -65,8 +66,11 @@ Using `stow` and `git` for dotfiles. Clone the [repo](https://github.com/ymic996
 - Different method= [Dotfiles: Best way to store in a bare git repository](https://www.atlassian.com/git/tutorials/dotfiles)
 - [Arch Wiki](https://wiki.archlinux.org/title/Dotfiles)
 
+## Music Player
+Trying out kew, rmpc, cmus.
+
 TODO:
-- save dotfiles for KDE plasma
+- save dotfiles for KDE plasma. Checkout [konsave](https://github.com/Prayag2/konsave)
 - sleep on screen close
 - audio stuff. Check if audio card works
 - for nvim config, check if plugins are installed before doing anyting with them in the config e.g. with mason or treesitter

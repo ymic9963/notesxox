@@ -26,11 +26,21 @@ Collection of a variety of Linux things that helped me in certain situations.
 - `find <dir> -type f -name “*.dtsi”` find in `<dir>` all files with the extension `.dtsi`.
 - `sort` sorts content of files
 - `cat -n <file>` shows line numbers
-- Use `less`
+- Use `less` or `less -R` if it contains colour codes
 - `head` and `tail` show first and last 10 lines of a file
 - `ln -s` is for symlinks
 - `history` to show command history
 - `wc` for wordcount and `wc -l` for line count
+- `ps` or `ps all` to list processes
+- `kill -9 <PID>` to kill a process. The `-9` sends a SIGKILL to the OS.
+- `killall -9 <process name>` to kill a process with its name.
+- `lsblk` list drives
+
+## Tars and Zips
+- `tar -cf archive.tar foo bar` create archive.tar from files foo and bar.
+- `tar -tvf archive.tar` list all files in archive.tar verbosely.
+- `tar -xf archive.tar` extract all files from archive.tar.
+- `unzip` to extract .zip files
 
 ## USB Ports
 - Use `sudo lsusb` to list USB devices, and do `sudo mount <device partition> <location>` to mount a USB flash drive to access it.
@@ -55,6 +65,14 @@ Collection of a variety of Linux things that helped me in certain situations.
 - `pacman -Q` lists installed paackages
 - `pacman -Qdtq` list unrequired dependencies
 - `pacman -Rns $(pacman -Qdtq)` remove unrequired dependencies 
+
+## Long Commands
+Commands that do something fancy
+
+Remove spaces, &, and _ from all files and folders in the cwd.
+```bash
+find . -depth \( -name '* *' -o -name '*&*' -o -name '*_*' \) -exec bash -c 'for f; do mv "$f" "${f//[ \&_]/}"; done' _ {} +
+```
 
 ## Troubleshooting
 ### Username not in sudoers file

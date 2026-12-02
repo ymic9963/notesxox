@@ -2,6 +2,7 @@
 Notes on Arch Linux. For installation notes see [[Arch Install.md]].
 
 ## Links
+- [System maintenance](https://wiki.archlinux.org/title/System_maintenance)
 - [Professional audio](https://wiki.archlinux.org/title/Professional_audio)
 
 ## AUR Helpers
