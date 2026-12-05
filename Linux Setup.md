@@ -12,25 +12,29 @@ File Browser: yazi, dolphin
 ```
 
 Programs I installed with pacman:
-firefox
-kitty
-ghostty
-vim
-bob
-nvim
-bob
-fastfetch
-openssh
-git
-archlinux-keyring (holds the PGP keys used by pacman)
-base-devel (gcc and other tools)
-sway (and extensions)
-emptty
-yazi
-dolphin
-stow
-pipewire (remove jack and pulseaudio stuff)
-tree
+```bash
+pacman -Syu \
+           firefox \
+           kitty \
+           ghostty \
+           vim \
+           bob \
+           nvim \
+           bob \
+           fastfetch \
+           openssh \
+           git \
+           archlinux-keyring \ # holds the PGP keys used by pacman
+           base-devel \ # gcc and other tools
+           sway \ # and extensions
+           emptty \
+           yazi \
+           dolphin \
+           stow \
+           pipewire \ #  remove jack and pulseaudio stuff
+           tree \
+           man-pages \ # for C libary manual pages
+```
 
 with yay:
 
@@ -41,7 +45,7 @@ Installed `ttf-nerd-font-symbols` and then did a symlink to use them `sudo ln -s
 Using fuzzel. Add shortcut for using logo key. Copied config from `/etc/xdg/fuzzel/fuzzel.ini` to `.config/fuzzel/` and changed background, match, and selection-match colors.
 
 ## Terminal
-Installed kitty and ghostty. To install kitty run the install script and then create a simlink for kitty and kitten to /usr/bin. Copy the app's kitty.desktop in ~/.local/share/applications/ and edit the file to add the icon. Commands are for all of this are [here](https://sw.kovidgoyal.net/kitty/binary/). 
+Installed kitty and ghostty. To install kitty run the install script and then create a simlink for kitty and kitten to /usr/bin. Copy the app's kitty.desktop in ~/.local/share/applications/ and edit the file to add the icon. Commands are for all of this are [here](https://sw.kovidgoyal.net/kitty/binary/). Check out [urxvrt](https://software.schmorp.de/pkg/rxvt-unicode.html)?
 
 ## Desktop Environment
 ### KDE

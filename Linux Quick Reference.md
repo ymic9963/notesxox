@@ -35,6 +35,7 @@ Collection of a variety of Linux things that helped me in certain situations.
 - `kill -9 <PID>` to kill a process. The `-9` sends a SIGKILL to the OS.
 - `killall -9 <process name>` to kill a process with its name.
 - `lsblk` list drives
+- `chmod +x app.AppImage` to turn a file into an executable. Might need `fuse
 
 ## Tars and Zips
 - `tar -cf archive.tar foo bar` create archive.tar from files foo and bar.
@@ -65,6 +66,7 @@ Collection of a variety of Linux things that helped me in certain situations.
 - `pacman -Q` lists installed paackages
 - `pacman -Qdtq` list unrequired dependencies
 - `pacman -Rns $(pacman -Qdtq)` remove unrequired dependencies 
+- `pacman -Ss package` searches for package
 
 ## Long Commands
 Commands that do something fancy

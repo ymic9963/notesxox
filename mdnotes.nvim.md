@@ -34,26 +34,21 @@ Reference links will be good for having shorter lines lengths when linking stuff
 **Make sure to add issues before doing these!!!!!**
 
 Features,
-- [ ] Supprt multi-line footnotes
-- [ ] Support reference link titles
-- [ ] [Block quotes](https://github.github.com/gfm/#block-quotes)
-- [ ] LaTeX math or any other type of math
+- [ ] combine inline location and multiline location into just MdnLocation type like how treesitter does the locations
 - [ ] Support reference link shortcut links
+- [ ] Support reference link titles
+- [ ] LaTeX math or any other type of math
+- [ ] [Block quotes](https://github.github.com/gfm/#block-quotes)
 - [ ] mdn fenced code block set lang command. then when toggling remember the toggled lang
 - [ ] Universal undo
 - [ ] edit the location list in ToC browse so it looks nicer. See how they do the loclist [here](https://github.com/neovim/neovim/blob/master/runtime/lua/vim/lsp/handlers.lua#L297)
-- [ ] rl opts.keep_pointy_brackets does nothing lol
-- [ ] global function for checking and removing pointy brackets
 - [ ] have a command that can be used on CICD or regular, to convert all WikiLinks to inline links so that your notes can be browsed on a repository
 - [ ] Would it be possible to implement autocomplete of wikilink files and fragments?
-- [ ] combine inline location and multiline location into just MdnLocation type like how treesitter does the locations
+- [ ] Supprt multi-line footnotes
 
 Fix,
 - [ ] Asset commands should support both reference and inline links....
 - [ ] Duplicate code for asset/wikilink.delete(), parse() functions and more!
-- [ ] Pressing enter after an empty list item puts the list indicator in the copy register
-- [ ] Pressing ESC for rl update_definition gives nil for label and therefore an error
-- [ ] Fail gracefully when using "insert" to insert reference links and it contains new lines. Do this for other commands as well.
 
 Refactoring,
 - [ ] vim.fs.mkdir will be in 0.13 so use that when it comes
