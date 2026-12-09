@@ -33,26 +33,24 @@ Reference links will be good for having shorter lines lengths when linking stuff
 ## General todo
 **Make sure to add issues before doing these!!!!!**
 
+- [ ] [Block quotes](https://github.github.com/gfm/#block-quotes). This would just be autocontinuation
+- [ ] Would it be possible to implement autocomplete of wikilink files and fragments?
+- [ ] edit the location list in ToC browse so it looks nicer. See how they do the loclist [here](https://github.com/neovim/neovim/blob/master/runtime/lua/vim/lsp/handlers.lua#L297)
+- [ ] have a command that can be used on CICD or regular, to convert all WikiLinks to inline links so that your notes can be browsed on a repository. Maybe the notes would be copied to another directory and then modified.
+- [ ] checkout [Quartz](https://quartz.jzhao.xyz/) for having a GitHub pages that I can browse?
+
 Features,
+- [ ] mdnotes GUI?
 - [ ] Supprt multi-line footnotes
-- [ ] Support reference link titles
-- [ ] [Block quotes](https://github.github.com/gfm/#block-quotes)
-- [ ] LaTeX math or any other type of math
-- [ ] Support reference link shortcut links
 - [ ] mdn fenced code block set lang command. then when toggling remember the toggled lang
 - [ ] Universal undo
-- [ ] edit the location list in ToC browse so it looks nicer. See how they do the loclist [here](https://github.com/neovim/neovim/blob/master/runtime/lua/vim/lsp/handlers.lua#L297)
-- [ ] rl opts.keep_pointy_brackets does nothing lol
-- [ ] global function for checking and removing pointy brackets
-- [ ] have a command that can be used on CICD or regular, to convert all WikiLinks to inline links so that your notes can be browsed on a repository
-- [ ] Would it be possible to implement autocomplete of wikilink files and fragments?
-- [ ] combine inline location and multiline location into just MdnLocation type like how treesitter does the locations
 
 Fix,
 - [ ] Asset commands should support both reference and inline links....
-- [ ] Duplicate code for asset/wikilink.delete(), parse() functions and more!
 
 Refactoring,
+- [ ] combine inline location and multiline location into just MdnLocation type like how treesitter does the locations
+- [ ] Duplicate code for asset/wikilink.delete(), parse() functions and more!
 - [ ] vim.fs.mkdir will be in 0.13 so use that when it comes
 - [ ] Change vim.fn.cursor() to nvim_win_set_cursor()
 - [ ] Change vim.fn.getpos() to XXX see :h getpos()
