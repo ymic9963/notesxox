@@ -11,16 +11,14 @@ Notes for using the C language!
 - [Modern-C-Guidelines](https://github.com/jetm/Modern-C-Guidelines)
 - [cdecl.org](https://cdecl.org/)
 - [Duff's device](https://en.wikipedia.org/wiki/Duff%27s_device)
+- [(PDF) C - A Modern Approach (2nd Edition)](<assets/C - A Modern Approach (2nd Edition).pdf>)
+- Use `man 3` with `man-pages` package (pacman) for documentation on C functions
+- [Compiler Explorer godbolt.org](https://godbolt.org/)
 
-[(PDF) C - A Modern Approach (2nd Edition)](<assets/C - A Modern Approach (2nd Edition).pdf>)
+## int main(int argc, char** argv)
+`int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**. First value is always the file location
 
-## The `int main(int argc, char** argv)`
-`int argc` is the **argument count** which is the number of strings pointed to by `char **argv`, the **argument vector**.
-
-First value is always the file location
-
-Examples,
-- Using one parameter and only outputting index 0,
+Using one parameter and only outputting index 0,
 ```c
 #include <stdio.h>
 
@@ -29,12 +27,8 @@ int main(int argc, char *argv[]) {
   return 0;
 }
 ```
-Output,
-```
-PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a
-2, C:\Users\yiannis\proj\ninja-test\build\ninja-test.exe 
-```
-- Using two parameters and outputting index 1,
+
+Using two parameters and outputting index 1,
 ```c
 #include <stdio.h>
 
@@ -43,26 +37,27 @@ int main(int argc, char *argv[]) {
   return 0;
 }
 ```
+
 Output,
 ```
-PS C:\Users\yiannis\proj\ninja-test> .\build\ninja-test.exe a b
+PS > .\build\ninja-test.exe a b
 3, a 
 ```
 
 ## Keywords
-### `restrict`
+### restrict
 Tells the compiler that for the lifetime of the declared pointer,no other pointer will be used to access the object it points to.
 - Limits the effects of [pointer](https://www.intel.com/content/www/us/en/developer/articles/technical/pointer-aliasing-and-vectorization.html) [aliasing](https://stackoverflow.com/questions/98650/what-is-the-strict-aliasing-rule?noredirect=1&lq=1) (?)
 - [Source](https://en.wikipedia.org/wiki/Restrict)
 - [Examples](https://stackoverflow.com/questions/745870/realistic-usage-of-the-c99-restrict-keyword)
 
-### `inline`
+### inline
 Integrates the code of the inline function in the place of the call. Faster performance but increased code size.
 
 - [Docs](https://en.cppreference.com/w/c/language/inline)
 - [Examples](https://stackoverflow.com/questions/31108159/what-is-the-use-of-the-inline-keyword-in-c)
 
-## The `...` parameter
+## The ... parameter
 Called variadic functions. Used to allow variable length parameters with unspecified types, e.g. used when not sure about number of parameters and their types.
 
 Example,
@@ -85,16 +80,18 @@ int sum(int count, ...) {
 
 int main() {
   int numbers[3] = {5, 10, 15};
+
   // Get summation of all variables of the array
   int sum_of_numbers = sum(3, numbers[0], numbers[1], numbers[2]);
   printf("Sum of the array %d\n", sum_of_numbers);
+
   // Get summation of last two numbers of the array
   int partial_sum_of_numbers = sum(2, numbers[1], numbers[2]);
   printf("Sum of the last two numbers of the array %d\n", partial_sum_of_numbers);
   return 0;
 }
 ```
-[Source](https://stackoverflow.com/questions/2735587/in-a-c-function-declaration-what-does-as-the-last-parameter-do)
+- [Source](https://stackoverflow.com/questions/2735587/in-a-c-function-declaration-what-does-as-the-last-parameter-do)
 
 ## Function pointers
 Pass functions as arguments to be used for callback functions. Examples format is `void (*function)(void,void)` 
@@ -121,13 +118,16 @@ Really good guide,  [Guru99](https://www.guru99.com/c-function-pointers.html)
 ## Macros
 Act as code inline substitutions for the specified code. Faster but no type checking, and can lead to weird behaviour for more complex stuff. 
 
+Also see [X macros](https://en.wikipedia.org/wiki/X_macro).
+
 - [Source](https://en.wikibooks.org/wiki/C_Programming/Preprocessor_directives_and_macros)
+- [GNU Macros docs](https://gcc.gnu.org/onlinedocs/cpp/Macros.html)
 - [Examples](https://stackoverflow.com/questions/9104568/macro-vs-function-in-c)
 
 ## Endinaness
 C is little endian. Apparent when writing the entire value as a binary in a file (`wb`) and the LSB is written first.
 
-## Flexibility of `void*`
+## Flexibility of void*
 Pointers of type `void` can be casted and have memory allocated to them for any data type. For example a `void *x` variable can be passed in the function and casted internally to a data type depending on the function. This is good for using function pointers which demand the same definition for each function set to them. Can be used to pass an array to the function. The array type changes depending on the function. Passing the address of a `void*` using a `void**` parameter. Memory and datatype gets allocated depending on the function like so,
 
 ```c
@@ -152,7 +152,7 @@ For big loops, can declare a testing variable called `char test` and use `scanf(
 
 Can use `__LINE__` or `__FILE__` for debugging.
 
-## `printf()` Format Specifiers
+## printf() Format Specifiers
 [Link](https://en.wikipedia.org/wiki/Printf#Format_specifier)
 
 Format is `%[flag][minimumFieldWidth][.precision]conversionSpecifier` See [this SO answer](https://stackoverflow.com/questions/29919113/e-notation-in-c).
@@ -251,7 +251,6 @@ x &= ~(1 << n)
 The longer form would be `x = x & ~(1 << n)`. This utilises an AND gate which has the logic of `1 + 1 = 1` and `1 + 0 = 0`. The ANDed number is inverted which allows all 1s to stay at 1 and the required number will be inverted to a 0.
 
 ### Toggle
-
 Toggle bit `n` in `x`.
 ```c
 x ^= 1 << n
@@ -272,7 +271,6 @@ if (reg & (1u << 7)) { ... }        // check factory test mode
 ```
 
 with this
-
 ```c
 union {
     uint8_t raw;
@@ -291,3 +289,11 @@ union {
 status_reg.bits.party_mode = 1;      // readable!
 status_reg.bits.high_brightness = 0;
 ```
+
+## Debugging
+Use `gdb` with a frontend like [gf](https://github.com/nakst/gf). Compile the program with the `-g` flag and run the `gdb`. Once loaded run the program with the `run` command.
+
+Breakpoints are inserted with the `break` command followed by the filename and line number `break main.c:3`. Print variables at the point using `print <var>`.
+
+- [GNU 3.11 Options for Debugging Your Program](https://gcc.gnu.org/onlinedocs/gcc/Debugging-Options.html)
+- [Guide](https://www.cs.toronto.edu/~krueger/csc209h/tut/gdb_tutorial.html)
