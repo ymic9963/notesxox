@@ -17,6 +17,7 @@ Linux notes index.
 - [Manjaro](https://manjaro.org/)
 - Gentoo = meant to be compiled per machine
 - Slackware = very old and very minimal
+- Void = uses runinit instead of systemd and xbps package manager. Independent distribution!
 - PopOS seems nice.
 - Bazzite for gaming?
 - AV Linux MX Edition

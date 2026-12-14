@@ -170,3 +170,8 @@ Do `git diff <branch or commit or revision or HEAD~x>:path/to/file <branch or co
 ## Rebasing instead of merging
 If you want to just get the newest remote without creating a merge commit, you can do `git pull --rebase`. This appends new commits ontop of your current local branch.
 [link](https://stackoverflow.com/questions/2472254/when-should-i-use-git-pull-rebase)
+
+## Faster clones
+If you want a fast clone of a repo e.g. for CI purposes, you can do `git clone --filter:blob:none --depth=1 <url>`. Maybe try the two flags separately if it's too slow. It seems that `--depth=1` is the fastest.
+- [git clone --filter](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt---filterfilter-spec)
+- [git clone --depth](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt---depthdepth)

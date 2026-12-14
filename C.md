@@ -145,13 +145,6 @@ Make sure to use types from `stdint.h` like `int8_t` so that the size of the var
 ## Declaring variables outside `main()`
 Use `extern` to declare the variable in the header file that will link main to the source file where it's defined.
 
-## Debugging Tricks
-Use `printf("here")` for a basic look at which line gets executed.
-
-For big loops, can declare a testing variable called `char test` and use `scanf("%c",test)` to pause between each loop iteration and press `Enter` to continue the loop.
-
-Can use `__LINE__` or `__FILE__` for debugging.
-
 ## printf() Format Specifiers
 [Link](https://en.wikipedia.org/wiki/Printf#Format_specifier)
 
@@ -209,6 +202,8 @@ For testing I use [[Unity]] with LLVM-COV for coverage.
 To make any `*alloc()` fail, allocate a really large number like `(size_t) -1` and it will fail. This allows you to test failure conditions.
 
 When handling files, do `FILE* file = fopen(".", "w");` to open a directory to force it to fail to check the failure condition.
+
+Looking at [Tsoding's olive.c testing](https://github.com/tsoding/olive.c/blob/master/test.c), I may not need Unity for testing simple programs.
 
 ## Weird Memory Problems
 Use Address Sanitisation (ASan) and don't waste your time!!! ASan doesn't work well on Windows so use a command like this on WSL,
@@ -295,5 +290,24 @@ Use `gdb` with a frontend like [gf](https://github.com/nakst/gf). Compile the pr
 
 Breakpoints are inserted with the `break` command followed by the filename and line number `break main.c:3`. Print variables at the point using `print <var>`.
 
+Use `printf("here")` for a basic look at which line gets executed.
+
+For big loops, can declare a testing variable called `char test` and use `scanf("%c",test)` to pause between each loop iteration and press `Enter` to continue the loop.
+
+Can use `__LINE__` or `__FILE__` for debugging.
+
+Using `__asm__("int3")` you can set a software interrupt. See [Wikipedia](https://en.wikipedia.org/wiki/INT_(x86_instruction)#INT3).
+
 - [GNU 3.11 Options for Debugging Your Program](https://gcc.gnu.org/onlinedocs/gcc/Debugging-Options.html)
 - [Guide](https://www.cs.toronto.edu/~krueger/csc209h/tut/gdb_tutorial.html)
+
+## stb-style header only libraries
+Based on [stb](https://github.com/nothings/stb) where the function definitions are defined using an implementation macro that gets defined at the top of the file.
+
+## String Views
+See Tsoding's string view [repo](https://github.com/tsoding/sv) for an example
+
+## Dynamic Arrays
+See Tsoding's [video](https://www.youtube.com/watch?v=95M6V3mZgrI) and make notes on it. This [video](https://www.youtube.com/watch?v=gtk3RZHwJUA) as well shows some interesting dynamic array stuff.
+
+Article on dynamic arrays [dev.to](https://dev.to/pauljlucas/a-simple-dynamic-array-for-c-1k24)
